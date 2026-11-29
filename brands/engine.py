@@ -308,6 +308,17 @@ def sfcc_tiles(markup, origin):
     return tiles
 
 
+def sfcc_currency_check(markup, url):
+    """Raise when a listing page states prices in a currency other than PKR.
+
+    Khaadi serves its international store (USD prices, a smaller catalog, images from us.khaadi.com)
+    to visitors outside Pakistan, on the same pk.khaadi.com URLs. The page's analytics data names
+    the currency; a page without it is accepted as before."""
+    found = set(re.findall(r'"currencyCode"\s*:\s*"([A-Z]{3})"', markup))
+    if found - {'PKR'}:
+        raise ValueError(f'Expected PKR, received {", ".join(sorted(found))} on {url}; refusing mixed-market comparison')
+
+
 def strategy_sfcc(config, client, limit=None, page_size=48, max_pages=60):
     origin = config['origin']
     products = {}
@@ -315,7 +326,9 @@ def strategy_sfcc(config, client, limit=None, page_size=48, max_pages=60):
         before = len(products)
         for page in range(max_pages):
             url = f'{category}{"&" if "?" in category else "?"}start={page * page_size}&sz={page_size}'
-            tiles = sfcc_tiles(client.get(url), origin)
+            markup = client.get(url)
+            sfcc_currency_check(markup, url)
+            tiles = sfcc_tiles(markup, origin)
             fresh = 0
             for tile in tiles:
                 if tile['pid'] in products:

@@ -72,3 +72,17 @@ class EmailSwitchTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class SfccCurrencyTests(unittest.TestCase):
+    """Khaadi shows its international store (USD) to visitors outside Pakistan on pk.khaadi.com."""
+
+    def test_pkr_or_unstated_pages_pass(self):
+        from brands.engine import sfcc_currency_check
+        sfcc_currency_check('{"item_name":"Kurta","price":6500,"currencyCode":"PKR"}', 'https://pk.khaadi.com/new-in/')
+        sfcc_currency_check('<div class="product" data-pid="1"></div>', 'https://pk.sapphireonline.pk/collections/woman')
+
+    def test_foreign_currency_page_raises(self):
+        from brands.engine import sfcc_currency_check
+        with self.assertRaisesRegex(ValueError, 'Expected PKR, received USD'):
+            sfcc_currency_check('{"price":65,"currencyCode":"USD"}', 'https://pk.khaadi.com/new-in/')

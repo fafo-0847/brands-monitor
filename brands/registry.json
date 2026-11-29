@@ -2817,5 +2817,35 @@
     "first_page_count": 250,
     "strategy": "shopify_products_json",
     "probed_seconds": 2.4
+  },
+  "hutkay": {
+    "brand": "Hutkay",
+    "slug": "hutkay",
+    "website": "https://hutkay.com.pk",
+    "category": "Shoes",
+    "status": "ok",
+    "saved": [
+      "collections_all.html",
+      "homepage.html",
+      "products_page1.json"
+    ],
+    "home_status": 200,
+    "origin": "https://hutkay.com.pk",
+    "platform": "shopify",
+    "nav_candidates": [
+      "https://hutkay.com.pk/products/adidas-terrex-ax2r",
+      "https://hutkay.com.pk/products/air-jordan-1-low-special-edition-brushstroke-very-rare",
+      "https://hutkay.com.pk/products/nike-dimsix",
+      "https://hutkay.com.pk/collections/all",
+      "https://hutkay.com.pk/collections/all-birds",
+      "https://hutkay.com.pk/collections/in-stock"
+    ],
+    "currency": "PKR",
+    "all_products_url": "https://hutkay.com.pk/collections/all",
+    "api": "https://hutkay.com.pk/collections/all/products.json",
+    "first_page_count": 131,
+    "listed_total": 75,
+    "strategy": "shopify_products_json",
+    "probed_seconds": 1.8
   }
 }

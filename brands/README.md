@@ -57,5 +57,6 @@ concurrency group so it never delays `monitor.yml`; its push step retries on top
 - A baseline saved by an older strategy for the same site (different `source`) is replaced without email on the next run; a baseline from another site fails the job.
 - 429/5xx: up to 6 attempts, honouring `Retry-After` (capped at 120s). Republic is paced at 1 request/s (`min_pause`).
 - HTTP 403 means the site blocks the runner's IP (seen on Equator from GitHub Actions); set a `MONITOR_PROXY` secret/env to route through a proxy.
+- GitHub's runners are in the US. Khaadi, Bareeze and Lama answer them with another market's prices (see DEV_NOTES "Wrong prices from foreign IPs"); the `sfcc` strategy refuses a listing page whose `currencyCode` is not PKR.
 - Lama Retail labels its rupee prices as SAR (`pkr_labelled_as`). Mango is excluded from Actions (429 on the first request from datacenter IPs).
 - Khushposh and Outfitters run in this workflow too (`monitor_store` strategy → `monitor.scan`, unchanged). The old `monitor.yml` is removed so they are not checked or emailed twice.
