@@ -8,7 +8,25 @@ import { Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import type { SeriesPoint } from '@/lib/api';
 import { formatDate, formatPrice, formatPriceShort } from '@/lib/format';
-import { clip, extremes, isFlat, outOfStockBands, pointAt, RANGES, scale, stepPath, toPoints, type RangeKey } from '@/lib/series';
+import {
+  areaPath,
+  CHART_STYLES,
+  clip,
+  extremes,
+  isFlat,
+  linePath,
+  outOfStockBands,
+  pointAt,
+  priceBars,
+  RANGES,
+  rememberChartStyle,
+  rememberedChartStyle,
+  scale,
+  stepPath,
+  toPoints,
+  type ChartStyle,
+  type RangeKey,
+} from '@/lib/series';
 
 const HEIGHT = 200;
 const AXIS = 44;
@@ -16,13 +34,20 @@ const AXIS = 44;
 type Props = { series: SeriesPoint[]; now?: number };
 
 /**
- * Step line of price over time. Prices change in steps, so nothing is smoothed.
+ * Price over time. Steps (the default) is exact: a price holds until the next change. Line joins
+ * the recorded prices, Area fills under the steps, Bars shows one bar per price held.
  * Out-of-stock periods are shaded; the compare-at ("was") price is a dashed line.
  * Press and drag to read a date.
  */
 export function PriceChart({ series, now }: Props) {
   const theme = useTheme();
   const [range, setRange] = useState<RangeKey>('All');
+  // The chosen style is kept while the app is open, so every article opens the same way.
+  const [style, setStyleState] = useState<ChartStyle>(rememberedChartStyle);
+  const setStyle = (next: ChartStyle) => {
+    rememberChartStyle(next);
+    setStyleState(next);
+  };
   const [width, setWidth] = useState(0);
   const [cursor, setCursor] = useState<number | null>(null);
 
@@ -107,7 +132,28 @@ export function PriceChart({ series, now }: Props) {
                   fill="none"
                 />
               ) : null}
-              <Path d={stepPath(view.points, view.end, s, (point) => point.price)} stroke={theme.accent} strokeWidth={2} fill="none" />
+              {style === 'bars' ? (
+                priceBars(view.points, view.end, s).map((bar) => (
+                  <Rect
+                    key={bar.point.t}
+                    x={bar.x + 0.5}
+                    y={bar.y}
+                    width={Math.max(bar.width - 1, 1)}
+                    height={Math.max(HEIGHT - bar.y, 0)}
+                    fill={theme.accent}
+                    opacity={bar.point.available ? 0.85 : 0.35}
+                  />
+                ))
+              ) : null}
+              {style === 'area' ? (
+                <Path d={areaPath(view.points, view.end, s, HEIGHT)} fill={theme.accent} opacity={0.18} />
+              ) : null}
+              {style === 'line' ? (
+                <Path d={linePath(view.points, view.end, s)} stroke={theme.accent} strokeWidth={2} fill="none" strokeLinejoin="round" />
+              ) : null}
+              {style === 'steps' || style === 'area' ? (
+                <Path d={stepPath(view.points, view.end, s, (point) => point.price)} stroke={theme.accent} strokeWidth={2} fill="none" />
+              ) : null}
               {found && found.low.price !== found.high.price ? (
                 <>
                   <Circle cx={s.x(found.low.t)} cy={s.y(found.low.price)} r={3.5} fill={theme.positive} />
@@ -150,6 +196,18 @@ export function PriceChart({ series, now }: Props) {
         <LegendItem color={theme.accent} label="Price" />
         {hasCompare ? <LegendItem color={theme.textSecondary} label="Was price" dashed /> : null}
         {bands.length > 0 ? <LegendItem color={theme.band} label="Out of stock" block /> : null}
+      </View>
+
+      <View style={styles.ranges}>
+        {CHART_STYLES.map((item) => (
+          <Chip
+            key={item.key}
+            label={item.label}
+            selected={item.key === style}
+            onPress={() => setStyle(item.key)}
+            accessibilityLabel={`Chart style ${item.label}`}
+          />
+        ))}
       </View>
 
       <View style={styles.ranges}>

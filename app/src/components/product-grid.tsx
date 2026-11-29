@@ -38,7 +38,7 @@ export function ProductGrid({ params, header, emptyTitle = 'Nothing found', empt
       data={items}
       numColumns={columns}
       keyExtractor={(item) => String(item.id)}
-      renderItem={({ item }) => <ProductCard product={item} style={{ width: cellWidth }} />}
+      renderItem={({ item }) => <ProductCard product={item} width={cellWidth} style={{ width: cellWidth }} />}
       columnWrapperStyle={styles.row}
       contentContainerStyle={styles.content}
       ListHeaderComponent={
@@ -63,6 +63,9 @@ export function ProductGrid({ params, header, emptyTitle = 'Nothing found', empt
       onRefresh={() => query.refetch()}
       keyboardShouldPersistTaps="handled"
       keyboardDismissMode="on-drag"
+      initialNumToRender={8}
+      windowSize={7}
+      removeClippedSubviews
     />
   );
 }

@@ -46,6 +46,10 @@ type ChangeState = {
 
 const EMPTY: Omit<ChangeState, 'days' | 'rounds'> = { sort: 'recent', kinds: [], brands: { include: [], exclude: [] }, filter: {} };
 
+function clearIf(active: boolean, clear: () => void): (() => void) | undefined {
+  return active ? clear : undefined;
+}
+
 const SORTS: { key: ChangeSort; label: string }[] = [
   { key: 'recent', label: 'Newest' },
   { key: 'biggest_drop', label: 'Biggest drop' },
@@ -256,7 +260,10 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
       </PanelSection>
 
       {(rounds.data?.length ?? 0) > 0 ? (
-        <PanelSection title="Checks" hint="Each check looks at every brand once. Whole day shows them all.">
+        <PanelSection
+          title="Checks"
+          hint="Each check looks at every brand once. Whole day shows them all."
+          onClear={clearIf(draft.rounds.length > 0, () => set({ rounds: [] }))}>
           <Chip label="Whole day" selected={draft.rounds.length === 0} onPress={() => set({ rounds: [] })} />
           {(rounds.data ?? []).map((item) => (
             <Chip
@@ -270,13 +277,16 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
         </PanelSection>
       ) : null}
 
-      <PanelSection title="Sort by">
+      <PanelSection title="Sort by" onClear={clearIf(draft.sort !== 'recent', () => set({ sort: 'recent' }))}>
         {SORTS.map((item) => (
           <Chip key={item.key} label={item.label} selected={draft.sort === item.key} onPress={() => set({ sort: item.key })} />
         ))}
       </PanelSection>
 
-      <PanelSection title="Kind of change" hint="None selected means every kind.">
+      <PanelSection
+        title="Kind of change"
+        hint="None selected means every kind."
+        onClear={clearIf(draft.kinds.length > 0, () => set({ kinds: [] }))}>
         {KIND_ORDER.filter((kind) => kindCount(kind) > 0 || draft.kinds.includes(kind)).map((kind) => (
           <Chip
             key={kind}
@@ -287,7 +297,7 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
         ))}
       </PanelSection>
 
-      <PanelSection title="Stock now">
+      <PanelSection title="Stock now" onClear={clearIf(Boolean(draft.filter.stock), () => setFilter({ stock: null }))}>
         {STOCK.map((item) => (
           <Chip
             key={item.label}
@@ -298,7 +308,7 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
         ))}
       </PanelSection>
 
-      <PanelSection title="For">
+      <PanelSection title="For" onClear={clearIf((draft.filter.genders ?? []).length > 0, () => setFilter({ genders: [] }))}>
         {GENDERS.map((item) => (
           <Chip
             key={item.key}
@@ -309,7 +319,10 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
         ))}
       </PanelSection>
 
-      <PanelSection title="Brand" hint="Tap once to show only it, twice to hide it.">
+      <PanelSection
+        title="Brand"
+        hint="Tap once to show only it, twice to hide it."
+        onClear={clearIf(draft.brands.include.length + draft.brands.exclude.length > 0, () => set({ brands: { include: [], exclude: [] } }))}>
         {brands.map((brand) => (
           <Chip
             key={brand.id}
@@ -321,7 +334,10 @@ function ChangeFilterPanel({ days, value, onClose, onApply }: {
         ))}
       </PanelSection>
 
-      <PanelSection title="Category" hint="Tap once to show only it, twice to hide it.">
+      <PanelSection
+        title="Category"
+        hint="Tap once to show only it, twice to hide it."
+        onClear={clearIf(categoryLists.include.length + categoryLists.exclude.length > 0, () => setFilter({ categories: [], excludeCategories: [] }))}>
         {CATEGORIES.map((item) => (
           <Chip
             key={item.key}

@@ -5,7 +5,10 @@ import { test } from 'node:test';
 import { dayLabel, formatAgo, formatCount, formatPrice, formatPriceShort, formatTime, isStale, percentChange, roundLabel } from './format.ts';
 import { cycle, passes, stateOf } from './tristate.ts';
 import { activeFilterCount, niceRupees, priceBands, rupeesInput } from './filters.ts';
-import { clip, extremes, isFlat, outOfStockBands, pointAt, scale, stepPath, toPoints, type Point } from './series.ts';
+import { areaPath, clip, extremes, isFlat, linePath, outOfStockBands, pointAt, priceBars, scale, stepPath, toPoints, type Point } from './series.ts';
+import { pixelsFor, sizedImage } from './images.ts';
+import { showAlerts, showWatch, sortWatches, watchedBrands } from './watchlist.ts';
+import type { Alert, WatchedProduct } from './api.ts';
 
 const DAY = 86_400_000;
 const T0 = Date.UTC(2026, 10, 1);
@@ -186,4 +189,68 @@ test('formatTime and roundLabel', () => {
   assert.equal(roundLabel(at(6, 10), at(8, 52), ['2026-11-22'], now), '6:10 am – 8:52 am');
   assert.equal(roundLabel(at(18, 0, 21), at(20, 45, 21), ['2026-11-22'], now), 'Yesterday, 6:00 pm – 8:45 pm');
   assert.equal(roundLabel(at(6, 10), at(8, 52), ['2026-11-21', '2026-11-22'], now), 'Today, 6:10 am – 8:52 am');
+});
+
+test('linePath, areaPath and priceBars', () => {
+  const points = [point(0, 1000), point(1, 500)];
+  const s = scale(points, points[0].t, points[1].t + DAY, 200, 100);
+  assert.match(linePath(points, points[1].t + DAY, s), /^M0 \d+(\.\d)?L100 \d+(\.\d)?H200$/);
+  assert.match(areaPath(points, points[1].t + DAY, s, 100), /V100H0Z$/);
+  const bars = priceBars(points, points[1].t + DAY, s);
+  assert.deepEqual(bars.map((bar) => [bar.x, bar.width]), [[0, 100], [100, 100]]);
+  assert.ok(bars[1].y > bars[0].y, 'the lower price has the shorter bar');
+});
+
+test('sizedImage asks Shopify and Salesforce for a smaller copy and leaves other hosts alone', () => {
+  assert.equal(sizedImage('https://cdn.shopify.com/s/files/1/a.jpg?v=12', 400), 'https://cdn.shopify.com/s/files/1/a.jpg?v=12&width=400');
+  assert.equal(sizedImage('https://brand.pk/cdn/shop/files/a.jpg', 200), 'https://brand.pk/cdn/shop/files/a.jpg?width=200');
+  assert.equal(
+    sizedImage('https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/a.jpg?sw=2000', 600),
+    'https://pk.khaadi.com/dw/image/v2/BJTG_PRD/on/demandware.static/a.jpg?sw=600',
+  );
+  assert.equal(sizedImage('https://cdn-live.bareeze.com/p/a.jpg', 400), 'https://cdn-live.bareeze.com/p/a.jpg');
+  assert.equal(sizedImage(null, 400), null);
+  assert.equal(pixelsFor(170, 2.75), 600);
+  assert.equal(pixelsFor(520, 3), 1600);
+});
+
+const watch = (id: number, added: string, brand: string, price: number | null, atWatch: number | null,
+  available = true, removed = false): WatchedProduct => ({
+  id,
+  created_at: added,
+  price_at_watch: atWatch,
+  product: {
+    id, title: `P${id}`, images: [], price_min: price, compare_at_max: null, discount_pct: 0, available,
+    removed_at: removed ? '2026-11-20T00:00:00Z' : null, brand: { slug: brand, name: brand.toUpperCase() },
+  },
+});
+
+test('watchlist sorting and filters', () => {
+  const list = [
+    watch(1, '2026-11-01T00:00:00Z', 'zeta', 5000, 10000),
+    watch(2, '2026-11-03T00:00:00Z', 'alpha', 2000, 2000, false),
+    watch(3, '2026-11-02T00:00:00Z', 'alpha', null, 3000, true, true),
+  ];
+  const ids = (watches: WatchedProduct[]) => watches.map((item) => item.id);
+  assert.deepEqual(ids(sortWatches(list, 'added_new')), [2, 3, 1]);
+  assert.deepEqual(ids(sortWatches(list, 'added_old')), [1, 3, 2]);
+  assert.deepEqual(ids(sortWatches(list, 'price_asc')), [2, 1, 3]);
+  assert.deepEqual(ids(sortWatches(list, 'price_desc')), [1, 2, 3]);
+  assert.deepEqual(ids(sortWatches(list, 'biggest_drop')), [1, 2, 3]);
+  assert.deepEqual(ids(sortWatches(list, 'brand')), [2, 3, 1]);
+  assert.deepEqual(ids(list.filter((item) => showWatch(item, 'in_stock', []))), [1]);
+  assert.deepEqual(ids(list.filter((item) => showWatch(item, 'sold_out', []))), [2]);
+  assert.deepEqual(ids(list.filter((item) => showWatch(item, 'dropped', []))), [1]);
+  assert.deepEqual(ids(list.filter((item) => showWatch(item, 'removed', []))), [3]);
+  assert.deepEqual(ids(list.filter((item) => showWatch(item, 'all', ['alpha']))), [2, 3]);
+  assert.deepEqual(watchedBrands(list).map((brand) => [brand.slug, brand.count]), [['alpha', 2], ['zeta', 1]]);
+});
+
+test('alerts filter and order', () => {
+  const alert = (id: number, kind: string, read: boolean): Alert => ({
+    id, kind, title: '', body: null, deep_link: null, created_at: '', read_at: read ? 'x' : null,
+  });
+  const alerts = [alert(3, 'price_drop', false), alert(2, 'back_in_stock', true), alert(1, 'price_drop', true)];
+  assert.deepEqual(showAlerts(alerts, [], true, 'new').map((item) => item.id), [3]);
+  assert.deepEqual(showAlerts(alerts, ['price_drop'], false, 'old').map((item) => item.id), [1, 3]);
 });

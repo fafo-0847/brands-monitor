@@ -89,6 +89,43 @@ export function stepPath(points: Point[], end: number, s: Scale, pick: (p: Point
   return path;
 }
 
+export type ChartStyle = 'steps' | 'line' | 'area' | 'bars';
+export const CHART_STYLES: { key: ChartStyle; label: string }[] = [
+  { key: 'steps', label: 'Steps' },
+  { key: 'line', label: 'Line' },
+  { key: 'area', label: 'Area' },
+  { key: 'bars', label: 'Bars' },
+];
+
+let chartStyle: ChartStyle = 'steps';
+export const rememberedChartStyle = (): ChartStyle => chartStyle;
+export function rememberChartStyle(style: ChartStyle): void {
+  chartStyle = style;
+}
+
+/** Straight line from one recorded price to the next, held flat to the end. */
+export function linePath(points: Point[], end: number, s: Scale): string {
+  if (points.length === 0) return '';
+  const parts = points.map((point, index) => `${index === 0 ? 'M' : 'L'}${round(s.x(point.t))} ${round(s.y(point.price))}`);
+  return parts.join('') + `H${round(s.x(end))}`;
+}
+
+/** The step line closed down to the bottom of the plot, for a filled area. */
+export function areaPath(points: Point[], end: number, s: Scale, height: number): string {
+  if (points.length === 0) return '';
+  const line = stepPath(points, end, s, (point) => point.price);
+  return `${line}V${height}H${round(s.x(points[0].t))}Z`;
+}
+
+/** One bar per stretch of time a price held: x from its start to the next change, top at the price. */
+export function priceBars(points: Point[], end: number, s: Scale): { x: number; width: number; y: number; point: Point }[] {
+  return points.map((point, index) => {
+    const nextT = index + 1 < points.length ? points[index + 1].t : end;
+    const x = s.x(point.t);
+    return { x, width: Math.max(s.x(nextT) - x, 2), y: s.y(point.price), point };
+  });
+}
+
 /** Time intervals during which the item was out of stock. */
 export function outOfStockBands(points: Point[], end: number): { from: number; to: number }[] {
   const bands: { from: number; to: number }[] = [];

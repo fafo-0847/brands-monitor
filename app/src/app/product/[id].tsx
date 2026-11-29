@@ -3,7 +3,7 @@ import { Image } from 'expo-image';
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import { useState } from 'react';
-import { Alert, Pressable, ScrollView, Share, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Alert, PixelRatio, Pressable, ScrollView, Share, StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { Chip } from '@/components/chip';
 import { PriceChart } from '@/components/price-chart';
@@ -15,6 +15,7 @@ import { useTheme } from '@/hooks/use-theme';
 import { addWatch, isWatching, priceSeries, productDetail, removeWatch, type ProductDetail, type Variant } from '@/lib/api';
 import { AnonymousSignInDisabledError } from '@/lib/session';
 import { formatAgo, formatDate, formatPrice } from '@/lib/format';
+import { pixelsFor, sizedImage } from '@/lib/images';
 
 export default function ProductScreen() {
   const params = useLocalSearchParams<{ id: string }>();
@@ -63,10 +64,12 @@ function Article({ product }: { product: ProductDetail }) {
           showsHorizontalScrollIndicator={false}
           style={{ width: imageWidth, alignSelf: 'center' }}
           accessibilityLabel={`${product.images.length} photos`}>
-          {product.images.map((uri) => (
+          {product.images.map((uri, index) => (
             <Image
               key={uri}
-              source={{ uri }}
+              source={{ uri: sizedImage(uri, pixelsFor(imageWidth, PixelRatio.get())) ?? uri }}
+              priority={index === 0 ? 'high' : 'low'}
+              cachePolicy="memory-disk"
               style={{ width: imageWidth, height: imageWidth * 1.25, backgroundColor: theme.backgroundElement }}
               contentFit="cover"
               transition={150}

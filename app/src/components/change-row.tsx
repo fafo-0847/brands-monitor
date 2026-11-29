@@ -7,6 +7,7 @@ import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import type { Change, ChangeKind } from '@/lib/api';
 import { formatPrice, percentChange } from '@/lib/format';
+import { sizedImage } from '@/lib/images';
 
 export const KIND_LABELS: Record<ChangeKind, string> = {
   price_drop: 'Price drops',
@@ -59,7 +60,9 @@ export function ChangeRow({ change }: { change: Change }) {
       accessibilityLabel={`${change.brand_name}, ${change.title}: ${text}`}
       style={({ pressed }) => [styles.row, { borderBottomColor: theme.border, opacity: pressed ? 0.6 : 1 }]}>
       <View style={[styles.thumb, { backgroundColor: theme.backgroundElement }]}>
-        {change.image ? <Image source={{ uri: change.image }} style={styles.image} contentFit="cover" /> : null}
+        {change.image ? (
+          <Image source={{ uri: sizedImage(change.image, 200) ?? undefined }} style={styles.image} contentFit="cover" cachePolicy="memory-disk" />
+        ) : null}
       </View>
       <View style={styles.text}>
         <ThemedText style={styles.brand} themeColor="textSecondary" numberOfLines={1}>{change.brand_name}</ThemedText>

@@ -1,22 +1,26 @@
 import { Image } from 'expo-image';
 import { router } from 'expo-router';
-import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { PixelRatio, Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { ThemedText } from '@/components/themed-text';
 import { Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
 import type { ProductCard as Product } from '@/lib/api';
 import { formatPrice } from '@/lib/format';
+import { pixelsFor, sizedImage } from '@/lib/images';
 
 type Props = {
   product: Product;
   /** Shown instead of the sale price pair, for feeds: the price before the event. */
   previousPrice?: number | null;
+  /** Card width in points, used to fetch a right-sized image. */
+  width?: number;
   style?: StyleProp<ViewStyle>;
 };
 
-export function ProductCard({ product, previousPrice, style }: Props) {
+export function ProductCard({ product, previousPrice, width = 200, style }: Props) {
   const theme = useTheme();
+  const image = sizedImage(product.image, pixelsFor(width, PixelRatio.get()));
   const was = previousPrice ?? (product.discount_pct > 0 ? product.compare_at_max : null);
   const dropped = was !== null && product.price_min !== null && product.price_min < was;
   const rose = was !== null && product.price_min !== null && product.price_min > was;
@@ -30,8 +34,15 @@ export function ProductCard({ product, previousPrice, style }: Props) {
         accessibilityLabel={`${product.brand_name}, ${product.title}, ${formatPrice(product.price_min)}${product.available ? '' : ', out of stock'}`}
         style={({ pressed }) => [styles.inner, { opacity: pressed ? 0.7 : 1 }]}>
         <View style={[styles.imageBox, { backgroundColor: theme.backgroundElement }]}>
-          {product.image ? (
-            <Image source={{ uri: product.image }} style={styles.image} contentFit="cover" transition={150} />
+          {image ? (
+            <Image
+              source={{ uri: image }}
+              style={styles.image}
+              contentFit="cover"
+              transition={150}
+              cachePolicy="memory-disk"
+              recyclingKey={String(product.id)}
+            />
           ) : null}
           {!product.available ? (
             <View style={[styles.badge, { backgroundColor: theme.background }]}>

@@ -32,7 +32,7 @@ export function PriceSection({ min, max, onChange, stats }: Props) {
     : undefined;
 
   return (
-    <PanelSection title="Price (PKR)" hint={hint}>
+    <PanelSection title="Price (PKR)" hint={hint} onClear={min != null || max != null ? () => onChange(null, null) : undefined}>
       {bands.map((band) => (
         <Chip
           key={band.label}

@@ -61,6 +61,11 @@ type Props = {
   showSizes?: boolean;
 };
 
+/** The clear action for a section, offered only while that section holds a choice. */
+function clearIf(active: boolean | undefined, clear: () => void): (() => void) | undefined {
+  return active ? clear : undefined;
+}
+
 function toggle<T>(list: T[] | undefined, key: T): T[] {
   const current = list ?? [];
   return current.includes(key) ? current.filter((item) => item !== key) : [...current, key];
@@ -97,7 +102,8 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
   const types = useQuery({ queryKey: ['brand-types', brandId], queryFn: () => brandTypes(brandId!), enabled: Boolean(brandId) });
   const [allTypes, setAllTypes] = useState(false);
 
-  const sort = draft.sort ?? (draft.query ? 'relevance' : 'recent_activity');
+  const defaultSort: SortKey = draft.query ? 'relevance' : 'recent_activity';
+  const sort = draft.sort ?? defaultSort;
   const changedOn = chosenDays.length > 0 ? 'days' : draft.changedAnyDay ? 'any' : 'off';
   const setDays = (next: string[]) =>
     set({ changedDays: next, changedDay: null, changedRounds: [], changedAnyDay: false });
@@ -124,13 +130,16 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
         onClose();
       }}
       applyLabel={applyLabel}>
-      <PanelSection title="Sort by">
+      <PanelSection title="Sort by" onClear={clearIf(sort !== defaultSort, () => set({ sort: defaultSort }))}>
         {SORTS.filter((item) => !item.needsQuery || draft.query).map((item) => (
           <Chip key={item.key} label={item.label} selected={sort === item.key} onPress={() => set({ sort: item.key })} />
         ))}
       </PanelSection>
 
-      <PanelSection title="In the change log" hint="Only articles that changed on the chosen days (or any day).">
+      <PanelSection
+        title="In the change log"
+        hint="Only articles that changed on the chosen days (or any day)."
+        onClear={clearIf(changedOn !== 'off', () => set({ changedDay: null, changedDays: [], changedRounds: [], changedAnyDay: false, changeKinds: [] }))}>
         <Chip label="Off" selected={changedOn === 'off'}
           onPress={() => set({ changedDay: null, changedDays: [], changedRounds: [], changedAnyDay: false, changeKinds: [] })} />
         <Chip label="Any day" selected={changedOn === 'any'}
@@ -145,7 +154,10 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
         ))}
       </PanelSection>
       {changedOn === 'days' && (rounds.data?.length ?? 0) > 0 ? (
-        <PanelSection title="Checks" hint="Each check looks at every brand once. Whole day shows them all.">
+        <PanelSection
+          title="Checks"
+          hint="Each check looks at every brand once. Whole day shows them all."
+          onClear={clearIf((draft.changedRounds ?? []).length > 0, () => set({ changedRounds: [] }))}>
           <Chip label="Whole day" selected={(draft.changedRounds ?? []).length === 0} onPress={() => set({ changedRounds: [] })} />
           {(rounds.data ?? []).map((item) => (
             <Chip
@@ -159,7 +171,10 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
         </PanelSection>
       ) : null}
       {changedOn !== 'off' ? (
-        <PanelSection title="Kind of change" hint="None selected means any kind.">
+        <PanelSection
+          title="Kind of change"
+          hint="None selected means any kind."
+          onClear={clearIf((draft.changeKinds ?? []).length > 0, () => set({ changeKinds: [] }))}>
           {PRODUCT_CHANGE_KINDS.map((kind) => (
             <Chip
               key={kind}
@@ -172,7 +187,7 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
       ) : null}
 
       {brandId && typeList.length >= 2 ? (
-        <PanelSection title="Brand's own categories">
+        <PanelSection title="Brand's own categories" onClear={clearIf((draft.types ?? []).length > 0, () => set({ types: [] }))}>
           {shownTypes.map((item) => (
             <Chip
               key={item.raw_type}
@@ -187,7 +202,10 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
         </PanelSection>
       ) : null}
 
-      <PanelSection title="Category" hint="Tap once to show only it, twice to hide it.">
+      <PanelSection
+        title="Category"
+        hint="Tap once to show only it, twice to hide it."
+        onClear={clearIf(categoryLists.include.length + categoryLists.exclude.length > 0, () => set({ categories: [], excludeCategories: [] }))}>
         {CATEGORIES.map((item) => (
           <Chip
             key={item.key}
@@ -203,7 +221,10 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
       </PanelSection>
 
       {!brandId && (brands.data?.length ?? 0) > 1 ? (
-        <PanelSection title="Brand" hint="Tap once to show only it, twice to hide it.">
+        <PanelSection
+          title="Brand"
+          hint="Tap once to show only it, twice to hide it."
+          onClear={clearIf(brandLists.include.length + brandLists.exclude.length > 0, () => set({ brandIds: [], excludeBrandIds: [] }))}>
           {(brands.data ?? []).map((brand) => (
             <Chip
               key={brand.id}
@@ -226,14 +247,16 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
         onChange={(priceMin, priceMax) => set({ priceMin, priceMax })}
       />
 
-      <PanelSection title="Stock and sale">
+      <PanelSection
+        title="Stock and sale"
+        onClear={clearIf(stock !== 'any' || draft.onSale, () => set({ inStock: false, outOfStock: false, onSale: false }))}>
         <Chip label="Any stock" selected={stock === 'any'} onPress={() => set({ inStock: false, outOfStock: false })} />
         <Chip label="In stock" selected={stock === 'in'} onPress={() => set({ inStock: true, outOfStock: false })} />
         <Chip label="Out of stock" selected={stock === 'out'} onPress={() => set({ inStock: false, outOfStock: true })} />
         <Chip label="On sale" selected={Boolean(draft.onSale)} onPress={() => set({ onSale: !draft.onSale })} />
       </PanelSection>
 
-      <PanelSection title="For">
+      <PanelSection title="For" onClear={clearIf((draft.genders ?? []).length > 0, () => set({ genders: [] }))}>
         {GENDERS.map((item) => (
           <Chip
             key={item.key}
@@ -245,7 +268,7 @@ function OpenPanel({ visible, value, onClose, onApply, brandId, showSizes = true
       </PanelSection>
 
       {showSizes ? (
-        <PanelSection title="Size in stock">
+        <PanelSection title="Size in stock" onClear={clearIf((draft.sizes ?? []).length > 0, () => set({ sizes: [] }))}>
           {SIZES.map((size) => (
             <Chip
               key={size}

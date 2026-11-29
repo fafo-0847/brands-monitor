@@ -1,23 +1,64 @@
 import { useMutation, useQuery, useQueryClient, type UseQueryResult } from '@tanstack/react-query';
 import { Image } from 'expo-image';
 import { router, useFocusEffect } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { FlatList, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { KIND_LABELS } from '@/components/change-row';
 import { Chip } from '@/components/chip';
+import { FilterButton, PanelSection, SidePanel } from '@/components/side-panel';
 import { ErrorMessage, Loading, Message } from '@/components/states';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { BottomTabInset, MaxContentWidth, MinTouch, Radius, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
-import { listAlerts, listWatches, markAlertsRead, removeWatch, type Alert, type WatchedProduct } from '@/lib/api';
+import {
+  listAlerts,
+  listWatches,
+  markAlertRead,
+  markAlertsRead,
+  removeWatch,
+  type Alert,
+  type ChangeKind,
+  type WatchedProduct,
+} from '@/lib/api';
 import { formatAgo, formatPrice, percentChange } from '@/lib/format';
+import { sizedImage } from '@/lib/images';
+import {
+  showAlerts,
+  showWatch,
+  sortWatches,
+  WATCH_SHOWS,
+  WATCH_SORTS,
+  watchedBrands,
+  type AlertSort,
+  type WatchShow,
+  type WatchSort,
+} from '@/lib/watchlist';
 
 type Segment = 'watching' | 'alerts';
+type WatchView = { sort: WatchSort; show: WatchShow; brands: string[] };
+type AlertView = { sort: AlertSort; unreadOnly: boolean; kinds: string[] };
+
+const WATCH_DEFAULT: WatchView = { sort: 'added_new', show: 'all', brands: [] };
+const ALERT_DEFAULT: AlertView = { sort: 'new', unreadOnly: false, kinds: [] };
+
+function toggle<T>(list: T[], key: T): T[] {
+  return list.includes(key) ? list.filter((item) => item !== key) : [...list, key];
+}
+
+function clearIf(active: boolean, clear: () => void): (() => void) | undefined {
+  return active ? clear : undefined;
+}
+
+const kindLabel = (kind: string) => KIND_LABELS[kind as ChangeKind] ?? kind.replace(/_/g, ' ');
 
 export default function WatchlistScreen() {
   const [segment, setSegment] = useState<Segment>('watching');
+  const [watchView, setWatchView] = useState<WatchView>(WATCH_DEFAULT);
+  const [alertView, setAlertView] = useState<AlertView>(ALERT_DEFAULT);
+  const [panelOpen, setPanelOpen] = useState(false);
   const queryClient = useQueryClient();
   const watches = useQuery({ queryKey: ['watches'], queryFn: listWatches });
   const alerts = useQuery({ queryKey: ['alerts'], queryFn: listAlerts });
@@ -31,15 +72,14 @@ export default function WatchlistScreen() {
     }, [queryClient]),
   );
 
-  const markRead = useMutation({
+  // Alerts stay new until each one is opened, or until "Mark all read".
+  const markAllRead = useMutation({
     mutationFn: markAlertsRead,
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ['alerts'] }),
   });
 
-  const open = (next: Segment) => {
-    setSegment(next);
-    if (next === 'alerts' && unread > 0) markRead.mutate();
-  };
+  const watchFilters = (watchView.sort !== 'added_new' ? 1 : 0) + (watchView.show !== 'all' ? 1 : 0) + watchView.brands.length;
+  const alertFilters = (alertView.sort !== 'new' ? 1 : 0) + (alertView.unreadOnly ? 1 : 0) + alertView.kinds.length;
 
   return (
     <ThemedView style={styles.screen}>
@@ -47,18 +87,38 @@ export default function WatchlistScreen() {
         <View style={styles.header}>
           <ThemedText style={styles.heading} accessibilityRole="header">Watchlist</ThemedText>
           <View style={styles.segments}>
-            <Chip label={`Watching · ${watches.data?.length ?? 0}`} selected={segment === 'watching'} onPress={() => open('watching')} />
-            <Chip label={unread > 0 ? `Alerts · ${unread} new` : 'Alerts'} selected={segment === 'alerts'} onPress={() => open('alerts')} />
+            <Chip label={`Watching · ${watches.data?.length ?? 0}`} selected={segment === 'watching'} onPress={() => setSegment('watching')} />
+            <Chip label={unread > 0 ? `Alerts · ${unread} new` : 'Alerts'} selected={segment === 'alerts'} onPress={() => setSegment('alerts')} />
+            <View style={styles.spacer} />
+            <FilterButton count={segment === 'watching' ? watchFilters : alertFilters} onPress={() => setPanelOpen(true)} />
           </View>
+          {segment === 'alerts' && unread > 0 ? (
+            <View style={styles.segments}>
+              <Chip label="✓ Mark all read" onPress={() => markAllRead.mutate()} accessibilityLabel={`Mark all ${unread} alerts read`} />
+            </View>
+          ) : null}
         </View>
-        {segment === 'watching' ? <Watching query={watches} /> : <Alerts query={alerts} />}
+        {segment === 'watching'
+          ? <Watching query={watches} view={watchView} />
+          : <Alerts query={alerts} view={alertView} />}
+        {panelOpen && segment === 'watching' ? (
+          <WatchPanel watches={watches.data ?? []} value={watchView} onApply={setWatchView} onClose={() => setPanelOpen(false)} />
+        ) : null}
+        {panelOpen && segment === 'alerts' ? (
+          <AlertPanel alerts={alerts.data ?? []} value={alertView} onApply={setAlertView} onClose={() => setPanelOpen(false)} />
+        ) : null}
       </SafeAreaView>
     </ThemedView>
   );
 }
 
-function Watching({ query }: { query: UseQueryResult<WatchedProduct[]> }) {
+function Watching({ query, view }: { query: UseQueryResult<WatchedProduct[]>; view: WatchView }) {
   const queryClient = useQueryClient();
+  const all = query.data;
+  const shown = useMemo(
+    () => sortWatches((all ?? []).filter((watch) => showWatch(watch, view.show, view.brands)), view.sort),
+    [all, view],
+  );
   const remove = useMutation({
     mutationFn: (productId: number) => removeWatch(productId),
     onSuccess: (_, productId) => {
@@ -68,7 +128,7 @@ function Watching({ query }: { query: UseQueryResult<WatchedProduct[]> }) {
   });
   return (
     <FlatList
-      data={query.data ?? []}
+      data={shown}
       keyExtractor={(item) => String(item.id)}
       renderItem={({ item }) => <WatchRow watch={item} onRemove={() => remove.mutate(item.product.id)} />}
       contentContainerStyle={styles.content}
@@ -77,6 +137,7 @@ function Watching({ query }: { query: UseQueryResult<WatchedProduct[]> }) {
       ListEmptyComponent={
         query.isPending ? <Loading />
         : query.isError ? <ErrorMessage error={query.error} onRetry={() => query.refetch()} />
+        : (all?.length ?? 0) > 0 ? <Message title="Nothing matches" detail="Open Filters and clear one to see more." />
         : (
           <Message
             title="Nothing watched yet"
@@ -101,7 +162,15 @@ function WatchRow({ watch, onRemove }: { watch: WatchedProduct; onRemove: () => 
       accessibilityLabel={`${product.brand.name}, ${product.title}, ${formatPrice(product.price_min)}, ${stock}`}
       style={({ pressed }) => [styles.row, { borderBottomColor: theme.border, opacity: pressed ? 0.6 : 1 }]}>
       <View style={[styles.thumb, { backgroundColor: theme.backgroundElement }]}>
-        {product.images[0] ? <Image source={{ uri: product.images[0] }} style={styles.image} contentFit="cover" /> : null}
+        {product.images[0] ? (
+          <Image
+            source={{ uri: sizedImage(product.images[0], 200) ?? undefined }}
+            style={styles.image}
+            contentFit="cover"
+            cachePolicy="memory-disk"
+            recyclingKey={String(product.id)}
+          />
+        ) : null}
       </View>
       <View style={styles.text}>
         <ThemedText style={styles.brand} themeColor="textSecondary" numberOfLines={1}>{product.brand.name}</ThemedText>
@@ -131,29 +200,47 @@ function WatchRow({ watch, onRemove }: { watch: WatchedProduct; onRemove: () => 
   );
 }
 
-function Alerts({ query }: { query: UseQueryResult<Alert[]> }) {
+function Alerts({ query, view }: { query: UseQueryResult<Alert[]>; view: AlertView }) {
   const theme = useTheme();
+  const queryClient = useQueryClient();
+  const all = query.data;
+  const shown = useMemo(() => showAlerts(all ?? [], view.kinds, view.unreadOnly, view.sort), [all, view]);
+  const markRead = useMutation({
+    mutationFn: markAlertRead,
+    // Shown as read straight away; the next refresh confirms it.
+    onMutate: (id: number) => queryClient.setQueryData<Alert[]>(['alerts'], (current) =>
+      current?.map((alert) => (alert.id === id ? { ...alert, read_at: new Date().toISOString() } : alert))),
+    onError: () => queryClient.invalidateQueries({ queryKey: ['alerts'] }),
+  });
   return (
     <FlatList
-      data={query.data ?? []}
+      data={shown}
       keyExtractor={(item) => String(item.id)}
       renderItem={({ item }) => (
         <Pressable
           onPress={() => {
+            if (!item.read_at) markRead.mutate(item.id);
             const link = item.deep_link;
             if (link && /^\/product\/\d+$/.test(link)) {
               router.push({ pathname: '/product/[id]', params: { id: link.split('/')[2] } });
             }
           }}
           accessibilityRole="link"
-          style={({ pressed }) => [styles.alert, { borderBottomColor: theme.border, opacity: pressed ? 0.6 : 1 }]}>
+          accessibilityLabel={`${item.read_at ? '' : 'New. '}${item.title}`}
+          style={({ pressed }) => [
+            styles.alert,
+            { borderBottomColor: theme.border, opacity: pressed ? 0.6 : 1 },
+            item.read_at ? null : { backgroundColor: theme.backgroundElement },
+          ]}>
+          <View style={[styles.dot, { backgroundColor: item.read_at ? 'transparent' : theme.text }]} />
           <View style={styles.text}>
-            <ThemedText style={styles.title} numberOfLines={2}>
-              {item.read_at ? '' : '● '}
+            <ThemedText style={[styles.title, item.read_at ? null : styles.unreadTitle]} numberOfLines={2}>
               {item.title}
             </ThemedText>
             {item.body ? <ThemedText style={styles.alertBody}>{item.body}</ThemedText> : null}
-            <ThemedText style={styles.meta} themeColor="textSecondary">{formatAgo(item.created_at)}</ThemedText>
+            <ThemedText style={styles.meta} themeColor="textSecondary">
+              {item.read_at ? '' : 'New · '}{kindLabel(item.kind)} · {formatAgo(item.created_at)}
+            </ThemedText>
           </View>
         </Pressable>
       )}
@@ -163,9 +250,109 @@ function Alerts({ query }: { query: UseQueryResult<Alert[]> }) {
       ListEmptyComponent={
         query.isPending ? <Loading />
         : query.isError ? <ErrorMessage error={query.error} onRetry={() => query.refetch()} />
+        : (all?.length ?? 0) > 0 ? <Message title="Nothing matches" detail="Open Filters and clear one to see more." />
         : <Message title="No alerts yet" detail="Changes to watched articles appear here after each price and stock check." />
       }
     />
+  );
+}
+
+function WatchPanel({ watches, value, onApply, onClose }: {
+  watches: WatchedProduct[];
+  value: WatchView;
+  onApply: (next: WatchView) => void;
+  onClose: () => void;
+}) {
+  const [draft, setDraft] = useState<WatchView>(value);
+  const set = (patch: Partial<WatchView>) => setDraft((current) => ({ ...current, ...patch }));
+  const brands = useMemo(() => watchedBrands(watches), [watches]);
+  const count = watches.filter((watch) => showWatch(watch, draft.show, draft.brands)).length;
+  return (
+    <SidePanel
+      visible
+      title="Filters & sort"
+      onClose={onClose}
+      onClear={() => setDraft(WATCH_DEFAULT)}
+      onApply={() => {
+        onApply(draft);
+        onClose();
+      }}
+      applyLabel={`Show ${count} ${count === 1 ? 'article' : 'articles'}`}>
+      <PanelSection title="Sort by" onClear={clearIf(draft.sort !== 'added_new', () => set({ sort: 'added_new' }))}>
+        {WATCH_SORTS.map((item) => (
+          <Chip key={item.key} label={item.label} selected={draft.sort === item.key} onPress={() => set({ sort: item.key })} />
+        ))}
+      </PanelSection>
+      <PanelSection title="Show" onClear={clearIf(draft.show !== 'all', () => set({ show: 'all' }))}>
+        {WATCH_SHOWS.map((item) => (
+          <Chip key={item.key} label={item.label} selected={draft.show === item.key} onPress={() => set({ show: item.key })} />
+        ))}
+      </PanelSection>
+      {brands.length > 1 ? (
+        <PanelSection title="Brand" hint="None selected means every brand." onClear={clearIf(draft.brands.length > 0, () => set({ brands: [] }))}>
+          {brands.map((brand) => (
+            <Chip
+              key={brand.slug}
+              label={`${brand.name} · ${brand.count}`}
+              selected={draft.brands.includes(brand.slug)}
+              onPress={() => set({ brands: toggle(draft.brands, brand.slug) })}
+            />
+          ))}
+        </PanelSection>
+      ) : null}
+    </SidePanel>
+  );
+}
+
+function AlertPanel({ alerts, value, onApply, onClose }: {
+  alerts: Alert[];
+  value: AlertView;
+  onApply: (next: AlertView) => void;
+  onClose: () => void;
+}) {
+  const [draft, setDraft] = useState<AlertView>(value);
+  const set = (patch: Partial<AlertView>) => setDraft((current) => ({ ...current, ...patch }));
+  const kinds = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const alert of alerts) counts.set(alert.kind, (counts.get(alert.kind) ?? 0) + 1);
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [alerts]);
+  const count = showAlerts(alerts, draft.kinds, draft.unreadOnly, draft.sort).length;
+  return (
+    <SidePanel
+      visible
+      title="Filters & sort"
+      onClose={onClose}
+      onClear={() => setDraft(ALERT_DEFAULT)}
+      onApply={() => {
+        onApply(draft);
+        onClose();
+      }}
+      applyLabel={`Show ${count} ${count === 1 ? 'alert' : 'alerts'}`}>
+      <PanelSection title="Sort by" onClear={clearIf(draft.sort !== 'new', () => set({ sort: 'new' }))}>
+        <Chip label="Newest first" selected={draft.sort === 'new'} onPress={() => set({ sort: 'new' })} />
+        <Chip label="Oldest first" selected={draft.sort === 'old'} onPress={() => set({ sort: 'old' })} />
+      </PanelSection>
+      <PanelSection title="Show" onClear={clearIf(draft.unreadOnly, () => set({ unreadOnly: false }))}>
+        <Chip label="All" selected={!draft.unreadOnly} onPress={() => set({ unreadOnly: false })} />
+        <Chip label="New only" selected={draft.unreadOnly} onPress={() => set({ unreadOnly: true })} />
+      </PanelSection>
+      {kinds.length > 1 ? (
+        <PanelSection
+          title="Kind of change"
+          hint="None selected means every kind."
+          onClear={clearIf(draft.kinds.length > 0, () => set({ kinds: [] }))}>
+          {kinds.map(([kind, n]) => (
+            <Chip
+              key={kind}
+              label={`${kindLabel(kind)} · ${n}`}
+              selected={draft.kinds.includes(kind)}
+              onPress={() => set({ kinds: toggle(draft.kinds, kind) })}
+            />
+          ))}
+        </PanelSection>
+      ) : null}
+    </SidePanel>
   );
 }
 
@@ -174,13 +361,15 @@ const styles = StyleSheet.create({
   header: {
     paddingHorizontal: Spacing.three,
     paddingTop: Spacing.three,
+    paddingBottom: Spacing.two,
     gap: Spacing.two,
     width: '100%',
     maxWidth: MaxContentWidth,
     alignSelf: 'center',
   },
   heading: { fontSize: 26, lineHeight: 32, fontWeight: 700 },
-  segments: { flexDirection: 'row', gap: Spacing.two, paddingBottom: Spacing.two },
+  segments: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: Spacing.two },
+  spacer: { flex: 1 },
   content: {
     paddingHorizontal: Spacing.three,
     paddingBottom: BottomTabInset + Spacing.five,
@@ -194,6 +383,7 @@ const styles = StyleSheet.create({
   text: { flex: 1, gap: Spacing.half },
   brand: { fontSize: 11, lineHeight: 14, fontWeight: 600, textTransform: 'uppercase' },
   title: { fontSize: 14, lineHeight: 19, fontWeight: 500 },
+  unreadTitle: { fontWeight: 700 },
   priceLine: { flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', gap: Spacing.two },
   price: { fontSize: 14, lineHeight: 19, fontWeight: 700, fontVariant: ['tabular-nums'] },
   change: { fontSize: 12, lineHeight: 16, fontWeight: 700, fontVariant: ['tabular-nums'] },
@@ -205,6 +395,14 @@ const styles = StyleSheet.create({
     borderRadius: Radius.small,
     borderWidth: StyleSheet.hairlineWidth,
   },
-  alert: { paddingVertical: Spacing.three, borderBottomWidth: StyleSheet.hairlineWidth },
+  alert: {
+    flexDirection: 'row',
+    gap: Spacing.two,
+    paddingVertical: Spacing.three,
+    paddingHorizontal: Spacing.two,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderRadius: Radius.small,
+  },
+  dot: { width: 8, height: 8, borderRadius: 4, marginTop: 6 },
   alertBody: { fontSize: 13, lineHeight: 18, fontWeight: 600, fontVariant: ['tabular-nums'] },
 });

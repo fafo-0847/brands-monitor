@@ -438,6 +438,13 @@ export async function listAlerts(): Promise<Alert[]> {
   return (data ?? []) as Alert[];
 }
 
+/** Marks one alert read, when it is opened. */
+export async function markAlertRead(id: number): Promise<void> {
+  if (!(await currentUserId())) return;
+  const { error } = await supabase.from('notifications').update({ read_at: new Date().toISOString() }).eq('id', id).is('read_at', null);
+  if (error) throw new Error(error.message);
+}
+
 export async function markAlertsRead(): Promise<void> {
   if (!(await currentUserId())) return;
   const { error } = await supabase.from('notifications').update({ read_at: new Date().toISOString() }).is('read_at', null);

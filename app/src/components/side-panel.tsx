@@ -59,11 +59,24 @@ export function SidePanel({ visible, title, onClose, onClear, onApply, applyLabe
   );
 }
 
-/** A titled group of options inside the panel. */
-export function PanelSection({ title, hint, children }: { title: string; hint?: string; children: ReactNode }) {
+/** A titled group of options inside the panel. Pass onClear while the section holds a choice to offer "Clear". */
+export function PanelSection({ title, hint, onClear, children }: {
+  title: string;
+  hint?: string;
+  onClear?: () => void;
+  children: ReactNode;
+}) {
+  const theme = useTheme();
   return (
     <View style={styles.section}>
-      <ThemedText style={styles.sectionTitle} accessibilityRole="header">{title}</ThemedText>
+      <View style={styles.sectionHead}>
+        <ThemedText style={styles.sectionTitle} accessibilityRole="header">{title}</ThemedText>
+        {onClear ? (
+          <Pressable onPress={onClear} hitSlop={10} accessibilityRole="button" accessibilityLabel={`Clear ${title}`}>
+            <ThemedText type="smallBold" style={{ color: theme.accent }}>Clear</ThemedText>
+          </Pressable>
+        ) : null}
+      </View>
       {hint ? <ThemedText style={styles.hint} themeColor="textSecondary">{hint}</ThemedText> : null}
       <View style={styles.wrap}>{children}</View>
     </View>
@@ -105,6 +118,7 @@ const styles = StyleSheet.create({
   close: { fontSize: 20, lineHeight: 26 },
   body: { padding: Spacing.three, gap: Spacing.four, paddingBottom: Spacing.five },
   section: { gap: Spacing.two },
+  sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: Spacing.two },
   sectionTitle: { fontSize: 15, lineHeight: 20, fontWeight: 700 },
   hint: { fontSize: 12, lineHeight: 16 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.two },

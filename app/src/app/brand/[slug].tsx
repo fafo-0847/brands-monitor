@@ -22,6 +22,7 @@ export default function BrandScreen() {
   const [panelOpen, setPanelOpen] = useState(false);
   const query = useQuery({ queryKey: ['brand', slug], queryFn: () => brandBySlug(slug) });
   const brand = query.data;
+  const theme = useTheme();
 
   return (
     <ThemedView style={styles.screen}>
@@ -31,14 +32,16 @@ export default function BrandScreen() {
         : !brand ? <Message title="Brand not found" detail="It may have been hidden or is not tracked yet." />
         : (
           <>
+            {/* Stays on top while the grid scrolls. */}
+            <View style={[styles.bar, { borderBottomColor: theme.border }]}>
+              <ThemedText style={styles.barName} themeColor="textSecondary" numberOfLines={1}>
+                {brand.product_count.toLocaleString('en-US')} articles
+              </ThemedText>
+              <FilterButton count={activeFilterCount({ ...filters, brandIds: [] })} onPress={() => setPanelOpen(true)} />
+            </View>
             <ProductGrid
               params={{ ...filters, brandIds: [brand.id], excludeBrandIds: [] }}
-              header={
-                <BrandHeader
-                  brand={brand}
-                  action={<FilterButton count={activeFilterCount({ ...filters, brandIds: [] })} onPress={() => setPanelOpen(true)} />}
-                />
-              }
+              header={<BrandHeader brand={brand} />}
               emptyTitle="No articles match"
               emptyDetail="Open Filters and clear one to see more."
             />
@@ -56,15 +59,12 @@ export default function BrandScreen() {
   );
 }
 
-function BrandHeader({ brand, action }: { brand: Brand; action: React.ReactNode }) {
+function BrandHeader({ brand }: { brand: Brand }) {
   const theme = useTheme();
   const stale = isStale(brand.last_success_at);
   return (
     <View style={styles.header}>
-      <View style={styles.titleRow}>
-        <ThemedText style={styles.name} accessibilityRole="header">{brand.name}</ThemedText>
-        {action}
-      </View>
+      <ThemedText style={styles.name} accessibilityRole="header">{brand.name}</ThemedText>
       <ThemedText type="small" themeColor="textSecondary">
         {brand.product_count.toLocaleString('en-US')} articles · last checked {formatAgo(brand.last_success_at)}
       </ThemedText>
@@ -89,10 +89,19 @@ function BrandHeader({ brand, action }: { brand: Brand; action: React.ReactNode 
 }
 
 const styles = StyleSheet.create({
-  titleRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: Spacing.three },
+  bar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    gap: Spacing.three,
+    paddingHorizontal: Spacing.three,
+    paddingVertical: Spacing.two,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+  },
+  barName: { flex: 1, fontSize: 13, lineHeight: 18, fontWeight: 600 },
   screen: { flex: 1 },
   header: { gap: Spacing.two, paddingTop: Spacing.three, paddingBottom: Spacing.three },
-  name: { flex: 1, fontSize: 26, lineHeight: 32, fontWeight: 700 },
+  name: { fontSize: 26, lineHeight: 32, fontWeight: 700 },
   notice: { padding: Spacing.three, borderRadius: Radius.medium },
   store: {
     alignSelf: 'flex-start',
