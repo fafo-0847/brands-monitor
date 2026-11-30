@@ -3,7 +3,7 @@
   "source": "https://monark.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-11-30T00:18:06.659364+00:00",
+  "checked_at": "2026-11-30T13:08:25.246983+00:00",
   "products": {
     "7048870625409": {
       "id": "7048870625409",
@@ -5100,7 +5100,7 @@
             "36"
           ],
           "sku": "MS2526-20-size-36",
-          "available": true,
+          "available": false,
           "price": 2065000,
           "compare_at_price": 2950000
         },
@@ -11098,12 +11098,12 @@
             "Default Title"
           ],
           "sku": "ANK2605",
-          "available": false,
+          "available": true,
           "price": 40250,
           "compare_at_price": 57500
         }
       },
-      "available": false
+      "available": true
     },
     "7012896014465": {
       "id": "7012896014465",
@@ -13860,7 +13860,7 @@
             "38"
           ],
           "sku": "T25-03-size-38",
-          "available": true,
+          "available": false,
           "price": 342500,
           "compare_at_price": 685000
         }
@@ -38931,7 +38931,7 @@
             "16.5"
           ],
           "sku": "MAD2661-SIZE-16.5",
-          "available": true,
+          "available": false,
           "price": 381500,
           "compare_at_price": 545000
         },
@@ -41235,12 +41235,12 @@
             "XL"
           ],
           "sku": "RSW2502-size-XL",
-          "available": true,
+          "available": false,
           "price": 292500,
           "compare_at_price": 585000
         }
       },
-      "available": true
+      "available": false
     },
     "6941331423361": {
       "id": "6941331423361",
@@ -51773,7 +51773,7 @@
             "M"
           ],
           "sku": "RTCW26-37-size-M",
-          "available": false,
+          "available": true,
           "price": 409500,
           "compare_at_price": 585000
         },
@@ -51784,7 +51784,7 @@
             "L"
           ],
           "sku": "RTCW26-37-size-L",
-          "available": false,
+          "available": true,
           "price": 409500,
           "compare_at_price": 585000
         },
@@ -51800,7 +51800,7 @@
           "compare_at_price": 585000
         }
       },
-      "available": false
+      "available": true
     },
     "7038834049153": {
       "id": "7038834049153",
@@ -60279,7 +60279,7 @@
             "XL"
           ],
           "sku": "RTCW26-007-SIZE-XL",
-          "available": true,
+          "available": false,
           "price": 409500,
           "compare_at_price": 585000
         }
@@ -71847,7 +71847,7 @@
             "XL"
           ],
           "sku": "RSW2506-size-XL",
-          "available": true,
+          "available": false,
           "price": 342500,
           "compare_at_price": 685000
         }
@@ -72197,7 +72197,7 @@
             "42"
           ],
           "sku": "CO1-04-GR-size-42",
-          "available": true,
+          "available": false,
           "price": 1575000,
           "compare_at_price": 2250000
         }
@@ -73223,7 +73223,7 @@
             "XL"
           ],
           "sku": "W204-GR-size-XL",
-          "available": true,
+          "available": false,
           "price": 451500,
           "compare_at_price": 645000
         }
@@ -74063,12 +74063,12 @@
             "Default Title"
           ],
           "sku": "GLMNK25-06",
-          "available": false,
+          "available": true,
           "price": 525000,
           "compare_at_price": 750000
         }
       },
-      "available": false
+      "available": true
     },
     "6931884671105": {
       "id": "6931884671105",
@@ -76244,7 +76244,7 @@
             "16.5"
           ],
           "sku": "RCM2652-SIZE-16.5",
-          "available": true,
+          "available": false,
           "price": 409500,
           "compare_at_price": 585000
         }
@@ -76899,7 +76899,7 @@
             "30"
           ],
           "sku": "AJ26-07-size-30",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -78627,7 +78627,7 @@
             "40"
           ],
           "sku": "CO4-27-BG-size-40",
-          "available": false,
+          "available": true,
           "price": 1575000,
           "compare_at_price": 2250000
         },
@@ -85445,7 +85445,7 @@
             "15.5"
           ],
           "sku": "RT8612-12-SIZE-15.5",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -85483,7 +85483,7 @@
           "compare_at_price": 685000
         }
       },
-      "available": true
+      "available": false
     },
     "7075009003649": {
       "id": "7075009003649",
@@ -111500,40 +111500,6 @@
       },
       "available": false
     },
-    "6622988337281": {
-      "id": "6622988337281",
-      "title": "Suit-Cover",
-      "handle": "suit-cover",
-      "url": "https://monark.com.pk/products/suit-cover",
-      "vendor": "Monark",
-      "type": "Suit Cover",
-      "description": "<p>Standard suit cover</p>",
-      "tags": [],
-      "images": [],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "Default Title"
-          ]
-        }
-      ],
-      "variants": {
-        "39586486878337": {
-          "id": "39586486878337",
-          "title": "Default Title",
-          "options": [
-            "Default Title"
-          ],
-          "sku": "Suit Cover",
-          "available": true,
-          "price": 0,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "7048868069505": {
       "id": "7048868069505",
       "title": "Tail Wind Track Trousers",
@@ -120914,7 +120880,7 @@
             "L"
           ],
           "sku": "CS027-WT-SIZE-L",
-          "available": true,
+          "available": false,
           "price": 272500,
           "compare_at_price": 545000
         },
@@ -123861,12 +123827,12 @@
             "Default Title"
           ],
           "sku": "GLMNK25-08",
-          "available": true,
+          "available": false,
           "price": 525000,
           "compare_at_price": 750000
         }
       },
-      "available": true
+      "available": false
     },
     "6794904797313": {
       "id": "6794904797313",
