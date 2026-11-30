@@ -3,7 +3,7 @@
   "source": "https://www.threadsandmotifs.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-11-30T00:36:02.219198+00:00",
+  "checked_at": "2026-11-30T13:27:59.267719+00:00",
   "products": {
     "7330695577635": {
       "id": "7330695577635",
@@ -6216,7 +6216,6 @@
         "over-20000",
         "pret",
         "size-large",
-        "size-medium",
         "velvet"
       ],
       "images": [
@@ -6266,7 +6265,7 @@
             "Medium"
           ],
           "sku": "12391-M",
-          "available": true,
+          "available": false,
           "price": 2400000,
           "compare_at_price": null
         },
@@ -6317,6 +6316,158 @@
           "sku": "CANCAN",
           "available": true,
           "price": 550000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "7339133435939": {
+      "id": "7339133435939",
+      "title": "Caramel Blush",
+      "handle": "caramel-blush",
+      "url": "https://www.threadsandmotifs.com/products/caramel-blush",
+      "vendor": "Threads & Motifs",
+      "type": "Formal Shirt",
+      "description": "<p><br>A beautifully crafted traditional ensemble featuring a fitted, short peshwas-style shirt with a banarsi bodice paired with voluminous flared gharara pants and cut glass embellished dupatta. Rendered in a sophisticated caramel brown color, the outfit showcases intricate tonal embroidery, delicate sequin embellishments and cut glass gold detailing along with dori tassels detailing at front. The square neckline,  full-length sleeves and cutwork embellished hem add a touch of elegance, while the fluid gharara silhouette creates a graceful yet statement-making look. </p>\n<p><strong>Model is wearing a size small and she is 5’8</strong></p>",
+      "tags": [
+        "formal",
+        "formals",
+        "luxuryformal",
+        "luxuryformals",
+        "mtoformals",
+        "over-20000",
+        "size-customized",
+        "size-large",
+        "size-medium",
+        "size-small"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492476.jpg?v=1795884346",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492495.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492496.jpg?v=1795884350",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492497.jpg?v=1795884346",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492498.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492499.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492500.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492501.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492502.jpg?v=1795884349",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492503.jpg?v=1795884349"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Customized"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "position": 2,
+          "values": [
+            "Standard",
+            "Express- 10% Upcharge"
+          ]
+        }
+      ],
+      "variants": {
+        "44274479398947": {
+          "id": "44274479398947",
+          "title": "Small / Standard",
+          "options": [
+            "Small",
+            "Standard"
+          ],
+          "sku": "12233-BG-S",
+          "available": true,
+          "price": 18500000,
+          "compare_at_price": null
+        },
+        "44279559815203": {
+          "id": "44279559815203",
+          "title": "Small / Express- 10% Upcharge",
+          "options": [
+            "Small",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12233-BG-S-EX",
+          "available": true,
+          "price": 20350000,
+          "compare_at_price": null
+        },
+        "44274479431715": {
+          "id": "44274479431715",
+          "title": "Medium / Standard",
+          "options": [
+            "Medium",
+            "Standard"
+          ],
+          "sku": "12233-BG-M",
+          "available": true,
+          "price": 18500000,
+          "compare_at_price": null
+        },
+        "44279559847971": {
+          "id": "44279559847971",
+          "title": "Medium / Express- 10% Upcharge",
+          "options": [
+            "Medium",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12233-BG-M-EX",
+          "available": true,
+          "price": 20350000,
+          "compare_at_price": null
+        },
+        "44274479464483": {
+          "id": "44274479464483",
+          "title": "Large / Standard",
+          "options": [
+            "Large",
+            "Standard"
+          ],
+          "sku": "12233-BG-L",
+          "available": true,
+          "price": 18500000,
+          "compare_at_price": null
+        },
+        "44279559880739": {
+          "id": "44279559880739",
+          "title": "Large / Express- 10% Upcharge",
+          "options": [
+            "Large",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12233-BG-L-EX",
+          "available": true,
+          "price": 20350000,
+          "compare_at_price": null
+        },
+        "44274479497251": {
+          "id": "44274479497251",
+          "title": "Customized / Standard",
+          "options": [
+            "Customized",
+            "Standard"
+          ],
+          "sku": "12233-BG-C",
+          "available": true,
+          "price": 18500000,
+          "compare_at_price": null
+        },
+        "44279559913507": {
+          "id": "44279559913507",
+          "title": "Customized / Express- 10% Upcharge",
+          "options": [
+            "Customized",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12233-BG-C-EX",
+          "available": true,
+          "price": 20350000,
           "compare_at_price": null
         }
       },
@@ -13361,9 +13512,9 @@
     },
     "7334543196195": {
       "id": "7334543196195",
-      "title": "Dusty Rose Pearl Silk Ensemble (RTW)",
-      "handle": "dusty-rose-pearl-silk-ensemble-rtw",
-      "url": "https://www.threadsandmotifs.com/products/dusty-rose-pearl-silk-ensemble-rtw",
+      "title": "Dusty Rose Pearl Silk Ensemble (RTW 3PC)",
+      "handle": "dusty-rose-pearl-silk-ensemble-rtw-3pc",
+      "url": "https://www.threadsandmotifs.com/products/dusty-rose-pearl-silk-ensemble-rtw-3pc",
       "vendor": "Shirt",
       "type": "Formal Shirt",
       "description": "<p data-pm-slice=\"0 0 []\"><strong>Exact Color: </strong>Dusty Rose Pink a muted pink with a soft mauve undertone</p>\n<p>The Dusty Rose Pearl Silk Ensemble features a long, sleeveless silk shirt adorned with pearls, sequins and cut-glass beads. Delicate, curved trails run across the front and back, leading into intricate floral and leaf motifs around the lower shirt. Silver and champagne-gold accents complement the muted rose base, while embellished edging defines the neckline and armholes. Pearl detailing along the side slits and delicate bead drops at the scalloped hem complete the shirt.</p>\n<p>Matching wide-leg trousers in textured Italian shimmer fabric bring a luminous finish and fluid movement. The coordinating silk dupatta features fine embellished lines, scattered floral motifs and a scalloped botanical border, finished with beaded fringe at the pallu.<br><br><span></span><strong>Details:</strong><br><strong>Model size Small</strong><br><strong>Shirt Length 52 inches</strong><br><strong>Trouser Length 43 inches</strong></p>",
@@ -27264,6 +27415,159 @@
       },
       "available": true
     },
+    "7339122098211": {
+      "id": "7339122098211",
+      "title": "Ivy Belle",
+      "handle": "ivy-belle",
+      "url": "https://www.threadsandmotifs.com/products/ivy-belle",
+      "vendor": "Threads & Motifs",
+      "type": "Formal Cape with Maxi",
+      "description": "<p data-pm-slice=\"0 0 []\"><strong>Colour:</strong> Deep emerald green with tonal green cut glass, sequin and beadwork embellishment</p>\n<p><strong>Fabric &amp; design </strong>· A fitted, sleeveless V-neck bodice gives way to a softly A-line cut maxi dress. Fine rows of beadwork and sequins run down the dress, meeting a wide embellished cutwork border at the hem. Sheer, embellished net drapes from the shoulders to all the way back on the waist line in a cape shape, with tiny crystals drops and trims tracing the open edges.</p>\n<p>Occasion · An evening engagement, winter wedding dinner or formal reception.<br>How to style it · Sweep the hair into a low ponytail to show off the cape. Add gold drop earrings, slim gold heels and an emerald clutch.<br><br><strong>Model details · 5′8″ tall, wearing size Small.</strong></p>",
+      "tags": [
+        "bridal",
+        "bridemaid",
+        "formal",
+        "formals",
+        "luxuryformal",
+        "luxuryformals",
+        "mtoformals",
+        "over-20000",
+        "partywear",
+        "size-customized",
+        "size-large",
+        "size-medium",
+        "size-small",
+        "weddingguests"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492417.jpg?v=1795883583",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492418.jpg?v=1795883583",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492419.jpg?v=1795883582",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492420.jpg?v=1795883583",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492421.jpg?v=1795883583",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492422.jpg?v=1795883584",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492423.jpg?v=1795883583"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Customized"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "position": 2,
+          "values": [
+            "Standard",
+            "Express- 10% Upcharge"
+          ]
+        }
+      ],
+      "variants": {
+        "44274460491811": {
+          "id": "44274460491811",
+          "title": "Small / Standard",
+          "options": [
+            "Small",
+            "Standard"
+          ],
+          "sku": "12222-S",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279560339491": {
+          "id": "44279560339491",
+          "title": "Small / Express- 10% Upcharge",
+          "options": [
+            "Small",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12222-S-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274460524579": {
+          "id": "44274460524579",
+          "title": "Medium / Standard",
+          "options": [
+            "Medium",
+            "Standard"
+          ],
+          "sku": "12222-M",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279560372259": {
+          "id": "44279560372259",
+          "title": "Medium / Express- 10% Upcharge",
+          "options": [
+            "Medium",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12222-M-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274460557347": {
+          "id": "44274460557347",
+          "title": "Large / Standard",
+          "options": [
+            "Large",
+            "Standard"
+          ],
+          "sku": "12222-L",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279560405027": {
+          "id": "44279560405027",
+          "title": "Large / Express- 10% Upcharge",
+          "options": [
+            "Large",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12222-L-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274460590115": {
+          "id": "44274460590115",
+          "title": "Customized / Standard",
+          "options": [
+            "Customized",
+            "Standard"
+          ],
+          "sku": "12222-C",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279560437795": {
+          "id": "44279560437795",
+          "title": "Customized / Express- 10% Upcharge",
+          "options": [
+            "Customized",
+            "Express- 10% Upcharge"
+          ],
+          "sku": "12222-C-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "7296295927843": {
       "id": "7296295927843",
       "title": "Izzah Skirt Saree",
@@ -32742,6 +33046,157 @@
       },
       "available": true
     },
+    "7339130814499": {
+      "id": "7339130814499",
+      "title": "Midnight Ivy",
+      "handle": "midnight-ivy",
+      "url": "https://www.threadsandmotifs.com/products/midnight-ivy",
+      "vendor": "Threads & Motifs",
+      "type": "Formal Maxi",
+      "description": "<p><strong>Colour · </strong>Deep emerald green with matching cutglass, beadwork and sequins embellishment<br><br><strong>Fabric &amp; design</strong> · An embellished sleeveless bodice drape frames the layered V-shaped neckline, leaving a small triangular opening at the front paired with flared cut fully embellished jacket and embellished pannled lehnga underneath. Floral and lattice embroidery traces the sheer net sleeves, finished with long tasselled ties. The lehnga falls in deep folds from a raised waist, with a scalloped overlay revealing a second embellished layer that sweeps to the floor.</p>\n<p><strong>Occasion </strong>· A baraat, evening reception or formal winter celebration.<br>How to style it · Wear the hair in a sleek low bun with small crystal earrings so the beaded neckline stays in focus. Finish with pewter heels and a metallic box clutch.<br><br><strong>Model details </strong>· 5′8″ tall, wearing size Small.</p>",
+      "tags": [
+        "formal",
+        "formals",
+        "luxuryformal",
+        "luxuryformals",
+        "mtoformals",
+        "over-20000",
+        "partywear",
+        "size-customized",
+        "size-large",
+        "size-medium",
+        "size-small",
+        "weddingguests"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492379.jpg?v=1795883932",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492393.jpg?v=1795883930",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492394.jpg?v=1795883931",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492395.jpg?v=1795883932",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492396.jpg?v=1795883932",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492397.jpg?v=1795883932",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492398.jpg?v=1795883932"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Customized"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "position": 2,
+          "values": [
+            "Standard",
+            "Express-10% Upcharge"
+          ]
+        }
+      ],
+      "variants": {
+        "44274469142563": {
+          "id": "44274469142563",
+          "title": "Small / Standard",
+          "options": [
+            "Small",
+            "Standard"
+          ],
+          "sku": "12222.1-S",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279604510755": {
+          "id": "44279604510755",
+          "title": "Small / Express-10% Upcharge",
+          "options": [
+            "Small",
+            "Express-10% Upcharge"
+          ],
+          "sku": "12222.1-S-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274469175331": {
+          "id": "44274469175331",
+          "title": "Medium / Standard",
+          "options": [
+            "Medium",
+            "Standard"
+          ],
+          "sku": "12222.1-M",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279604543523": {
+          "id": "44279604543523",
+          "title": "Medium / Express-10% Upcharge",
+          "options": [
+            "Medium",
+            "Express-10% Upcharge"
+          ],
+          "sku": "12222.1-M-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274469208099": {
+          "id": "44274469208099",
+          "title": "Large / Standard",
+          "options": [
+            "Large",
+            "Standard"
+          ],
+          "sku": "12222.1-L",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279604576291": {
+          "id": "44279604576291",
+          "title": "Large / Express-10% Upcharge",
+          "options": [
+            "Large",
+            "Express-10% Upcharge"
+          ],
+          "sku": "12222.1-L-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        },
+        "44274469240867": {
+          "id": "44274469240867",
+          "title": "Customized / Standard",
+          "options": [
+            "Customized",
+            "Standard"
+          ],
+          "sku": "12222.1-C",
+          "available": true,
+          "price": 24800000,
+          "compare_at_price": null
+        },
+        "44279604609059": {
+          "id": "44279604609059",
+          "title": "Customized / Express-10% Upcharge",
+          "options": [
+            "Customized",
+            "Express-10% Upcharge"
+          ],
+          "sku": "12222.1-C-EX",
+          "available": true,
+          "price": 27280000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "7193715834915": {
       "id": "7193715834915",
       "title": "Midnight- Maroon",
@@ -33943,7 +34398,7 @@
             "Standard"
           ],
           "sku": "12233.2-M",
-          "available": false,
+          "available": true,
           "price": 10500000,
           "compare_at_price": null
         },
@@ -34307,6 +34762,162 @@
           "sku": "12003-L-SS",
           "available": true,
           "price": 6650000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "7295260229667": {
+      "id": "7295260229667",
+      "title": "Myra",
+      "handle": "myra",
+      "url": "https://www.threadsandmotifs.com/products/myra",
+      "vendor": "Threads & Motifs",
+      "type": "Formal Dress",
+      "description": "<p dir=\"auto\" data-pm-slice=\"1 1 []\"><strong>Exact Color:</strong> Icy dusty blue with a Double-Shaded Dusty Blue and Deep Teal Green Dupatta</p>\n<h3 dir=\"auto\">Description</h3>\n<p dir=\"auto\">Step into timeless elegance with Myra, a captivating ensemble in Icy dusty blue, designed to bring a touch of ethereal glamour to every special occasion.</p>\n<p dir=\"auto\">Crafted from delicate net fabric, the beautifully embroidered shirt features intricate floral motifs adorned with shimmering sequins, lustrous pearls, and sparkling cut-glass beads. The gracefully rounded neckline is enhanced with delicate embroidered detailing, while the elegant cap sleeves are finished with exquisite pearl hangings, adding a refined, feminine charm. The daman is beautifully embellished with intricate embroidery and delicate pearl tassels, creating an effortlessly luxurious finish.</p>\n<p dir=\"auto\">The back features intricate floral embroidery with an elegant tie-up dori and delicate hanging tassels, adding a sophisticated touch to the overall design.</p>\n<p dir=\"auto\">Paired with a breathtaking net skirt, the ensemble showcases all-over shimmering chan work, sparkling sequins, and cut-glass bead embellishments. The skirt is attached to beautifully double-shaded chamois, creating a mesmerizing play of tones beneath the delicate net fabric. Its flowing, voluminous silhouette adds graceful movement and timeless sophistication.</p>\n<p dir=\"auto\">Completing this enchanting look is a luxurious double-shaded chiffon dupatta in dusty blue and deep teal green. Beautifully framed with four-sided embroidered lace and delicate pearl embellishments along the pallu, the dupatta adds a striking contrast and an exquisite finishing touch.<br><br></p>\n<p dir=\"auto\" data-start=\"2529\" data-end=\"2557\" class=\"PDq2pG_selectionAnchorContainer\"><strong data-start=\"2529\" data-end=\"2557\">Details:</strong><strong data-start=\"2560\" data-end=\"2570\"></strong></p>\n<ul data-start=\"2558\" data-end=\"2934\">\n<li data-start=\"2844\" data-end=\"2870\">\n<strong data-start=\"2846\" data-end=\"2864\">Model Wearing:</strong> Small</li>\n<li data-start=\"2871\" data-end=\"2902\">\n<strong data-start=\"2873\" data-end=\"2890\">Shirt Length:</strong> 27.5 inches</li>\n<li data-start=\"2903\" data-end=\"2934\">\n<strong data-start=\"2905\" data-end=\"2922\">Skirt Length:</strong> 46.5 inches</li>\n</ul>",
+      "tags": [
+        "Non-Add on",
+        "Signature Lehengas",
+        "bestsellerluxuryformal",
+        "bridemaid",
+        "formal",
+        "luxuryformal",
+        "luxuryformals",
+        "mtoformals",
+        "new-arrivals",
+        "newarrivals",
+        "over-20000",
+        "partywear",
+        "size-customized",
+        "size-large",
+        "size-medium",
+        "size-small",
+        "weddingguests"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M___G___1_jpg.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M___G___2_jpg_4aa3fe03-b594-4d2d-8f23-5ed9542195e7.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M___G___3_jpg_09716e35-0ff8-4718-96d7-3c4a09181dd9.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M___G___4_jpg_c0c023d5-bb66-4f30-808b-72a5da9a2ed3.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M___G___6_jpg.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M______G__6_jpg.jpg?v=1791615895",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_______M_____G7_jpg.jpg?v=1791615895"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Customized"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "position": 2,
+          "values": [
+            "Standard",
+            "Express - 10% Upcharge"
+          ]
+        }
+      ],
+      "variants": {
+        "44039349665827": {
+          "id": "44039349665827",
+          "title": "Small / Standard",
+          "options": [
+            "Small",
+            "Standard"
+          ],
+          "sku": "12101-S",
+          "available": true,
+          "price": 9200000,
+          "compare_at_price": null
+        },
+        "44039349698595": {
+          "id": "44039349698595",
+          "title": "Small / Express - 10% Upcharge",
+          "options": [
+            "Small",
+            "Express - 10% Upcharge"
+          ],
+          "sku": "12101-S-EX",
+          "available": true,
+          "price": 10120000,
+          "compare_at_price": null
+        },
+        "44039349731363": {
+          "id": "44039349731363",
+          "title": "Medium / Standard",
+          "options": [
+            "Medium",
+            "Standard"
+          ],
+          "sku": "12101-M",
+          "available": true,
+          "price": 9200000,
+          "compare_at_price": null
+        },
+        "44039349764131": {
+          "id": "44039349764131",
+          "title": "Medium / Express - 10% Upcharge",
+          "options": [
+            "Medium",
+            "Express - 10% Upcharge"
+          ],
+          "sku": "12101-M-EX",
+          "available": true,
+          "price": 10120000,
+          "compare_at_price": null
+        },
+        "44039349796899": {
+          "id": "44039349796899",
+          "title": "Large / Standard",
+          "options": [
+            "Large",
+            "Standard"
+          ],
+          "sku": "12101-L",
+          "available": true,
+          "price": 9200000,
+          "compare_at_price": null
+        },
+        "44039349829667": {
+          "id": "44039349829667",
+          "title": "Large / Express - 10% Upcharge",
+          "options": [
+            "Large",
+            "Express - 10% Upcharge"
+          ],
+          "sku": "12101-L-EX",
+          "available": true,
+          "price": 10120000,
+          "compare_at_price": null
+        },
+        "44039349862435": {
+          "id": "44039349862435",
+          "title": "Customized / Standard",
+          "options": [
+            "Customized",
+            "Standard"
+          ],
+          "sku": "12101-C",
+          "available": true,
+          "price": 9200000,
+          "compare_at_price": null
+        },
+        "44039349895203": {
+          "id": "44039349895203",
+          "title": "Customized / Express - 10% Upcharge",
+          "options": [
+            "Customized",
+            "Express - 10% Upcharge"
+          ],
+          "sku": "12101-C-EX",
+          "available": true,
+          "price": 10120000,
           "compare_at_price": null
         }
       },
@@ -35243,87 +35854,6 @@
       },
       "available": true
     },
-    "7339130814499": {
-      "id": "7339130814499",
-      "title": "Net embroidered jacket with Maxi And Dupatta",
-      "handle": "net-embroidered-jacket-with-maxi-and-dupatta",
-      "url": "https://www.threadsandmotifs.com/products/net-embroidered-jacket-with-maxi-and-dupatta",
-      "vendor": "Threads & Motifs",
-      "type": "",
-      "description": null,
-      "tags": [
-        "over-20000",
-        "size-small"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492379.jpg?v=1795883932",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492393.jpg?v=1795883930",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492394.jpg?v=1795883931",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492395.jpg?v=1795883932",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492396.jpg?v=1795883932",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492397.jpg?v=1795883932",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492398.jpg?v=1795883932"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Customized"
-          ]
-        }
-      ],
-      "variants": {
-        "44274469142563": {
-          "id": "44274469142563",
-          "title": "Small",
-          "options": [
-            "Small"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274469175331": {
-          "id": "44274469175331",
-          "title": "Medium",
-          "options": [
-            "Medium"
-          ],
-          "sku": null,
-          "available": false,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274469208099": {
-          "id": "44274469208099",
-          "title": "Large",
-          "options": [
-            "Large"
-          ],
-          "sku": null,
-          "available": false,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274469240867": {
-          "id": "44274469240867",
-          "title": "Customized",
-          "options": [
-            "Customized"
-          ],
-          "sku": null,
-          "available": false,
-          "price": 24800000,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "7074163490851": {
       "id": "7074163490851",
       "title": "Net Embroidered Maxi",
@@ -35574,90 +36104,6 @@
           "available": true,
           "price": 6230000,
           "compare_at_price": 8900000
-        }
-      },
-      "available": true
-    },
-    "7339122098211": {
-      "id": "7339122098211",
-      "title": "Net embroidered maxi with cape",
-      "handle": "net-embroidered-maxi-with-cape",
-      "url": "https://www.threadsandmotifs.com/products/net-embroidered-maxi-with-cape",
-      "vendor": "Threads & Motifs",
-      "type": "",
-      "description": null,
-      "tags": [
-        "over-20000",
-        "size-customized",
-        "size-large",
-        "size-medium",
-        "size-small"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492417.jpg?v=1795883583",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492418.jpg?v=1795883583",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492419.jpg?v=1795883582",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492420.jpg?v=1795883583",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492421.jpg?v=1795883583",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492422.jpg?v=1795883584",
-        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1000492423.jpg?v=1795883583"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Customized"
-          ]
-        }
-      ],
-      "variants": {
-        "44274460491811": {
-          "id": "44274460491811",
-          "title": "Small",
-          "options": [
-            "Small"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274460524579": {
-          "id": "44274460524579",
-          "title": "Medium",
-          "options": [
-            "Medium"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274460557347": {
-          "id": "44274460557347",
-          "title": "Large",
-          "options": [
-            "Large"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 24800000,
-          "compare_at_price": null
-        },
-        "44274460590115": {
-          "id": "44274460590115",
-          "title": "Customized",
-          "options": [
-            "Customized"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 24800000,
-          "compare_at_price": null
         }
       },
       "available": true
@@ -47900,9 +48346,9 @@
     },
     "7324633661475": {
       "id": "7324633661475",
-      "title": "Seaglass Silk Ensemble (RTW)",
-      "handle": "seaglass-silk-ensemble-rtw",
-      "url": "https://www.threadsandmotifs.com/products/seaglass-silk-ensemble-rtw",
+      "title": "Seaglass Silk Ensemble (RTW 3PC)",
+      "handle": "seaglass-silk-ensemble-rtw-3pc",
+      "url": "https://www.threadsandmotifs.com/products/seaglass-silk-ensemble-rtw-3pc",
       "vendor": "Shirt",
       "type": "Formal Shirt",
       "description": "<p data-pm-slice=\"0 0 []\"><strong><span>Exact colour</span></strong><span> — Ice Aqua Blue, a pale, muted aqua with a cool blue undertone.</span></p>\n<p data-pm-slice=\"1 1 []\"><span>This three-piece ensemble features a long, sleeveless silk shirt in ice aqua blue. Flowing lines of pearls, sequins and cut-glass beads trace the front and back, opening into intricate floral and leaf motifs near the hem. Beaded edging frames the neckline and armholes, while delicate bead drops finish the scalloped hem.</span></p>\n<p><span>Wide-leg trousers in textured Italian shimmer fabric add volume and a silvery sheen. The matching silk dupatta echoes the shirt’s botanical detailing with an embellished scalloped border, scattered motifs and beaded fringe at the ends.<br><br></span><strong>Details:</strong><br><strong>Model size Small</strong><br><strong>Shirt Length 52 inches</strong><br><strong>Trouser Length 43 inches</strong></p>",
