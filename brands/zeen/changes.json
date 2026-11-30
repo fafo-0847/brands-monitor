@@ -1,239 +1,380 @@
 {
-  "checked_at": "2026-11-29T21:38:29.772105+00:00",
+  "checked_at": "2026-11-30T10:05:32.488151+00:00",
   "baseline_created": false,
   "product_count": 2505,
-  "change_count": 33,
+  "change_count": 46,
   "changes": [
     {
-      "product_id": "10187025252492",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/printed-cambric-stitched-3-piece-suit-wlm36618-maroon?variant=56870830571660",
+      "product_id": "10653271982220",
+      "title": "Unstitched 3-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-velvet-unstitched-3-piece-suit-wum36407-green?variant=61736145715340",
       "kind": "Sold out",
-      "detail": "Maroon / L (14)"
+      "detail": "Green / Velvet"
     },
     {
-      "product_id": "10595276325004",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm36637-peach?variant=61229683507340",
+      "product_id": "10658350006412",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-velvet-stitched-2-piece-suit-wzm26431-black?variant=61799911751820",
       "kind": "Sold out",
-      "detail": "Peach / XS (8)"
+      "detail": "Black / XL (16)"
     },
     {
-      "product_id": "10658732540044",
+      "product_id": "10689593409676",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/embroidered-raw-silk-stitched-3-piece-suit-wzm36238-rust?variant=61824678625420",
-      "kind": "Back in stock",
-      "detail": "Rust / M (12)"
+      "url": "https://zeenwoman.com/products/printed-cambric-stitched-3-piece-suit-wem3629-grey?variant=62246862553228",
+      "kind": "Sold out",
+      "detail": "Grey / XL (16)"
     },
     {
-      "product_id": "10689593671820",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/printed-khaddar-stitched-3-piece-suit-wem3621-beige?variant=62246863667340",
+      "product_id": "10918189531276",
+      "title": "Stitched 1-Piece Kaftan",
+      "url": "https://zeenwoman.com/products/dyed-embroidered-velvet-stitched-kaftan-wzm16421-purple?variant=63748851433612",
       "kind": "Sold out",
-      "detail": "Beige / XS (8)"
-    },
-    {
-      "product_id": "10932864909452",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/embroidered-velvet-stitched-3-piece-suit-wzm36448-navy-blue?variant=63771213660300",
-      "kind": "Sold out",
-      "detail": "Navy Blue / M (12)"
+      "detail": "Purple / XL (16)"
     },
     {
       "product_id": "10932864909452",
       "title": "Stitched 3-Piece",
       "url": "https://zeenwoman.com/products/embroidered-velvet-stitched-3-piece-suit-wzm36448-navy-blue?variant=63771213693068",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "Navy Blue / L (14)"
     },
     {
-      "product_id": "10932865892492",
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Light Green"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "XS (8)",
+            "S (10)",
+            "M (12)",
+            "L (14)",
+            "XL (16)"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Light green"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "XS (8)",
+            "S (10)",
+            "M (12)",
+            "L (14)",
+            "XL (16)"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731615372",
+      "kind": "Size/option updated",
+      "detail": "Light green / XS (8) title: Light Green / XS (8) → Light green / XS (8)"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731615372",
+      "kind": "Size/option updated",
+      "detail": "Light green / XS (8) options: ['Light Green', 'XS (8)'] → ['Light green', 'XS (8)']"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731648140",
+      "kind": "Size/option updated",
+      "detail": "Light green / S (10) title: Light Green / S (10) → Light green / S (10)"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731648140",
+      "kind": "Size/option updated",
+      "detail": "Light green / S (10) options: ['Light Green', 'S (10)'] → ['Light green', 'S (10)']"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731680908",
+      "kind": "Size/option updated",
+      "detail": "Light green / M (12) title: Light Green / M (12) → Light green / M (12)"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731680908",
+      "kind": "Size/option updated",
+      "detail": "Light green / M (12) options: ['Light Green', 'M (12)'] → ['Light green', 'M (12)']"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731713676",
+      "kind": "Size/option updated",
+      "detail": "Light green / L (14) title: Light Green / L (14) → Light green / L (14)"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731713676",
+      "kind": "Size/option updated",
+      "detail": "Light green / L (14) options: ['Light Green', 'L (14)'] → ['Light green', 'L (14)']"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731746444",
+      "kind": "Size/option updated",
+      "detail": "Light green / XL (16) title: Light Green / XL (16) → Light green / XL (16)"
+    },
+    {
+      "product_id": "11055392129164",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/printed-lawn-stitched-2-piece-suit-wlb26411-green?variant=63960731746444",
+      "kind": "Size/option updated",
+      "detail": "Light green / XL (16) options: ['Light Green', 'XL (16)'] → ['Light green', 'XL (16)']"
+    },
+    {
+      "product_id": "11136313917580",
+      "title": "Golden Cowrie Shell Bracelet",
+      "url": "https://zeenwoman.com/products/brass-bracelet-wxb2612-gold",
+      "kind": "Product updated",
+      "detail": "title: Golden Island Charm Bracelet → Golden Cowrie Shell Bracelet",
+      "field": "title",
+      "before": "Golden Island Charm Bracelet",
+      "after": "Golden Cowrie Shell Bracelet"
+    },
+    {
+      "product_id": "11136313950348",
+      "title": "Golden Island Charm Bracelet",
+      "url": "https://zeenwoman.com/products/brass-bracelet-wxb2613-gold",
+      "kind": "Product updated",
+      "detail": "title: Golden Link Charm Bracelet → Golden Island Charm Bracelet",
+      "field": "title",
+      "before": "Golden Link Charm Bracelet",
+      "after": "Golden Island Charm Bracelet"
+    },
+    {
+      "product_id": "11136313983116",
+      "title": "Golden Link Charm Bracelet",
+      "url": "https://zeenwoman.com/products/brass-bracelet-wxb2614-gold",
+      "kind": "Product updated",
+      "detail": "title: Golden Butterfly & Flower Bracelet → Golden Link Charm Bracelet",
+      "field": "title",
+      "before": "Golden Butterfly & Flower Bracelet",
+      "after": "Golden Link Charm Bracelet"
+    },
+    {
+      "product_id": "8046425243788",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/dyed-embroidered-velvet-stitched-3-piece-suit-wzm36459-teal-green?variant=63771215102092",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-velvet-suit-wzm34419-purple?variant=43712876839052",
       "kind": "Sold out",
-      "detail": "Teal / XL (16)"
+      "detail": "Purple / XL (16) / Velvet"
     },
     {
-      "product_id": "11113002762380",
-      "title": "Stitched 1-Piece",
-      "url": "https://zeenwoman.com/products/embroidered-khaddi-net-stitched-1-piece-shirt-wzs15201-navy-blue?variant=64047659483276",
-      "kind": "Sold out",
-      "detail": "Navy / L (14) / Khaddi Net"
+      "product_id": "8137702703244",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-embroidered-digital-printed-raw-silk-suit-wlm35260-light-grey?variant=44149607563404",
+      "kind": "Back in stock",
+      "detail": "Light Grey / S (10) / Raw Silk"
     },
     {
-      "product_id": "11171239919756",
-      "title": "Stitched 1-Piece Kaftan",
-      "url": "https://zeenwoman.com/products/embroidered-velvet-stitched-kaftan-wzm16423-black?variant=64173727023244",
-      "kind": "Sold out",
-      "detail": "Black / S (10)"
+      "product_id": "8137702703244",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-embroidered-digital-printed-raw-silk-suit-wlm35260-light-grey?variant=44149607661708",
+      "kind": "Back in stock",
+      "detail": "Light Grey / XL (16) / Raw Silk"
     },
     {
-      "product_id": "8044396019852",
+      "product_id": "8140077727884",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-raw-silk-suit-wzm35187-white?variant=44149608513676",
+      "kind": "Back in stock",
+      "detail": "White / XS (8) / Karandi"
+    },
+    {
+      "product_id": "8140077727884",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-raw-silk-suit-wzm35187-white?variant=44149608546444",
+      "kind": "Back in stock",
+      "detail": "White / S (10) / Karandi"
+    },
+    {
+      "product_id": "8140077727884",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-raw-silk-suit-wzm35187-white?variant=44149608579212",
+      "kind": "Back in stock",
+      "detail": "White / M (12) / Karandi"
+    },
+    {
+      "product_id": "8140077727884",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-raw-silk-suit-wzm35187-white?variant=44149608611980",
+      "kind": "Back in stock",
+      "detail": "White / L (14) / Karandi"
+    },
+    {
+      "product_id": "8149521629324",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-organza-suit-wzm35127-nile-green?variant=44149618999436",
+      "kind": "Back in stock",
+      "detail": "Mint Green / L (14) / Organza"
+    },
+    {
+      "product_id": "8157058138252",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/stitched-2-piece-digital-printed-lawn-suit-wlm25195-multi?variant=44149622440076",
+      "kind": "Sold out",
+      "detail": "Multi / XS (8) / Lawn"
+    },
+    {
+      "product_id": "8212367769740",
       "title": "Unstitched 3-Piece",
-      "url": "https://zeenwoman.com/products/unstitched-3-piece-embroidered-viscose-crepe-chikankari-suit-wfm34676-beige?variant=43699651149964",
-      "kind": "Sold out",
-      "detail": "Beige / Viscose Crepe Chikankari"
-    },
-    {
-      "product_id": "8110018723980",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-embroidered-raw-silk-suit-wzm25174-carrot-red?variant=44557843103884",
-      "kind": "Sold out",
-      "detail": "Red / XS (8) / Raw Silk"
-    },
-    {
-      "product_id": "8136271724684",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-embroidered-self-jacquard-suit-wam25138-pale-yellow?variant=44149604974732",
-      "kind": "Sold out",
-      "detail": "Yellow / XS (8) / Self Jacquard"
-    },
-    {
-      "product_id": "8157108469900",
-      "title": "UNSTITCHED PRINTED SUIT",
-      "url": "https://zeenwoman.com/products/unstitched-3-piece-paste-printed-lawn-suit-wfm35411-navy-blue?variant=44114290376844",
-      "kind": "Sold out",
-      "detail": "Navy / Lawn"
-    },
-    {
-      "product_id": "8179452674188",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-printed-embroidered-raw-silk-suit-wlm35333-grey?variant=44343084646540",
-      "kind": "Sold out",
-      "detail": "Grey / M (12) / Raw Silk"
-    },
-    {
-      "product_id": "8194697789580",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-embroidered-cotton-silk-suit-wzm25210-caramel-brown?variant=44343071932556",
-      "kind": "Sold out",
-      "detail": "Brown / XS (8) / Cotton Silk"
-    },
-    {
-      "product_id": "8194697789580",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-embroidered-cotton-silk-suit-wzm25210-caramel-brown?variant=44343071965324",
-      "kind": "Sold out",
-      "detail": "Brown / S (10) / Cotton Silk"
+      "url": "https://zeenwoman.com/products/unstitched-3-piece-embroidered-raw-silk-suit-wum35214-lilac?variant=44297589031052",
+      "kind": "Back in stock",
+      "detail": "Lilac / Raw Silk"
     },
     {
       "product_id": "8242612273292",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-organza-suit-wzm35208-soft-pink?variant=44410137837708",
-      "kind": "Sold out",
-      "detail": "Pink / S (10) / Cotton Net"
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-organza-suit-wzm35208-soft-pink?variant=44410137804940",
+      "kind": "Back in stock",
+      "detail": "Pink / XS (8) / Cotton Net"
     },
     {
-      "product_id": "8248577753228",
+      "product_id": "8244876902540",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm34690-pink?variant=44430171701388",
-      "kind": "Sold out",
-      "detail": "Magenta / XS (8) / Khaddar"
+      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wzm35228-aqua?variant=44417968996492",
+      "kind": "Back in stock",
+      "detail": "Aqua / XL (16) / Silk"
     },
     {
-      "product_id": "8249037652108",
-      "title": "Unstitched 2-Piece",
-      "url": "https://zeenwoman.com/products/unstitched-2-piece-shirt-dupatta-suit-wfd4623-grey?variant=44431831466124",
-      "kind": "Sold out",
-      "detail": "Lilac / Khaddar"
-    },
-    {
-      "product_id": "8253660627084",
-      "title": "Stitched 1-Piece",
-      "url": "https://zeenwoman.com/products/stitched-1-piece-shirt-wls14604-light-green?variant=44453354635404",
-      "kind": "Sold out",
-      "detail": "Mint Green / L (14) / Khaddar"
-    },
-    {
-      "product_id": "8253660921996",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-suit-wam25190-green?variant=44453356109964",
-      "kind": "Sold out",
-      "detail": "Green / XL (16) / Doria"
-    },
-    {
-      "product_id": "8253661118604",
+      "product_id": "8245837299852",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm35622-purple?variant=44453357224076",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm35987-black?variant=44420636672140",
       "kind": "Sold out",
-      "detail": "Lilac / M (12) / Cambric"
+      "detail": "Black / XL (16) / Both Side Slub"
     },
     {
-      "product_id": "8272182476940",
+      "product_id": "8246923362444",
       "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-suit-wlm25807-maroon?variant=44511821824140",
-      "kind": "Sold out",
-      "detail": "Maroon / M (12) / Khaddar"
-    },
-    {
-      "product_id": "8291364339852",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-shirt-bottom-suit-wlm25956-black?variant=44673274085516",
-      "kind": "Sold out",
+      "url": "https://zeenwoman.com/products/stitched-2-piece-suit-wlm24665-black?variant=44422588530828",
+      "kind": "Back in stock",
       "detail": "Black / M (12) / Khaddar"
     },
     {
-      "product_id": "8291364372620",
+      "product_id": "8285268344972",
       "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-shirt-bottom-suit-wlm25962-black?variant=44673274347660",
+      "url": "https://zeenwoman.com/products/stitched-2-piece-dyed-embroidered-khaddar-suit-wlm25803-rust?variant=44553229041804",
       "kind": "Sold out",
-      "detail": "Black / XL (16) / Khaddar"
-    },
-    {
-      "product_id": "8313637175436",
-      "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-suit-wzm35842-black?variant=44752340615308",
-      "kind": "Sold out",
-      "detail": "Black / L (14) / Velvet"
-    },
-    {
-      "product_id": "8314738081932",
-      "title": "Stitched 2-Piece",
-      "url": "https://zeenwoman.com/products/stitched-2-piece-shirt-bottom-wlm25969-black?variant=44757201911948",
-      "kind": "Sold out",
-      "detail": "Black / L (14) / Khaddar"
+      "detail": "Rust / M (12) / Khaddar"
     },
     {
       "product_id": "8314781040780",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm35842-red?variant=44757332164748",
+      "url": "https://zeenwoman.com/products/stitched-3-piece-suit-wlm35842-red?variant=44757332197516",
       "kind": "Sold out",
-      "detail": "Red / L (14) / Viscose"
+      "detail": "Red / XL (16) / Viscose"
     },
     {
-      "product_id": "8759655235724",
+      "product_id": "8414827577484",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-embroidered-cotton-net-3-piece-suit-wzm35217-rust?variant=46021450301580",
-      "kind": "Sold out",
-      "detail": "Rust / M (12) / Cotton Net"
+      "url": "https://zeenwoman.com/products/stitched-3-piece-embroidered-khaddi-net-suit-wzm35113-blue?variant=45624756568204",
+      "kind": "Back in stock",
+      "detail": "Blue / L (14) / Khaddi Net"
     },
     {
-      "product_id": "8759656185996",
+      "product_id": "8988829286540",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/stitched-embroidered-khaddi-net-3-piece-suit-wzm35222-pink?variant=46021451481228",
-      "kind": "Sold out",
-      "detail": "Maroon / XL (16) / Cotton Net"
+      "url": "https://zeenwoman.com/products/embroidered-cambric-zari-stitched-3-piece-suit-wzm35350-lilac?variant=46311498678412",
+      "kind": "Back in stock",
+      "detail": "Lilac / 8 (XS)"
     },
     {
-      "product_id": "9363038797964",
+      "product_id": "8988829286540",
       "title": "Stitched 3-Piece",
-      "url": "https://zeenwoman.com/products/embroidered-oak-silk-stitched-3-piece-suit-wzm36133-apricot-rust?variant=49598054957196",
-      "kind": "Sold out",
-      "detail": "Rust / XL (16)"
+      "url": "https://zeenwoman.com/products/embroidered-cambric-zari-stitched-3-piece-suit-wzm35350-lilac?variant=46311498743948",
+      "kind": "Back in stock",
+      "detail": "Lilac / 12 (M)"
     },
     {
-      "product_id": "9505360248972",
+      "product_id": "8988829286540",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-cambric-zari-stitched-3-piece-suit-wzm35350-lilac?variant=46311498809484",
+      "kind": "Back in stock",
+      "detail": "Lilac / 16 (XL)"
+    },
+    {
+      "product_id": "9014600761484",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/embellished-silk-stitched-2-piece-suit-wzm25181-teal?variant=46521569411212",
+      "kind": "Back in stock",
+      "detail": "Teal / XS (8)"
+    },
+    {
+      "product_id": "9014600761484",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/embellished-silk-stitched-2-piece-suit-wzm25181-teal?variant=46521569542284",
+      "kind": "Back in stock",
+      "detail": "Teal / XL (16)"
+    },
+    {
+      "product_id": "9020236365964",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-organza-stitched-3-piece-suit-wzm35980-blue-heaven?variant=46551716954252",
+      "kind": "Back in stock",
+      "detail": "Blue / L (14)"
+    },
+    {
+      "product_id": "9160722612364",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-raw-silk-stitched-3-piece-suit-wzm36130-green?variant=47689482567820",
+      "kind": "Back in stock",
+      "detail": "Green / M (12)"
+    },
+    {
+      "product_id": "9160722612364",
+      "title": "Stitched 3-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-raw-silk-stitched-3-piece-suit-wzm36130-green?variant=47689482633356",
+      "kind": "Back in stock",
+      "detail": "Green / XL (16)"
+    },
+    {
+      "product_id": "9223853015180",
+      "title": "Stitched 2-Piece",
+      "url": "https://zeenwoman.com/products/embroidered-khaddar-stitched-shirt-bottom-suit-wlb25861-burgundy?variant=48266859348108",
+      "kind": "Sold out",
+      "detail": "Burgundy / S (10) / Khaddar"
+    },
+    {
+      "product_id": "9505360117900",
       "title": "Unstitched 2-Piece",
-      "url": "https://zeenwoman.com/products/printed-raw-silk-unstitched-shirt-bottom-suit-wem2610-multi?variant=50804876574860",
+      "url": "https://zeenwoman.com/products/printed-raw-silk-unstitched-shirt-bottom-suit-wem2606-off-white?variant=50804876214412",
       "kind": "Sold out",
-      "detail": "Multi / Raw Silk"
-    },
-    {
-      "product_id": "9608974106764",
-      "title": "LOOSE FIT V-NECK TOP",
-      "url": "https://zeenwoman.com/products/dyed-crepe-stitched-shirt-wwt16141-olive-green?variant=51517325344908",
-      "kind": "Sold out",
-      "detail": "Olive / M (12)"
+      "detail": "Off White / Raw Silk"
     }
   ]
 }
