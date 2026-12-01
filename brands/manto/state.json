@@ -3,7 +3,7 @@
   "source": "https://www.shopmanto.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-11-30T12:16:10.185055+00:00",
+  "checked_at": "2026-12-01T06:32:44.833073+00:00",
   "products": {
     "7867896496190": {
       "id": "7867896496190",
@@ -6448,7 +6448,7 @@
             "XXL"
           ],
           "sku": "6659a32cc4e4f",
-          "available": true,
+          "available": false,
           "price": 295000,
           "compare_at_price": null
         },
@@ -8979,7 +8979,7 @@
             "S"
           ],
           "sku": "1011418",
-          "available": true,
+          "available": false,
           "price": 850000,
           "compare_at_price": null
         },
@@ -10089,7 +10089,7 @@
             "XL"
           ],
           "sku": "1009720",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": null
         },
@@ -10234,12 +10234,12 @@
             "Default Title"
           ],
           "sku": "BOL-029-GRM",
-          "available": false,
+          "available": true,
           "price": 360000,
           "compare_at_price": 0
         }
       },
-      "available": false
+      "available": true
     },
     "8115676053566": {
       "id": "8115676053566",
@@ -13598,7 +13598,7 @@
             "XXL"
           ],
           "sku": "1009994",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": null
         }
@@ -17323,7 +17323,7 @@
             "M"
           ],
           "sku": "1011066",
-          "available": true,
+          "available": false,
           "price": 580000,
           "compare_at_price": 0
         },
@@ -17860,7 +17860,7 @@
             "S"
           ],
           "sku": "1009562",
-          "available": true,
+          "available": false,
           "price": 3950000,
           "compare_at_price": null
         },
@@ -20513,7 +20513,7 @@
             "M"
           ],
           "sku": "1010263",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": 0
         },
@@ -20982,12 +20982,12 @@
             "Default Title"
           ],
           "sku": "1009806",
-          "available": true,
+          "available": false,
           "price": 580000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8026416316478": {
       "id": "8026416316478",
@@ -24909,12 +24909,12 @@
             "Default Title"
           ],
           "sku": "1013346",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8023732879422": {
       "id": "8023732879422",
@@ -27400,7 +27400,7 @@
             "L"
           ],
           "sku": "1011229",
-          "available": true,
+          "available": false,
           "price": 980000,
           "compare_at_price": null
         },
@@ -28649,7 +28649,7 @@
             "XS-S"
           ],
           "sku": "1014210",
-          "available": true,
+          "available": false,
           "price": 645000,
           "compare_at_price": null
         },
@@ -35930,6 +35930,112 @@
       },
       "available": true
     },
+    "8270126514238": {
+      "id": "8270126514238",
+      "title": "Sarfarosh Shirt",
+      "handle": "sarfarosh-shirt",
+      "url": "https://www.shopmanto.com/products/sarfarosh-shirt",
+      "vendor": "Velvet",
+      "type": "Western-Shirt",
+      "description": "<div style=\"text-align: left;\">\n<p>Sarfarosh, is a unisex shirt made using Velvet. Features the words of Nida Fazli calligraphed throughout.</p>\n</div>",
+      "tags": [
+        "New In",
+        "mehfil",
+        "velvet",
+        "winter-collection"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_ba41d22c-5b47-4b96-b4e5-1131bae374ac.jpg?v=1796039715",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_5012f67f-56b3-4375-95e0-bcb4551f416e.jpg?v=1796039715",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_3_2a790f06-a360-4f2c-9d67-c405ca5444c6.jpg?v=1796039715",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_696b67ae-be6a-42b4-b888-1433ad415897.jpg?v=1796039715",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_5_60ca952a-4408-47e4-9409-ac6238e10a40.jpg?v=1796039714",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_ce8baa0f-1133-4581-9341-f95d267ef0c1.jpg?v=1796039715"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "44054169780286": {
+          "id": "44054169780286",
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "sku": "1013944",
+          "available": false,
+          "price": 840000,
+          "compare_at_price": 0
+        },
+        "44054169813054": {
+          "id": "44054169813054",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "1013942",
+          "available": true,
+          "price": 840000,
+          "compare_at_price": 0
+        },
+        "44054169845822": {
+          "id": "44054169845822",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "1013941",
+          "available": true,
+          "price": 840000,
+          "compare_at_price": 0
+        },
+        "44054169878590": {
+          "id": "44054169878590",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "1013940",
+          "available": true,
+          "price": 840000,
+          "compare_at_price": 0
+        },
+        "44054169911358": {
+          "id": "44054169911358",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "1013943",
+          "available": true,
+          "price": 840000,
+          "compare_at_price": 0
+        },
+        "44054169944126": {
+          "id": "44054169944126",
+          "title": "XXL",
+          "options": [
+            "XXL"
+          ],
+          "sku": "1013945",
+          "available": true,
+          "price": 840000,
+          "compare_at_price": 0
+        }
+      },
+      "available": true
+    },
     "7881148891198": {
       "id": "7881148891198",
       "title": "Sarfarosh Velvet Stole",
@@ -36863,12 +36969,12 @@
             "XXL"
           ],
           "sku": "SHAJAR-CD-105-BLG-XXL",
-          "available": true,
+          "available": false,
           "price": 940000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7914925490238": {
       "id": "7914925490238",
@@ -39770,7 +39876,7 @@
             "Silver"
           ],
           "sku": "1008819",
-          "available": true,
+          "available": false,
           "price": 450000,
           "compare_at_price": null
         },
@@ -41529,12 +41635,12 @@
             "Default Title"
           ],
           "sku": "1009381",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7955752747070": {
       "id": "7955752747070",
@@ -41731,12 +41837,12 @@
             "Default Title"
           ],
           "sku": "1013428",
-          "available": true,
+          "available": false,
           "price": 195000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7748657545278": {
       "id": "7748657545278",
@@ -43493,7 +43599,7 @@
             "M-L"
           ],
           "sku": "1014183",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
