@@ -1,63 +1,49 @@
 {
-  "checked_at": "2026-12-01T07:44:52.137904+00:00",
+  "checked_at": "2026-12-02T15:46:44.677658+00:00",
   "baseline_created": false,
-  "product_count": 1681,
-  "change_count": 37,
+  "product_count": 1688,
+  "change_count": 48,
   "changes": [
     {
-      "product_id": "10282246963412",
-      "title": "2 Piece Cambric Co-Ord Set",
-      "url": "https://www.beyondeast.com/products/wtf161041?variant=50516922433748",
+      "product_id": "15400479228116",
+      "title": "2 Piece Co-Ord Set",
+      "url": "https://www.beyondeast.com/products/wtf461010?variant=67615660277972",
       "kind": "Back in stock",
-      "detail": "SHK PINK / L"
+      "detail": "Olive / L"
     },
     {
-      "product_id": "15395955376340",
-      "title": "1 Piece Embroidered Lawn Long Shirt",
-      "url": "https://www.beyondeast.com/products/wtse361040?variant=67590724583636",
+      "product_id": "15400482701524",
+      "title": "2 Piece  Co-ord Set",
+      "url": "https://www.beyondeast.com/products/wtse461069?variant=67615689801940",
       "kind": "Back in stock",
-      "detail": "Black / S"
+      "detail": "Teal / XS"
     },
     {
       "product_id": "15409196990676",
       "title": "3 Piece Printed Embroidered Dobby Suit",
       "url": "https://www.beyondeast.com/products/wupe461502?variant=67644141732052",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "MRN"
     },
     {
       "product_id": "15445544763604",
       "title": "2 Piece Embroidered Linen Suit",
-      "url": "https://www.beyondeast.com/products/wtse461060?variant=68071722844372",
+      "url": "https://www.beyondeast.com/products/wtse461060?variant=68071722975444",
       "kind": "Back in stock",
-      "detail": "Teal / XS"
+      "detail": "Teal / XL"
     },
     {
-      "product_id": "15452498428116",
-      "title": "3 Piece Embroidered Linen Suit",
-      "url": "https://www.beyondeast.com/products/wuse461514?variant=68203712872660",
-      "kind": "Back in stock",
-      "detail": "Navy Blue"
-    },
-    {
-      "product_id": "15452499214548",
-      "title": "3 Piece Embroidered Linen Suit",
-      "url": "https://www.beyondeast.com/products/wuse461517?variant=68203643928788",
-      "kind": "Back in stock",
-      "detail": "Blush Pink"
-    },
-    {
-      "product_id": "15452499640532",
-      "title": "3 Piece Embroidered Linen Suit",
-      "url": "https://www.beyondeast.com/products/wuse461518?variant=68203609325780",
-      "kind": "Back in stock",
-      "detail": "Teal"
+      "product_id": "15445547221204",
+      "title": "2 Piece Printed Co-Ord Set",
+      "url": "https://www.beyondeast.com/products/wtse461130?variant=68071860764884",
+      "kind": "Sold out",
+      "detail": "MRN / XL"
     },
     {
       "product_id": "15452499968212",
       "title": "3 Piece Embroidered Linen Suit",
       "url": "https://www.beyondeast.com/products/wuse461519?variant=68203541102804",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "Grey"
     },
     {
@@ -65,247 +51,324 @@
       "title": "2 Piece Embroidered Khaddar Suit",
       "url": "https://www.beyondeast.com/products/wtse461073",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "<p>A beautiful mustard two-piece outfit featuring a straight-cut shirt with floral embroidery on the front, sleeves, and hem. It features a V-shaped neckline and embroidered borders, and pairs with matching trousers.<br><br><strong>Style ID:</strong><span> WTSE461073</span><br><strong>Fabric:</strong><span> Khaddar<br></span><span></span><strong>Ready to Wear <br><br>Model Height is<span> </span>5'8\"<br>The model is wearing<span> an \"</span>S\"<span> </span>size.</strong><br></p>",
-      "after": "<p>A beautiful olive-green two-piece outfit featuring a straight-cut shirt with floral embroidery on the front, sleeves, and hem. It features a V-shaped neckline and embroidered borders, and pairs with matching trousers.<br><br><strong>Style ID:</strong><span> WTSE461073</span><br><strong>Fabric:</strong><span> Khaddar<br></span><span></span><strong>Ready to Wear <br><br>Model Height is<span> </span>5'8\"<br>The model is wearing<span> an \"</span>S\"<span> </span>size.</strong><br></p>"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073",
-      "kind": "Product updated",
-      "detail": "Options changed (see changes.json for full before/after)",
-      "field": "options",
+      "detail": "tags: ['EMBROIDERED', 'KHADDAR', 'NEW', 'PRET', 'TWO PIECE', 'new arrivals'] → ['EMBROIDERED', 'KHADDAR', 'PRET', 'TWO PIECE']",
+      "field": "tags",
       "before": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Mustard"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
+        "EMBROIDERED",
+        "KHADDAR",
+        "NEW",
+        "PRET",
+        "TWO PIECE",
+        "new arrivals"
       ],
       "after": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Olive Green"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
+        "EMBROIDERED",
+        "KHADDAR",
+        "PRET",
+        "TWO PIECE"
       ]
     },
     {
       "product_id": "15457765359828",
       "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809686740",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / XS title: Mustard / XS → Olive Green / XS"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809686740",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / XS options: ['Mustard', 'XS'] → ['Olive Green', 'XS']"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809719508",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / S title: Mustard / S → Olive Green / S"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809719508",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / S options: ['Mustard', 'S'] → ['Olive Green', 'S']"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809752276",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / M title: Mustard / M → Olive Green / M"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809752276",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / M options: ['Mustard', 'M'] → ['Olive Green', 'M']"
-    },
-    {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
       "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809785044",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / L title: Mustard / L → Olive Green / L"
+      "kind": "Back in stock",
+      "detail": "Olive Green / L"
     },
     {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809785044",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / L options: ['Mustard', 'L'] → ['Olive Green', 'L']"
+      "product_id": "15457766342868",
+      "title": "2 Piece Emrboidered Raw Silk Suit",
+      "url": "https://www.beyondeast.com/products/wtse461108",
+      "kind": "Product updated",
+      "detail": "tags: ['EMBROIDERED', 'NEW', 'PRET', 'RAW SILK', 'TWO PIECE', 'new arrivals'] → ['EMBROIDERED', 'PRET', 'RAW SILK', 'TWO PIECE']",
+      "field": "tags",
+      "before": [
+        "EMBROIDERED",
+        "NEW",
+        "PRET",
+        "RAW SILK",
+        "TWO PIECE",
+        "new arrivals"
+      ],
+      "after": [
+        "EMBROIDERED",
+        "PRET",
+        "RAW SILK",
+        "TWO PIECE"
+      ]
     },
     {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809817812",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / XL title: Mustard / XL → Olive Green / XL"
+      "product_id": "15457766342868",
+      "title": "2 Piece Emrboidered Raw Silk Suit",
+      "url": "https://www.beyondeast.com/products/wtse461108?variant=68273773674708",
+      "kind": "Back in stock",
+      "detail": "Black / M"
     },
     {
-      "product_id": "15457765359828",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461073?variant=68273809817812",
-      "kind": "Size/option updated",
-      "detail": "Olive Green / XL options: ['Mustard', 'XL'] → ['Olive Green', 'XL']"
+      "product_id": "15460916396244",
+      "title": "2 Piece Embroidered Suit",
+      "url": "https://www.beyondeast.com/products/wtse461037?variant=68280268816596",
+      "kind": "Sold out",
+      "detail": "Pink / L"
+    },
+    {
+      "product_id": "15460917182676",
+      "title": "2 Piece Solid Suit",
+      "url": "https://www.beyondeast.com/products/wtse461088?variant=68280270192852",
+      "kind": "Back in stock",
+      "detail": "IVR / S"
+    },
+    {
+      "product_id": "15460917182676",
+      "title": "2 Piece Solid Suit",
+      "url": "https://www.beyondeast.com/products/wtse461088?variant=68280270225620",
+      "kind": "Sold out",
+      "detail": "IVR / M"
+    },
+    {
+      "product_id": "15460917182676",
+      "title": "2 Piece Solid Suit",
+      "url": "https://www.beyondeast.com/products/wtse461088?variant=68280270258388",
+      "kind": "Back in stock",
+      "detail": "IVR / L"
+    },
+    {
+      "product_id": "15460918329556",
+      "title": "2 Piece Embroidered Marina Suit",
+      "url": "https://www.beyondeast.com/products/wtse461103?variant=68280272945364",
+      "kind": "Back in stock",
+      "detail": "Brown / S"
     },
     {
       "product_id": "15460919247060",
       "title": "2 Piece Emrboidered Linen Suit",
-      "url": "https://www.beyondeast.com/products/wtse461058?variant=68280273961172",
+      "url": "https://www.beyondeast.com/products/wtse461058?variant=68280273830100",
       "kind": "Back in stock",
-      "detail": "Red / XL"
+      "detail": "Red / XS"
     },
     {
-      "product_id": "15467836899540",
+      "product_id": "15467845255380",
+      "title": "2 Piece Solid Embroidered Suit",
+      "url": "https://www.beyondeast.com/products/wtse461067?variant=68321775255764",
+      "kind": "Back in stock",
+      "detail": "Grey / M"
+    },
+    {
+      "product_id": "15467845255380",
+      "title": "2 Piece Solid Embroidered Suit",
+      "url": "https://www.beyondeast.com/products/wtse461067?variant=68321775321300",
+      "kind": "Back in stock",
+      "detail": "Grey / XL"
+    },
+    {
+      "product_id": "15467846533332",
+      "title": "2 Piece Embroidered Linen Suit",
+      "url": "https://www.beyondeast.com/products/wtse461092?variant=68321780564180",
+      "kind": "Back in stock",
+      "detail": "Mustard / XL"
+    },
+    {
+      "product_id": "15477389623508",
+      "title": "2 Piece Embroidered Suit",
+      "url": "https://www.beyondeast.com/products/wtse461052?variant=68358795559124",
+      "kind": "Sold out",
+      "detail": "PRP / XS"
+    },
+    {
+      "product_id": "15566103707860",
+      "title": "2 Piece Embroidered Dobby Suit",
+      "url": "https://www.beyondeast.com/products/wtse461085?variant=68530828738772",
+      "kind": "Back in stock",
+      "detail": "Teal / XL"
+    },
+    {
+      "product_id": "15566514749652",
       "title": "2 Piece Embroidered Co-Ord Set",
-      "url": "https://www.beyondeast.com/products/wtf461002?variant=68321772470484",
-      "kind": "Back in stock",
-      "detail": "Blue / L"
+      "url": "https://www.beyondeast.com/products/wtf461023?variant=68531252330708",
+      "kind": "Sold out",
+      "detail": "Pink / XS"
     },
     {
-      "product_id": "15498173022420",
-      "title": "2 Piece Embroidered Khaddar Suit",
-      "url": "https://www.beyondeast.com/products/wtse461072?variant=68419495100628",
-      "kind": "Back in stock",
-      "detail": "Rose Pink / XS"
+      "product_id": "15566514749652",
+      "title": "2 Piece Embroidered Co-Ord Set",
+      "url": "https://www.beyondeast.com/products/wtf461023?variant=68531252396244",
+      "kind": "Sold out",
+      "detail": "Pink / M"
     },
     {
       "product_id": "15607439917268",
       "title": "1 Piece Embroidered Raw Silk Kaftan",
-      "url": "https://www.beyondeast.com/products/wtse161190",
-      "kind": "New product",
-      "detail": "Price: PKR 10,490.00; available sizes/options: None"
+      "url": "https://www.beyondeast.com/products/wtse161190?variant=68633016467668",
+      "kind": "Back in stock",
+      "detail": "Lime Green / S"
+    },
+    {
+      "product_id": "15607439917268",
+      "title": "1 Piece Embroidered Raw Silk Kaftan",
+      "url": "https://www.beyondeast.com/products/wtse161190?variant=68633016500436",
+      "kind": "Back in stock",
+      "detail": "Lime Green / M"
+    },
+    {
+      "product_id": "15607439917268",
+      "title": "1 Piece Embroidered Raw Silk Kaftan",
+      "url": "https://www.beyondeast.com/products/wtse161190?variant=68633016533204",
+      "kind": "Back in stock",
+      "detail": "Lime Green / L"
     },
     {
       "product_id": "15607513710804",
       "title": "2 Piece Embroidered Cambric Suit",
-      "url": "https://www.beyondeast.com/products/wtse461044",
-      "kind": "New product",
-      "detail": "Price: PKR 7,990.00; available sizes/options: None"
-    },
-    {
-      "product_id": "8959413354708",
-      "title": "1 Piece Raw Silk Kaftan Dress",
-      "url": "https://www.beyondeast.com/products/wtf451192?variant=47103221563604",
-      "kind": "Sold out",
-      "detail": "PRP / M/L"
-    },
-    {
-      "product_id": "8995150495956",
-      "title": "Brown Yarn Dyed Embroidered Shawl",
-      "url": "https://www.beyondeast.com/products/wase451230?variant=47278903394516",
-      "kind": "Sold out",
-      "detail": "BLK / FREE"
-    },
-    {
-      "product_id": "9037732151508",
-      "title": "2 Piece Solid Blended CO-Ord Set",
-      "url": "https://www.beyondeast.com/products/wtf452056?variant=47432440840404",
+      "url": "https://www.beyondeast.com/products/wtse461044?variant=68633089474772",
       "kind": "Back in stock",
-      "detail": "Black / S"
+      "detail": "Mauve / XS"
+    },
+    {
+      "product_id": "15607513710804",
+      "title": "2 Piece Embroidered Cambric Suit",
+      "url": "https://www.beyondeast.com/products/wtse461044?variant=68633089507540",
+      "kind": "Back in stock",
+      "detail": "Mauve / S"
+    },
+    {
+      "product_id": "15607513710804",
+      "title": "2 Piece Embroidered Cambric Suit",
+      "url": "https://www.beyondeast.com/products/wtse461044?variant=68633089540308",
+      "kind": "Back in stock",
+      "detail": "Mauve / M"
+    },
+    {
+      "product_id": "15607513710804",
+      "title": "2 Piece Embroidered Cambric Suit",
+      "url": "https://www.beyondeast.com/products/wtse461044?variant=68633089573076",
+      "kind": "Back in stock",
+      "detail": "Mauve / L"
+    },
+    {
+      "product_id": "15607513710804",
+      "title": "2 Piece Embroidered Cambric Suit",
+      "url": "https://www.beyondeast.com/products/wtse461044?variant=68633089605844",
+      "kind": "Back in stock",
+      "detail": "Mauve / XL"
+    },
+    {
+      "product_id": "7561265184980",
+      "title": "Chinos Blue",
+      "url": "https://www.beyondeast.com/products/mbf121059-blue",
+      "kind": "New product",
+      "detail": "Price: PKR 1,440.00; available sizes/options: BLUE / 32"
+    },
+    {
+      "product_id": "7946569449684",
+      "title": "Sunshine",
+      "url": "https://www.beyondeast.com/products/wbe331029",
+      "kind": "New product",
+      "detail": "Price: PKR 1,040.00; available sizes/options: Orange / XS"
+    },
+    {
+      "product_id": "8924186378452",
+      "title": "Farshi Shalwar",
+      "url": "https://www.beyondeast.com/products/wbb451056",
+      "kind": "New product",
+      "detail": "Price: PKR 1,200.00; available sizes/options: None"
+    },
+    {
+      "product_id": "8952794349780",
+      "title": "3 Piece Embroidered Cambric Suit",
+      "url": "https://www.beyondeast.com/products/wuse451574",
+      "kind": "New product",
+      "detail": "Price: PKR 3,200.00; available sizes/options: GRN"
+    },
+    {
+      "product_id": "8959413944532",
+      "title": "1 Piece Embroidered Cambric Shirt",
+      "url": "https://www.beyondeast.com/products/wtse451084",
+      "kind": "New product",
+      "detail": "Price: PKR 2,000.00; available sizes/options: None"
+    },
+    {
+      "product_id": "8984693407956",
+      "title": "Black Cotton Fleece Sweatshirt",
+      "url": "https://www.beyondeast.com/products/wtf452045?variant=47235463446740",
+      "kind": "Sold out",
+      "detail": "BLK / M"
+    },
+    {
+      "product_id": "9029367202004",
+      "title": "2 Piece Embroidered Marina Suit",
+      "url": "https://www.beyondeast.com/products/wuf451585?variant=47404730974420",
+      "kind": "Back in stock",
+      "detail": "MRN"
+    },
+    {
+      "product_id": "9042698764500",
+      "title": "1 Piece Button-Down Shirt",
+      "url": "https://www.beyondeast.com/products/wtf161005?variant=47454344446164",
+      "kind": "Sold out",
+      "detail": "WHT BLU / S"
     },
     {
       "product_id": "9080473354452",
       "title": "2 Piece Embroidered Cambric Dress",
-      "url": "https://www.beyondeast.com/products/wtf161228?variant=47581972660436",
+      "url": "https://www.beyondeast.com/products/wtf161228?variant=47581972693204",
       "kind": "Back in stock",
-      "detail": "Mint / XS"
+      "detail": "Mint / S"
     },
     {
       "product_id": "9090807857364",
       "title": "1 Piece Printed Cambric Shirt",
       "url": "https://www.beyondeast.com/products/wtb161062?variant=47613224583380",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "Pst / XS"
     },
     {
-      "product_id": "9179045265620",
-      "title": "2 Piece Embroidered Lawn Suit",
-      "url": "https://www.beyondeast.com/products/wtse161355?variant=48032378224852",
+      "product_id": "9092249649364",
+      "title": "1 Piece Silk Dress",
+      "url": "https://www.beyondeast.com/products/wtb161075?variant=47616575176916",
       "kind": "Sold out",
-      "detail": "Mint / M"
+      "detail": "Black / XL"
     },
     {
-      "product_id": "9190966034644",
-      "title": "2 Piece Embroidered Lawn Suit",
-      "url": "https://www.beyondeast.com/products/wtse161205?variant=48134612680916",
-      "kind": "Sold out",
-      "detail": "Lilac / M"
+      "product_id": "9232552722644",
+      "title": "Moon Shape Kundan Red Necklace",
+      "url": "https://www.beyondeast.com/products/waj161329",
+      "kind": "New product",
+      "detail": "Price: PKR 510.00; available sizes/options: Default Title"
     },
     {
-      "product_id": "9263475917012",
-      "title": "1 Piece Embroidered Lawn Shirt",
-      "url": "https://www.beyondeast.com/products/wtb261039?variant=48266795024596",
-      "kind": "Back in stock",
-      "detail": "Blue / L"
+      "product_id": "9255348961492",
+      "title": "3 Piece Embroidered Lawn Suit",
+      "url": "https://www.beyondeast.com/products/wtf161224",
+      "kind": "New product",
+      "detail": "Price: PKR 9,350.00; available sizes/options: Parrot Green / XS, Parrot Green / M"
     },
     {
       "product_id": "9267963822292",
       "title": "2 Piece Embroidered Lawn Suit",
       "url": "https://www.beyondeast.com/products/wtse261070?variant=48295659864276",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "SHK PINK / M"
     },
     {
-      "product_id": "9289592078548",
-      "title": "3 Piece Embroidered Lawn Suit",
-      "url": "https://www.beyondeast.com/products/wuse361534?variant=48405443018964",
-      "kind": "Back in stock",
-      "detail": "Black"
-    },
-    {
-      "product_id": "9317642371284",
+      "product_id": "9300428062932",
       "title": "2 Piece Embroidered Lawn Suit",
-      "url": "https://www.beyondeast.com/products/wtse261080?variant=48512974815444",
+      "url": "https://www.beyondeast.com/products/wtse361041?variant=48459245650132",
       "kind": "Back in stock",
-      "detail": "Blue / L"
+      "detail": "Dark Green / XS"
     },
     {
-      "product_id": "9339308507348",
-      "title": "2  Piece Embroidered Lawn Co-Ord Set",
-      "url": "https://www.beyondeast.com/products/wtse361048?variant=48647792066772",
-      "kind": "Sold out",
-      "detail": "White / XL"
+      "product_id": "9343563006164",
+      "title": "Single Jersey Black Camisole",
+      "url": "https://www.beyondeast.com/products/wtf462036?variant=48663404282068",
+      "kind": "Back in stock",
+      "detail": "BLK / L"
+    },
+    {
+      "product_id": "9353334587604",
+      "title": "2 Piece Embroidered Lawn Co-Ord Set",
+      "url": "https://www.beyondeast.com/products/wtse261072?variant=48697880510676",
+      "kind": "Back in stock",
+      "detail": "Teal / XL"
     }
   ]
 }
