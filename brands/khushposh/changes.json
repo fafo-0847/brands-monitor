@@ -1,134 +1,752 @@
 {
-  "checked_at": "2026-12-01T03:44:13.571876+00:00",
+  "checked_at": "2026-12-02T11:42:33.272801+00:00",
   "baseline_created": false,
-  "product_count": 146,
-  "change_count": 18,
+  "product_count": 193,
+  "change_count": 99,
   "changes": [
     {
+      "product_id": "15224688279718",
+      "title": "Heather Grey Wide Leg Sweatpants",
+      "url": "https://www.khushposh.co/products/heather-grey-wide-leg-sweatpants",
+      "kind": "Product updated",
+      "detail": "tags: [\"Men's\"] → [\"Men's\", 'VOL2']",
+      "field": "tags",
+      "before": [
+        "Men's"
+      ],
+      "after": [
+        "Men's",
+        "VOL2"
+      ]
+    },
+    {
+      "product_id": "15224688279718",
+      "title": "Heather Grey Wide Leg Sweatpants",
+      "url": "https://www.khushposh.co/products/heather-grey-wide-leg-sweatpants",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/54641987-E396-4872-AA78-D66CDC097838.png?v=1769754476",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/7D3C9695-58CD-4A1A-9DAA-0C6F6D01A4ED.png?v=1769754476",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/BA400097-238F-4843-A7CD-046CFE25F715.png?v=1769754476",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/C7BD11F3-F499-49DD-8463-570EE3DBB8C8.jpg?v=1773121527",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/F38D092C-70F7-48FD-8C85-6C167A226323.jpg?v=1769754476"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/15054CF9-5C6B-49FD-9A57-FBD559D7610C.png?v=1769682793",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/53B8E1C1-C686-483B-A6E2-CB4E330BC32A.png?v=1769682338",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/6A5FA825-BEDF-4533-B0EA-F1C774828A5D.jpg?v=1769682862",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/72027391-8710-4F22-8C3F-7A27A01C521F.png?v=1769682317",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/AE8DE706-98F3-4684-B7F3-A68597CFC786.png?v=1769682826",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/F38D092C-70F7-48FD-8C85-6C167A226323.jpg?v=1769754476"
+      ]
+    },
+    {
+      "product_id": "15232972292262",
+      "title": "Jet Black Wide Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/jet-black-wide-leg-copy?variant=56179629719718",
+      "kind": "Sold out",
+      "detail": "24 / 34"
+    },
+    {
       "product_id": "15236518117542",
       "title": "Dark Blue Wide Leg (Low Rise) - The Imperfect Edit",
-      "url": "https://www.khushposh.co/products/dark-blue-wide-leg-low-rise-the-imperfect-edit?variant=56201829318822",
+      "url": "https://www.khushposh.co/products/dark-blue-wide-leg-low-rise-the-imperfect-edit?variant=56201829613734",
       "kind": "Sold out",
-      "detail": "28 / 30"
+      "detail": "34 / 30"
     },
     {
-      "product_id": "15236518117542",
-      "title": "Dark Blue Wide Leg (Low Rise) - The Imperfect Edit",
-      "url": "https://www.khushposh.co/products/dark-blue-wide-leg-low-rise-the-imperfect-edit?variant=56201829351590",
+      "product_id": "15263649038502",
+      "title": "Indigo Bootcut - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/indigo-bootcut-the-imperfect-edit?variant=56281401458854",
       "kind": "Sold out",
-      "detail": "28 / 32"
+      "detail": "38 / 30"
     },
     {
-      "product_id": "15374515241126",
-      "title": "Black Pleated Sweatpants",
-      "url": "https://www.khushposh.co/products/black-pleated-sweatpants?variant=56769704689830",
+      "product_id": "15263683739814",
+      "title": "Raw Black Straight Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/raw-black-straight-leg-the-imperfect-edit?variant=56284493512870",
       "kind": "Sold out",
-      "detail": "XL / Tall"
+      "detail": "32 / 34"
     },
     {
-      "product_id": "15383449469094",
-      "title": "Raw Black Wide Leg V2",
-      "url": "https://www.khushposh.co/products/raw-black-wide-leg?variant=56724466106534",
-      "kind": "Back in stock",
-      "detail": "32 / 32"
-    },
-    {
-      "product_id": "15383449469094",
-      "title": "Raw Black Wide Leg V2",
-      "url": "https://www.khushposh.co/products/raw-black-wide-leg?variant=56724466401446",
-      "kind": "Back in stock",
-      "detail": "38 / 32"
-    },
-    {
-      "product_id": "15383459889318",
-      "title": "Frosty Barrel Jeans",
-      "url": "https://www.khushposh.co/products/frosty-barrel-jeans?variant=56724520730790",
+      "product_id": "15263683739814",
+      "title": "Raw Black Straight Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/raw-black-straight-leg-the-imperfect-edit?variant=57575639711910",
       "kind": "Sold out",
-      "detail": "32 / 32"
+      "detail": "30 / 28"
     },
     {
-      "product_id": "15448987435174",
-      "title": "White Lightweight Full Sleeve Henley – Women",
-      "url": "https://www.khushposh.co/products/white-full-sleeve-henley-women?variant=56912058319014",
+      "product_id": "15376204923046",
+      "title": "Mist Grey Straight Leg",
+      "url": "https://www.khushposh.co/products/mist-grey-straight-leg?variant=56690094866598",
       "kind": "Sold out",
-      "detail": "L"
+      "detail": "34 / 34"
+    },
+    {
+      "product_id": "15376204923046",
+      "title": "Mist Grey Straight Leg",
+      "url": "https://www.khushposh.co/products/mist-grey-straight-leg?variant=56690095063206",
+      "kind": "Sold out",
+      "detail": "38 / 34"
+    },
+    {
+      "product_id": "15383552589990",
+      "title": "Sky Wide Leg Women",
+      "url": "https://www.khushposh.co/products/sky-wide-leg-women?variant=56807014105254",
+      "kind": "Sold out",
+      "detail": "24 / 34"
+    },
+    {
+      "product_id": "15388427714726",
+      "title": "Vintage Blue Jorts",
+      "url": "https://www.khushposh.co/products/vintage-blue-jorts?variant=56748715606182",
+      "kind": "Sold out",
+      "detail": "26"
+    },
+    {
+      "product_id": "15448983339174",
+      "title": "White Lightweight Full Sleeve Henley – Men",
+      "url": "https://www.khushposh.co/products/white-full-sleeve-henley-men?variant=56912036757670",
+      "kind": "Sold out",
+      "detail": "XL"
     },
     {
       "product_id": "15600013869222",
       "title": "Grey Wide Leg Women - The Imperfect Edit",
-      "url": "https://www.khushposh.co/products/grey-wide-leg-women-the-imperfect-edit?variant=57129390604454",
+      "url": "https://www.khushposh.co/products/grey-wide-leg-women-the-imperfect-edit?variant=57129390866598",
       "kind": "Sold out",
-      "detail": "28 / 28"
+      "detail": "32 / 32"
     },
     {
       "product_id": "15609598345382",
       "title": "Mist Grey Straight Leg - The Imperfect Edit",
-      "url": "https://www.khushposh.co/products/mist-grey-straight-leg-the-imperfect-edit?variant=58502545572006",
+      "url": "https://www.khushposh.co/products/mist-grey-straight-leg-the-imperfect-edit?variant=58502545768614",
       "kind": "Sold out",
-      "detail": "30 / 29"
+      "detail": "36 / 31"
+    },
+    {
+      "product_id": "15609598345382",
+      "title": "Mist Grey Straight Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/mist-grey-straight-leg-the-imperfect-edit?variant=58502545801382",
+      "kind": "Sold out",
+      "detail": "30 / 33"
+    },
+    {
+      "product_id": "15609614434470",
+      "title": "Dark Ash Straight Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/dark-ash-straight-leg-the-imperfect-edit?variant=57140494532774",
+      "kind": "Sold out",
+      "detail": "26 / 34"
+    },
+    {
+      "product_id": "15610795786406",
+      "title": "Grey Jorts - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/grey-jorts-the-imperfect-edition?variant=57142361194662",
+      "kind": "Sold out",
+      "detail": "26"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977365670",
+      "kind": "Price decreased",
+      "detail": "24 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977398438",
+      "kind": "Price decreased",
+      "detail": "24 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977431206",
+      "kind": "Price decreased",
+      "detail": "24 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977496742",
+      "kind": "Price decreased",
+      "detail": "26 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977529510",
+      "kind": "Price decreased",
+      "detail": "26 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977562278",
+      "kind": "Price decreased",
+      "detail": "26 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977627814",
+      "kind": "Price decreased",
+      "detail": "28 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977660582",
+      "kind": "Price decreased",
+      "detail": "28 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977693350",
+      "kind": "Price decreased",
+      "detail": "28 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977726118",
+      "kind": "Price decreased",
+      "detail": "28 / 34: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977758886",
+      "kind": "Price decreased",
+      "detail": "30 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977791654",
+      "kind": "Price decreased",
+      "detail": "30 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977824422",
+      "kind": "Price decreased",
+      "detail": "30 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977857190",
+      "kind": "Price decreased",
+      "detail": "30 / 34: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977889958",
+      "kind": "Price decreased",
+      "detail": "32 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977922726",
+      "kind": "Price decreased",
+      "detail": "32 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977955494",
+      "kind": "Price decreased",
+      "detail": "32 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327977988262",
+      "kind": "Price decreased",
+      "detail": "32 / 34: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978021030",
+      "kind": "Price decreased",
+      "detail": "34 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978053798",
+      "kind": "Price decreased",
+      "detail": "34 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978086566",
+      "kind": "Price decreased",
+      "detail": "34 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978152102",
+      "kind": "Price decreased",
+      "detail": "36 / 28: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978184870",
+      "kind": "Price decreased",
+      "detail": "36 / 30: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978217638",
+      "kind": "Price decreased",
+      "detail": "36 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978348710",
+      "kind": "Price decreased",
+      "detail": "38 / 32: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731064635558",
+      "title": "Workwear Wide Leg V2 - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/workwear-wide-leg-v2-the-imperfect-edit?variant=57327978381478",
+      "kind": "Price decreased",
+      "detail": "38 / 34: PKR 4,999.00 → PKR 2,499.00"
+    },
+    {
+      "product_id": "15731202392230",
+      "title": "Black Pleated Wide Straight Leg - The Imperfect Edit",
+      "url": "https://www.khushposh.co/products/black-pleated-wide-straight-leg-the-imperfect-edit?variant=57328138944678",
+      "kind": "Sold out",
+      "detail": "36 / 29"
+    },
+    {
+      "product_id": "15764742275238",
+      "title": "Black Lightweight Polo – Men",
+      "url": "https://www.khushposh.co/products/black-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 2,999.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "15764742799526",
+      "title": "White Lightweight Polo – Men",
+      "url": "https://www.khushposh.co/products/white-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 2,999.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "15826536562854",
+      "title": "Ecru Bootcut",
+      "url": "https://www.khushposh.co/products/ecru-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "15826536693926",
+      "title": "Jet Black Selvedge Straight Leg",
+      "url": "https://www.khushposh.co/products/jet-black-selvedge-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: None"
     },
     {
       "product_id": "15837023469734",
       "title": "Raw Black Wide Leg V2 - The Imperfect Edit",
       "url": "https://www.khushposh.co/products/raw-black-wide-leg-v2-the-imperfect-edit?variant=58502546718886",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "32 / 30"
     },
     {
-      "product_id": "8328063254694",
-      "title": "Charcoal Bootcut",
-      "url": "https://www.khushposh.co/products/charcoal-bootcut-jeans?variant=46280106606758",
-      "kind": "Sold out",
-      "detail": "26 / 30"
+      "product_id": "15921825677478",
+      "title": "Black Ribbed Full Sleeve Henley – Men",
+      "url": "https://www.khushposh.co/products/black-ribbed-full-sleeve-henley-men",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
     },
     {
-      "product_id": "8328063549606",
-      "title": "Vintage Black Wide Leg",
-      "url": "https://www.khushposh.co/products/vintage-black-wide-leg?variant=46292162183334",
-      "kind": "Sold out",
-      "detail": "28 / 30"
+      "product_id": "15921825710246",
+      "title": "White Ribbed Full Sleeve Henley – Men",
+      "url": "https://www.khushposh.co/products/white-ribbed-full-sleeve-henley-men",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
     },
     {
-      "product_id": "8444230434982",
-      "title": "Sand Blue Wide Leg",
-      "url": "https://www.khushposh.co/products/sand-blue-wide-leg?variant=46463741919398",
-      "kind": "Sold out",
-      "detail": "38 / 30"
+      "product_id": "15921825743014",
+      "title": "Brown Ribbed Full Sleeve Henley – Men",
+      "url": "https://www.khushposh.co/products/brown-ribbed-full-sleeve-henley-men",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
     },
     {
-      "product_id": "8444230434982",
-      "title": "Sand Blue Wide Leg",
-      "url": "https://www.khushposh.co/products/sand-blue-wide-leg?variant=56100798169254",
-      "kind": "Sold out",
-      "detail": "24 / 28"
+      "product_id": "15921825775782",
+      "title": "Navy Ribbed Full Sleeve Henley – Men",
+      "url": "https://www.khushposh.co/products/navy-ribbed-full-sleeve-henley-men",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
     },
     {
-      "product_id": "8444230729894",
-      "title": "Jet Black Wide Leg",
-      "url": "https://www.khushposh.co/products/jet-black-wide-leg?variant=57721340035238",
-      "kind": "Sold out",
-      "detail": "36 / 31"
+      "product_id": "15921825808550",
+      "title": "Black Ribbed Full Sleeve Henley – Women",
+      "url": "https://www.khushposh.co/products/black-ribbed-full-sleeve-henley-women",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
     },
     {
-      "product_id": "8626942312614",
-      "title": "Raw Black Straight Leg",
-      "url": "https://www.khushposh.co/products/raw-black-straight-leg?variant=46855251165350",
+      "product_id": "15921825841318",
+      "title": "White Ribbed Full Sleeve Henley – Women",
+      "url": "https://www.khushposh.co/products/white-ribbed-full-sleeve-henley-women",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "15921825874086",
+      "title": "Brown Ribbed Full Sleeve Henley – Women",
+      "url": "https://www.khushposh.co/products/brown-ribbed-full-sleeve-henley-women",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "15921825906854",
+      "title": "Navy Ribbed Full Sleeve Henley – Women",
+      "url": "https://www.khushposh.co/products/navy-ribbed-full-sleeve-henley-women",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "15921825939622",
+      "title": "Red Ribbed Full Sleeve Henley – Women",
+      "url": "https://www.khushposh.co/products/red-ribbed-full-sleeve-henley-women",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: XS, S, M, L, XL"
+    },
+    {
+      "product_id": "16241424367782",
+      "title": "Navy Baby Tee Men",
+      "url": "https://www.khushposh.co/products/navy-baby-tee-men",
+      "kind": "New product",
+      "detail": "Price: PKR 1,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241424859302",
+      "title": "Burgundy Baby Tee Men",
+      "url": "https://www.khushposh.co/products/burgundy-baby-tee-men",
+      "kind": "New product",
+      "detail": "Price: PKR 1,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241464737958",
+      "title": "Stone Bootcut",
+      "url": "https://www.khushposh.co/products/stone-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241465426086",
+      "title": "Rustic Bootcut",
+      "url": "https://www.khushposh.co/products/rustic-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241467621542",
+      "title": "Washed Blue Bootcut V2",
+      "url": "https://www.khushposh.co/products/washed-blue-bootcut-v2",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241472798886",
+      "title": "Medium Blue Straight Leg",
+      "url": "https://www.khushposh.co/products/medium-blue-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241475485862",
+      "title": "Black Pleated Straight Leg",
+      "url": "https://www.khushposh.co/products/black-pleated-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 5,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241658822822",
+      "title": "Dark Blue Wide Leg Women",
+      "url": "https://www.khushposh.co/products/dark-blue-wide-leg-women",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241660592294",
+      "title": "Charcoal Wide Leg Women",
+      "url": "https://www.khushposh.co/products/charcoal-black-wide-leg-women",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241662263462",
+      "title": "Medium Blue Capri",
+      "url": "https://www.khushposh.co/products/medium-blue-capri",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241663672486",
+      "title": "Jet Black Capri",
+      "url": "https://www.khushposh.co/products/jet-black-capri",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241665015974",
+      "title": "Black Pleated Wide Leg",
+      "url": "https://www.khushposh.co/products/black-pleated-wide-leg-women",
+      "kind": "New product",
+      "detail": "Price: PKR 5,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241996464294",
+      "title": "Black Fireman Jacket V2",
+      "url": "https://www.khushposh.co/products/black-fireman-jacket-v2",
+      "kind": "New product",
+      "detail": "Price: PKR 8,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16241996529830",
+      "title": "Beige Fireman Jacket",
+      "url": "https://www.khushposh.co/products/beige-fireman-jacket",
+      "kind": "New product",
+      "detail": "Price: PKR 8,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287736004774",
+      "title": "Obsidian Blue Wide Leg",
+      "url": "https://www.khushposh.co/products/obsidian-blue-wide-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287738069158",
+      "title": "Indigo Crosshatch Straight Leg",
+      "url": "https://www.khushposh.co/products/indigo-crosshatch-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287738134694",
+      "title": "Dark Vintage Crosshatch Straight Leg",
+      "url": "https://www.khushposh.co/products/dark-vintage-crosshatch-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287738200230",
+      "title": "Midnight Blue Crosshatch Straight Leg",
+      "url": "https://www.khushposh.co/products/midnight-blue-crosshatch-straight-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287740887206",
+      "title": "Charcoal Black Seamed Wide Leg Women",
+      "url": "https://www.khushposh.co/products/charcoal-black-seamed-wide-leg-women",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287740985510",
+      "title": "Rustic Grey Beltless Wide Leg",
+      "url": "https://www.khushposh.co/products/rustic-grey-beltless-wide-leg",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287741018278",
+      "title": "Arctic Blue Slim Bootcut",
+      "url": "https://www.khushposh.co/products/arctic-blue-slim-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287741083814",
+      "title": "Dusty Blue Slim Bootcut",
+      "url": "https://www.khushposh.co/products/dusty-blue-slim-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287743934630",
+      "title": "Washed Black Slim Bootcut",
+      "url": "https://www.khushposh.co/products/washed-black-slim-bootcut",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287744032934",
+      "title": "Washed Vintage Slim Bootcut (Low Rise)",
+      "url": "https://www.khushposh.co/products/washed-vintage-slim-bootcut-low-rise",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287744065702",
+      "title": "Classic Blue Slim Bootcut (Low Rise)",
+      "url": "https://www.khushposh.co/products/classic-blue-slim-bootcut-low-rise",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287744131238",
+      "title": "Acid Grey Slim Bootcut (Low Rise)",
+      "url": "https://www.khushposh.co/products/acid-grey-slim-bootcut-low-rise",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778439334",
+      "title": "Type I Pleated Selvedge Jacket",
+      "url": "https://www.khushposh.co/products/type-i-pleated-jacket",
+      "kind": "New product",
+      "detail": "Price: PKR 7,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778472102",
+      "title": "Black Short Trench Coat (Unisex)",
+      "url": "https://www.khushposh.co/products/black-short-trench-coat",
+      "kind": "New product",
+      "detail": "Price: PKR 7,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778537638",
+      "title": "Beige Short Trench Coat (Unisex)",
+      "url": "https://www.khushposh.co/products/beige-short-trench-coat",
+      "kind": "New product",
+      "detail": "Price: PKR 7,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778570406",
+      "title": "Faded Sage Zip-Up",
+      "url": "https://www.khushposh.co/products/faded-sage-zip-up",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778635942",
+      "title": "Faded Cobalt Hoodie",
+      "url": "https://www.khushposh.co/products/faded-cobalt-hoodie",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16287778701478",
+      "title": "Charcoal Black Moto Jacket",
+      "url": "https://www.khushposh.co/products/charcoal-black-moto-jacket",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16329189294246",
+      "title": "Dark Navy Sweatpants",
+      "url": "https://www.khushposh.co/products/navy-sweatpants",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "16333496484006",
+      "title": "Grey Wide Leg Sweatpants V2",
+      "url": "https://www.khushposh.co/products/grey-wide-leg-sweatpants-v2",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "8191043371174",
+      "title": "Medium Blue Wide Leg",
+      "url": "https://www.khushposh.co/products/medium-blue-wide-leg?variant=45553334223014",
+      "kind": "Sold out",
+      "detail": "34 / 34"
+    },
+    {
+      "product_id": "8330546577574",
+      "title": "Charcoal Black Wide Leg (Low Rise)",
+      "url": "https://www.khushposh.co/products/charcoal-black-wide-leg-low-rise?variant=45899186929830",
       "kind": "Sold out",
       "detail": "32 / 32"
     },
     {
-      "product_id": "8626942312614",
-      "title": "Raw Black Straight Leg",
-      "url": "https://www.khushposh.co/products/raw-black-straight-leg?variant=46855251361958",
-      "kind": "Sold out",
-      "detail": "36 / 32"
+      "product_id": "8444230303910",
+      "title": "Dirty Dark Blue Wide Leg",
+      "url": "https://www.khushposh.co/products/dirty-dark-blue-wide-leg",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09826.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09832.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09834.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09842.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09846.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/Untitled_design_2.png?v=1789733249"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/01_COVER_DSC01174.jpg?v=1796205994",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/02_DSC01178.jpg?v=1796205994",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/03_DSC01183.jpg?v=1796205995",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/04_DSC01186.jpg?v=1796205995",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/05_DSC01192.jpg?v=1796205995",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/06_DSC01196.jpg?v=1796205996",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/07_DSC01193.jpg?v=1796205996",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/08_DSC01197.jpg?v=1796205996",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/09_DSC01199.jpg?v=1796205995",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/10_DSC01201.jpg?v=1796205995",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09826.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09832.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09834.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09842.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/DSC09846.jpg?v=1750318089",
+        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/Untitled_design_2.png?v=1789733249"
+      ]
     },
     {
-      "product_id": "8626942673062",
-      "title": "Ecru Wide Leg",
-      "url": "https://www.khushposh.co/products/ecru-wide-leg?variant=46855628128422",
+      "product_id": "8481255030950",
+      "title": "Sand Blue Wide Leg (Low Rise)",
+      "url": "https://www.khushposh.co/products/sand-blue-wide-leg-low-rise?variant=46372409114790",
       "kind": "Sold out",
-      "detail": "32 / 33"
+      "detail": "34 / 32"
+    },
+    {
+      "product_id": "8582219071654",
+      "title": "Charcoal Black Button-Up",
+      "url": "https://www.khushposh.co/products/charcoal-black-button-up?variant=46686331633830",
+      "kind": "Back in stock",
+      "detail": "XS"
+    },
+    {
+      "product_id": "8626940575910",
+      "title": "Fireman Jacket",
+      "url": "https://www.khushposh.co/products/fireman-jacket?variant=46854830325926",
+      "kind": "Sold out",
+      "detail": "XL"
+    },
+    {
+      "product_id": "8626942705830",
+      "title": "Black Pleated Wide Straight Leg",
+      "url": "https://www.khushposh.co/products/black-pleated-wide-leg?variant=58120764686502",
+      "kind": "Sold out",
+      "detail": "36 / 30"
     }
   ]
 }
