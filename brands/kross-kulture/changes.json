@@ -1,57 +1,944 @@
 {
-  "checked_at": "2026-12-02T15:41:48.871679+00:00",
+  "checked_at": "2026-12-03T20:15:07.116741+00:00",
   "baseline_created": false,
-  "product_count": 111,
-  "change_count": 7,
+  "product_count": 102,
+  "change_count": 48,
   "changes": [
     {
       "product_id": "15555579216126",
       "title": "Sitara",
       "url": "https://krosskulture.com/products/sitara",
-      "kind": "New product",
-      "detail": "Price: PKR 12,490.00; available sizes/options: XS, S, M, L, XL"
+      "kind": "Product updated",
+      "detail": "tags: ['KLX-02274', 'New Arrivals', 'velvet saga'] → ['Best Seller', 'KLX-02274', 'New Arrivals', 'velvet saga']",
+      "field": "tags",
+      "before": [
+        "KLX-02274",
+        "New Arrivals",
+        "velvet saga"
+      ],
+      "after": [
+        "Best Seller",
+        "KLX-02274",
+        "New Arrivals",
+        "velvet saga"
+      ]
     },
     {
       "product_id": "15555583049982",
       "title": "Nazakat",
       "url": "https://krosskulture.com/products/nazakat",
-      "kind": "New product",
-      "detail": "Price: PKR 12,890.00; available sizes/options: XS, S, M, L, XL"
+      "kind": "Product updated",
+      "detail": "tags: ['KLX-02275', 'New Arrivals', 'velvet saga'] → ['Best Seller', 'KLX-02275', 'New Arrivals', 'velvet saga']",
+      "field": "tags",
+      "before": [
+        "KLX-02275",
+        "New Arrivals",
+        "velvet saga"
+      ],
+      "after": [
+        "Best Seller",
+        "KLX-02275",
+        "New Arrivals",
+        "velvet saga"
+      ]
     },
     {
       "product_id": "15555585671422",
       "title": "Raunaq",
       "url": "https://krosskulture.com/products/raunaq",
-      "kind": "New product",
-      "detail": "Price: PKR 14,490.00; available sizes/options: XS, S, M, L, XL"
+      "kind": "Product updated",
+      "detail": "tags: ['KLX-02276', 'New Arrivals', 'velvet saga'] → ['Best Seller', 'KLX-02276', 'New Arrivals', 'velvet saga']",
+      "field": "tags",
+      "before": [
+        "KLX-02276",
+        "New Arrivals",
+        "velvet saga"
+      ],
+      "after": [
+        "Best Seller",
+        "KLX-02276",
+        "New Arrivals",
+        "velvet saga"
+      ]
     },
     {
       "product_id": "15555593961726",
       "title": "Hoor",
       "url": "https://krosskulture.com/products/hoor-1",
-      "kind": "New product",
-      "detail": "Price: PKR 13,490.00; available sizes/options: XS, S, M, L, XL"
+      "kind": "Product updated",
+      "detail": "tags: ['KLX-02278', 'New Arrivals', 'velvet saga'] → ['Best Seller', 'KLX-02278', 'New Arrivals', 'velvet saga']",
+      "field": "tags",
+      "before": [
+        "KLX-02278",
+        "New Arrivals",
+        "velvet saga"
+      ],
+      "after": [
+        "Best Seller",
+        "KLX-02278",
+        "New Arrivals",
+        "velvet saga"
+      ]
     },
     {
       "product_id": "15555607134462",
       "title": "Zareen",
       "url": "https://krosskulture.com/products/zareen",
-      "kind": "New product",
-      "detail": "Price: PKR 18,490.00; available sizes/options: XS, S, M, L, XL"
+      "kind": "Product updated",
+      "detail": "tags: ['KLX-02279', 'New Arrivals', 'velvet saga'] → ['Best Seller', 'KLX-02279', 'New Arrivals', 'velvet saga']",
+      "field": "tags",
+      "before": [
+        "KLX-02279",
+        "New Arrivals",
+        "velvet saga"
+      ],
+      "after": [
+        "Best Seller",
+        "KLX-02279",
+        "New Arrivals",
+        "velvet saga"
+      ]
     },
     {
-      "product_id": "9148695249150",
-      "title": "Naqsh",
-      "url": "https://krosskulture.com/products/naqsh?variant=47882067214590",
-      "kind": "Sold out",
-      "detail": "Shirt / XL"
+      "product_id": "8831321506046",
+      "title": "Lily",
+      "url": "https://krosskulture.com/products/lily",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "9148697116926",
-      "title": "Virsa",
-      "url": "https://krosskulture.com/products/virsa?variant=47933778952446",
+      "product_id": "8834220425470",
+      "title": "Naire",
+      "url": "https://krosskulture.com/products/naire",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8834223964414",
+      "title": "Faha",
+      "url": "https://krosskulture.com/products/faha",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8834226225406",
+      "title": "Natalie",
+      "url": "https://krosskulture.com/products/natalie",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8834229240062",
+      "title": "Hannah",
+      "url": "https://krosskulture.com/products/hannah",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8834231894270",
+      "title": "Sable",
+      "url": "https://krosskulture.com/products/sable",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8834233237758",
+      "title": "Ivory Breeze",
+      "url": "https://krosskulture.com/products/ivory-breeze",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8904143241470",
+      "title": "Emily",
+      "url": "https://krosskulture.com/products/emily",
+      "kind": "Product updated",
+      "detail": "tags: ['27-05-25', 'Flat 10', 'Flat 20% Off'] → ['27-05-25', 'Best Seller', 'Flat 10', 'Flat 20% Off']",
+      "field": "tags",
+      "before": [
+        "27-05-25",
+        "Flat 10",
+        "Flat 20% Off"
+      ],
+      "after": [
+        "27-05-25",
+        "Best Seller",
+        "Flat 10",
+        "Flat 20% Off"
+      ]
+    },
+    {
+      "product_id": "8904152842494",
+      "title": "Ornate",
+      "url": "https://krosskulture.com/products/ornate",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8904439955710",
+      "title": "Ezlyn",
+      "url": "https://krosskulture.com/products/ezlyn",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9095905050878",
+      "title": "Leia",
+      "url": "https://krosskulture.com/products/leia",
+      "kind": "Product updated",
+      "detail": "tags: ['19-12-2025', 'Drop I', 'Flat 10', 'Flat 20% Off'] → ['19-12-2025', 'Best Seller', 'Drop I', 'Flat 10', 'Flat 20% Off']",
+      "field": "tags",
+      "before": [
+        "19-12-2025",
+        "Drop I",
+        "Flat 10",
+        "Flat 20% Off"
+      ],
+      "after": [
+        "19-12-2025",
+        "Best Seller",
+        "Drop I",
+        "Flat 10",
+        "Flat 20% Off"
+      ]
+    },
+    {
+      "product_id": "9095905837310",
+      "title": "Malva",
+      "url": "https://krosskulture.com/products/malva",
+      "kind": "Product updated",
+      "detail": "tags: ['19-12-2025', 'Drop I', 'Flat 10', 'Flat 20% Off'] → ['19-12-2025', 'Best Seller', 'Drop I', 'Flat 10', 'Flat 20% Off']",
+      "field": "tags",
+      "before": [
+        "19-12-2025",
+        "Drop I",
+        "Flat 10",
+        "Flat 20% Off"
+      ],
+      "after": [
+        "19-12-2025",
+        "Best Seller",
+        "Drop I",
+        "Flat 10",
+        "Flat 20% Off"
+      ]
+    },
+    {
+      "product_id": "9109296808190",
+      "title": "Nysa",
+      "url": "https://krosskulture.com/products/nysa",
+      "kind": "Product updated",
+      "detail": "tags: ['Flat 10', 'Flat 20% Off'] → ['Best Seller', 'Flat 10', 'Flat 20% Off']",
+      "field": "tags",
+      "before": [
+        "Flat 10",
+        "Flat 20% Off"
+      ],
+      "after": [
+        "Best Seller",
+        "Flat 10",
+        "Flat 20% Off"
+      ]
+    },
+    {
+      "product_id": "9146546389246",
+      "title": "Regal Bloon",
+      "url": "https://krosskulture.com/products/regal-bloon",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02055', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02055', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02055",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02055",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146553893118",
+      "title": "Timeless Tale",
+      "url": "https://krosskulture.com/products/timeless-tale",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02056', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02056', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02056",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02056",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146562150654",
+      "title": "Royal Charm",
+      "url": "https://krosskulture.com/products/royal-charm",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02057', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-2026', 'Clearance sale', 'Flat 40% Off', 'Kpr-02057', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02057",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-2026",
+        "Clearance sale",
+        "Flat 40% Off",
+        "Kpr-02057",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146569457918",
+      "title": "Moon Veil",
+      "url": "https://krosskulture.com/products/moon-veil",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'Kpr-02058', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'Kpr-02058', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "Kpr-02058",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "Kpr-02058",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146582860030",
+      "title": "Silk Symphony",
+      "url": "https://krosskulture.com/products/silk-symphony",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146595803390",
+      "title": "Sapphire Bloom",
+      "url": "https://krosskulture.com/products/sapphire-bloom",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146603602174",
+      "title": "Moonlight Muse",
+      "url": "https://krosskulture.com/products/moonlight-muse",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Kpr-02062', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Kpr-02062",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146611728638",
+      "title": "Mystic Meadow",
+      "url": "https://krosskulture.com/products/mystic-meadow",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02063', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Kpr-02063', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02063",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Kpr-02063",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9146621526270",
+      "title": "Ivory Grace",
+      "url": "https://krosskulture.com/products/ivory-grace",
+      "kind": "Product updated",
+      "detail": "tags: ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Kpr-02064', 'Rozmara', \"Rozmara Eid Prints'26\", 'new25'] → ['07-03-2026', '7-3-26', 'Clearance sale', 'FLAT 50', 'Kpr-02064', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Prints'26\", 'new25']",
+      "field": "tags",
+      "before": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Kpr-02064",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "new25"
+      ],
+      "after": [
+        "07-03-2026",
+        "7-3-26",
+        "Clearance sale",
+        "FLAT 50",
+        "Kpr-02064",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Prints'26",
+        "new25"
+      ]
+    },
+    {
+      "product_id": "9148694659326",
+      "title": "Aabroo",
+      "url": "https://krosskulture.com/products/aabroo?variant=47933736943870",
       "kind": "Sold out",
-      "detail": "2PC / XL"
+      "detail": "2PC / M"
+    },
+    {
+      "product_id": "9209088213246",
+      "title": "Koyal",
+      "url": "https://krosskulture.com/products/koyal",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\", \"Rozmara Pret'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26",
+        "Rozmara Pret'26"
+      ]
+    },
+    {
+      "product_id": "9209089294590",
+      "title": "Noor",
+      "url": "https://krosskulture.com/products/noor",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\", \"Rozmara Pret'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26",
+        "Rozmara Pret'26"
+      ]
+    },
+    {
+      "product_id": "9209090212094",
+      "title": "Mehrab",
+      "url": "https://krosskulture.com/products/mehrab",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\", \"Rozmara Pret'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26",
+        "Rozmara Pret'26"
+      ]
+    },
+    {
+      "product_id": "9209092112638",
+      "title": "Roohi",
+      "url": "https://krosskulture.com/products/roohi",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\", \"Rozmara Pret'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26",
+        "Rozmara Pret'26"
+      ]
+    },
+    {
+      "product_id": "9209093587198",
+      "title": "Bela",
+      "url": "https://krosskulture.com/products/bela",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Pret'26\", \"Rozmara Eid'26\", \"Rozmara Pret'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Pret'26",
+        "Rozmara Eid'26",
+        "Rozmara Pret'26"
+      ]
+    },
+    {
+      "product_id": "9209098010878",
+      "title": "Blush Elegance",
+      "url": "https://krosskulture.com/products/blush-elegance",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9209101517054",
+      "title": "Golden Aura",
+      "url": "https://krosskulture.com/products/golden-aura",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9209103679742",
+      "title": "Velvet Dawn",
+      "url": "https://krosskulture.com/products/velvet-dawn",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9209105088766",
+      "title": "Luxe Heritage",
+      "url": "https://krosskulture.com/products/luxe-heritage",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9209107349758",
+      "title": "Celestial Glow",
+      "url": "https://krosskulture.com/products/celestial-glow",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9209108857086",
+      "title": "Rose Petal",
+      "url": "https://krosskulture.com/products/rose-petal",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\"] → ['Clearance sale', 'FLAT 50', 'Flat 40% Off', 'Rozmara', \"Rozmara Eid Prints'26\", \"Rozmara Eid'26\", \"Rozmara Prints'26\"]",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26"
+      ],
+      "after": [
+        "Clearance sale",
+        "FLAT 50",
+        "Flat 40% Off",
+        "Rozmara",
+        "Rozmara Eid Prints'26",
+        "Rozmara Eid'26",
+        "Rozmara Prints'26"
+      ]
+    },
+    {
+      "product_id": "9277505503486",
+      "title": "Aswa",
+      "url": "https://krosskulture.com/products/aswa?variant=48360513798398",
+      "kind": "Sold out",
+      "detail": "S"
+    },
+    {
+      "product_id": "9380682924286",
+      "title": "Harmoney",
+      "url": "https://krosskulture.com/products/harmoney",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'FLAT 40', 'KE-02154', 'Matching Separates', 'Rozmara', 'Rozmara Matching Separates'] → ['Best Seller', 'Clearance sale', 'FLAT 40', 'KE-02154', 'Matching Separates', 'Rozmara', 'Rozmara Matching Separates']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "FLAT 40",
+        "KE-02154",
+        "Matching Separates",
+        "Rozmara",
+        "Rozmara Matching Separates"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "FLAT 40",
+        "KE-02154",
+        "Matching Separates",
+        "Rozmara",
+        "Rozmara Matching Separates"
+      ]
+    },
+    {
+      "product_id": "9521960288510",
+      "title": "Ameerah",
+      "url": "https://krosskulture.com/products/ameerah",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Luxury Pret', 'Mushq'] → ['Best Seller', 'Clearance sale', 'Luxury Pret', 'Mushq']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Luxury Pret",
+        "Mushq"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Luxury Pret",
+        "Mushq"
+      ]
+    },
+    {
+      "product_id": "9523834192126",
+      "title": "Delina",
+      "url": "https://krosskulture.com/products/delina",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
+    },
+    {
+      "product_id": "9523834290430",
+      "title": "Ayna",
+      "url": "https://krosskulture.com/products/ayna",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
+    },
+    {
+      "product_id": "9523834323198",
+      "title": "Zandie",
+      "url": "https://krosskulture.com/products/zandie",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
+    },
+    {
+      "product_id": "9523834355966",
+      "title": "Evan",
+      "url": "https://krosskulture.com/products/evan",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
+    },
+    {
+      "product_id": "9523834454270",
+      "title": "Arra",
+      "url": "https://krosskulture.com/products/arra",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
+    },
+    {
+      "product_id": "9523834552574",
+      "title": "Dim Sim",
+      "url": "https://krosskulture.com/products/dim-sim",
+      "kind": "Product updated",
+      "detail": "tags: ['Clearance sale', 'Ghazal', 'Pret'] → ['Best Seller', 'Clearance sale', 'Ghazal', 'Pret']",
+      "field": "tags",
+      "before": [
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ],
+      "after": [
+        "Best Seller",
+        "Clearance sale",
+        "Ghazal",
+        "Pret"
+      ]
     }
   ]
 }
