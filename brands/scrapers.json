@@ -1047,5 +1047,15 @@
     "all_products_url": "https://hutkay.com.pk/collections/all",
     "api_url": "https://hutkay.com.pk/collections/all/products.json",
     "module": "hutkay"
+  },
+  "export-leftovers": {
+    "name": "Export Leftovers",
+    "slug": "export-leftovers",
+    "website": "https://www.exportleftovers.com",
+    "strategy": "shopify_json",
+    "origin": "https://www.exportleftovers.com",
+    "all_products_url": "https://www.exportleftovers.com/collections/all",
+    "api_url": "https://www.exportleftovers.com/collections/all/products.json",
+    "module": "export_leftovers"
   }
 }

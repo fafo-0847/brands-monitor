@@ -2847,5 +2847,39 @@
     "listed_total": 75,
     "strategy": "shopify_products_json",
     "probed_seconds": 1.8
+  },
+  "export-leftovers": {
+    "brand": "Export Leftovers",
+    "slug": "export-leftovers",
+    "website": "https://www.exportleftovers.com",
+    "category": "Western",
+    "status": "ok",
+    "saved": [
+      "collections_all.html",
+      "homepage.html",
+      "products_page1.json"
+    ],
+    "home_status": 200,
+    "origin": "https://www.exportleftovers.com",
+    "platform": "shopify",
+    "nav_candidates": [
+      "https://www.exportleftovers.com/collections/new-arrivals",
+      "https://www.exportleftovers.com/collections/all",
+      "https://www.exportleftovers.com/products/usquared-essentials-pullover-hoodie?variant=46497807401139",
+      "https://www.exportleftovers.com/products/polo-republica-mens-astrakhan-fleece-sweat-shirt?variant=46222847410355",
+      "https://www.exportleftovers.com/collections/essentials",
+      "https://www.exportleftovers.com/collections/best-selling-products",
+      "https://www.exportleftovers.com/products/payper-mens-raglan-sleeve-quarter-zipper-sweat-shirt",
+      "https://www.exportleftovers.com/collections/men-footwear",
+      "https://www.exportleftovers.com/collections/women-footwear?sort_by=created-descending",
+      "https://www.exportleftovers.com/collections/kids-footwear"
+    ],
+    "currency": "PKR",
+    "all_products_url": "https://www.exportleftovers.com/collections/all",
+    "api": "https://www.exportleftovers.com/collections/all/products.json",
+    "first_page_count": 250,
+    "listed_total": 5856,
+    "strategy": "shopify_products_json",
+    "probed_seconds": 3.0
   }
 }
