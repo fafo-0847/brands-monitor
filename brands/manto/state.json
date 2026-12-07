@@ -3,7 +3,7 @@
   "source": "https://www.shopmanto.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-07T00:13:49.821880+00:00",
+  "checked_at": "2026-12-07T12:51:10.408432+00:00",
   "products": {
     "7867896496190": {
       "id": "7867896496190",
@@ -1724,7 +1724,7 @@
             "S"
           ],
           "sku": "1012696",
-          "available": true,
+          "available": false,
           "price": 980000,
           "compare_at_price": 0
         },
@@ -3382,7 +3382,7 @@
             "S"
           ],
           "sku": "1013631",
-          "available": true,
+          "available": false,
           "price": 980000,
           "compare_at_price": null
         },
@@ -3885,7 +3885,7 @@
             "L"
           ],
           "sku": "1010473",
-          "available": false,
+          "available": true,
           "price": 1180000,
           "compare_at_price": null
         },
@@ -4114,12 +4114,12 @@
             "Default Title"
           ],
           "sku": "1009695",
-          "available": true,
+          "available": false,
           "price": 1800000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7724004474942": {
       "id": "7724004474942",
@@ -4274,7 +4274,7 @@
             "XS"
           ],
           "sku": "1013901",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4285,7 +4285,7 @@
             "S"
           ],
           "sku": "1013899",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4296,7 +4296,7 @@
             "M"
           ],
           "sku": "1013898",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4307,7 +4307,7 @@
             "L"
           ],
           "sku": "1013897",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4318,7 +4318,7 @@
             "XL"
           ],
           "sku": "1013900",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4329,12 +4329,12 @@
             "XXL"
           ],
           "sku": "1013902",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7991093100606": {
       "id": "7991093100606",
@@ -9936,7 +9936,7 @@
             "XL"
           ],
           "sku": "1011248",
-          "available": true,
+          "available": false,
           "price": 850000,
           "compare_at_price": null
         }
@@ -10765,7 +10765,7 @@
             "L"
           ],
           "sku": "1009717",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": null
         },
@@ -13889,6 +13889,52 @@
       },
       "available": true
     },
+    "15409371775038": {
+      "id": "15409371775038",
+      "title": "Ishara Shawl",
+      "handle": "ishara-shawl",
+      "url": "https://www.shopmanto.com/products/ishara-shawl",
+      "vendor": "Acrylic Wool",
+      "type": "Odhni-Shawls",
+      "description": "<p dir=\"ltr\"><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Ishara Shawl is an acrylic unisex winter shawl featuring poetry by Rahat Indori, along with the words Anmol and Pehchaan in Urdu. </span></p>\n<p dir=\"ltr\"> </p>",
+      "tags": [
+        "New In",
+        "Scarves Stoles & Odhnis",
+        "Scarves-odhnis-stoles",
+        "Shawl"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/Dastan_e_ishq_Web_Pictures_6.jpg?v=1796631149",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_fcfc80a8-58cc-441b-b921-7fcca7dc1eaf.jpg?v=1796630966",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_3760aac2-a160-4c01-baea-3fd2a58311ad.jpg?v=1796630966",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_3_23d809d3-f7cb-4ed9-8b85-e0c7c2ced00a.jpg?v=1796630966",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_cf5857e7-04f0-414b-9a35-aff996c45eeb.jpg?v=1796630966",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_5_0d663bb5-4013-4568-9ab0-dc8885f0b707.jpg?v=1796630966"
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": {
+        "67824903487550": {
+          "id": "67824903487550",
+          "title": "Default Title",
+          "options": [
+            "Default Title"
+          ],
+          "sku": "1014867",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "7916888686654": {
       "id": "7916888686654",
       "title": "Ishq Odhni - Black",
@@ -14089,7 +14135,7 @@
             "M"
           ],
           "sku": "1010281",
-          "available": true,
+          "available": false,
           "price": 1180000,
           "compare_at_price": 0
         },
@@ -14127,7 +14173,7 @@
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "8027914010686": {
       "id": "8027914010686",
@@ -14385,7 +14431,7 @@
             "L"
           ],
           "sku": "1009989",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": null
         },
@@ -15060,7 +15106,7 @@
             "S"
           ],
           "sku": "1012468",
-          "available": true,
+          "available": false,
           "price": 980000,
           "compare_at_price": null
         },
@@ -21099,7 +21145,7 @@
             "XL"
           ],
           "sku": "1008800",
-          "available": true,
+          "available": false,
           "price": 3400000,
           "compare_at_price": null
         },
@@ -22030,7 +22076,7 @@
             "L"
           ],
           "sku": "1009781",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": null
         },
@@ -22660,7 +22706,7 @@
             "M"
           ],
           "sku": "1008016",
-          "available": true,
+          "available": false,
           "price": 3400000,
           "compare_at_price": 0
         },
@@ -22756,7 +22802,7 @@
             "S"
           ],
           "sku": "1013095",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": 0
         },
@@ -22800,7 +22846,7 @@
             "XXL"
           ],
           "sku": "1013098",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": 0
         }
@@ -23780,7 +23826,7 @@
             "M"
           ],
           "sku": "1011566",
-          "available": true,
+          "available": false,
           "price": 2700000,
           "compare_at_price": 0
         },
@@ -24230,7 +24276,7 @@
             "XS"
           ],
           "sku": "1009727",
-          "available": true,
+          "available": false,
           "price": 3250000,
           "compare_at_price": 0
         },
@@ -24285,7 +24331,7 @@
             "XXL"
           ],
           "sku": "1009728",
-          "available": true,
+          "available": false,
           "price": 3250000,
           "compare_at_price": 0
         }
@@ -26063,7 +26109,7 @@
             "XS"
           ],
           "sku": "1012118",
-          "available": true,
+          "available": false,
           "price": 920000,
           "compare_at_price": null
         },
@@ -27734,7 +27780,7 @@
             "M"
           ],
           "sku": "1012739",
-          "available": true,
+          "available": false,
           "price": 1650000,
           "compare_at_price": 0
         },
@@ -27756,7 +27802,7 @@
             "XL"
           ],
           "sku": "1012741",
-          "available": true,
+          "available": false,
           "price": 1650000,
           "compare_at_price": 0
         },
@@ -32327,7 +32373,7 @@
             "L"
           ],
           "sku": "1012364",
-          "available": true,
+          "available": false,
           "price": 540000,
           "compare_at_price": null
         },
@@ -34201,7 +34247,7 @@
             "L-XL-XXL"
           ],
           "sku": "1008531",
-          "available": true,
+          "available": false,
           "price": 2700000,
           "compare_at_price": 0
         }
@@ -35911,7 +35957,7 @@
             "S"
           ],
           "sku": "1012818",
-          "available": true,
+          "available": false,
           "price": 780000,
           "compare_at_price": 0
         },
@@ -35960,7 +36006,7 @@
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7988400586814": {
       "id": "7988400586814",
@@ -36372,7 +36418,7 @@
             "M"
           ],
           "sku": "1012640",
-          "available": true,
+          "available": false,
           "price": 495000,
           "compare_at_price": 0
         },
@@ -37290,7 +37336,7 @@
             "XXL"
           ],
           "sku": "1010854",
-          "available": true,
+          "available": false,
           "price": 2700000,
           "compare_at_price": 0
         }
@@ -37561,6 +37607,54 @@
           "available": true,
           "price": 1200000,
           "compare_at_price": 0
+        }
+      },
+      "available": true
+    },
+    "15421005365310": {
+      "id": "15421005365310",
+      "title": "Sargam Shawl",
+      "handle": "sargam-shawl",
+      "url": "https://www.shopmanto.com/products/sargam-shawl",
+      "vendor": "Acrylic Wool",
+      "type": "Odhni-Shawls",
+      "description": "<p>Sargam is a unisex shawl, featuring the words of Rana Akbar Abaadi on the borders. Making it the perfect layer for all your chilly winter days. </p>",
+      "tags": [
+        "Men",
+        "New In",
+        "Scarves-odhnis-stoles",
+        "Shawl",
+        "odhnis",
+        "winter-sso-25"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_6ae983ff-8de6-45ff-a77f-6523ed1f826b.jpg?v=1796629403",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_d7088b5e-0663-4512-8936-ed9f73229501.jpg?v=1796629403",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_3_caeb6cb9-0a24-47cf-9c6b-a9b6436beea5.jpg?v=1796629403",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_0469f4a8-3b0d-4949-9aa0-4964cda89fcc.jpg?v=1796629403",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_5_366a087e-56ce-4ead-b87d-1f29deb422df.jpg?v=1796629403",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_63c3af05-2ad6-436b-b0c4-c835c33968ba.jpg?v=1796629403"
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": {
+        "67867689746494": {
+          "id": "67867689746494",
+          "title": "Default Title",
+          "options": [
+            "Default Title"
+          ],
+          "sku": "1014403",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": null
         }
       },
       "available": true
@@ -38167,7 +38261,7 @@
             "Silver"
           ],
           "sku": "1008808",
-          "available": true,
+          "available": false,
           "price": 450000,
           "compare_at_price": null
         },
@@ -38191,7 +38285,7 @@
             "Silver"
           ],
           "sku": "1008807",
-          "available": true,
+          "available": false,
           "price": 450000,
           "compare_at_price": null
         },
@@ -40498,7 +40592,7 @@
             "XL"
           ],
           "sku": "1013724",
-          "available": true,
+          "available": false,
           "price": 1200000,
           "compare_at_price": null
         }
@@ -41773,12 +41867,12 @@
             "Default Title"
           ],
           "sku": "1009391",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7859619397694": {
       "id": "7859619397694",
@@ -42837,7 +42931,7 @@
             "L-XL"
           ],
           "sku": "1014140",
-          "available": false,
+          "available": true,
           "price": 695000,
           "compare_at_price": null
         },
@@ -43451,12 +43545,12 @@
             "Default Title"
           ],
           "sku": "1009381",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7955752747070": {
       "id": "7955752747070",
@@ -45095,7 +45189,7 @@
             "L-XL"
           ],
           "sku": "1014152",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
@@ -45282,7 +45376,7 @@
             "XS-S"
           ],
           "sku": "1014180",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
