@@ -3,7 +3,7 @@
   "source": "https://www.beyondeast.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-07T01:48:01.886649+00:00",
+  "checked_at": "2026-12-07T14:30:35.119731+00:00",
   "products": {
     "8990322491604": {
       "id": "8990322491604",
@@ -4405,12 +4405,12 @@
             "XL"
           ],
           "sku": "1000000047070",
-          "available": false,
+          "available": true,
           "price": 369000,
           "compare_at_price": 529000
         }
       },
-      "available": false
+      "available": true
     },
     "8767494848724": {
       "id": "8767494848724",
@@ -36890,7 +36890,7 @@
             "S"
           ],
           "sku": "1000000047632",
-          "available": false,
+          "available": true,
           "price": 599000,
           "compare_at_price": null
         },
@@ -54191,7 +54191,7 @@
             "S"
           ],
           "sku": "1000000045713",
-          "available": false,
+          "available": true,
           "price": 329000,
           "compare_at_price": 599000
         },
@@ -58974,7 +58974,7 @@
             "S"
           ],
           "sku": "1000000047822",
-          "available": true,
+          "available": false,
           "price": 879000,
           "compare_at_price": null
         },
@@ -59015,7 +59015,7 @@
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "9263980249300": {
       "id": "9263980249300",
@@ -62199,6 +62199,112 @@
           "sku": "1000000048113",
           "available": false,
           "price": 1449000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15629939900628": {
+      "id": "15629939900628",
+      "title": "2 Piece Embroidered Suit",
+      "handle": "wtf461027",
+      "url": "https://www.beyondeast.com/products/wtf461027",
+      "vendor": "Pret Fall - 26",
+      "type": "Pret",
+      "description": "<p> A soft rose beige 2-piece suit for women with a subtle sheen and delicate sequin embroidery. The shirt has a notched neckline with fabric-knot buttons down the front, embroidered cuffs and a wide embroidered border along the hem. It comes with matching wide flared trousers with the same embroidered border.</p>\n<p> </p>\n<p><strong>Style ID:</strong><span> WTF461027</span><br><strong>Fabric:</strong><span> Blended<br></span><span></span><strong>Ready to Wear <br><br>Model Height is<span> </span>5'6\"<br>The model is wearing<span> an \"</span>S\"<span> </span>size.</strong></p>",
+      "tags": [
+        "EMBROIDERED",
+        "NEW",
+        "PRET",
+        "TWO PIECE",
+        "new arrivals"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0597/4179/8600/files/DSC01291.webp?v=1796636389",
+        "https://cdn.shopify.com/s/files/1/0597/4179/8600/files/DSC01295.webp?v=1796636389",
+        "https://cdn.shopify.com/s/files/1/0597/4179/8600/files/DSC01297_1.webp?v=1796636389",
+        "https://cdn.shopify.com/s/files/1/0597/4179/8600/files/DSC01301.webp?v=1796636389",
+        "https://cdn.shopify.com/s/files/1/0597/4179/8600/files/DSC01302_1.webp?v=1796636389"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Beige"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68732265005268": {
+          "id": "68732265005268",
+          "title": "Beige / XS",
+          "options": [
+            "Beige",
+            "XS"
+          ],
+          "sku": "1000000047656",
+          "available": true,
+          "price": 1149000,
+          "compare_at_price": null
+        },
+        "68732265038036": {
+          "id": "68732265038036",
+          "title": "Beige / S",
+          "options": [
+            "Beige",
+            "S"
+          ],
+          "sku": "1000000047657",
+          "available": true,
+          "price": 1149000,
+          "compare_at_price": null
+        },
+        "68732265070804": {
+          "id": "68732265070804",
+          "title": "Beige / M",
+          "options": [
+            "Beige",
+            "M"
+          ],
+          "sku": "1000000047658",
+          "available": true,
+          "price": 1149000,
+          "compare_at_price": null
+        },
+        "68732265103572": {
+          "id": "68732265103572",
+          "title": "Beige / L",
+          "options": [
+            "Beige",
+            "L"
+          ],
+          "sku": "1000000047659",
+          "available": true,
+          "price": 1149000,
+          "compare_at_price": null
+        },
+        "68732265136340": {
+          "id": "68732265136340",
+          "title": "Beige / XL",
+          "options": [
+            "Beige",
+            "XL"
+          ],
+          "sku": "1000000047660",
+          "available": false,
+          "price": 1149000,
           "compare_at_price": null
         }
       },
@@ -100086,12 +100192,12 @@
             "Brown"
           ],
           "sku": "1000000047927",
-          "available": true,
+          "available": false,
           "price": 799000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "15452499214548": {
       "id": "15452499214548",
@@ -104726,7 +104832,7 @@
             "L"
           ],
           "sku": "1000000044701",
-          "available": false,
+          "available": true,
           "price": 714000,
           "compare_at_price": 1299000
         },
@@ -105323,12 +105429,12 @@
             "MRN"
           ],
           "sku": "1000000047917",
-          "available": false,
+          "available": true,
           "price": 949000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15409200791764": {
       "id": "15409200791764",
@@ -112087,12 +112193,12 @@
             "Black"
           ],
           "sku": "1000000045741",
-          "available": false,
+          "available": true,
           "price": 269000,
           "compare_at_price": 449000
         }
       },
-      "available": false
+      "available": true
     },
     "9173721317588": {
       "id": "9173721317588",
@@ -116000,7 +116106,7 @@
             "S"
           ],
           "sku": "1000000023866",
-          "available": true,
+          "available": false,
           "price": 192000,
           "compare_at_price": 479000
         },
@@ -123999,12 +124105,12 @@
             "FREE"
           ],
           "sku": "1000000043402",
-          "available": false,
+          "available": true,
           "price": 340000,
           "compare_at_price": 849000
         }
       },
-      "available": false
+      "available": true
     },
     "8977434214612": {
       "id": "8977434214612",
