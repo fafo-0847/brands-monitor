@@ -1,33 +1,30 @@
 {
-  "checked_at": "2026-12-07T00:43:45.438494+00:00",
+  "checked_at": "2026-12-07T13:20:00.056085+00:00",
   "baseline_created": false,
   "product_count": 2314,
-  "change_count": 16,
+  "change_count": 24,
   "changes": [
     {
-      "product_id": "10317066993832",
-      "title": "Men's Casual Loafers",
-      "url": "https://www.ndure.com/products/mens-casual-loafers-m-lf-cap-0001-espresso?variant=56066566389928",
+      "product_id": "7559998996648",
+      "title": "Women's Trendy Sneakers",
+      "url": "https://www.ndure.com/products/womens-trendy-sneakers-w-sn-nit-0002-wht-gld?variant=44978384076968",
       "kind": "Sold out",
-      "detail": "45/11 / ESPRESSO"
+      "detail": "41/9 / WHT/GLD"
     },
     {
       "product_id": "8622311866536",
       "title": "Men's Extravagant Formals",
       "url": "https://www.ndure.com/products/mens-extravagant-formals-m-bf-wel-0004-brown",
       "kind": "Product updated",
-      "detail": "tags: ['030', '1Close', '1FSLU', '1MFR&LF', '1Sale', '1Winter24', '1men', 'ALL SHOES', 'FLAT30', 'M&W', 'Men', 'Ndure', 'W24OW', 'color:BLACK:Mens-Extravagant-Formals-M-BF-WEL-0004-BLACK'] → ['1Close', '1FSLU', '1MFR&LF', '1Winter24', '1men', 'ALL SHOES', 'M&W', 'Men', 'Ndure', 'W24OW', 'color:BLACK:Mens-Extravagant-Formals-M-BF-WEL-0004-BLACK']",
+      "detail": "tags: ['1Close', '1FSLU', '1MFR&LF', '1Winter24', '1men', 'ALL SHOES', 'M&W', 'Men', 'Ndure', 'W24OW', 'color:BLACK:Mens-Extravagant-Formals-M-BF-WEL-0004-BLACK'] → ['1Close', '1FSLU', '1Winter24', '1men', 'ALL SHOES', 'M&W', 'Men', 'Ndure', 'W24OW', 'color:BLACK:Mens-Extravagant-Formals-M-BF-WEL-0004-BLACK']",
       "field": "tags",
       "before": [
-        "030",
         "1Close",
         "1FSLU",
         "1MFR&LF",
-        "1Sale",
         "1Winter24",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "Men",
         "Ndure",
@@ -37,7 +34,6 @@
       "after": [
         "1Close",
         "1FSLU",
-        "1MFR&LF",
         "1Winter24",
         "1men",
         "ALL SHOES",
@@ -49,27 +45,36 @@
       ]
     },
     {
-      "product_id": "8622311866536",
-      "title": "Men's Extravagant Formals",
-      "url": "https://www.ndure.com/products/mens-extravagant-formals-m-bf-wel-0004-brown?variant=49630659444904",
-      "kind": "Sold out",
-      "detail": "44/10 / BROWN"
-    },
-    {
       "product_id": "8622312161448",
       "title": "Men's Driving Loafers",
-      "url": "https://www.ndure.com/products/mens-smart-loafers-m-lf-rcp-0009-espresso?variant=49630661345448",
+      "url": "https://www.ndure.com/products/mens-smart-loafers-m-lf-rcp-0009-espresso?variant=49630661312680",
       "kind": "Sold out",
-      "detail": "42/8 / ESPRESSO"
+      "detail": "41/7 / ESPRESSO"
     },
     {
       "product_id": "8636985409704",
       "title": "Cosy Sneakers for Kids",
       "url": "https://www.ndure.com/products/girls-cozy-sneakers-g-cl-jak-0008-black",
       "kind": "Product updated",
-      "detail": "tags: ['030', '1Kid', '1Kids', '1Sale', '1Winter24', '1girl', '1kidsneakers', 'ALL SHOES', 'B&G', 'Casual Shoes/Sporty Shoes', 'FLAT30', 'Kids', 'Ndure', 'TTS', 'W24OW', 'color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK', 'nsneakers'] → ['1Kid', '1Kids', '1Winter24', '1girl', '1kidsneakers', 'ALL SHOES', 'B&G', 'Casual Shoes/Sporty Shoes', 'Kids', 'Ndure', 'TTS', 'W24OW', 'color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK', 'nsneakers']",
+      "detail": "tags: ['1Kid', '1Kids', '1Winter24', '1girl', '1kidsneakers', 'ALL SHOES', 'B&G', 'Casual Shoes/Sporty Shoes', 'Kids', 'Ndure', 'TTS', 'W24OW', 'color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK', 'nsneakers'] → ['030', '1Kid', '1Kids', '1Sale', '1Winter24', '1girl', '1kidsneakers', 'ALL SHOES', 'B&G', 'Casual Shoes/Sporty Shoes', 'FLAT30', 'Kids', 'Ndure', 'TTS', 'W24OW', 'color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK', 'nsneakers']",
       "field": "tags",
       "before": [
+        "1Kid",
+        "1Kids",
+        "1Winter24",
+        "1girl",
+        "1kidsneakers",
+        "ALL SHOES",
+        "B&G",
+        "Casual Shoes/Sporty Shoes",
+        "Kids",
+        "Ndure",
+        "TTS",
+        "W24OW",
+        "color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK",
+        "nsneakers"
+      ],
+      "after": [
         "030",
         "1Kid",
         "1Kids",
@@ -81,22 +86,6 @@
         "B&G",
         "Casual Shoes/Sporty Shoes",
         "FLAT30",
-        "Kids",
-        "Ndure",
-        "TTS",
-        "W24OW",
-        "color:L.PINK:Girls-Cozy-Sneakers-G-CL-JAK-0008-L-PINK",
-        "nsneakers"
-      ],
-      "after": [
-        "1Kid",
-        "1Kids",
-        "1Winter24",
-        "1girl",
-        "1kidsneakers",
-        "ALL SHOES",
-        "B&G",
-        "Casual Shoes/Sporty Shoes",
         "Kids",
         "Ndure",
         "TTS",
@@ -109,108 +98,141 @@
       "product_id": "8636985409704",
       "title": "Cosy Sneakers for Kids",
       "url": "https://www.ndure.com/products/girls-cozy-sneakers-g-cl-jak-0008-black?variant=49749748220072",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "19 / BLACK"
     },
     {
-      "product_id": "8645361172648",
-      "title": "Women's Air Mesh Kicks",
-      "url": "https://www.ndure.com/products/womens-carefree-kicks-w-pr-hmb-0010-l-grey?variant=49830426345640",
+      "product_id": "8686782709928",
+      "title": "Women's Ankle Boots",
+      "url": "https://www.ndure.com/products/womens-ankle-boots-w-lf-ary-0001-fawn?variant=50239422136488",
       "kind": "Sold out",
-      "detail": "41/9 / L.GREY"
+      "detail": "41/9 / FAWN"
     },
     {
-      "product_id": "8645390139560",
-      "title": "Women's Easy-Fit Shoes",
-      "url": "https://www.ndure.com/products/womens-easy-fit-trainers-w-sn-grn-0001-black?variant=49830713622696",
+      "product_id": "8761715556520",
+      "title": "Girls' Velcro Strap Snekaers",
+      "url": "https://www.ndure.com/products/girls-running-kicks-g-sn-qnt-0003-pink?variant=50976376914088",
+      "kind": "Sold out",
+      "detail": "30 / PINK"
+    },
+    {
+      "product_id": "8761715556520",
+      "title": "Girls' Velcro Strap Snekaers",
+      "url": "https://www.ndure.com/products/girls-running-kicks-g-sn-qnt-0003-pink?variant=50976376946856",
       "kind": "Back in stock",
-      "detail": "40/8 / BLACK"
+      "detail": "31 / PINK"
     },
     {
-      "product_id": "8789964390568",
-      "title": "Men's Flexible Slides",
-      "url": "https://www.ndure.com/products/mens-boost-flex-slides-m-at-kon-0001-black?variant=51255513252008",
+      "product_id": "8781689684136",
+      "title": "Women's Square-Toe Slides",
+      "url": "https://www.ndure.com/products/womens-square-toe-flats-w-fl-vsq-0103-black?variant=51176547877032",
+      "kind": "Sold out",
+      "detail": "41/9 / BLACK"
+    },
+    {
+      "product_id": "8781690044584",
+      "title": "Women's Knitted Slides",
+      "url": "https://www.ndure.com/products/womens-brooch-flats-w-fl-vsq-0104-cream?variant=51176550695080",
+      "kind": "Sold out",
+      "detail": "41/9 / CREAM"
+    },
+    {
+      "product_id": "8789964488872",
+      "title": "Men's Boost-Sole Slides",
+      "url": "https://www.ndure.com/products/mens-boost-sole-slides-m-at-sia-0003-black?variant=51255513841832",
       "kind": "Back in stock",
       "detail": "45/11 / BLACK"
     },
     {
-      "product_id": "8789965013160",
-      "title": "Men's Active Sandals",
-      "url": "https://www.ndure.com/products/mens-chunky-sandals-m-at-sol-0006-camel?variant=51255517970600",
-      "kind": "Back in stock",
-      "detail": "45/11 / CAMEL"
+      "product_id": "8789966520488",
+      "title": "Men's Soft-Buckled Loafers",
+      "url": "https://www.ndure.com/products/mens-soft-buckled-loafers-m-lf-drv-0034-tan?variant=51255528456360",
+      "kind": "Sold out",
+      "detail": "45/11 / TAN"
     },
     {
-      "product_id": "9036549095592",
-      "title": "Men's Flexible Slides",
-      "url": "https://www.ndure.com/products/mens-soft-slides-m-pl-oas-0002-black?variant=53170772181160",
+      "product_id": "8789966586024",
+      "title": "Men's PrimeFit Loafers",
+      "url": "https://www.ndure.com/products/mens-primefit-loafers-m-lf-drv-0035-brown?variant=51255529013416",
       "kind": "Back in stock",
-      "detail": "45/11 / WHT/BLK"
+      "detail": "40/6 / BROWN"
+    },
+    {
+      "product_id": "9036549750952",
+      "title": "Men’s Mesh Sneakers",
+      "url": "https://www.ndure.com/products/mens-light-step-sneakers-m-pr-lok-0018-black?variant=53170780995752",
+      "kind": "Back in stock",
+      "detail": "43/9 / BLACK"
+    },
+    {
+      "product_id": "9036550045864",
+      "title": "Men’s Everyday Sneakers",
+      "url": "https://www.ndure.com/products/mens-supportive-sneakers-m-pr-psc-0009-grey?variant=53170786205864",
+      "kind": "Sold out",
+      "detail": "42/8 / GREY"
     },
     {
       "product_id": "9098631610536",
       "title": "Men's Contrast Sneakers",
       "url": "https://www.ndure.com/products/mens-contrast-sneakers-m-pr-kay-0003-navy?variant=53593739657384",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "43/9 / NAVY"
     },
     {
-      "product_id": "9172537082024",
-      "title": "Men's Casual Loafers",
-      "url": "https://www.ndure.com/products/mens-casual-loafers-m-lf-cap-0004-tan",
-      "kind": "Product updated",
-      "detail": "tags: ['020', '1AW25', '1BS', '1LFSO', '1MFR&LF', '1SWT25', '1Sale', '1men', 'ALL SHOES', 'FLAT20', 'M&W', 'W24OW', 'color:BLACK:Mens-Casual-Loafers-M-LF-CAP-0004-BLACK', 'have-last-image'] → ['1AW25', '1BS', '1LFSO', '1MFR&LF', '1SWT25', '1men', 'ALL SHOES', 'M&W', 'W24OW', 'color:BLACK:Mens-Casual-Loafers-M-LF-CAP-0004-BLACK', 'have-last-image']",
-      "field": "tags",
-      "before": [
-        "020",
-        "1AW25",
-        "1BS",
-        "1LFSO",
-        "1MFR&LF",
-        "1SWT25",
-        "1Sale",
-        "1men",
-        "ALL SHOES",
-        "FLAT20",
-        "M&W",
-        "W24OW",
-        "color:BLACK:Mens-Casual-Loafers-M-LF-CAP-0004-BLACK",
-        "have-last-image"
-      ],
-      "after": [
-        "1AW25",
-        "1BS",
-        "1LFSO",
-        "1MFR&LF",
-        "1SWT25",
-        "1men",
-        "ALL SHOES",
-        "M&W",
-        "W24OW",
-        "color:BLACK:Mens-Casual-Loafers-M-LF-CAP-0004-BLACK",
-        "have-last-image"
-      ]
+      "product_id": "9106738905256",
+      "title": "Girls' Metallic Pumps",
+      "url": "https://www.ndure.com/products/girls-metallic-pumps-g-bl-lil-0088-black?variant=53664591052968",
+      "kind": "Sold out",
+      "detail": "37 / BLACK"
     },
     {
-      "product_id": "9172537082024",
-      "title": "Men's Casual Loafers",
-      "url": "https://www.ndure.com/products/mens-casual-loafers-m-lf-cap-0004-tan?variant=54295692443816",
-      "kind": "Sold out",
-      "detail": "43/9 / TAN"
+      "product_id": "9131426021544",
+      "title": "Boys' Thick Sole Sneakers",
+      "url": "https://www.ndure.com/products/boys-thick-sole-sneakers-b-bt-frt-0008-blk-gry?variant=53912800919720",
+      "kind": "Back in stock",
+      "detail": "38 / BLK/GRY"
     },
     {
-      "product_id": "9576100298920",
-      "title": "Men's NRG+ Active Sneakers",
-      "url": "https://www.ndure.com/products/mens-nrg-active-sneakers-m-pr-kay-0006-black?variant=55887640166568",
+      "product_id": "9153793360040",
+      "title": "Men’s Contrast Sole Loafers",
+      "url": "https://www.ndure.com/products/mens-contrast-sole-loafers-m-lf-cap-0005-espresso?variant=54136505499816",
       "kind": "Sold out",
-      "detail": "42 / BLACK"
+      "detail": "41/7 / ESPRESSO"
     },
     {
-      "product_id": "9578702209192",
-      "title": "Girls’ Patent Lace-Up Boots",
-      "url": "https://www.ndure.com/products/girls-lace-up-boots-g-bt-azr-0012-black?variant=55892309803176",
+      "product_id": "9167608381608",
+      "title": "Boys' Suede Sneakers",
+      "url": "https://www.ndure.com/products/boys-suede-sneakers-b-sn-cld-0001-brown?variant=54250342449320",
       "kind": "Sold out",
-      "detail": "38 / BLACK"
+      "detail": "32 / BROWN"
+    },
+    {
+      "product_id": "9236812759208",
+      "title": "Women’s Contrast Sole Sneakers",
+      "url": "https://www.ndure.com/products/women-s-contrast-sole-sneakers-w-pr-lok-0013-mrn-pnk?variant=54876425748648",
+      "kind": "Sold out",
+      "detail": "41/9 / MRN/PNK"
+    },
+    {
+      "product_id": "9292289736872",
+      "title": "Men’s Cloud-Step Comfort Slides",
+      "url": "https://www.ndure.com/products/mens-structured-slides-m-pl-csb-0016-tan?variant=55221931507880",
+      "kind": "Sold out",
+      "detail": "45/11 / TAN"
+    },
+    {
+      "product_id": "9318257885352",
+      "title": "Men’s Everyday Sneakers",
+      "url": "https://www.ndure.com/products/mens-mesh-sneakers-m-pr-lok-0014-gry-blk?variant=55265099972776",
+      "kind": "Sold out",
+      "detail": "43/9 / GRY/BLK"
+    },
+    {
+      "product_id": "9386237395112",
+      "title": "Women’s Casual Mules",
+      "url": "https://www.ndure.com/products/womens-suede-mules-w-lf-lyr-0004-beige?variant=55402190504104",
+      "kind": "Sold out",
+      "detail": "39/7 / BEIGE"
     }
   ]
 }
