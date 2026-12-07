@@ -3,7 +3,7 @@
   "source": "https://www.dynastyfabrics.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-07T01:35:33.328514+00:00",
+  "checked_at": "2026-12-07T14:16:14.425630+00:00",
   "products": {
     "7437620216048": {
       "id": "7437620216048",
@@ -3455,7 +3455,7 @@
             "Wash & Wear"
           ],
           "sku": "UST0459-4P2-SLG",
-          "available": false,
+          "available": true,
           "price": 550000,
           "compare_at_price": 550000
         },
@@ -28038,7 +28038,7 @@
             "Premium Blended"
           ],
           "sku": "SSU1350-XSL-CRM",
-          "available": true,
+          "available": false,
           "price": 825000,
           "compare_at_price": 825000
         },
@@ -30488,7 +30488,7 @@
             "Black"
           ],
           "sku": "WC00198-LRG-BLK",
-          "available": true,
+          "available": false,
           "price": 1250000,
           "compare_at_price": 1250000
         },
@@ -30505,7 +30505,7 @@
           "compare_at_price": 1250000
         }
       },
-      "available": true
+      "available": false
     },
     "10022922158320": {
       "id": "10022922158320",
@@ -58541,7 +58541,7 @@
             "wash & wear"
           ],
           "sku": "UST0482-4P2-BLK",
-          "available": true,
+          "available": false,
           "price": 875000,
           "compare_at_price": 875000
         },
@@ -63472,7 +63472,6 @@
             "Charcoal",
             "Off White",
             "Coffee bean",
-            "Khaki",
             "Sea green",
             "Slate grey",
             "Maroon",
@@ -63495,7 +63494,8 @@
             "Gun Metal",
             "Light Green",
             "Lint",
-            "Sand"
+            "Sand",
+            "Khaki"
           ]
         },
         {
@@ -63542,19 +63542,6 @@
             "Wash & Wear"
           ],
           "sku": "UST0419-4P2-CBN",
-          "available": false,
-          "price": 815000,
-          "compare_at_price": 815000
-        },
-        "50283293049072": {
-          "id": "50283293049072",
-          "title": "4.25M / Khaki / Wash & Wear",
-          "options": [
-            "4.25M",
-            "Khaki",
-            "Wash & Wear"
-          ],
-          "sku": "UST0419-4P2-KHK",
           "available": false,
           "price": 815000,
           "compare_at_price": 815000
@@ -63855,6 +63842,19 @@
           ],
           "sku": "UST0419-4P2-SND",
           "available": true,
+          "price": 815000,
+          "compare_at_price": 815000
+        },
+        "50283293049072": {
+          "id": "50283293049072",
+          "title": "4.25M / Khaki / Wash & Wear",
+          "options": [
+            "4.25M",
+            "Khaki",
+            "Wash & Wear"
+          ],
+          "sku": "UST0419-4P2-KHK",
+          "available": false,
           "price": 815000,
           "compare_at_price": 815000
         }
@@ -68498,12 +68498,12 @@
             "Wool"
           ],
           "sku": "SWL0008-MTR-OWH",
-          "available": true,
+          "available": false,
           "price": 830000,
           "compare_at_price": 950000
         }
       },
-      "available": true
+      "available": false
     },
     "15475841171746": {
       "id": "15475841171746",
@@ -79223,7 +79223,7 @@
             "Biege"
           ],
           "sku": "UST0682-4P2-BEG",
-          "available": true,
+          "available": false,
           "price": 450000,
           "compare_at_price": 450000
         },
@@ -89025,7 +89025,7 @@
             "Wash & Wear"
           ],
           "sku": "UST0534-4P2-JNS",
-          "available": true,
+          "available": false,
           "price": 1050000,
           "compare_at_price": 1050000
         },
@@ -91847,7 +91847,7 @@
             "Cotton"
           ],
           "sku": "UST0798-4P5-DNM",
-          "available": true,
+          "available": false,
           "price": 1650000,
           "compare_at_price": 1650000
         },
@@ -101237,7 +101237,7 @@
             "Wash & Wear"
           ],
           "sku": "UST0914-4P2-MDB",
-          "available": true,
+          "available": false,
           "price": 830000,
           "compare_at_price": 830000
         },
