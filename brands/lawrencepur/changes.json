@@ -1,7 +1,751 @@
 {
-  "checked_at": "2026-12-07T01:28:12.121441+00:00",
+  "checked_at": "2026-12-07T14:08:29.161286+00:00",
   "baseline_created": false,
-  "product_count": 1141,
-  "change_count": 0,
-  "changes": []
+  "product_count": 1143,
+  "change_count": 72,
+  "changes": [
+    {
+      "product_id": "7732343275777",
+      "title": "Plain White Summer Comfort Wash N Wear Shalwar Kameez Fabric",
+      "url": "https://lawrencepur.com/products/plain-white-summer-comfort-poly-viscose-modal-viscose-shalwar-kameez-fabric",
+      "kind": "New product",
+      "detail": "Price: PKR 2,570.00 – PKR 11,565.00; available sizes/options: Shalwar Kameez-4.5m"
+    },
+    {
+      "product_id": "7742196973825",
+      "title": "Black Plain Superior Serge Super 70's Classic Blazer",
+      "url": "https://lawrencepur.com/products/plain-twill-black-merino-wool-regular-fit-superior-serge-classic-blazers?variant=48239363490049",
+      "kind": "Back in stock",
+      "detail": "J01M / 56-R / Black"
+    },
+    {
+      "product_id": "7914163437825",
+      "title": "Double Jacket - Worsted Tweed Black Plain",
+      "url": "https://lawrencepur.com/products/plain-twill-black-wool-rich-worsted-tweed-double-jackets?variant=46760464187649",
+      "kind": "Sold out",
+      "detail": "J40 / 3XL / Black"
+    },
+    {
+      "product_id": "7914312827137",
+      "title": "Brown Checks Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/broad-checks-tan-brown-wool-rich-worsted-tweed-classic-blazer",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/01_d0bc051f-675c-4cc2-8255-021e399d8182.jpg?v=1747821231",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/02_3509b348-14c0-42fc-beb3-e498f79efe45.jpg?v=1747821230",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/03_85b08a99-7981-4dda-9a08-76ee729a5e72.jpg?v=1747821230",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/04_7da00302-eedf-49e8-a569-678f79677ddf.jpg?v=1747821231"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/01_d0bc051f-675c-4cc2-8255-021e399d8182.jpg?v=1747821231",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/03_85b08a99-7981-4dda-9a08-76ee729a5e72.jpg?v=1747821230",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/04_7da00302-eedf-49e8-a569-678f79677ddf.jpg?v=1747821231",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-00220-040-5-034.jpg?v=1796631653"
+      ]
+    },
+    {
+      "product_id": "7914312827137",
+      "title": "Brown Checks Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/broad-checks-tan-brown-wool-rich-worsted-tweed-classic-blazer?variant=48239358181633",
+      "kind": "Sold out",
+      "detail": "J01 / 60-R / Brown"
+    },
+    {
+      "product_id": "7914312827137",
+      "title": "Brown Checks Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/broad-checks-tan-brown-wool-rich-worsted-tweed-classic-blazer?variant=48239358214401",
+      "kind": "Sold out",
+      "detail": "J01 / 62-R / Brown"
+    },
+    {
+      "product_id": "7932792635649",
+      "title": "Brown Checks, Worsted Tweed High Neck Sleeveless Hoodie",
+      "url": "https://lawrencepur.com/products/high-neck-hoodies-worsted-tweed-brown-checks?variant=46760455700737",
+      "kind": "Sold out",
+      "detail": "W22H / S / Brown"
+    },
+    {
+      "product_id": "7970665955585",
+      "title": "Double Jacket - Worsted Tweed Dark Blue Broad Checks",
+      "url": "https://lawrencepur.com/products/broad-checks-dark-blue-wool-rich-worsted-tweed-double-jacket?variant=46760444428545",
+      "kind": "Sold out",
+      "detail": "J40 / L / Blue"
+    },
+    {
+      "product_id": "8007411958017",
+      "title": "Black Self Embroidered Schiffli Cotton Kurta",
+      "url": "https://lawrencepur.com/products/self-embroidered-black-blocks-pattern-cotton-kurta",
+      "kind": "New product",
+      "detail": "Price: PKR 8,100.00; available sizes/options: SK06-BS / L / Black"
+    },
+    {
+      "product_id": "8056769970433",
+      "title": "Blue Plain Tropical Exclusive Poly Wool Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-tropical-exclusive-p-blue-plain?variant=45670164234497",
+      "kind": "Sold out",
+      "detail": "J05 / 48-R / Blue"
+    },
+    {
+      "product_id": "8056770003201",
+      "title": "Black Plain Exotic Black Featherlite Super 100's Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-exotic-black-plain",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/02_27a643d4-11d0-4eca-be4f-f13ce613504d.jpg?v=1753388299",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Black_Plain_Exotic_Black_Featherlite_Super_100_s_Classic_Blazer.png?v=1780991581"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-12201-010-0-000.jpg?v=1796632679",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Black_Plain_Exotic_Black_Featherlite_Super_100_s_Classic_Blazer.png?v=1780991581"
+      ]
+    },
+    {
+      "product_id": "8124252782849",
+      "title": "Plain Mid Grey, Poly Viscose, Zhob Winter Shalwar Kameez Fabric",
+      "url": "https://lawrencepur.com/products/fabric-zhob-mid-grey-plain9",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8133825691905",
+      "title": "Herringbone Textured Grey Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-herringbone-textured-grey?variant=46760418836737",
+      "kind": "Back in stock",
+      "detail": "J01 / 48-R / Grey"
+    },
+    {
+      "product_id": "8134989676801",
+      "title": "Blue Windowpane Checks Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-blue-windowpane-checks",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_509ac3fe-21d6-467d-bdba-0f1edff463eb.jpg?v=1747836221",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_f3b9324e-f7db-4a80-94a6-d3196a05a339.jpg?v=1747836221",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_4d0d3919-55ff-4646-a5ab-69dfbe489085.jpg?v=1747836222",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4_0150cad9-adad-4110-a40b-b5b3ed947520.jpg?v=1747836221",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/5_b4b7df0a-43f8-468e-af4d-5b744009e351.jpg?v=1747836222"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-00220-030-5-010.jpg?v=1796631824",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_f3b9324e-f7db-4a80-94a6-d3196a05a339.jpg?v=1747836221",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_4d0d3919-55ff-4646-a5ab-69dfbe489085.jpg?v=1747836222",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4_0150cad9-adad-4110-a40b-b5b3ed947520.jpg?v=1747836221",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/5_b4b7df0a-43f8-468e-af4d-5b744009e351.jpg?v=1747836222"
+      ]
+    },
+    {
+      "product_id": "8158404739329",
+      "title": "Kurta - Jamawar Green Geometric Design",
+      "url": "https://lawrencepur.com/products/kurta-jamawar-green-geometric-design10",
+      "kind": "New product",
+      "detail": "Price: PKR 5,330.00; available sizes/options: SK05-BS / XL / Green"
+    },
+    {
+      "product_id": "8158404772097",
+      "title": "Kurta - Jamawar Green Mini Floral Design",
+      "url": "https://lawrencepur.com/products/kurta-jamawar-green-mini-floral-design10",
+      "kind": "New product",
+      "detail": "Price: PKR 5,330.00; available sizes/options: SK05-BS / XL / Green"
+    },
+    {
+      "product_id": "8200786542849",
+      "title": "Plain Khaki, White Heaven Egyptian Cotton Shalwar kameez Fabric",
+      "url": "https://lawrencepur.com/products/fabric-white-heaven-egyptian-cotton-khaki-plain",
+      "kind": "New product",
+      "detail": "Price: PKR 2,200.00 – PKR 9,900.00; available sizes/options: Shalwar Kameez-4.5m"
+    },
+    {
+      "product_id": "8200786804993",
+      "title": "Plain Light Blue, White Heaven Egyptian Cotton Shalwar kameez Fabric",
+      "url": "https://lawrencepur.com/products/fabric-white-heaven-egyptian-cotton-light-blue-plain",
+      "kind": "New product",
+      "detail": "Price: PKR 9,900.00; available sizes/options: Shalwar Kameez 4.5"
+    },
+    {
+      "product_id": "8434947883265",
+      "title": "Supernova Silver -  Black Plain Formal Shirt",
+      "url": "https://lawrencepur.com/products/shirt-supernova-silver-black-plain0?variant=45388568690945",
+      "kind": "Sold out",
+      "detail": "SR47-CC / 15.5 / Black"
+    },
+    {
+      "product_id": "8624706158849",
+      "title": "Sleeveless V-Neck Sweater - 100% Cotton - Blue Regular Fit",
+      "url": "https://lawrencepur.com/products/sweater-100-cotton-sleeveless-v-neck-blue-plain?variant=45674030760193",
+      "kind": "Back in stock",
+      "detail": "APS / M / Blue"
+    },
+    {
+      "product_id": "8637882368257",
+      "title": "High Neck Sleeveless Hoodies - Worsted Tweed Blue Windowpane Check",
+      "url": "https://lawrencepur.com/products/high-neck-hoodies-worsted-tweed-royal-blue-windowpane-chec?variant=45820991602945",
+      "kind": "Sold out",
+      "detail": "W22H / XXL / Royal Blue"
+    },
+    {
+      "product_id": "8638988419329",
+      "title": "Sleeveless V-Neck Sweater - 100% Cotton - Blue  Regular Fit",
+      "url": "https://lawrencepur.com/products/blue-plain-100-cotton-sleeveless-v-neck-sweater-combo1?variant=45724870836481",
+      "kind": "Back in stock",
+      "detail": "APS / M / Blue"
+    },
+    {
+      "product_id": "8651480891649",
+      "title": "Ladies Jacket - V Neck Double Button Maroon Plain",
+      "url": "https://lawrencepur.com/products/ladies-jacket-pv-jacketing-maroon-plain",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8659487588609",
+      "title": "Women's Lyla Stitched Winter Two Piece Suit - Trendy Multi Stripes",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-lyla-multi-stripes-trendy?variant=46760387870977",
+      "kind": "Sold out",
+      "detail": "LYS-01 / M / Multi"
+    },
+    {
+      "product_id": "8659487621377",
+      "title": "Women's Lyla Stitched Winter Two Piece Suit - Stylish Multi Stripes",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-lyla-multi-stripes-modern?variant=46760387051777",
+      "kind": "Back in stock",
+      "detail": "LYS-05 / M / Multi"
+    },
+    {
+      "product_id": "8659487785217",
+      "title": "Women's Lyla Stitched Winter Two Piece Suit - Brown Checks",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-lyla-multi-checks",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_a42b98c9-2af4-4949-8ad0-1f2cb5474388.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_c392cfa2-a192-48b9-a752-ac9c8ec7d785.jpg?v=1753388072",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_248e4097-bed3-4da3-b655-7836b78f66b9.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_f3e1d8a3-0075-438b-a89e-1544d5fd3aaa.jpg?v=1753388072",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_a9728d39-78f2-4aab-bbff-bda3f1a6fc7f.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4_15b10e37-4b9b-4892-97e1-b52fd3ba0258.jpg?v=1753388073"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_a42b98c9-2af4-4949-8ad0-1f2cb5474388.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2620-03605-130-5-002.jpg?v=1796630711",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_248e4097-bed3-4da3-b655-7836b78f66b9.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_f3e1d8a3-0075-438b-a89e-1544d5fd3aaa.jpg?v=1753388072",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_a9728d39-78f2-4aab-bbff-bda3f1a6fc7f.jpg?v=1753388073",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4_15b10e37-4b9b-4892-97e1-b52fd3ba0258.jpg?v=1753388073"
+      ]
+    },
+    {
+      "product_id": "8667572404481",
+      "title": "Shalwar Kameez - Sharda Olive Green Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-sharda-olive-green-plain-19-12?variant=48239366340865",
+      "kind": "Back in stock",
+      "detail": "SK04-BS / XL / Olive Green"
+    },
+    {
+      "product_id": "8669698785537",
+      "title": "Formal Shirt - Summer Prime White Plain Regular Fit",
+      "url": "https://lawrencepur.com/products/shirt-summer-prime-white-plain-23-12?variant=46760383381761",
+      "kind": "Back in stock",
+      "detail": "SR44-CC / 14.5 / White"
+    },
+    {
+      "product_id": "8669699080449",
+      "title": "Formal Shirt - Alpha Cream Plain Regular Fit",
+      "url": "https://lawrencepur.com/products/shirt-alpha-cream-plain-23-12?variant=46760381186305",
+      "kind": "Sold out",
+      "detail": "SR44-CC / 16 / White"
+    },
+    {
+      "product_id": "8777847341313",
+      "title": "Classic Blazer - Tropical Exclusive Brown Checks",
+      "url": "https://lawrencepur.com/products/jacket-tropical-exclusive-d-brown-checks26-04?variant=46760360837377",
+      "kind": "Sold out",
+      "detail": "J05 / 52-R / Brown"
+    },
+    {
+      "product_id": "8787746488577",
+      "title": "Tie & Pocket Square - Rich Silk Pink Design",
+      "url": "https://lawrencepur.com/products/tie-pocket-square-rich-silk-multi-design-18",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07207.jpg?v=1753387993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07207_70b038e7-cbf2-4b9c-a558-112580b13b2f.jpg?v=1753387993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07208.jpg?v=1753387993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07208_9fc1e9ab-fa4e-4e22-abd2-ef83133dde9c.jpg?v=1753387993"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4100-70204-130-8-094.jpg?v=1796632808",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07207_70b038e7-cbf2-4b9c-a558-112580b13b2f.jpg?v=1753387993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07208.jpg?v=1753387993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07208_9fc1e9ab-fa4e-4e22-abd2-ef83133dde9c.jpg?v=1753387993"
+      ]
+    },
+    {
+      "product_id": "8787746521345",
+      "title": "Tie & Pocket Square - Rich Silk Pink Design",
+      "url": "https://lawrencepur.com/products/tie-pocket-square-rich-silk-multi-design-19",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07202.jpg?v=1753387991",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07202_baa654bc-5fc8-4ec5-a178-d041ac6ae200.jpg?v=1753387992",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07203.jpg?v=1753387991",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07203_c86c50bd-b388-45e2-b2fc-464428266f97.jpg?v=1753387992"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4100-70204-130-8-095.jpg?v=1796632743",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC07203.jpg?v=1753387991"
+      ]
+    },
+    {
+      "product_id": "8930877702401",
+      "title": "Navy Blue Plain  Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-navy-blue-plain-10-oct?variant=46808620105985",
+      "kind": "Back in stock",
+      "detail": "J01 / 48-R"
+    },
+    {
+      "product_id": "8930877800705",
+      "title": "Brown Plain  Worsted Tweed Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-brown-plain-10-oct",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8930878324993",
+      "title": "Dark Grey - Checkered Wool-Rich Worsted Tweed Long Coat",
+      "url": "https://lawrencepur.com/products/over-coat-worsted-tweed-tweed-checks-10-oct?variant=46808625283329",
+      "kind": "Sold out",
+      "detail": "LC-04 / S"
+    },
+    {
+      "product_id": "8930878685441",
+      "title": "Shalwar Kameez - Zhob Brown Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-zhob-brown-plain-09-oct?variant=46808627544321",
+      "kind": "Sold out",
+      "detail": "SK04-CR / S"
+    },
+    {
+      "product_id": "8930878750977",
+      "title": "Brown Double Collar Worsted Tweed Jacket",
+      "url": "https://lawrencepur.com/products/double-collar-jacket-worsted-tweed-tweed-design-10-oct?variant=46844183904513",
+      "kind": "Sold out",
+      "detail": "J38 / XXL / Brown"
+    },
+    {
+      "product_id": "8963468361985",
+      "title": "Bold Red & White Checked Ladies Winter Jacket",
+      "url": "https://lawrencepur.com/products/ladies-jacket-woolen-fleece-red-white-checks?variant=46914194997505",
+      "kind": "Sold out",
+      "detail": "WB-09 / M / Red"
+    },
+    {
+      "product_id": "8964071915777",
+      "title": "Stylish Pink & White Checked Ladies Winter Jacket",
+      "url": "https://lawrencepur.com/products/ladies-jacket-woolen-fleece-pink-white-checks-copy?variant=46915424747777",
+      "kind": "Sold out",
+      "detail": "WB-10 / M / Pink"
+    },
+    {
+      "product_id": "9024780796161",
+      "title": "White Saltoro Summer Wash & Wear Shalwar Kameez",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-saltoro-white-plainmens-sumer-washnwear",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02908_da8566a3-97d4-4a2f-a1f4-30c2c397dbba.jpg?v=1771576561",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02927_Edit.jpg?v=1771577615",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02939_c8bfce26-baf8-4311-b553-be84f1d28d9a.jpg?v=1771576561"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22106-050-0-001.jpg?v=1796631729",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22106-050-0-001_2.jpg?v=1796642713",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02908_da8566a3-97d4-4a2f-a1f4-30c2c397dbba.jpg?v=1771576561"
+      ]
+    },
+    {
+      "product_id": "9024781156609",
+      "title": "Burnished Gold Satpara Summer Wash & Wear Shalwar Kameez",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-satpara-burnished-gold-plain-9-2",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02737_0c17ca08-ee6b-4c55-97f1-8c5fd2f269d1.jpg?v=1771576372",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02742_e527caf5-1ff4-465d-b0e8-1850f57d9f8a.jpg?v=1771576372",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02750_Edit.jpg?v=1771576372",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02754_1e43b565-fb9a-4157-bb44-28266c873464.jpg?v=1771677539",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02758_4f7edba8-1fcd-440d-b398-3a4c2d1fec26.jpg?v=1771677539"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22107-040-0-001.jpg?v=1796631086",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02737_0c17ca08-ee6b-4c55-97f1-8c5fd2f269d1.jpg?v=1771576372",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02742_e527caf5-1ff4-465d-b0e8-1850f57d9f8a.jpg?v=1771576372",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02754_1e43b565-fb9a-4157-bb44-28266c873464.jpg?v=1771677539",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02758_4f7edba8-1fcd-440d-b398-3a4c2d1fec26.jpg?v=1771677539"
+      ]
+    },
+    {
+      "product_id": "9024781385985",
+      "title": "White Satpara Summer Wash & Wear Shalwar Kameez",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-satpara-white-plain-9-2",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02908.jpg?v=1771576370",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02916.jpg?v=1771578916",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02927_Edit.jpg?v=1771577615",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02939.jpg?v=1771578916"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22106-050-0-001.jpg?v=1796631729",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02908.jpg?v=1771576370",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02916.jpg?v=1771578916",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC02939.jpg?v=1771578916"
+      ]
+    },
+    {
+      "product_id": "9124249927937",
+      "title": "Beige Plain, Poly Linen, Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-linen-beige-plain-17-04",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-001_3.jpg?v=1776851045",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-001_4.jpg?v=1776851045",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/LINEN_BLAZER.jpg?v=1776875823",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/lawrencepur_yellow_summer_linen_blazer.png?v=1780983859"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-001.png?v=1796632600",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-001_3.jpg?v=1776851045",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-001_4.jpg?v=1776851045",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/LINEN_BLAZER.jpg?v=1776875823"
+      ]
+    },
+    {
+      "product_id": "9130505765121",
+      "title": "Cool Breeze Black Plain Wash & Wear Shalwar Kameez",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-cool-breeze-black-plain-lgsk-006498",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_1_21a74e4d-e7b4-4821-b294-25a55347512e.jpg?v=1778664119",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_2_e34a0228-e1f5-426e-a6e8-9064b0159f2a.jpg?v=1776837715",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_3_61016ec5-6a29-42bd-a9f0-d6873261f26a.jpg?v=1776837713",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_4_76e0d7d6-5f68-4d47-bfe7-9206f0a6afb4.jpg?v=1776837713",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_5_d1c4f81b-0d88-45b1-a38f-1fb440cea0ff.jpg?v=1776837714"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-010-0-000.jpg?v=1796631527",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_2_e34a0228-e1f5-426e-a6e8-9064b0159f2a.jpg?v=1776837715",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_3_61016ec5-6a29-42bd-a9f0-d6873261f26a.jpg?v=1776837713",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_4_76e0d7d6-5f68-4d47-bfe7-9206f0a6afb4.jpg?v=1776837713",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Lawrencepur_5_d1c4f81b-0d88-45b1-a38f-1fb440cea0ff.jpg?v=1776837714"
+      ]
+    },
+    {
+      "product_id": "9130505896193",
+      "title": "Off White Plain Men's Linen Rich Casual Shirt",
+      "url": "https://lawrencepur.com/products/casual-shirt-linen-off-white-plain-lgcs-002154?variant=48649132015873",
+      "kind": "Sold out",
+      "detail": "CSH-11 / L"
+    },
+    {
+      "product_id": "9130644537601",
+      "title": "Brown Plain, Poly Linen, Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-linen-brown-plain",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_1_e0916cb8-f36a-47e7-a6da-60bdda9ff150.jpg?v=1780982395",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_2.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_3.jpg?v=1776850799",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_3.png?v=1780982888",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_4.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_5.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_6.jpg?v=1776850799",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Gemini_Generated_Image_d771akd771akd771.png?v=1780983196"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002.png?v=1796632181",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_2.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_4.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_5.jpg?v=1776850800",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33904-040-0-002_6.jpg?v=1776850799",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/Gemini_Generated_Image_d771akd771akd771.png?v=1780983196"
+      ]
+    },
+    {
+      "product_id": "9147198210305",
+      "title": "Shalwar Kameez - Luxury Egyptian Cotton Pearl White",
+      "url": "https://lawrencepur.com/products/luxury-egyptian-cotton-shalwar-kameez-white?variant=48747311431937",
+      "kind": "Sold out",
+      "detail": "SK04-BS / XXL"
+    },
+    {
+      "product_id": "9147198439681",
+      "title": "The Boski Edition – White Shalwar Kameez",
+      "url": "https://lawrencepur.com/products/mens-boski-shalwar-kameez-half-white",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1524.jpg?v=1778181951",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1527_1080x1920_e61b495c-44ab-4539-a87c-6deb10aa81de.jpg?v=1778153993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1535_1080x1920_8b0c037e-c665-46b6-9297-7f84b7d6184c.jpg?v=1778153993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC00429_96a33a18-5a98-46ae-89c3-24962ee57d59.jpg?v=1779090883",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC00452_622bb666-6ee5-4d87-bf43-817c8537cbbb.jpg?v=1778923799"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1527_1080x1920_e61b495c-44ab-4539-a87c-6deb10aa81de.jpg?v=1778153993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1535_1080x1920_8b0c037e-c665-46b6-9297-7f84b7d6184c.jpg?v=1778153993",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-91104-050-0-001.jpg?v=1796631586",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC00429_96a33a18-5a98-46ae-89c3-24962ee57d59.jpg?v=1779090883",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/DSC00452_622bb666-6ee5-4d87-bf43-817c8537cbbb.jpg?v=1778923799"
+      ]
+    },
+    {
+      "product_id": "9148048507137",
+      "title": "Premium Linen Pale Purple Plain Classic Blazer",
+      "url": "https://lawrencepur.com/products/jacket-premium-linen-light-purple-plain-j05c",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1845_1080x1920_6f9ddf61-307f-48b8-ace2-3fe88d4ae6a9.jpg?v=1778147211",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1847.jpg?v=1778147542",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1854_1080x1920_f72d5055-aa94-4f66-8d01-e6cab67efe58.jpg?v=1778147211",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1857_1080x1920_1f66517f-8224-41c2-bef2-21ce03df0f3e.jpg?v=1778147210"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1845_1080x1920_6f9ddf61-307f-48b8-ace2-3fe88d4ae6a9.jpg?v=1778147211",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1854_1080x1920_f72d5055-aa94-4f66-8d01-e6cab67efe58.jpg?v=1778147211",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1S5A1857_1080x1920_1f66517f-8224-41c2-bef2-21ce03df0f3e.jpg?v=1778147210",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2210-33906-110-0-001.jpg?v=1796632096"
+      ]
+    },
+    {
+      "product_id": "9176959123713",
+      "title": "Shalwar Kameez - Cool Breeze Slate Grey Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-cool-breeze-slate-grey-plain-festive",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_262444dc-d39c-4465-b461-831f23f04950.jpg?v=1780391517",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_d587b1b5-a450-4ebd-aa18-445bcb53b18e.jpg?v=1780391517",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_0530391c-6734-4bec-ab96-154bda8fae97.jpg?v=1780391517",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/4_f5f3c04a-1190-412d-aede-48f1544e0769.jpg?v=1780391517"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_262444dc-d39c-4465-b461-831f23f04950.jpg?v=1780391517",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-020-0-003.jpg?v=1796631469",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_d587b1b5-a450-4ebd-aa18-445bcb53b18e.jpg?v=1780391517",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_0530391c-6734-4bec-ab96-154bda8fae97.jpg?v=1780391517"
+      ]
+    },
+    {
+      "product_id": "9176959254785",
+      "title": "Shalwar Kameez - Cool Breeze Khaki Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-cool-breeze-khaki-plain-festive",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_75a7d985-9e3a-40c0-9f69-713c4b0e8424.jpg?v=1780391370",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_76e582aa-c497-4ad8-94f3-2439c81eeb7c.jpg?v=1780391370",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_c2789024-d895-4094-9fda-c17fa0451532.jpg?v=1780391370"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_75a7d985-9e3a-40c0-9f69-713c4b0e8424.jpg?v=1780391370",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-040-0-005.jpg?v=1796631427",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_c2789024-d895-4094-9fda-c17fa0451532.jpg?v=1780391370"
+      ]
+    },
+    {
+      "product_id": "9176959287553",
+      "title": "Shalwar Kameez - Cool Breeze Off White Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-cool-breeze-off-white-plain-festive",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_a2d90e58-e746-47d4-867d-f8da0e12e0ce.jpg?v=1780391706",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_062b5477-a4f8-46af-b638-543bfc0256aa.jpg?v=1780391706"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_a2d90e58-e746-47d4-867d-f8da0e12e0ce.jpg?v=1780391706",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-050-0-001.jpg?v=1796631195"
+      ]
+    },
+    {
+      "product_id": "9176959320321",
+      "title": "Shalwar Kameez - Cool Breeze Mehndi Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-cool-breeze-mehndi-plain-festive",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/1_6b0a888b-3a7f-4dbc-a0d5-896a4ed16403.jpg?v=1780391264",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2_3f25c8f5-9f2b-46f1-8f62-14d253e9ff66.jpg?v=1780391264",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/3_5c14cf4e-44d3-4649-86a8-c2716ba8b0d1.jpg?v=1780391264"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-060-0-002.jpg?v=1796631136",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-060-0-002_02.jpg?v=1796642909",
+        "https://cdn.shopify.com/s/files/1/0647/7093/2993/files/2260-22103-060-0-002_3.jpg?v=1796642920"
+      ]
+    },
+    {
+      "product_id": "9366662906113",
+      "title": "Fabric - Zhob Shadow Grey Plain",
+      "url": "https://lawrencepur.com/products/fabric-zhob-shadow-grey-plain",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9657765134593",
+      "title": "Blazer - Worsted Tweed Silver Grey Textured",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-silver-grey-textured-lgjk-0081?variant=50857088418049",
+      "kind": "Sold out",
+      "detail": "J01 / 48-R"
+    },
+    {
+      "product_id": "9657765134593",
+      "title": "Blazer - Worsted Tweed Silver Grey Textured",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-silver-grey-textured-lgjk-0081?variant=50857088516353",
+      "kind": "Sold out",
+      "detail": "J01 / 54-R"
+    },
+    {
+      "product_id": "9657765396737",
+      "title": "Blazer - Worsted Tweed Light Brown Herringbone",
+      "url": "https://lawrencepur.com/products/jacket-worsted-tweed-light-brown-herringbone-lgjk-0081?variant=50857090416897",
+      "kind": "Sold out",
+      "detail": "J01 / 60-R"
+    },
+    {
+      "product_id": "9658421117185",
+      "title": "Formal Shirt - Supernova White",
+      "url": "https://lawrencepur.com/products/shirt-supernova-26-white-design-lgsh-011843?variant=50857919611137",
+      "kind": "Sold out",
+      "detail": "SR44-CC / 17.5"
+    },
+    {
+      "product_id": "9710379925761",
+      "title": "Blazer - Worsted Tweed Blue Checks",
+      "url": "https://lawrencepur.com/products/blazer-worsted-tweed-olive-green-checks?variant=50934374924545",
+      "kind": "Sold out",
+      "detail": "J01 / 60-R"
+    },
+    {
+      "product_id": "9710380286209",
+      "title": "Long Coat  - Worsted Tweed Dark Grey Self Self Stripes",
+      "url": "https://lawrencepur.com/products/over-coat-worsted-tweed-dark-grey-self-self-stripes?variant=50934376857857",
+      "kind": "Back in stock",
+      "detail": "LC-04 / XXL"
+    },
+    {
+      "product_id": "9710380581121",
+      "title": "Double Collar Jacket - Worsted Tweed Blue Checks",
+      "url": "https://lawrencepur.com/products/double-collar-jacket-worsted-tweed-blue-checks?variant=50934377906433",
+      "kind": "Sold out",
+      "detail": "J38 / S"
+    },
+    {
+      "product_id": "9710380581121",
+      "title": "Double Collar Jacket - Worsted Tweed Blue Checks",
+      "url": "https://lawrencepur.com/products/double-collar-jacket-worsted-tweed-blue-checks?variant=50934377971969",
+      "kind": "Sold out",
+      "detail": "J38 / L"
+    },
+    {
+      "product_id": "9710380777729",
+      "title": "Double Jacket - Worsted Tweed Peanut Brown",
+      "url": "https://lawrencepur.com/products/double-jacket-worsted-tweed?variant=50934378889473",
+      "kind": "Back in stock",
+      "detail": "J40 / L"
+    },
+    {
+      "product_id": "9771277320449",
+      "title": "Shalwar Kameez - Delta Winter-26 Black Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-delta-winter-26-black-plain?variant=51209718071553",
+      "kind": "Sold out",
+      "detail": "SK04-CR / L"
+    },
+    {
+      "product_id": "9771277680897",
+      "title": "Shalwar Kameez - Delta Winter-26 Navy Plain",
+      "url": "https://lawrencepur.com/products/shalwar-kameez-delta-winter-26-navy-plain?variant=51209719611649",
+      "kind": "Sold out",
+      "detail": "SK04-CR / L"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez",
+      "kind": "Product updated",
+      "detail": "title: Shalwar Kameez - Delta Winter-26 Navy Blue Plain → Shalwar Kameez - Delta Winter Brown Plain",
+      "field": "title",
+      "before": "Shalwar Kameez - Delta Winter-26 Navy Blue Plain",
+      "after": "Shalwar Kameez - Delta Winter Brown Plain"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031446273",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / XS sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031479041",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / XXL sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031511809",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / L sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031544577",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / XL sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031577345",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / S sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    },
+    {
+      "product_id": "9775358738689",
+      "title": "Shalwar Kameez - Delta Winter Brown Plain",
+      "url": "https://lawrencepur.com/products/delta-winter-26-navy-blue-plain-shalwar-kameez?variant=51230031610113",
+      "kind": "Size/option updated",
+      "detail": "SK04-CR / M sku: 2260-00722-030-0-002 → 2260-00722-040-0-004"
+    }
+  ]
 }
