@@ -2881,5 +2881,30 @@
     "listed_total": 5856,
     "strategy": "shopify_products_json",
     "probed_seconds": 3.0
+  },
+  "oxford": {
+    "brand": "Oxford",
+    "slug": "oxford",
+    "website": "https://www.oxford.com.pk",
+    "category": "Western + Eastern",
+    "status": "ok",
+    "saved": [
+      "collections_all.html",
+      "homepage.html",
+      "products_page1.json"
+    ],
+    "home_status": 200,
+    "origin": "https://www.oxford.com.pk",
+    "platform": "shopify",
+    "nav_candidates": [
+      "https://www.oxford.com.pk/collections/womens-winter-collection"
+    ],
+    "currency": "PKR",
+    "all_products_url": "https://www.oxford.com.pk/collections/all",
+    "api": "https://www.oxford.com.pk/collections/all/products.json",
+    "first_page_count": 250,
+    "listed_total": 1112,
+    "strategy": "shopify_products_json",
+    "probed_seconds": 2.8
   }
 }
