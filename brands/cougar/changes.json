@@ -1,2315 +1,695 @@
 {
-  "checked_at": "2026-12-07T11:46:47.572564+00:00",
+  "checked_at": "2026-12-08T05:02:19.263412+00:00",
   "baseline_created": false,
-  "product_count": 3031,
-  "change_count": 244,
+  "product_count": 3057,
+  "change_count": 77,
   "changes": [
     {
-      "product_id": "BSCK06-1Y4-LPR",
-      "title": "Short Crew Socks",
-      "url": "https://cougar.com.pk/products/short-crew-socks-bsck06-lpr",
+      "product_id": "BB2613-FSZ-BLK",
+      "title": "Double Prong Buckle Belt",
+      "url": "https://cougar.com.pk/products/double-prong-buckle-belt-bb2613-blk",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "BSCK10-1Y4-YLW",
-      "title": "Striped Socks",
-      "url": "https://cougar.com.pk/products/striped-socks-bsck10-ylw",
+      "product_id": "BSF601-7Y8-BEI",
+      "title": "Textured Pocket Shirt",
+      "url": "https://cougar.com.pk/products/textured-pocket-shirt-bsf601",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1278.webp?v=1791892264"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BSF601-7Y8-BEI_3_copy.webp?v=1796649226"
+      ]
+    },
+    {
+      "product_id": "BTF601-2Y3-BEI",
+      "title": "Five-Pocket Twill Trousers",
+      "url": "https://cougar.com.pk/products/five-pocket-twill-trousers-btf601",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1302.webp?v=1791892050"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BTF601-2Y3-BEI_1_copy.webp?v=1796649273"
+      ]
+    },
+    {
+      "product_id": "BTF608-2Y3-BEI",
+      "title": "Drawstring Trousers",
+      "url": "https://cougar.com.pk/products/drawstring-trousers-btf608",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_5919copy_2.webp?v=1795158324"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BTF608-5Y6-BEI_1_copy.webp?v=1796651872"
+      ]
+    },
+    {
+      "product_id": "BTW602-7Y8-GRY",
+      "title": "Terry Knit Trousers",
+      "url": "https://cougar.com.pk/products/terry-knit-trousers-btw602",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "BSCK10-4Y8-YLW",
-      "title": "Striped Socks",
-      "url": "https://cougar.com.pk/products/striped-socks-bsck10-ylw",
-      "kind": "New product",
-      "detail": "Price: PKR 149.00; available sizes/options: BSCK10-4Y8-YLW"
-    },
-    {
-      "product_id": "BSE624-7Y8-WHT",
-      "title": "Embroidered Shirt",
-      "url": "https://cougar.com.pk/products/embroidered-shirt-bse624",
+      "product_id": "BTW604-7Y8-BLU",
+      "title": "Terry Knit Trousers",
+      "url": "https://cougar.com.pk/products/terry-knit-trousers-btw604",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Embroidered Shirt",
-      "after": "Gender: BoyDesign Details: Camp collar, button front, short sleeves, tonal embroidery at chestStyle: Shirt"
-    },
-    {
-      "product_id": "BSE627-7Y8-NVY",
-      "title": "Striped Shirt",
-      "url": "https://cougar.com.pk/products/striped-shirt-bse627",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Striped Shirt",
-      "after": "Gender: BoyDesign Details: Camp collar, button front, short sleeves, vertical stripesStyle: Shirt"
-    },
-    {
-      "product_id": "BSF514-2Y3-CHO",
-      "title": "Light Weight Twill Shirt",
-      "url": "https://cougar.com.pk/products/light-weight-twill-shirt-bsf514",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Light Weight Twill Shirt",
-      "after": "Gender: BoyDesign Details: Point collar, button front, flap chest pockets, long sleeves, buttoned cuffsStyle: ShirtFabric: TwillComposition: 100% Cotton"
-    },
-    {
-      "product_id": "BSF516-7Y8-SKN",
-      "title": "Basic Cotton Shirt",
-      "url": "https://cougar.com.pk/products/basic-cotton-shirt-bsf516",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "BOY SHIRT JUNIOR",
-      "after": "Gender: BoyDesign Details: Point collar, button front, long sleeves, buttoned cuffs, curved hemStyle: ShirtFit: Regular"
-    },
-    {
-      "product_id": "BSF610-7Y8-GRY",
-      "title": "Flap Pocket Shirt",
-      "url": "https://cougar.com.pk/products/flap-pocket-shirt-bsf610",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Flap Pocket Shirt",
-      "after": "Gender: BoyDesign Details: Point collar, button front, flap chest pockets, long sleeves, buttoned cuffsStyle: ShirtFit: Regular"
-    },
-    {
-      "product_id": "BSH611-w32-Brn",
-      "title": "Slip-On Cage Sandals",
-      "url": "https://cougar.com.pk/products/slip-on-cage-sandals-bsh611-brn",
-      "kind": "New product",
-      "detail": "Price: PKR 3,999.00; available sizes/options: BSH611-w32-Brn"
-    },
-    {
-      "product_id": "BSH622-w31-Brn",
-      "title": "Contrast Lace-Up Sneakers",
-      "url": "https://cougar.com.pk/products/contrast-lace-up-sneakers-bsh622",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Contrast Lace-Up Sneakers",
-      "after": "Gender: BoyDesign Details: Slip-on with contrast elastic laces, padded collar, rubber soleStyle: Sneakers"
-    },
-    {
-      "product_id": "BSH623-w31-nvy",
-      "title": "Striped Sneakers",
-      "url": "https://cougar.com.pk/products/striped-sneakers-bsh623",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Striped Sneakers",
-      "after": "Gender: BoyDesign Details: Hook and loop strap, side stripe detail, padded collar, gum soleStyle: Sneakers"
-    },
-    {
-      "product_id": "BSW538-910-RED",
-      "title": "Garment Dyed Sweatshirt",
-      "url": "https://cougar.com.pk/products/garment-dyed-sweatshirt-bsw538",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Crew neck, drop shoulders, garment-dyed wash, ribbed cuffs and hemStyle: SweatshirtFit: Oversized"
-    },
-    {
-      "product_id": "BSW539-7Y8-SKY",
-      "title": "Character Printed Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/character-printed-fleece-sweatshirt-bsw539",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Character Printed Fleece Sweatshirt",
-      "after": "Gender: BoyDesign Details: Crew neck, character print at front, ribbed cuffs and hemStyle: SweatshirtFit: RegularFabric: Fleece"
-    },
-    {
-      "product_id": "BSW540-7Y8-SND",
-      "title": "Terry Striped Sweatshirt",
-      "url": "https://cougar.com.pk/products/terry-striped-sweatshirt-bsw540",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Terry Striped Sweatshirt",
-      "after": "Gender: BoyDesign Details: Crew neck, all-over stripes, badge at chest, ribbed cuffs and hemStyle: SweatshirtFabric: Terry"
-    },
-    {
-      "product_id": "BSW601-7Y8-SND",
-      "title": "Fleece Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/bsw601-snd",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Fleece Graphic Sweatshirt",
-      "after": "Gender: BoyDesign Details: Crew neck, text and graphic print at front, label at sleeve, ribbed cuffs and hemStyle: Sweatshirt"
-    },
-    {
-      "product_id": "BSW607-2Y3-OLV",
-      "title": "Basic Quarter Zip Sweatshirt",
-      "url": "https://cougar.com.pk/products/bsw607-olv",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Basic Quarter Zip Sweatshirt",
-      "after": "Gender: BoyDesign Details: Mock neck, quarter zip, patch at hem, ribbed cuffs and hemStyle: Sweatshirt"
-    },
-    {
-      "product_id": "BSW626-2Y3-MST",
-      "title": "All-Over Printed Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/all-over-printed-terry-sweatshirt-bsw626",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "All-Over Printed Terry Sweatshirt",
-      "after": "Gender: BoyDesign Details: Crew neck, all-over print, ribbed cuffs and hemStyle: SweatshirtFabric: Terry"
-    },
-    {
-      "product_id": "BSW627-2Y3-BLK",
-      "title": "Graphic Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/graphic-fleece-sweatshirt-bsw627",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Graphic Fleece Sweatshirt",
-      "after": "Gender: BoyDesign Details: Crew neck, contrast stripe tape and badge at shoulder, ribbed cuffs and hemStyle: SweatshirtFabric: Fleece"
-    },
-    {
-      "product_id": "BTE603-12Y-BLU",
-      "title": "Graphic Terry Trousers",
-      "url": "https://cougar.com.pk/products/graphic-terry-trousers-bte603-blu",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "BTE628-7Y8-GRN",
-      "title": "Jogger Fit Trousers",
-      "url": "https://cougar.com.pk/products/jogger-fit-trousers-bte628",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Jogger Fit Trousers",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, straight legStyle: TrousersFit: Jogger"
-    },
-    {
-      "product_id": "BTE629-7Y8-KHA",
-      "title": "Jogger Fit Trousers",
-      "url": "https://cougar.com.pk/products/jogger-fit-trousers-bte629",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Jogger Fit Trousers",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, straight legStyle: TrousersFit: Jogger"
-    },
-    {
-      "product_id": "BTF501-7Y8-TEA",
-      "title": "Pleated Trousers",
-      "url": "https://cougar.com.pk/products/pleated-trousers-btf501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Pleated Trousers",
-      "after": "Gender: BoyDesign Details: Front pleats, side pockets, wide straight legStyle: TrousersFit: Relaxed"
-    },
-    {
-      "product_id": "BTF607-7Y8-LBU",
-      "title": "Denim Jogger Pants",
-      "url": "https://cougar.com.pk/products/denim-jogger-pants-btf607",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Denim Jogger Pants",
-      "after": "Gender: BoyDesign Details: Elasticated waist, side pockets, light wash denim, elasticated cuffsStyle: Jogger PantsFit: JoggerFabric: Denim"
-    },
-    {
-      "product_id": "BTF609-7Y8-OFW",
-      "title": "Cargo Straight Trousers",
-      "url": "https://cougar.com.pk/products/cargo-straight-trousers-btf609",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Cargo Straight Trousers",
-      "after": "Gender: BoyDesign Details: Button and zip fly, side pockets, cargo flap pockets, straight legStyle: Cargo Trousers"
-    },
-    {
-      "product_id": "BTF610-7Y8-BRN",
-      "title": "Cargo Straight Trousers",
-      "url": "https://cougar.com.pk/products/cargo-straight-trousers-btf610",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Cargo Straight Trousers",
-      "after": "Gender: BoyDesign Details: Button and zip fly, side pockets, cargo flap pockets, straight legStyle: Cargo Trousers"
-    },
-    {
-      "product_id": "BTW513-7Y8-GRN",
-      "title": "Printed Brushed-Inside Trousers",
-      "url": "https://cougar.com.pk/products/printed-brushed-inside-trousers-btw513",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Printed Brushed-Inside Trousers",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, graphic print on leg, cuffed hemStyle: TrousersFit: Regular"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3525.webp?v=1795158036"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BTW604-7Y8-BLU_2_copy.webp?v=1796651922"
+      ]
     },
     {
       "product_id": "BTW609-7Y8-LTO",
       "title": "Fleece Knitted Joggers",
       "url": "https://cougar.com.pk/products/fleece-knitted-joggers-btw609",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Fleece Knitted Joggers",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, ribbed cuffsStyle: JoggersFabric: Fleece"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3681.webp?v=1793195208"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BTW609-7Y8-LTO_2_copy.webp?v=1796651948"
+      ]
     },
     {
-      "product_id": "BTW617-2Y3-LTO",
-      "title": "Fleece Trousers",
-      "url": "https://cougar.com.pk/products/fleece-trousers-btw617",
+      "product_id": "BTW612-7Y8-AGY",
+      "title": "Run Around Joggers",
+      "url": "https://cougar.com.pk/products/run-around-joggers-btw612",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Fleece Trousers",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, ribbed cuffsStyle: TrousersFabric: Fleece"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3702copy.webp?v=1793344737"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/BTW612-7Y8-AGY_1_copy.webp?v=1796652009"
+      ]
     },
     {
-      "product_id": "CJF504-2Y3-GRY",
-      "title": "Slim Chino Pants",
-      "url": "https://cougar.com.pk/products/slim-chino-pants-cjf504",
+      "product_id": "CJF601-7Y8-BEI",
+      "title": "Pleated Front Chino Pants",
+      "url": "https://cougar.com.pk/products/pleated-front-chino-pants-cjf601",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Slim Chino Pants",
-      "after": "Gender: BoyDesign Details: Slant side pockets, button and zip fly, belt loopsStyle: Chino PantsFit: Slim"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1221.webp?v=1791892524"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/CJF601-7Y8-BEI_3_copy.webp?v=1796652069"
+      ]
     },
     {
       "product_id": "CJF602-7Y8-BRN",
       "title": "Basic Regular Chino Pants",
       "url": "https://cougar.com.pk/products/cjf602-brn",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Basic Regular Chino Pants",
-      "after": "Gender: BoyDesign Details: Slant side pockets, button and zip fly, belt loops, back welt pocketStyle: Chino PantsFit: Regular"
-    },
-    {
-      "product_id": "DE2623-w30-BLU",
-      "title": "Baggy Fit Jeans",
-      "url": "https://cougar.com.pk/products/baggy-fit-jeans-de2623",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "DF2514-w30-BLK",
-      "title": "Skinny Jeans",
-      "url": "https://cougar.com.pk/products/skinny-jeans-df2514",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN DENIM PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, faded black washStyle: JeansFit: SkinnyFabric: Denim"
-    },
-    {
-      "product_id": "DF2515-w30-DBL",
-      "title": "Skinny Fit Jeans",
-      "url": "https://cougar.com.pk/products/skinny-fit-jeans-df2515",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Skinny Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, dark wash with faded whiskeringStyle: JeansFit: SkinnyFabric: Denim"
-    },
-    {
-      "product_id": "DF2516-w30-LBU",
-      "title": "Skinny Fit Jeans",
-      "url": "https://cougar.com.pk/products/skinny-fit-jeans-df2516",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Skinny Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, light washStyle: JeansFit: SkinnyFabric: Denim"
-    },
-    {
-      "product_id": "DF2517-w30-BLU",
-      "title": "Skinny Jeans",
-      "url": "https://cougar.com.pk/products/skinny-jeans-df2517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN DENIM PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, mid-blue faded washStyle: JeansFit: SkinnyFabric: Denim"
-    },
-    {
-      "product_id": "DF2613-w30-LBU",
-      "title": "Relaxed Fit Jeans",
-      "url": "https://cougar.com.pk/products/df2613-lbu",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Relaxed Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, light tinted wash, wide straight legStyle: JeansFit: RelaxedFabric: Denim"
-    },
-    {
-      "product_id": "DF2615-w30-BLK",
-      "title": "Straight Fit Jeans",
-      "url": "https://cougar.com.pk/products/df2615-blk",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Straight Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, black wash, straight legStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "DF2616-w30-BLU",
-      "title": "Baggy Jeans",
-      "url": "https://cougar.com.pk/products/baggy-jeans-df2616",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Baggy Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, mid-blue faded wash, wide legStyle: JeansFit: BaggyFabric: Denim"
-    },
-    {
-      "product_id": "DF2617-w30-BLU",
-      "title": "Relaxed Fit Jeans",
-      "url": "https://cougar.com.pk/products/relaxed-fit-jeans-df2617",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Relaxed Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, dark wash, straight relaxed legStyle: JeansFit: RelaxedFabric: Denim"
-    },
-    {
-      "product_id": "DF2618-w30-LBU",
-      "title": "Relaxed Fit Jeans",
-      "url": "https://cougar.com.pk/products/relaxed-fit-jeans-df2618",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Relaxed Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, back waist patch, mid-blue washStyle: JeansFit: RelaxedFabric: Denim"
-    },
-    {
-      "product_id": "DF2619-w30-LBU",
-      "title": "Baggy Fit Jeans",
-      "url": "https://cougar.com.pk/products/baggy-fit-jeans-df2619",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Baggy Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, dark faded wash, wide legStyle: JeansFit: BaggyFabric: Denim"
-    },
-    {
-      "product_id": "DF2620-w30-BLU",
-      "title": "Skinny Fit Jeans",
-      "url": "https://cougar.com.pk/products/skinny-fit-jeans-df2620",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Skinny Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, dark wash with whiskeringStyle: JeansFit: SkinnyFabric: Denim"
-    },
-    {
-      "product_id": "DF2622-w30-NVY",
-      "title": "Skinny Fit Jeans",
-      "url": "https://cougar.com.pk/products/skinny-fit-jeans-df2622",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Skinny Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, dark rinse washStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "DF2624-w30-BLU",
-      "title": "Skinny Ripped Jeans",
-      "url": "https://cougar.com.pk/products/skinny-ripped-jeans-df2624",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 98% Cotton, 2% Elastane",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, back waist patch, faded wash with light distressingStyle: JeansFit: SkinnyFabric: DenimComposition: 98% Cotton, 2% Elastane"
-    },
-    {
-      "product_id": "DF2625-w30-SBU",
-      "title": "Skinny Fit Jeans",
-      "url": "https://cougar.com.pk/products/skinny-fit-jeans-df2625",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 98% Cotton, 02% Elastane",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, light faded washStyle: JeansFit: SkinnyFabric: DenimComposition: 98% Cotton, 2% Elastane"
-    },
-    {
-      "product_id": "DF2626-w30-LBU",
-      "title": "Straight Fit Jeans",
-      "url": "https://cougar.com.pk/products/straight-fit-jeans-df2626",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Straight Fit Jeans",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, mid-blue faded washStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "DJE606-7Y8-GRY",
-      "title": "Slim Fit Jeans",
-      "url": "https://cougar.com.pk/products/slim-fit-jeans-dje606",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Slim Fit Jeans",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loops, grey acid washStyle: JeansFit: SlimFabric: Denim"
-    },
-    {
-      "product_id": "DJE607-2Y3-BLK",
-      "title": "Balloon Jeans",
-      "url": "https://cougar.com.pk/products/balloon-jeans-dje607",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Balloon Jeans",
-      "after": "Gender: BoyDesign Details: Elasticated waist, side pockets, black wash, balloon leg with cuffed hemStyle: JeansFit: BalloonFabric: Denim"
-    },
-    {
-      "product_id": "DJE608-7Y8-BLU",
-      "title": "Straight Jeans",
-      "url": "https://cougar.com.pk/products/straight-jeans-dje608",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Straight Jeans",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loops, mid-blue washStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "DJF502-7Y8-NVY",
-      "title": "Balloon Fit Jeans",
-      "url": "https://cougar.com.pk/products/balloon-fit-jeans-djf502",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Balloon Fit Jeans",
-      "after": "Gender: BoyDesign Details: Button and zip fly, side pockets, belt loops, dark wash, balloon legStyle: JeansFit: BalloonFabric: Denim"
-    },
-    {
-      "product_id": "DJF510-10Y-BLK",
-      "title": "Drawstring Jeans",
-      "url": "https://cougar.com.pk/products/drawstring-jeans-djf510",
-      "kind": "New product",
-      "detail": "Price: PKR 1,999.00; available sizes/options: DJF510-10Y-BLK"
-    },
-    {
-      "product_id": "DJF510-7Y8-BLK",
-      "title": "Drawstring Jeans",
-      "url": "https://cougar.com.pk/products/drawstring-jeans-djf510",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "DJF601-2Y3-BLU",
-      "title": "Straight Fit Jeans",
-      "url": "https://cougar.com.pk/products/straight-fit-jeans-djf601",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 100% Cotton",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loops, mid-blue faded washStyle: JeansFit: StraightFabric: DenimComposition: 100% Cotton"
-    },
-    {
-      "product_id": "DJF603-7Y8-BLK",
-      "title": "Balloon Fit Jeans",
-      "url": "https://cougar.com.pk/products/balloon-fit-jeans-djf603",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Balloon Fit Jeans",
-      "after": "Gender: BoyDesign Details: Button and zip fly, side pockets, belt loops, black wash, balloon legStyle: JeansFit: BalloonFabric: Denim"
-    },
-    {
-      "product_id": "DJF604-7Y8-LTO",
-      "title": "Barrel Fit Jeans",
-      "url": "https://cougar.com.pk/products/djf604-lto",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Barrel Fit Jeans",
-      "after": "Design Details: Button and zip fly, side pockets, belt loops, curved barrel legStyle: JeansFit: BarrelFabric: Denim"
-    },
-    {
-      "product_id": "DJF608-7Y8-BLK",
-      "title": "Balloon Fit Jeans",
-      "url": "https://cougar.com.pk/products/balloon-fit-jeans-djf608",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Balloon Fit Jeans",
-      "after": "Gender: BoyDesign Details: Elasticated drawstring waist, side pockets, black wash, balloon legStyle: JeansFit: BalloonFabric: Denim"
-    },
-    {
-      "product_id": "DJF609-7Y8-BLU",
-      "title": "Straight FIt Jeans",
-      "url": "https://cougar.com.pk/products/straight-fit-jeans-djf609",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Straight FIt Jeans",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loops, vintage tinted wash, wide straight legStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "DJF611-7Y8-BLU",
-      "title": "Straight Fit Jeans",
-      "url": "https://cougar.com.pk/products/straight-fit-jeans-djf611",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Straight Fit Jeans",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loops, mid-blue wash, wide straight legStyle: JeansFit: StraightFabric: Denim"
-    },
-    {
-      "product_id": "FF2506-w30-GEY",
-      "title": "Slim 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/slim-5-pockets-pants-ff2506",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN BASIC 5 POCKETS PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, slim legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FF2507-w30-CML",
-      "title": "Slim 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/slim-5-pockets-pants-ff2507",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN BASIC 5 POCKETS PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, slim legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FF2508-w30-Cho",
-      "title": "Slim Fit 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/slim-fit-5-pockets-pants-ff2508",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN BASIC 5 POCKETS PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, slim legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FF2509-w30-CML",
-      "title": "Slim Fit 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/slim-fit-5-pockets-pants-ff2509",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "MEN BASIC 5 POCKETS PANT",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, slim legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FF2510-w30-STO",
-      "title": "Tapered 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/tapered-5-pockets-pants-ff2510",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Tapered 5 Pockets Pants",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, tapered legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FF2511-w30-OLV",
-      "title": "Tapered 5 Pockets Pants",
-      "url": "https://cougar.com.pk/products/tapered-5-pockets-pants-ff2511",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Tapered 5 Pockets Pants",
-      "after": "Design Details: Five-pocket styling, button and zip fly, belt loops, tapered legStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FJF503-2Y3-BRN",
-      "title": "Basic 5-Pocket Pants",
-      "url": "https://cougar.com.pk/products/basic-5-pocket-pants-fjf503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Basic 5-Pocket Pants",
-      "after": "Gender: BoyDesign Details: Five-pocket styling, button and zip fly, belt loopsStyle: 5 Pocket PantsFit: Slim"
-    },
-    {
-      "product_id": "FTE614-00L-WHT",
-      "title": "Pleated Blouse With Lace Trims",
-      "url": "https://cougar.com.pk/products/ruffle-blouse-fte614",
-      "kind": "New product",
-      "detail": "Price: PKR 2,999.00; available sizes/options: FTE614-00L-WHT"
-    },
-    {
-      "product_id": "FTE614-00M-WHT",
-      "title": "Pleated Blouse With Lace Trims",
-      "url": "https://cougar.com.pk/products/ruffle-blouse-fte614",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "FTE631-0XS-MST",
-      "title": "Printed Long Dress",
-      "url": "https://cougar.com.pk/products/printed-long-dress",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "GCT602-2Y3-COF",
-      "title": "Snowdrop Fur Trim Coat",
-      "url": "https://cougar.com.pk/products/gct602-cof",
-      "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_6731.webp?v=1795176994"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3245.webp?v=1792845653"
       ],
       "after": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_6731A_05375190-68c5-4484-8c68-658d0ecab37c.webp?v=1796640030"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/CJF602-7Y8-BRN_3_copy.webp?v=1796652097"
       ]
     },
     {
-      "product_id": "GDE611-2Y3-BLU",
-      "title": "Embroidered Melody Jeans",
-      "url": "https://cougar.com.pk/products/embroidered-melody-jeans-gde611",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "product_id": "DF2603-w30-BLU",
+      "title": "Straight Jeans",
+      "url": "https://cougar.com.pk/products/df2603-blu",
+      "kind": "New product",
+      "detail": "Price: PKR 4,549.00; available sizes/options: DF2603-w30-BLU"
     },
     {
-      "product_id": "GET619-7Y8-PNK",
-      "title": "Striped Shirt",
-      "url": "https://cougar.com.pk/products/striped-shirt-get619",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "product_id": "DF2613-w30-BLU",
+      "title": "Vintage Wash Relaxed Jeans",
+      "url": "https://cougar.com.pk/products/df2613-blu",
+      "kind": "New product",
+      "detail": "Price: PKR 4,899.00; available sizes/options: DF2613-w30-BLU"
+    },
+    {
+      "product_id": "DF2620-w30-LBU",
+      "title": "Skinny Fit Jeans",
+      "url": "https://cougar.com.pk/products/df2620-lbu",
+      "kind": "New product",
+      "detail": "Price: PKR 4,899.00; available sizes/options: DF2620-w30-LBU"
+    },
+    {
+      "product_id": "DF2622-w30-NVY",
+      "title": "Straight Fit Jeans",
+      "url": "https://cougar.com.pk/products/straight-fit-jeans",
+      "kind": "Product updated",
+      "detail": "title: Skinny Fit Jeans → Straight Fit Jeans",
+      "field": "title",
+      "before": "Skinny Fit Jeans",
+      "after": "Straight Fit Jeans"
+    },
+    {
+      "product_id": "DF2622-w30-NVY",
+      "title": "Straight Fit Jeans",
+      "url": "https://cougar.com.pk/products/straight-fit-jeans",
+      "kind": "Product updated",
+      "detail": "handle: skinny-fit-jeans-df2622 → straight-fit-jeans",
+      "field": "handle",
+      "before": "skinny-fit-jeans-df2622",
+      "after": "straight-fit-jeans"
     },
     {
       "product_id": "GET619-910-PNK",
       "title": "Striped Shirt",
       "url": "https://cougar.com.pk/products/striped-shirt-get619",
-      "kind": "New product",
-      "detail": "Price: PKR 1,649.00; available sizes/options: GET619-910-PNK"
-    },
-    {
-      "product_id": "GFE601-3Y4-PNK",
-      "title": "Graphic Dress",
-      "url": "https://cougar.com.pk/products/graphic-dress-gfe601",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GFE601-4Y5-PNK",
-      "title": "Graphic Dress",
-      "url": "https://cougar.com.pk/products/graphic-dress-gfe601",
-      "kind": "New product",
-      "detail": "Price: PKR 949.00; available sizes/options: GFE601-4Y5-PNK"
-    },
-    {
-      "product_id": "GFE603-2Y3-BUE",
-      "title": "Butterfly Printed Dress",
-      "url": "https://cougar.com.pk/products/butterfly-printed-dress-gfe603",
+      "product_id": "GET625-3Y4-BUE",
+      "title": "Denim Bow Dress",
+      "url": "https://cougar.com.pk/products/denim-bow-dress-get625",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GFE603-3Y4-BUE",
-      "title": "Butterfly Printed Dress",
-      "url": "https://cougar.com.pk/products/butterfly-printed-dress-gfe603",
+      "product_id": "GET625-5Y6-BUE",
+      "title": "Denim Bow Dress",
+      "url": "https://cougar.com.pk/products/denim-bow-dress-get625",
       "kind": "New product",
-      "detail": "Price: PKR 949.00; available sizes/options: GFE603-3Y4-BUE"
+      "detail": "Price: PKR 1,649.00; available sizes/options: GET625-5Y6-BUE"
     },
     {
-      "product_id": "GFT638-2Y3-PNK",
-      "title": "Flap Pocket Velvet Shirt",
-      "url": "https://cougar.com.pk/products/flap-pocket-velvet-jacket-gft638",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "GHD501-7Y8-LTG",
-      "title": "Champs Elysees Pullover Hoodie",
-      "url": "https://cougar.com.pk/products/champs-elysees-hoodie-ghd501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Raglan sleeves, front text print, ribbed cuffs and hem Style: HoodieColor: GreenFabric: Terry"
-    },
-    {
-      "product_id": "GHD504-7Y8-BEI",
-      "title": "Boba Graphic Hoodie",
-      "url": "https://cougar.com.pk/products/boba-graphic-hoodie-ghd504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed cuffs, and hem, graphic print at frontStyle: HoodieColor: BeigeFabric: TerryComposition: 60% Cotton, 40% Polyester"
-    },
-    {
-      "product_id": "GHD505-7Y8-PNK",
-      "title": "Rhinestone Star Hoodie",
-      "url": "https://cougar.com.pk/products/rhinestone-star-hoodie-ghd505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Rhinestone-embellished, ribbed cuffs and hem, full sleevesStyle: HoodieColor: PinkFabric: Terry"
-    },
-    {
-      "product_id": "GHD507-7Y8-GRN",
-      "title": "Text Print Terry Hoodie",
-      "url": "https://cougar.com.pk/products/text-print-terry-hoodie-ghd507",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Hood, rib trims, front graphic print, full sleevesStyle: HoodieColor: Lemon GreenFabric: Terry"
-    },
-    {
-      "product_id": "GHD517-7Y8-DCH",
-      "title": "Back Printed Pullover",
-      "url": "https://cougar.com.pk/products/back-printed-pullover-ghd517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Back graphic print, full sleeves, rib trims, kangaroo pocketsStyle: HoodieFabric: Fleece"
-    },
-    {
-      "product_id": "GJK501-5Y6-LBU",
-      "title": "Heart Printed Denim Jacket",
-      "url": "https://cougar.com.pk/products/heart-printed-denim-jacket-gjk501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Point collar, button front, all-over heart print, flap chest pockets, buttoned cuffsStyle: JacketFit: RegularFabric: Denim"
-    },
-    {
-      "product_id": "GJK506-2Y3-PNK",
-      "title": "Textured Twill Flap Jacket",
-      "url": "https://cougar.com.pk/products/textured-twill-flap-jacket-gjk506",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Point collar, button front, flap patch pockets, long sleeves, straight hemStyle: JacketFabric: Textured Twill"
-    },
-    {
-      "product_id": "GJK510-7Y8-BRN",
-      "title": "Flap Pocket Tweed Jacket",
-      "url": "https://cougar.com.pk/products/wool-mix-jacket-gjk510",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Point collar, button front, flap patch pockets, long sleeves, cropped lengthStyle: JacketFabric: Tweed"
-    },
-    {
-      "product_id": "GJK511-5Y6-PNK",
-      "title": "Fluffy Vest",
-      "url": "https://cougar.com.pk/products/fluffy-vest-gjk511-pnk",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Round neck, open front, sleeveless, plush textureStyle: VestFit: RegularFabric: Plush"
-    },
-    {
-      "product_id": "GJK512-5Y6-FAW",
-      "title": "Zipper Jacket",
-      "url": "https://cougar.com.pk/products/zipper-jacket-gjk512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed collar, zip front, balloon sleeves, ribbed cuffs and hemStyle: Bomber JacketFabric: Tweed"
-    },
-    {
-      "product_id": "GJK516-3Y4-SKN",
-      "title": "Super-Soft Faux Fur Jacket",
-      "url": "https://cougar.com.pk/products/super-soft-faux-fur-jacket-gjk516",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Round neck, hook front, sleeveless, panelled faux furStyle: VestFit: RegularFabric: Faux Fur"
-    },
-    {
-      "product_id": "GJK517-2Y3-BLK",
-      "title": "Flap Pocket Tweed Jacket",
-      "url": "https://cougar.com.pk/products/flap-pocket-tweed-jacket-gjk517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Point collar, button front, flap chest pockets, long sleeves, cropped lengthStyle: JacketFit: RelaxedFabric: Tweed"
-    },
-    {
-      "product_id": "GJK518-3Y4-PNK",
-      "title": "Cordoury Jacket",
-      "url": "https://cougar.com.pk/products/cordoury-jacket-gjk518",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Mock neck, zip front, quilted panels, side pockets, elasticated cuffsStyle: Puffer JacketFit: RelaxedFabric: Corduroy"
-    },
-    {
-      "product_id": "GJK519-7Y8-NVY",
-      "title": "Denim Jacket",
-      "url": "https://cougar.com.pk/products/denim-jacket-gjk519",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Collarless round neck, button front, patch pockets, long sleevesStyle: JacketFit: RegularFabric: Denim"
-    },
-    {
-      "product_id": "GJK520-5Y6-BEI",
-      "title": "Plush Vest",
-      "url": "https://cougar.com.pk/products/plush-vest-gjk520",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Round neck, open front, sleeveless, panelled plushStyle: VestFit: RegularFabric: Plush"
-    },
-    {
-      "product_id": "GJK523-02Y-WHT",
-      "title": "Zippered Corduroy Jacket",
-      "url": "https://cougar.com.pk/products/zippered-corduroy-jacket-gjk523",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Point collar, zip front, flap chest pockets with buttons, long sleevesStyle: JacketFabric: Corduroy"
-    },
-    {
-      "product_id": "GSCK15-030-CWK",
+      "product_id": "GSCK17-030-BGO",
       "title": "Pack of 3 Short Crew Socks",
-      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck15-cwk",
+      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck18",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GSCK19-030-BGB",
+      "product_id": "GSCK17-038-BGO",
       "title": "Pack of 3 Short Crew Socks",
-      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck19-bgb",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck18",
+      "kind": "New product",
+      "detail": "Price: PKR 399.00; available sizes/options: GSCK17-038-BGO"
     },
     {
       "product_id": "GSCK27-1Y4-FRZ",
       "title": "Color Block Striped Socks",
-      "url": "https://cougar.com.pk/products/color-block-striped-socks-gsck27-frz?variant=GSCK27-1Y4-FRZ",
-      "kind": "Sold out",
-      "detail": "GSCK27-1Y4-FRZ"
-    },
-    {
-      "product_id": "GSCK28-1Y4-CWH",
-      "title": "Ribbed Socks",
-      "url": "https://cougar.com.pk/products/ribbed-socks-gsck28-cwh",
+      "url": "https://cougar.com.pk/products/color-block-striped-socks-gsck27-frz",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GSCK29-1Y4-BEI",
-      "title": "Cherry Knit Ankle Socks",
-      "url": "https://cougar.com.pk/products/cherry-knit-ankle-socks-gsck29-bei",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "GSH635-w25-Sil",
-      "title": "Puffer Ankle Boots",
-      "url": "https://cougar.com.pk/products/puffer-ankle-boots-gsh635",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-sh_1.webp?v=1795760831"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-sh_1_f3d36747-39bb-4fe2-9975-f2a16a81330c.webp?v=1796641126"
-      ]
-    },
-    {
-      "product_id": "GSK625-2Y3-PLM",
-      "title": "Skirt With Flap Detail",
-      "url": "https://cougar.com.pk/products/skirt-with-flap-detail-gsk625",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "GSW505-910-GRY",
-      "title": "Jacquard Sweater",
-      "url": "https://cougar.com.pk/products/jacquard-sweater-gsw505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, full sleeves, rib trims, contrast circle knitStyle: SweaterFit: RelaxedFabric: Acrylic"
-    },
-    {
-      "product_id": "GSW515-2Y3-MST",
-      "title": "Textured Crew Neck Sweater",
-      "url": "https://cougar.com.pk/products/textured-crew-neck-sweater-gsw515",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Rib trims at collar, hem, and cuffs, textured knitStyle: SweaterFit: RelaxedComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "GSW517-910-BRN",
-      "title": "Short Sleeved Cardigan",
-      "url": "https://cougar.com.pk/products/short-sleeved-cardigan-gsw517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Spread collar, rib trims at collar, hem, and cuffs, cable knit, front button closureStyle: CardiganFit: RelaxedComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "GSW527-02Y-FRZ",
-      "title": "Argyle Pattern Knit Cardigan",
-      "url": "https://cougar.com.pk/products/argyle-pattern-knit-cardigan-gsw527",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: V-neck, front button closure, full sleeves, rib trimsStyle: CardiganFit: Regular"
-    },
-    {
-      "product_id": "GSW530-7Y8-CGN",
-      "title": "Crew Neck Sweater",
-      "url": "https://cougar.com.pk/products/crew-neck-sweater-gsw530",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "GSW530-910-CGN",
-      "title": "Crew Neck Sweater",
-      "url": "https://cougar.com.pk/products/crew-neck-sweater-gsw530",
+      "product_id": "GSH624-w26-Bei",
+      "title": "Velvet Bow Mary Janes",
+      "url": "https://cougar.com.pk/products/gsh624-bei",
       "kind": "New product",
-      "detail": "Price: PKR 2,149.00; available sizes/options: GSW530-910-CGN"
+      "detail": "Price: PKR 4,549.00; available sizes/options: GSH624-w26-Bei"
     },
     {
-      "product_id": "GSW534-7Y8-PRP",
-      "title": "Frilled Cardigan",
-      "url": "https://cougar.com.pk/products/frilled-cardigan-gsw534",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Round neck with button closure, frilled detailing, full sleeves, front openStyle: CardiganFit: Regular"
-    },
-    {
-      "product_id": "GSW536-7Y8-PRP",
-      "title": "Short Sleeved Cardigan",
-      "url": "https://cougar.com.pk/products/short-sleeved-cardigan-gsw536",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Short Sleeved Cardigan",
-      "after": "Gender: GirlDesign Details: Polo collar, button front, short sleeves, textured knit, ribbed cuffs and hemStyle: CardiganFit: Relaxed"
-    },
-    {
-      "product_id": "GSW545-2Y3-BUE",
-      "title": "Button-Up Cardigan",
-      "url": "https://cougar.com.pk/products/button-up-cardigan-gsw545",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, full sleeves, front contrast button closure, small embroidered badge at chest, rib trimsStyle: CardiganFit: RelaxedFabric: Soft Yarn Blend"
-    },
-    {
-      "product_id": "HD2504-00S-LTS",
-      "title": "Basic Drawcord Hoodie",
-      "url": "https://cougar.com.pk/products/basic-drawcord-hoodie-hd2504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, kangaroo pockets, ribbed cuffs and hemStyle: HoodieFit: RelaxedFabric: Fleece"
-    },
-    {
-      "product_id": "HD2511-00S-PNK",
-      "title": "Sage Valley Hoodie",
-      "url": "https://cougar.com.pk/products/sage-valley-hoodie-hd2511",
+      "product_id": "GSH630-w31-Wht",
+      "title": "Retro Stripe Sneakers",
+      "url": "https://cougar.com.pk/products/gsh630-wht",
       "kind": "New product",
-      "detail": "Price: PKR 3,149.00; available sizes/options: HD2511-00S-PNK"
+      "detail": "Price: PKR 5,249.00; available sizes/options: GSH630-w31-Wht"
     },
     {
-      "product_id": "HD2511-0XL-PNK",
-      "title": "Sage Valley Hoodie",
-      "url": "https://cougar.com.pk/products/sage-valley-hoodie-hd2511",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "product_id": "JF2619-w26-BLU",
+      "title": "Off-Duty Panel Jeans",
+      "url": "https://cougar.com.pk/products/jf2619-blu",
+      "kind": "New product",
+      "detail": "Price: PKR 4,409.00; available sizes/options: JF2619-w26-BLU"
     },
     {
-      "product_id": "HD2512-00S-OFW",
-      "title": "Oversized Graphic Hoodie",
-      "url": "https://cougar.com.pk/products/oversized-graphic-hoodie-hd2512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, ribbed cuffs and hem, full sleeves, pockets, graphic print at front and backStyle: Pullover HoodieFit: OversizedFabric: Fleece"
+      "product_id": "JKJ618-7Y8-OFW",
+      "title": "Flap Pocket Corduroy Jacket",
+      "url": "https://cougar.com.pk/products/jkj618-ofw",
+      "kind": "New product",
+      "detail": "Price: PKR 4,549.00; available sizes/options: JKJ618-7Y8-OFW"
     },
     {
-      "product_id": "HD2517-00S-WHT",
-      "title": "Bloom Index Fleece Hoodie",
-      "url": "https://cougar.com.pk/products/bloom-index-fleece-hoodie-hd2517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Back printed, kangaroo pocket, ribbed cuffs and hemStyle: Pullover HoodieFit: RelaxedFabric: Fleece"
-    },
-    {
-      "product_id": "HD2520-00S-OFW",
-      "title": "Relaxed Hoodie",
-      "url": "https://cougar.com.pk/products/relaxed-hoodie-hd2520",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed cuffs and hem, kangaroo pocket, contrast text print at front, graphic print at backStyle: Pullover HoodieFit: RelaxedFabric: Fleece"
-    },
-    {
-      "product_id": "HD2522-00S-WHT",
-      "title": "Relaxed Fleece Zipper",
-      "url": "https://cougar.com.pk/products/relaxed-fleece-zipper-hd2522",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, ribbed cuffs and hem, full sleeves, pockets, front zipperStyle: Zipper HoodieFit: RelaxedFabric: Fleece"
-    },
-    {
-      "product_id": "HD2524-00S-LGY",
-      "title": "Basic Zipper Hoodie",
-      "url": "https://cougar.com.pk/products/basic-zipper-hoodie-hd2524",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, ribbed cuffs and hem, full sleeves, pockets, front zipperStyle: Zipper HoodieFit: RelaxedFabric: Interlock"
-    },
-    {
-      "product_id": "HD2525-00S-NVY",
-      "title": "Basic Zipper Hoodie",
-      "url": "https://cougar.com.pk/products/basic-zipper-hoodie-hd2525",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, ribbed cuffs and hem, full sleeves, pockets, front zipperStyle: Zipper HoodieFit: RelaxedFabric: Interlock"
-    },
-    {
-      "product_id": "HD2527-00S-OFW",
-      "title": "Basic Zipper Hoodie",
-      "url": "https://cougar.com.pk/products/basic-zipper-hoodie-hd2527",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, ribbed cuffs and hem, full sleeves, pockets, front zipperStyle: Zipper HoodieFit: RelaxedFabric: Interlock"
-    },
-    {
-      "product_id": "HD2534-00S-DIR",
-      "title": "Pullover Hoodie",
-      "url": "https://cougar.com.pk/products/pullover-hoodie-hd2534",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Pullover Hoodie",
-      "after": "Design Details: Hood, drop shoulders, script text print at chest, ribbed cuffs and hemStyle: HoodieFit: Relaxed"
-    },
-    {
-      "product_id": "JKJ541-7Y8-BLK",
-      "title": "Faux Suede Jacket",
-      "url": "https://cougar.com.pk/products/faux-suede-jacket-jkj541",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Collar, button front, side pockets, front flap pocketsStyle: JacketFit: RegularFabric: SuedeComposition: 100% Polyester"
-    },
-    {
-      "product_id": "JKJ546-12Y-BRN",
-      "title": "Raglan Fleece Jacket",
-      "url": "https://cougar.com.pk/products/mock-neck-raglan-jacket-jkj546",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Mock neck, front zip closure, raglan sleeves, ribbed cuffs and hemStyle: JacketFit: RegularFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "JKJ610-2Y3-BLK",
-      "title": "Cosy Trim Hooded Jacket",
-      "url": "https://cougar.com.pk/products/cosy-trim-hooded-jacket-jkj610",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0001_IMG_6751.webp?v=1795177403"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0001_IMG_6751_05918c7b-8143-43ce-8797-28ebd15c05ad.webp?v=1796639923"
-      ]
-    },
-    {
-      "product_id": "JKJ610-2Y3-BRN",
-      "title": "Cosy Trim Hooded Jacket",
-      "url": "https://cougar.com.pk/products/cosy-trim-hooded-jacket-jkj610-brn",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0000_IMG_6755.webp?v=1795177326"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0000_IMG_6755copy-a.webp?v=1796639933"
-      ]
-    },
-    {
-      "product_id": "JM2503-00M-GRY",
-      "title": "Zipper Sleeveless Jacket",
-      "url": "https://cougar.com.pk/products/zipper-sleeveless-jacket-jm2503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Sleek grey parachute jacket with quilted construction, sleeveless, mock neck, and functional chest pockets. Made from 100% polyester for durability and easy care.",
-      "after": "Design Details: Mock neck, quilted, pockets, sleeveless, chest inseam pocketStyle: JacketFit: RegularFabric: ParachuteComposition: 100% Polyester"
-    },
-    {
-      "product_id": "JM2529-00M-BEI",
-      "title": "Sleek Bomber Jacket",
-      "url": "https://cougar.com.pk/products/bomber-zipper-jacket-jm2529",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "A versatile beige bomber in durable parachute polyester. The mandarin collar and raglan sleeves create a polished look, enhanced by functional side pockets, front zip fastening, and ribbed cuffs for a tailored finish.",
-      "after": "Design Details: Mandarin collar, raglan sleeves, front zip-up, side pockets, cuffed sleevesStyle: JacketFit: RegularFabric: ParachuteComposition: 100% Polyester"
-    },
-    {
-      "product_id": "JM2531-00M-BEI",
-      "title": "Cotton Bomber Jacket",
-      "url": "https://cougar.com.pk/products/bomber-jacket-jm2531",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mandarin collar, front zip-up, side pockets, ribbed trimsStyle: JacketFit: RegularFabric: CottonComposition: 100% Cotton"
-    },
-    {
-      "product_id": "JM2536-00M-BLK",
-      "title": "Faux Fur Hooded Jacket",
-      "url": "https://cougar.com.pk/products/faux-fur-hooded-jacket-jm2536",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Faux fur trimmed hood, hidden button and zip placket, side pocketsStyle: JacketFit: RegularComposition: 100% Polyester"
-    },
-    {
-      "product_id": "JM2537-00M-BLU",
-      "title": "Cotton Bomber Jacket",
-      "url": "https://cougar.com.pk/products/bomber-jacket-jm2537",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mandarin collar, side pockets, ribbed cuffs and hem, full sleevesStyle: JacketFit: RegularFabric: Cotton"
-    },
-    {
-      "product_id": "JM2539-00M-KHK",
-      "title": "Cotton Jacket",
-      "url": "https://cougar.com.pk/products/ribbed-trimmed-jacket-jm2539",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Khaki cotton jacket with mock neck and snap button closure. Features ribbed cuffs and hem, full sleeves, and practical side pockets for everyday wear.",
-      "after": "Design Details: Mock neck with snap buttons, side pockets, ribbed cuffs and hem, full sleevesStyle: JacketFit: RegularFabric: Cotton"
-    },
-    {
-      "product_id": "JM2540-00M-WHT",
-      "title": "Cotton Jacket With Drawstring Hood",
-      "url": "https://cougar.com.pk/products/cotton-jacket-with-drawstring-hood-jm2540",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Drawstring hood, side pockets, ribbed cuffs and hem, full sleevesStyle: JacketFit: RegularFabric: CottonComposition: 100% Cotton"
-    },
-    {
-      "product_id": "JM2554-00M-BEI",
-      "title": "Paneled Bomber Jacket",
-      "url": "https://cougar.com.pk/products/paneled-bomber-jacket-jm2554",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mock neck, side patch pockets, ribbed cuffs and hem, full sleevesStyle: JacketFit: RegularFabric: ParachuteComposition: 100% Polyester"
-    },
-    {
-      "product_id": "JM2578-00M-BRN",
-      "title": "PU Jacket With Web-Details",
-      "url": "https://cougar.com.pk/products/faux-leather-jacket-with-web-details-jm2578",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Sleek brown PU jacket featuring a mock neck with snap tab closure, full sleeves, and distinctive web detailing along the collar, cuffs, and hemline. Functional front flap pockets provide convenient storage.",
-      "after": "Design Details: Mock neck with snap tab, front flap pockets, full sleeves, web detailing at collar, cuffs and hemlineStyle: JacketFit: RegularFabric: PUComposition: 100% Polyester"
+      "product_id": "JM2617-00S-BLK",
+      "title": "Downtown Zip Jacket",
+      "url": "https://cougar.com.pk/products/jm2617-blk",
+      "kind": "New product",
+      "detail": "Price: PKR 5,599.00; available sizes/options: JM2617-00S-BLK"
     },
     {
       "product_id": "JM2638-00L-BRN",
       "title": "Vintage Suede Jacket",
       "url": "https://cougar.com.pk/products/jm2638-brn",
-      "kind": "New product",
-      "detail": "Price: PKR 13,299.00; available sizes/options: JM2638-00L-BRN"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "JM2638-00M-BRN",
+      "product_id": "JM2638-0XL-BRN",
       "title": "Vintage Suede Jacket",
       "url": "https://cougar.com.pk/products/jm2638-brn",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "LJ2605-00L-LPR",
-      "title": "Interlock Zip-Up Jacket",
-      "url": "https://cougar.com.pk/products/lj2605-lpr",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "LW2601-FSZ-BRN",
-      "title": "Ribbed Knit Leg Warmers",
-      "url": "https://cougar.com.pk/products/lw2601-brn",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "MFC501-00M-BRN",
-      "title": "V-Neck Button-Front Cardigan",
-      "url": "https://cougar.com.pk/products/v-neck-button-front-cardigan-mfc501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: V-neck, front button closure, rib trimsStyle: CardiganFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "MFC502-00M-KHK",
-      "title": "V-Neck Button-Front Cardigan",
-      "url": "https://cougar.com.pk/products/v-neck-button-front-cardigan-mfc502",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: V-neck, front button closure, rib trimsStyle: CardiganFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "MJK523-00M-MEH",
-      "title": "Cropped Bomber Jacket",
-      "url": "https://cougar.com.pk/products/cropped-bomber-jacket-mjk523",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "MSW501-00S-Cho",
-      "title": "Raglan Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-terry-sweatshirt-msw501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, raglan sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW503-00L-BLK",
-      "title": "Basic Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-fleece-sweatshirt-msw503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, full sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW504-00S-LKH",
-      "title": "Raglan Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-fleece-sweatshirt-msw504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, raglan sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW505-00S-BLU",
-      "title": "Relaxed Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/relaxed-graphic-sweatshirt-msw505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, graphic print, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW506-00L-SND",
-      "title": "Relaxed Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/relaxed-sweatshirt-msw506",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, front minimal print, graphic print at back, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW507-00S-YLW",
-      "title": "Basic Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-fleece-sweatshirt-msw507",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, full sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW509-00S-GRN",
-      "title": "Basic Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-fleece-sweatshirt-msw509",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, full sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW510-00S-GRN",
-      "title": "Raglan Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-terry-sweatshirt-msw510",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, raglan sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW512-00S-CWT",
-      "title": "Basic Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-terry-sweatshirt-msw512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW513-0XL-BLU",
-      "title": "Basic Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-terry-sweatshirt-msw513",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW515-00S-DNY",
-      "title": "Oversized Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/oversized-graphic-sweatshirt-msw515",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, contrast graphic print, ribbed cuffs and hemStyle: SweatshirtFit: OversizedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW516-00S-BLU",
-      "title": "Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/graphic-sweatshirt-msw516",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, front graphic text print, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW517-00S-BLK",
-      "title": "Raglan Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-fleece-sweatshirt-msw517",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, raglan sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW518-00L-WIN",
-      "title": "Raglan Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-terry-sweatshirt-msw518",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, raglan sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW519-00M-SND",
-      "title": "Text Print Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/text-print-fleece-sweatshirt-msw519",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, front text print, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW520-00S-BLU",
-      "title": "Relaxed Fit Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/relaxed-fit-terry-sweatshirt-msw520",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, contrasted embroidered text at front, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW521-00L-SND",
-      "title": "Relaxed Embroidered Sweatshirt",
-      "url": "https://cougar.com.pk/products/relaxed-embroidered-sweatshirt-msw521",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, contrast embroidered details at front and back, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW523-00M-WHT",
-      "title": "Quarter Zip Sweatshirt",
-      "url": "https://cougar.com.pk/products/quarter-zip-sweatshirt-msw523",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mock neck, quarter zip, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: FleeceComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW524-00S-SND",
-      "title": "Chess House Interlock Sweatshirt",
-      "url": "https://cougar.com.pk/products/chess-house-interlock-sweatshirt-msw524",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, contrast graphic print at front and back, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: Interlock"
-    },
-    {
-      "product_id": "MSW527-00L-BLK",
-      "title": "Inspire Sweatshirt",
-      "url": "https://cougar.com.pk/products/inspire-sweatshirt-msw527",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Inspire Sweatshirt",
-      "after": "Design Details: Crew neck, script text print at chest, ribbed cuffs and hemStyle: SweatshirtFit: Relaxed"
-    },
-    {
-      "product_id": "MSW528-00S-DIR",
-      "title": "Basic Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-sweatshirt-msw528",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, full sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW529-00S-Sto",
-      "title": "Basic Sweatshirt",
-      "url": "https://cougar.com.pk/products/basic-sweatshirt-msw529",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed crew neck, full sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: TerryComposition: 70% Cotton, 30% Polyester"
-    },
-    {
-      "product_id": "MSW530-00S-WHT",
-      "title": "Chill Error Interlock Sweatshirt",
-      "url": "https://cougar.com.pk/products/chill-error-interlock-sweatshirt-msw530",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed cuffs and hem, text print at frontStyle: SweatshirtFit: RelaxedFabric: InterlockComposition: 90% Cotton, 10% Polyester"
-    },
-    {
-      "product_id": "MSW532-00S-BLK",
-      "title": "Oversized Interlock Sweatshirt",
-      "url": "https://cougar.com.pk/products/interlock-sweatshirt-msw532",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Ribbed cuffs and hem, graphic print at the back, oversized cutStyle: SweatshirtFit: OversizedFabric: InterlockComposition: 90% Cotton, 10% Polyester"
-    },
-    {
-      "product_id": "MSW539-00S-BLK",
-      "title": "Oversized Graphic Fleece Sweatshirt",
-      "url": "https://cougar.com.pk/products/oversized-graphic-fleece-sweatshirt-msw539",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, graphic print, oversized silhouette, ribbed neckline, cuffs and hemlineStyle: SweatshirtFit: Oversized"
-    },
-    {
-      "product_id": "MSW540-00S-MNK",
-      "title": "Mini Ottoman Sweatshirt",
-      "url": "https://cougar.com.pk/products/mini-ottoman-sweatshirt-msw540",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Round neck, full sleeves, mini ottoman knit textureStyle: SweatshirtFit: OversizedFabric: Mini Ottoman Knit Cotton"
-    },
-    {
-      "product_id": "MSW543-00S-RED",
-      "title": "Relaxed Quarter Zip Sweatshirt",
-      "url": "https://cougar.com.pk/products/relaxed-quarter-zip-sweatshirt-msw543",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Quarter zip enclosed in a ribbed panel, full sleeves with ribbed cuffsStyle: SweatshirtFit: Relaxed"
-    },
-    {
-      "product_id": "MUW603-00S-NWH",
-      "title": "Pack of 3 Boxers",
-      "url": "https://cougar.com.pk/products/pack-of-3-boxers-muw603-nwh",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "MUW604-00S-NWG",
-      "title": "Pack of 3 Boxers",
-      "url": "https://cougar.com.pk/products/pack-of-3-boxers-muw604-nwg",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "NJG625-3Y4-CRM",
-      "title": "Embroidered Denim Skirt",
-      "url": "https://cougar.com.pk/products/embroidered-denim-skirt-njg625",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "NJG625-4Y5-CRM",
-      "title": "Embroidered Denim Skirt",
-      "url": "https://cougar.com.pk/products/embroidered-denim-skirt-njg625",
       "kind": "New product",
-      "detail": "Price: PKR 1,499.00; available sizes/options: NJG625-4Y5-CRM"
+      "detail": "Price: PKR 13,299.00; available sizes/options: JM2638-0XL-BRN"
     },
     {
-      "product_id": "NJG639-2Y3-BLK",
-      "title": "Checkered Skirt",
-      "url": "https://cougar.com.pk/products/njg639-blk",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "NJG639-3Y4-BLK",
-      "title": "Checkered Skirt",
-      "url": "https://cougar.com.pk/products/njg639-blk",
+      "product_id": "JM2663-00M-GRN",
+      "title": "Fleece Collar Bomber Jacket",
+      "url": "https://cougar.com.pk/products/jm2663-grn",
       "kind": "New product",
-      "detail": "Price: PKR 2,449.00; available sizes/options: NJG639-3Y4-BLK"
+      "detail": "Price: PKR 8,399.00; available sizes/options: JM2663-00M-GRN"
     },
     {
-      "product_id": "PE2622-00S-OLV",
-      "title": "Authentic Embroidered Polo",
-      "url": "https://cougar.com.pk/products/authentic-embroidered-polo-pe2622",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "PE2661-00S-OLV",
-      "title": "Classic Waffle Polo",
-      "url": "https://cougar.com.pk/products/classic-waffle-polo-pe2661",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "PE2672-0XL-WIN",
-      "title": "Embroidered Polo",
-      "url": "https://cougar.com.pk/products/embroidered-polo-pe2672",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "SFG039-FSZ-Cof",
-      "title": "Flap Pocket Zip Sweater",
-      "url": "https://cougar.com.pk/products/flap-pocket-zip-sweater-sfg039",
-      "kind": "Product updated",
-      "detail": "handle: sfg039-cof → flap-pocket-zip-sweater-sfg039",
-      "field": "handle",
-      "before": "sfg039-cof",
-      "after": "flap-pocket-zip-sweater-sfg039"
-    },
-    {
-      "product_id": "SH2501-00M-Cho",
-      "title": "Hooded Sweater",
-      "url": "https://cougar.com.pk/products/hooded-sweater-sh2501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Hooded, full sleeves, straight cut hemStyle: SweaterFit: RelaxedFabric: Acrylic"
-    },
-    {
-      "product_id": "SHK605-00M-GRY",
-      "title": "Half-Zip Shacket",
-      "url": "https://cougar.com.pk/products/shk605-gry",
+      "product_id": "JM2698-00M-BEI",
+      "title": "Tweed Bomber Jacket",
+      "url": "https://cougar.com.pk/products/jm2698-bei",
       "kind": "New product",
-      "detail": "Price: PKR 3,999.00; available sizes/options: SHK605-00M-GRY"
+      "detail": "Price: PKR 10,499.00; available sizes/options: JM2698-00M-BEI"
     },
     {
-      "product_id": "SHK605-00S-GRY",
-      "title": "Half-Zip Shacket",
-      "url": "https://cougar.com.pk/products/shk605-gry",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "SN2501-00M-GHT",
-      "title": "Shawl Neck Knit Sweater",
-      "url": "https://cougar.com.pk/products/shawl-neck-knit-sweater-sn2501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Shawl neck with button, ribbed cuffs and hem, full sleevesStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SN2502-00M-BLK",
-      "title": "Hooded Sweater",
-      "url": "https://cougar.com.pk/products/hooded-sweater-sn2502",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Hood, rib knit, ribbed cuffs and hemStyle: Hooded SweaterFit: Regular"
-    },
-    {
-      "product_id": "SN2503-00M-CML",
-      "title": "Johnny Collar Purl Knit Sweater",
-      "url": "https://cougar.com.pk/products/johnny-collar-purl-knit-sweater-sn2503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Johnny collar, full sleeves, purl knit, rib trimsStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SN2505-00M-BRN",
-      "title": "Cable Knit Open Collar Sweater",
-      "url": "https://cougar.com.pk/products/cable-knit-open-collar-sweater-sn2505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Open collar, textured knit, straight cut hem, full sleevesStyle: SweaterFit: RelaxedFabric: Acrylic"
-    },
-    {
-      "product_id": "SN2506-00M-KHK",
-      "title": "Quarter Snap Sweater",
-      "url": "https://cougar.com.pk/products/quarter-snap-sweater-sn2506",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck with button closure, ribbed cuffs and hem, full sleevesStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2502-00M-DGR",
-      "title": "Textured Crew Neck Sweater",
-      "url": "https://cougar.com.pk/products/textured-crew-neck-sweater-sr2502",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, full sleeves, rib trimsStyle: SweaterFit: RegularComposition: 50% Acrylic, 50% Lycra"
-    },
-    {
-      "product_id": "SR2504-00M-WHT",
-      "title": "Cable Knit Sweater",
-      "url": "https://cougar.com.pk/products/cable-knit-sweater-sr2504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, ribbed cuffs and hem, full sleeves, cable knit patternStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2505-00M-BRN",
-      "title": "Crew Neck Sweater",
-      "url": "https://cougar.com.pk/products/crew-neck-sweater-sr2505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Round neck, full sleeves with cuff, rib trimsStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SR2507-00M-BRN",
-      "title": "Contrast Striped Sweater",
-      "url": "https://cougar.com.pk/products/contrast-stripe-sweater-sr2507",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Contrast striped neck and shoulders, contrast cuffs, drop shoulders, ribbed cuffs and hemStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2508-00M-MST",
-      "title": "Textured Knit Sweater",
-      "url": "https://cougar.com.pk/products/textured-knit-sweater-sr2508",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, ribbed cuffs and hem, full sleevesStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2509-00M-BRN",
-      "title": "Ribbed Textured Knit Sweater",
-      "url": "https://cougar.com.pk/products/ribbed-textured-knit-sweater-sr2509",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, vertical cable knit pattern, ribbed cuffs and hemStyle: SweaterFit: Relaxed"
-    },
-    {
-      "product_id": "SR2511-00M-BLK",
-      "title": "Contrast Cross Stitch Knit Sweater",
-      "url": "https://cougar.com.pk/products/contrast-cross-stitch-knit-sweater-sr2511",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Round neck, contrast stitches at sleeves, ribbed cuffs and hemStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2512-00M-BLK",
-      "title": "Crew Neck Striped Sweater",
-      "url": "https://cougar.com.pk/products/crew-neck-striped-sweater-sr2512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Striped, ribbed crew neck, ribbed cuffs and hem, full sleevesStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SR2513-00M-BLK",
-      "title": "Rib Knit Sweater",
-      "url": "https://cougar.com.pk/products/rib-knit-sweater-sr2513",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mock neck, vertical rib knit pattern, full sleeves, rib trimsStyle: SweaterFit: Slim"
-    },
-    {
-      "product_id": "SR2514-00M-GRY",
-      "title": "Jacquard Knit Sweater",
-      "url": "https://cougar.com.pk/products/jacquard-knit-sweater-sr2514",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, full sleeves, contrast stripesStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SR2516-00M-RST",
-      "title": "Argyle Knit Sweater",
-      "url": "https://cougar.com.pk/products/argyle-knit-sweater-sr2516",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Crew neck, full sleeves, argyle knit patternStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SR2518-00M-LGY",
-      "title": "Button-Front Cardigan",
-      "url": "https://cougar.com.pk/products/button-front-cardigan-sr2518",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Button front closure, patch pockets, ribbed cuffs and hemStyle: CardiganFit: Regular"
-    },
-    {
-      "product_id": "SV2502-00M-MEH",
-      "title": "V-Neck Striped Sweater",
-      "url": "https://cougar.com.pk/products/v-neck-striped-sweater-sv2502",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: V-neck, ribbed cuffs and hem, full sleeves, stripedStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SV2511-00M-SKN",
-      "title": "V-Neck Sweater",
-      "url": "https://cougar.com.pk/products/v-neck-sweater-sv2511",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: V-neck, ribbed cuffs and hem, full sleevesStyle: SweaterFit: Regular"
-    },
-    {
-      "product_id": "SV2512-00M-GRY",
-      "title": "Wool Blend Sweater",
-      "url": "https://cougar.com.pk/products/wool-blend-sweater-sv2512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: V-neck, cable knit, full sleeves, contrast stripes at neckline, cuffs and hemStyle: SweaterFit: RegularFabric: Wool BlendComposition: 50% Wool, 50% Acrylic"
-    },
-    {
-      "product_id": "SV2603-00S-CHL",
-      "title": "Fine Knit V-Neck Sweater",
-      "url": "https://cougar.com.pk/products/fine-knit-v-neck-sweater-sv2603",
+      "product_id": "LATW14-00S-PRP",
+      "title": "Activewear Ribbed Flared Trousers",
+      "url": "https://cougar.com.pk/products/activewear-ribbed-flared-trousers-latw14-prp",
       "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/mensshirts_0001_IMG_7507.webp?v=1795601822"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/4_de9001b1-4899-41f5-8846-5475412307a6.webp?v=1796393187"
       ],
       "after": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/mensshirts_0001_IMG_7507_da7de1d7-011e-46e4-90d0-68ce0664889a.webp?v=1796640252"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/23_e1c99ad3-cac6-4115-a57a-6516c0e6fbec.webp?v=1796651315"
       ]
     },
     {
-      "product_id": "SWG501-7Y8-MNT",
-      "title": "Graphic Sweatshirt",
-      "url": "https://cougar.com.pk/products/graphic-sweatshirt-swg501",
+      "product_id": "LATW15-00S-BEI",
+      "title": "Activewear V-Waist Flare Trousers",
+      "url": "https://cougar.com.pk/products/activewear-v-waist-flare-trousers-latw15",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, ribbed cuffs and hem, graphic print at top corner and backStyle: SweatshirtFit: RegularFabric: Terry"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_9696_1-AAA_2.webp?v=1796392740"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/20_8ac06432-eefe-4a61-85a3-c42d676a720b.webp?v=1796651344"
+      ]
     },
     {
-      "product_id": "SWG502-5Y6-LBG",
-      "title": "Endless Potential Sweatshirt",
-      "url": "https://cougar.com.pk/products/endless-potential-sweatshirt-swg502",
+      "product_id": "LATW15-00S-BLK",
+      "title": "Activewear V-Waist Flare Trousers",
+      "url": "https://cougar.com.pk/products/activewear-v-waist-flare-trousers-latw15-blk",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, ribbed cuffs and hem, text print at front, drop shouldersStyle: SweatshirtFit: RelaxedFabric: Terry"
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_9696_1-AAA_1.webp?v=1796392868"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/26_cb2c72db-ec6b-4ecf-ad38-69ce9e7687b5.webp?v=1796651416"
+      ]
     },
     {
-      "product_id": "SWG503-12Y-CLY",
-      "title": "Everything Possible Sweatshirt",
-      "url": "https://cougar.com.pk/products/everything-possible-sweatshirt-swg503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, graphic print at front, drop shoulders, full sleeves, frayed hemStyle: SweatshirtFit: RelaxedFabric: Terry"
+      "product_id": "LC2622-00S-GRY",
+      "title": "Wrap Collar Belted Coat",
+      "url": "https://cougar.com.pk/products/lc2622-gry",
+      "kind": "New product",
+      "detail": "Price: PKR 13,299.00; available sizes/options: LC2622-00S-GRY"
     },
     {
-      "product_id": "SWG504-7Y8-WHT",
-      "title": "Embroidered Sweatshirt",
-      "url": "https://cougar.com.pk/products/embroidered-sweatshirt-swg504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, embroidered bow details at front, ribbed cuffs and hemStyle: SweatshirtFit: RelaxedFabric: Terry"
+      "product_id": "LC2623-00S-Cof",
+      "title": "Double-Breasted Coat & Scarf",
+      "url": "https://cougar.com.pk/products/lc2623-cof",
+      "kind": "New product",
+      "detail": "Price: PKR 13,999.00; available sizes/options: LC2623-00S-Cof"
     },
     {
-      "product_id": "SWG505-7Y8-LTP",
-      "title": "Perfect Hug Sweatshirt",
-      "url": "https://cougar.com.pk/products/perfect-hug-sweatshirt-swg505",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, teddy graphic with text print at chest, ribbed cuffs and hem, full sleevesStyle: SweatshirtFit: RegularFabric: Terry"
+      "product_id": "LJ2637-00S-BLK",
+      "title": "Fur Hood Faux-Leather Bomber",
+      "url": "https://cougar.com.pk/products/lj2637-blk",
+      "kind": "New product",
+      "detail": "Price: PKR 10,499.00; available sizes/options: LJ2637-00S-BLK"
     },
     {
-      "product_id": "SWG506-7Y8-BLK",
-      "title": "Bow Detailed Sweatshirt",
-      "url": "https://cougar.com.pk/products/bow-detailed-sweatshirt-swg506",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, script text print at chest, bow details at sleeves, ribbed cuffs and hemStyle: SweatshirtFit: RegularFabric: Terry"
+      "product_id": "LJ2638-00S-BRN",
+      "title": "Houndstooth Cropped Zip Jacket",
+      "url": "https://cougar.com.pk/products/lj2638-brn",
+      "kind": "New product",
+      "detail": "Price: PKR 8,399.00; available sizes/options: LJ2638-00S-BRN"
     },
     {
-      "product_id": "SWG507-7Y8-SKY",
-      "title": "Puff Print Sweatshirt",
-      "url": "https://cougar.com.pk/products/puff-print-sweatshirt-swg507",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Ribbed crew neck, ribbed cuffs and hem, puff text print at front, puffy sleeves, full sleevesStyle: SweatshirtFit: RelaxedFabric: Terry"
+      "product_id": "LJ2639-00S-BEI",
+      "title": "Cropped Teddy Jacket",
+      "url": "https://cougar.com.pk/products/lj2639-bei",
+      "kind": "New product",
+      "detail": "Price: PKR 9,099.00; available sizes/options: LJ2639-00S-BEI"
     },
     {
-      "product_id": "SWG508-7Y8-LSA",
-      "title": "Daybreak Daisy Sweatshirt",
-      "url": "https://cougar.com.pk/products/daybreak-daisy-sweatshirt-swg508",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, ribbed cuffs and hem, daisy print at front, full sleevesStyle: SweatshirtFit: RegularFabric: Terry"
+      "product_id": "LJ2641-00S-Cof",
+      "title": "Elastic Hem Cropped Bomber",
+      "url": "https://cougar.com.pk/products/lj2641-cof",
+      "kind": "New product",
+      "detail": "Price: PKR 9,099.00; available sizes/options: LJ2641-00S-Cof"
     },
     {
-      "product_id": "SWG510-7Y8-PNK",
-      "title": "Dino Adventure Sweatshirt",
-      "url": "https://cougar.com.pk/products/dino-adventure-sweatshirt-swg510",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, graphic print at front and back, full sleeves, ribbed trimsStyle: SweatshirtFit: RegularFabric: Fleece"
+      "product_id": "LJ2642-00S-GRY",
+      "title": "Suede Bomber",
+      "url": "https://cougar.com.pk/products/lj2642-gry",
+      "kind": "New product",
+      "detail": "Price: PKR 9,099.00; available sizes/options: LJ2642-00S-GRY"
     },
     {
-      "product_id": "SWG512-2Y3-PNK",
-      "title": "Oversized Terry Sweatshirt",
-      "url": "https://cougar.com.pk/products/oversized-terry-sweatshirt-swg512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Oversized Terry Sweatshirt",
-      "after": "Gender: GirlDesign Details: Crew neck, drop shoulders, flower graphic print at front, ribbed cuffs and hemStyle: SweatshirtFit: OversizedFabric: Terry"
+      "product_id": "LJ2643-00S-KHK",
+      "title": "Mock Neck Cropped Puffer",
+      "url": "https://cougar.com.pk/products/lj2643-khk",
+      "kind": "New product",
+      "detail": "Price: PKR 10,499.00; available sizes/options: LJ2643-00S-KHK"
     },
     {
-      "product_id": "SWG514-2Y3-LPR",
-      "title": "Raglan Sweatshirt",
-      "url": "https://cougar.com.pk/products/raglan-sweatshirt-swg514",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: GirlDesign Details: Crew neck, rib trims, raglan sleevesStyle: SweatshirtFit: RegularFabric: Cotton Blend Terry"
+      "product_id": "LTW670-00S-BEI",
+      "title": "Heathered Interlock Trousers",
+      "url": "https://cougar.com.pk/products/ltw670-bei",
+      "kind": "New product",
+      "detail": "Price: PKR 6,299.00; available sizes/options: LTW670-00S-BEI"
     },
     {
-      "product_id": "SWG518-2Y3-BRN",
-      "title": "Terry Embroidered Sweatshirt",
-      "url": "https://cougar.com.pk/products/terry-embroidered-sweatshirt-swg518",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Terry Embroidered Sweatshirt",
-      "after": "Gender: GirlDesign Details: Crew neck, embroidered graphic and text at front, ribbed cuffs and hemStyle: SweatshirtFit: OversizedFabric: Terry"
+      "product_id": "M2PC06-00M-BRN",
+      "title": "Mock Neck Zip Co-Ord Set",
+      "url": "https://cougar.com.pk/products/m2pc06-brn",
+      "kind": "New product",
+      "detail": "Price: PKR 13,999.00; available sizes/options: M2PC06-00M-BRN"
     },
     {
-      "product_id": "SWG521-7Y8-BLK",
-      "title": "Character Print Sweatshirt",
-      "url": "https://cougar.com.pk/products/character-print-sweatshirt-swg521",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Character Print Sweatshirt",
-      "after": "Gender: GirlDesign Details: Crew neck, character print at front and back, ribbed cuffs and hemStyle: SweatshirtFit: Oversized"
+      "product_id": "MFC606-00S-BRN",
+      "title": "Fine Knit V-Neck Cardigan",
+      "url": "https://cougar.com.pk/products/mfc606-brn",
+      "kind": "New product",
+      "detail": "Price: PKR 4,549.00; available sizes/options: MFC606-00S-BRN"
     },
     {
-      "product_id": "SWJ501-7Y8-RST",
-      "title": "Textured Knit Sweater",
-      "url": "https://cougar.com.pk/products/textured-knit-sweater-swj501",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Crew neck, purl knit, rib trims, full sleevesStyle: SweaterFit: RelaxedComposition: 100% Acrylic"
+      "product_id": "MFG532-00L-LGY",
+      "title": "Speckled Knit Sweater",
+      "url": "https://cougar.com.pk/products/speckled-knit-sweater-mfg532",
+      "kind": "New product",
+      "detail": "Price: PKR 4,499.00; available sizes/options: MFG532-00L-LGY"
     },
     {
-      "product_id": "SWJ503-7Y8-RBU",
-      "title": "Quarter Zip Sweater",
-      "url": "https://cougar.com.pk/products/quarter-zip-sweater-swj503",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Quarter zip, rib trims, mock neck, stripesStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SWJ504-7Y8-CLO",
-      "title": "Button-Front Cardigan",
-      "url": "https://cougar.com.pk/products/button-front-cardigan-swj504",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: V-neck, front button closure, rib trims, full sleevesStyle: CardiganFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SWJ509-7Y8-BUE",
-      "title": "Quarter Zip Sweater",
-      "url": "https://cougar.com.pk/products/quarter-zip-sweater-swj509",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: Quarter zip, cable knit, rib trims, mock neckStyle: SweaterFit: RegularComposition: 100% Acrylic"
-    },
-    {
-      "product_id": "SWJ519-910-SBU",
-      "title": "Basic Sweater",
-      "url": "https://cougar.com.pk/products/basic-sweater-swj519-sbu",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Gender: BoyDesign Details: V-neck, pleats near cuffs, rib trimsStyle: SweaterFit: RelaxedFabric: Soft Yarn"
-    },
-    {
-      "product_id": "TRM614-00S-BLK",
-      "title": "Slim Fit Interlock Trousers",
-      "url": "https://cougar.com.pk/products/slim-fit-interlock-trousers-trm614",
+      "product_id": "MFG532-00M-LGY",
+      "title": "Speckled Knit Sweater",
+      "url": "https://cougar.com.pk/products/speckled-knit-sweater-mfg532",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "TW2515-00S-WNE",
-      "title": "Knitted Terry Trousers",
-      "url": "https://cougar.com.pk/products/knitted-terry-trousers-tw2515",
+      "product_id": "MTF623-00S-OTM",
+      "title": "Textured Trousers",
+      "url": "https://cougar.com.pk/products/mtf623-otm",
+      "kind": "New product",
+      "detail": "Price: PKR 4,549.00; available sizes/options: MTF623-00S-OTM"
+    },
+    {
+      "product_id": "PE2637-00L-BLK",
+      "title": "Oversized Seersucker Polo",
+      "url": "https://cougar.com.pk/products/oversized-seersucker-polo-seersucker",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "PE2637-0XL-BLK",
+      "title": "Oversized Seersucker Polo",
+      "url": "https://cougar.com.pk/products/oversized-seersucker-polo-seersucker",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: PE2637-0XL-BLK"
+    },
+    {
+      "product_id": "SFG042-FSZ-KHK",
+      "title": "Fur Collar Knit Cardigan",
+      "url": "https://cougar.com.pk/products/sfg042-khk",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: SFG042-FSZ-KHK"
+    },
+    {
+      "product_id": "SFG043-FSZ-CML",
+      "title": "Knit Cardigan & Fringed Scarf",
+      "url": "https://cougar.com.pk/products/sfg043-cml",
+      "kind": "New product",
+      "detail": "Price: PKR 9,099.00; available sizes/options: SFG043-FSZ-CML"
+    },
+    {
+      "product_id": "SR2640-00S-Cho",
+      "title": "Ribbed Henley Sweater",
+      "url": "https://cougar.com.pk/products/sr2640-cho",
+      "kind": "New product",
+      "detail": "Price: PKR 4,899.00; available sizes/options: SR2640-00S-Cho"
+    },
+    {
+      "product_id": "SWJ603-7Y8-BRN",
+      "title": "Marl Shawl Cardigan",
+      "url": "https://cougar.com.pk/products/swj603-brn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3509.webp?v=1795158757"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SWJ603-7Y8-BRN_1_copy.webp?v=1796652164"
+      ]
+    },
+    {
+      "product_id": "WGT605-00S-WHT",
+      "title": "Activewear Zip Top",
+      "url": "https://cougar.com.pk/products/activewear-zip-top-wgt605",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0002_IMG_6366.webp?v=1796308240"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/17_c9577f28-b90a-4715-992c-47ae446bb4f1.webp?v=1796651498"
+      ]
+    },
+    {
+      "product_id": "WGT606-00S-BEI",
+      "title": "Activewear Racerback Sports Bra",
+      "url": "https://cougar.com.pk/products/activewear-racerback-sports-bra-wgt606-bei",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_9696_1-AAA_3.webp?v=1796392941"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/10_68aa5f88-6245-45b6-8a0b-f1194a23deb4.webp?v=1796651550"
+      ]
+    },
+    {
+      "product_id": "WGT606-00S-BLK",
+      "title": "Activewear Racerback Sports Bra",
+      "url": "https://cougar.com.pk/products/activewear-racerback-sports-bra-wgt606",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9682copy.webp?v=1796394213"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/31_6503ffd1-f678-4d58-8678-de9396efdcac.webp?v=1796651571"
+      ]
+    },
+    {
+      "product_id": "WGT607-00S-BRN",
+      "title": "Activewear Sports Bra",
+      "url": "https://cougar.com.pk/products/activewear-sports-bra-wgt607-brn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9678copy.webp?v=1796394286"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/06_4e59249c-87ed-4773-b6b5-12a8f0ac3a7b.webp?v=1796651623"
+      ]
+    },
+    {
+      "product_id": "WGT607-00S-PRP",
+      "title": "Activewear Sports Bra",
+      "url": "https://cougar.com.pk/products/activewear-sports-bra-wgt607",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9672copy.webp?v=1796394341"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/03_79244b3b-386e-4185-929a-e77d245c72a1.webp?v=1796651669"
+      ]
+    },
+    {
+      "product_id": "WGT608-00S-PRP",
+      "title": "Activewear Cross back Crop Top",
+      "url": "https://cougar.com.pk/products/activewear-cross-back-crop-top-wgt608",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_6559copy.webp?v=1796297951"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/14_0abbdb29-17b8-43fa-92f8-1857c54de716.webp?v=1796651694"
+      ]
+    },
+    {
+      "product_id": "WGT609-00S-PNK",
+      "title": "Activewear Crop Top",
+      "url": "https://cougar.com.pk/products/activewear-crop-top-wgt609",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_6554copy.webp?v=1796297864"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/01_a05f1513-5bf8-4fbd-a305-50f0c3e6ae23.webp?v=1796651753"
+      ]
     },
     {
       "product_id": "WS2601-XSS-KHK",
       "title": "Ribbed Cropped Cardigan",
-      "url": "https://cougar.com.pk/products/ribbed-cropped-cardigan-ws2601",
-      "kind": "New product",
-      "detail": "Price: PKR 2,999.00; available sizes/options: WS2601-XSS-KHK"
+      "url": "https://cougar.com.pk/products/ribbed-cropped-cardigan-ws2601?variant=WS2601-XSS-KHK",
+      "kind": "Sold out",
+      "detail": "WS2601-XSS-KHK"
     },
     {
-      "product_id": "WT2635-00M-BLK",
-      "title": "Culture Code T-Shirt",
-      "url": "https://cougar.com.pk/products/culture-code-t-shirt-wt2635",
+      "product_id": "WS2626-0SM-SGY",
+      "title": "Cropped Cardigan",
+      "url": "https://cougar.com.pk/products/ws2626-sgy",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "WTS620-FSZ-GRY",
-      "title": "Tie Wrap Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts620-gry",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Design Details: Wrap cardigan with gold-tone buttons, side tie and wide sleeves; wide leg trousers with elasticated waistStyle: Co-Ord Set",
-      "after": "Design Details: Wrap cardigan with gold-tone buttons, side tie and wide sleeves; wide leg trousers with elasticated waistStyle: Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% Nylon"
+      "product_id": "WS2626-XSS-SGY",
+      "title": "Cropped Cardigan",
+      "url": "https://cougar.com.pk/products/ws2626-sgy",
+      "kind": "New product",
+      "detail": "Price: PKR 2,999.00; available sizes/options: None"
     },
     {
-      "product_id": "WTS621-FSZ-LBR",
-      "title": "Hooded Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts621-lbr",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 57% Recycled Polyester, 21% Polyester, 12% Viscose, 6% Wool, 4% Spandex",
-      "after": "Design Details: Hooded knit sweater with drop shoulders, ribbed cuffs and hem; wide leg knit trousers with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 57% Recycled Polyester, 21% Polyester, 12% Viscose, 6% Wool, 4% Spandex"
+      "product_id": "WSS513-00L-NVY",
+      "title": "Fleece Quarter Zip Sweatshirt",
+      "url": "https://cougar.com.pk/products/fleece-quarter-zip-sweatshirt-wss513",
+      "kind": "New product",
+      "detail": "Price: PKR 2,749.00; available sizes/options: WSS513-00L-NVY"
     },
     {
-      "product_id": "WTS622-FSZ-GRY",
-      "title": "Rib Knit Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts622-gry",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Rib Knit Co-Ord Set",
-      "after": "Design Details: V-neck rib knit cardigan with button front and turn-up cuffs; rib knit wide leg trousers with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 50% PPT, 31% Polyester, 19% Nylon"
+      "product_id": "WSS513-00M-NVY",
+      "title": "Fleece Quarter Zip Sweatshirt",
+      "url": "https://cougar.com.pk/products/fleece-quarter-zip-sweatshirt-wss513",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "WSS625-00S-CHL",
+      "title": "Exposed Seam Raglan Sweatshirt",
+      "url": "https://cougar.com.pk/products/wss625-chl",
+      "kind": "New product",
+      "detail": "Price: PKR 4,199.00; available sizes/options: WSS625-00S-CHL"
+    },
+    {
+      "product_id": "WSS625-0XS-CHL",
+      "title": "Exposed Seam Raglan Sweatshirt",
+      "url": "https://cougar.com.pk/products/wss625-chl",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "WTS623-FSZ-KHK",
-      "title": "Fuzzy Knit Co-Ord Set",
-      "url": "https://cougar.com.pk/products/fuzzy-knit-co-ord-set-wts623",
+      "title": "Fuzzy Cardigan & Vest Set",
+      "url": "https://cougar.com.pk/products/fuzzy-knit-2-pc-sweater",
       "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
+      "detail": "title: Fuzzy Knit Co-Ord Set → Fuzzy Cardigan & Vest Set",
+      "field": "title",
       "before": "Fuzzy Knit Co-Ord Set",
-      "after": "Design Details: Open-front fuzzy knit cardigan with balloon sleeves; sleeveless crew neck knit vest with ribbed hemStyle: Co-Ord SetFit: RelaxedComposition: 66% Recycled Polyester, 15% Polyester, 10% Wool, 7% Nylon, 2% Spandex"
+      "after": "Fuzzy Cardigan & Vest Set"
     },
     {
-      "product_id": "WTS624-FSZ-APR",
-      "title": "Ribbed Knit 3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/ribbed-knit-3-piece-co-ord-set-wts624",
+      "product_id": "WTS623-FSZ-KHK",
+      "title": "Fuzzy Cardigan & Vest Set",
+      "url": "https://cougar.com.pk/products/fuzzy-knit-2-pc-sweater",
+      "kind": "Product updated",
+      "detail": "handle: fuzzy-knit-co-ord-set-wts623 → fuzzy-knit-2-pc-sweater",
+      "field": "handle",
+      "before": "fuzzy-knit-co-ord-set-wts623",
+      "after": "fuzzy-knit-2-pc-sweater"
+    },
+    {
+      "product_id": "WTS623-FSZ-KHK",
+      "title": "Fuzzy Cardigan & Vest Set",
+      "url": "https://cougar.com.pk/products/fuzzy-knit-2-pc-sweater",
       "kind": "Product updated",
       "detail": "Description changed (see changes.json for full before/after)",
       "field": "description",
-      "before": "Ribbed Knit 3-Piece Co-Ord Set",
-      "after": "Design Details: Rib knit crew neck sweater with drop shoulders and wide cuffs; matching rib knit scarf; rib knit wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord SetFit: RelaxedComposition: 50% PPT, 31% Polyester, 19% Nylon"
+      "before": "Design Details: Open-front fuzzy knit cardigan with balloon sleeves; sleeveless crew neck knit vest with ribbed hemStyle: Co-Ord SetFit: RelaxedComposition: 66% Recycled Polyester, 15% Polyester, 10% Wool, 7% Nylon, 2% Spandex",
+      "after": "Design Details: Open-front fuzzy knit cardigan with balloon sleeves; sleeveless crew-neck knit vest with ribbed hemStyle: 2-PC SweaterComposition: 66% Recycled Polyester, 15% Polyester, 10% Wool, 7% Nylon, 2% Spandex"
     },
     {
-      "product_id": "WTS624-FSZ-KHK",
-      "title": "Ribbed 3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/ribbed-3-piece-co-ord-set-wts624",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Ribbed 3-Piece Co-Ord Set",
-      "after": "Design Details: Rib knit crew neck sweater with drop shoulders and wide cuffs; matching rib knit scarf; rib knit wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord SetFit: RelaxedComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS625-FSZ-Cof",
-      "title": "3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/3-piece-co-ord-set-wts625",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Design Details: Longline open-front cardigan with contrast buttons; halter-neck button-front top; ribbed wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord Set",
-      "after": "Design Details: Longline open-front cardigan with contrast buttons; halter-neck button-front top; ribbed wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS625-FSZ-WHT",
-      "title": "3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/3-piece-co-ord-set-wts625-wht",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Design Details: Longline open-front cardigan with contrast buttons; halter-neck button-front top; ribbed wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord Set",
-      "after": "Design Details: Longline open-front cardigan with contrast buttons; halter-neck button-front top; ribbed wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS627-FSZ-MST",
-      "title": "Cardigan & Dress Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts627-mst",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Cardigan & Dress Co-Ord Set",
-      "after": "Design Details: Mock neck knit cardigan with gold-tone buttons and balloon sleeves; long knit dressStyle: Co-Ord SetFit: RelaxedComposition: 91% Polyester, 3% Polyamide, 3% Wool, 3% Spandex"
-    },
-    {
-      "product_id": "WTS628-FSZ-BRN",
-      "title": "Cardigan & Skirt  Co-Ord Set",
-      "url": "https://cougar.com.pk/products/cardigan-skirt-co-ord-set-wts628",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Cardigan & Skirt Co-Ord Set",
-      "after": "Design Details: Round neck knit cardigan with knot buttons and balloon sleeves; long A-line knit skirt with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 91% Polyester, 3% Polyamide, 3% Wool, 3% Spandex"
-    },
-    {
-      "product_id": "WTS629-FSZ-TPK",
-      "title": "3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/3-piece-co-ord-set-wts629",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "3-Piece Co-Ord Set",
-      "after": "Design Details: Longline open-front cardigan with shawl collar; V-neck sleeveless rib knit vest with button front; rib knit wide leg trousers with elasticated waistStyle: 3-Piece Co-Ord SetFit: RelaxedComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS630-FSZ-BLK",
-      "title": "3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/3-piece-co-ord-set-wts630-blk",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Design Details: Open-front cardigan with patch pockets; V-neck button waistcoat; wide leg trousers with elasticated waist and front seam detailStyle: 3-Piece Co-Ord Set",
-      "after": "Design Details: Open-front cardigan with patch pockets; V-neck button waistcoat; wide leg trousers with elasticated waist and front seam detailStyle: 3-Piece Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS630-FSZ-OFW",
-      "title": "3-Piece Co-Ord Set",
-      "url": "https://cougar.com.pk/products/3-piece-co-ord-set-wts630",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Design Details: Open-front cardigan with patch pockets; V-neck button waistcoat; wide leg trousers with elasticated waist and front seam detailStyle: 3-Piece Co-Ord Set",
-      "after": "Design Details: Open-front cardigan with patch pockets; V-neck button waistcoat; wide leg trousers with elasticated waist and front seam detailStyle: 3-Piece Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% Nylon"
-    },
-    {
-      "product_id": "WTS631-FSZ-BLK",
-      "title": "Staple Knitted Co-Ord Set",
-      "url": "https://cougar.com.pk/products/staple-knitted-co-ord-set-wts631",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 35% Nylon, 35% Polyester, 30% PBT",
-      "after": "Design Details: Crew neck knit sweater with ribbed cuffs and hem; flared knit trousers with elasticated waistStyle: Co-Ord SetFit: RegularComposition: 35% Nylon, 35% Polyester, 30% PBT"
-    },
-    {
-      "product_id": "WTS631-FSZ-OFW",
-      "title": "Staple Knitted Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts631-ofw",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Composition: 35% Nylon, 35% Polyester, 30% PBT",
-      "after": "Design Details: Crew neck knit sweater with ribbed cuffs and hem; flared knit trousers with elasticated waistStyle: Co-Ord SetFit: RegularComposition: 35% Nylon, 35% Polyester, 30% PBT"
-    },
-    {
-      "product_id": "WTS650-00S-BEI",
-      "title": "Contour Cropped Co-Ord Set",
-      "url": "https://cougar.com.pk/products/wts650-bei",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Contour Cropped Co-Ord Set",
-      "after": "Design Details: Cropped hooded zip-up jacket with raglan sleeves, ribbed cuffs and hem; wide leg trousers with elasticated waist and side pocketsStyle: Co-Ord SetFit: Regular"
-    },
-    {
-      "product_id": "WTS650-00S-MVE",
-      "title": "Contour Cropped Co-Ord Set",
-      "url": "https://cougar.com.pk/products/contour-cropped-co-ord-set-wts650",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "Contour Cropped Co-Ord Set",
-      "after": "Design Details: Cropped hooded zip-up jacket with raglan sleeves, ribbed cuffs and hem; wide leg trousers with elasticated waist and side pocketsStyle: Co-Ord SetFit: Regular"
-    },
-    {
-      "product_id": "ZP2512-00M-TPK",
-      "title": "Cable Knit Quarter Sweater",
-      "url": "https://cougar.com.pk/products/cable-knit-quarter-sweater-zp2512",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Quarter zip, rib trims, full sleeves, cable knitStyle: SweaterFit: RegularFabric: Acrylic"
-    },
-    {
-      "product_id": "ZP2518-00M-KHK",
-      "title": "Cozy Quarter Zip Sweater",
-      "url": "https://cougar.com.pk/products/cozy-quarter-zip-sweater-zp2518",
-      "kind": "Product updated",
-      "detail": "Description changed (see changes.json for full before/after)",
-      "field": "description",
-      "before": "",
-      "after": "Design Details: Mock neck, front zipper, ribbed cuffs and hemStyle: SweaterFit: RegularFabric: Acrylic"
-    },
-    {
-      "product_id": "ZP2604-00M-Cho",
-      "title": "Cable Knit Zip Cardigan",
-      "url": "https://cougar.com.pk/products/cable-knit-zip-cardigan-zp2604",
+      "product_id": "WTS651-00S-GRY",
+      "title": "Zip Hoodie Co-Ord Set",
+      "url": "https://cougar.com.pk/products/wts651-gry",
       "kind": "New product",
-      "detail": "Price: PKR 5,599.00; available sizes/options: ZP2604-00M-Cho"
+      "detail": "Price: PKR 11,899.00; available sizes/options: WTS651-00S-GRY"
     },
     {
-      "product_id": "ZP2604-00S-Cho",
-      "title": "Cable Knit Zip Cardigan",
-      "url": "https://cougar.com.pk/products/cable-knit-zip-cardigan-zp2604",
+      "product_id": "WTS651-00S-KHK",
+      "title": "Zip Hoodie Co-Ord Set",
+      "url": "https://cougar.com.pk/products/wts651-khk",
+      "kind": "New product",
+      "detail": "Price: PKR 11,899.00; available sizes/options: WTS651-00S-KHK"
+    },
+    {
+      "product_id": "WTS652-00S-BRN",
+      "title": "Frostline Utility Co-Ord Set",
+      "url": "https://cougar.com.pk/products/wts652-brn",
+      "kind": "New product",
+      "detail": "Price: PKR 15,399.00; available sizes/options: WTS652-00S-BRN"
+    },
+    {
+      "product_id": "WTS652-00S-KHK",
+      "title": "Frostline Utility Co-Ord Set",
+      "url": "https://cougar.com.pk/products/wts652-khk",
+      "kind": "New product",
+      "detail": "Price: PKR 15,399.00; available sizes/options: WTS652-00S-KHK"
+    },
+    {
+      "product_id": "ZP2619-00L-Cho",
+      "title": "Basecamp Quarter Zip Sweater",
+      "url": "https://cougar.com.pk/products/basecamp-quarter-zip-sweater-zp2619",
+      "kind": "New product",
+      "detail": "Price: PKR 5,949.00; available sizes/options: ZP2619-00L-Cho"
+    },
+    {
+      "product_id": "ZP2619-00S-Cho",
+      "title": "Basecamp Quarter Zip Sweater",
+      "url": "https://cougar.com.pk/products/basecamp-quarter-zip-sweater-zp2619",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "ZPHA02-00S-MNK",
+      "title": "Activewear Hoodie",
+      "url": "https://cougar.com.pk/products/zpha02-mnk",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: ZPHA02-00S-MNK"
     }
   ]
 }
