@@ -3,7 +3,7 @@
   "source": "https://groovypakistan.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-09T03:28:10.043603+00:00",
+  "checked_at": "2026-12-09T16:09:09.866657+00:00",
   "products": {
     "8989896114412": {
       "id": "8989896114412",
@@ -348,7 +348,7 @@
             "M"
           ],
           "sku": "GH037-M",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -359,7 +359,7 @@
             "L"
           ],
           "sku": "GH037-L",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -375,7 +375,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8989769367788": {
       "id": "8989769367788",
@@ -3940,7 +3940,7 @@
             "M"
           ],
           "sku": "GST005-M",
-          "available": false,
+          "available": true,
           "price": 216000,
           "compare_at_price": 360000
         },
@@ -3967,7 +3967,7 @@
           "compare_at_price": 360000
         }
       },
-      "available": false
+      "available": true
     },
     "9416040317164": {
       "id": "9416040317164",
@@ -4769,7 +4769,7 @@
             "M"
           ],
           "sku": "GTT007-M",
-          "available": true,
+          "available": false,
           "price": 249000,
           "compare_at_price": 0
         },
@@ -5091,109 +5091,6 @@
       },
       "available": false
     },
-    "15520091078892": {
-      "id": "15520091078892",
-      "title": "Black Dirty Washed | Knit",
-      "handle": "black-dirty-washed-knit",
-      "url": "https://groovypakistan.com/products/black-dirty-washed-knit",
-      "vendor": "GROOVY",
-      "type": "Knitwear",
-      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Black, worn in on purpose.</h3>\n<p>A black ribbed knit with a dirty-wash finish that fades to grey at the neckline, shoulders and cuffs. Looks like it already has a story.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Broken in before you are.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "SYNC",
-        "Washed",
-        "hoodies",
-        "season:winter"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00098.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00101.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00107-copy.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00109.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00116.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00124.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00127.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00137.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00139.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00142.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00145.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00289.jpg?v=1793601762",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00293.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00298.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00301.jpg?v=1793601761",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00309.jpg?v=1793601761"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Fade Washed"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68031994560748": {
-          "id": "68031994560748",
-          "title": "Fade Washed / S",
-          "options": [
-            "Fade Washed",
-            "S"
-          ],
-          "sku": "GSW003-S",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68031999312108": {
-          "id": "68031999312108",
-          "title": "Fade Washed / M",
-          "options": [
-            "Fade Washed",
-            "M"
-          ],
-          "sku": "GSW003-M",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68031999344876": {
-          "id": "68031999344876",
-          "title": "Fade Washed / L",
-          "options": [
-            "Fade Washed",
-            "L"
-          ],
-          "sku": "GSW003-L",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68031999377644": {
-          "id": "68031999377644",
-          "title": "Fade Washed / XL",
-          "options": [
-            "Fade Washed",
-            "XL"
-          ],
-          "sku": "GSW003-XL",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "8757185642732": {
       "id": "8757185642732",
       "title": "Black Essential Trouser (Winter)",
@@ -5383,7 +5280,11 @@
         "SYNC",
         "Staple Knits",
         "hoodies",
-        "season:winter"
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00178.jpg?v=1793601629",
@@ -5561,7 +5462,7 @@
             "XL"
           ],
           "sku": "GHZ023-XL",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         }
@@ -5703,7 +5604,7 @@
             "S"
           ],
           "sku": "GHZ020-S",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -5714,7 +5615,7 @@
             "M"
           ],
           "sku": "GHZ020-M",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -5725,7 +5626,7 @@
             "L"
           ],
           "sku": "GHZ020-L",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -5736,12 +5637,12 @@
             "XL"
           ],
           "sku": "GHZ020-XL",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8757195374828": {
       "id": "8757195374828",
@@ -6401,7 +6302,7 @@
     },
     "15520080593132": {
       "id": "15520080593132",
-      "title": "Cable Knit | Deep Blue",
+      "title": "Cable Knit Sweater | Deep Blue",
       "handle": "cable-knit-deep-blue",
       "url": "https://groovypakistan.com/products/cable-knit-deep-blue",
       "vendor": "GROOVY",
@@ -6411,7 +6312,11 @@
         "SYNC",
         "Staple Knits",
         "hoodies",
-        "season:winter"
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00411.jpg?v=1793601478",
@@ -7949,7 +7854,7 @@
             "S"
           ],
           "sku": "GH047-S",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8059,7 +7964,7 @@
             "M"
           ],
           "sku": "GH043-M",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8071,7 +7976,7 @@
             "L"
           ],
           "sku": "GH043-L",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8083,7 +7988,7 @@
             "XL"
           ],
           "sku": "GH043-XL",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         }
@@ -9813,7 +9718,7 @@
             "S"
           ],
           "sku": "GST080-S",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -14303,6 +14208,113 @@
       },
       "available": false
     },
+    "15520091078892": {
+      "id": "15520091078892",
+      "title": "Dirty Washed Knit Sweater | Black",
+      "handle": "black-dirty-washed-knit",
+      "url": "https://groovypakistan.com/products/black-dirty-washed-knit",
+      "vendor": "GROOVY",
+      "type": "Knitwear",
+      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Black, worn in on purpose.</h3>\n<p>A black ribbed knit with a dirty-wash finish that fades to grey at the neckline, shoulders and cuffs. Looks like it already has a story.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Broken in before you are.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "SYNC",
+        "Washed",
+        "hoodies",
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00098.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00101.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00107-copy.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00109.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00116.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00124.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00127.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00137.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00139.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00142.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00145.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00289.jpg?v=1793601762",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00293.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00298.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00301.jpg?v=1793601761",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00309.jpg?v=1793601761"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Fade Washed"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68031994560748": {
+          "id": "68031994560748",
+          "title": "Fade Washed / S",
+          "options": [
+            "Fade Washed",
+            "S"
+          ],
+          "sku": "GSW003-S",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68031999312108": {
+          "id": "68031999312108",
+          "title": "Fade Washed / M",
+          "options": [
+            "Fade Washed",
+            "M"
+          ],
+          "sku": "GSW003-M",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68031999344876": {
+          "id": "68031999344876",
+          "title": "Fade Washed / L",
+          "options": [
+            "Fade Washed",
+            "L"
+          ],
+          "sku": "GSW003-L",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68031999377644": {
+          "id": "68031999377644",
+          "title": "Fade Washed / XL",
+          "options": [
+            "Fade Washed",
+            "XL"
+          ],
+          "sku": "GSW003-XL",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "9269063647468": {
       "id": "9269063647468",
       "title": "Distressed Denim // Black",
@@ -14952,7 +14964,7 @@
             "M"
           ],
           "sku": "GH058-M",
-          "available": true,
+          "available": false,
           "price": 399900,
           "compare_at_price": null
         },
@@ -15047,7 +15059,7 @@
             "M"
           ],
           "sku": "GH059-M",
-          "available": false,
+          "available": true,
           "price": 399900,
           "compare_at_price": null
         },
@@ -15059,7 +15071,7 @@
             "L"
           ],
           "sku": "GH059-L",
-          "available": false,
+          "available": true,
           "price": 399900,
           "compare_at_price": null
         },
@@ -15071,7 +15083,7 @@
             "XL"
           ],
           "sku": "GH059-XL",
-          "available": false,
+          "available": true,
           "price": 399900,
           "compare_at_price": null
         }
@@ -17142,7 +17154,7 @@
             "L"
           ],
           "sku": "GST012-L",
-          "available": false,
+          "available": true,
           "price": 360000,
           "compare_at_price": null
         },
@@ -17153,7 +17165,7 @@
             "XL"
           ],
           "sku": "GST012-XL",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": null
         }
@@ -21345,7 +21357,7 @@
             "M"
           ],
           "sku": "GO008-M",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21357,7 +21369,7 @@
             "L"
           ],
           "sku": "GO008-L",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21369,7 +21381,7 @@
             "XL"
           ],
           "sku": "GO008-XL",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         }
@@ -21432,7 +21444,7 @@
             "S"
           ],
           "sku": "GO009-S",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21444,7 +21456,7 @@
             "M"
           ],
           "sku": "GO009-M",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21456,7 +21468,7 @@
             "L"
           ],
           "sku": "GO009-L",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21543,7 +21555,7 @@
             "M"
           ],
           "sku": "GO010-M",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -21555,7 +21567,7 @@
             "L"
           ],
           "sku": "GO010-L",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": null
         },
@@ -23929,7 +23941,7 @@
             "S"
           ],
           "sku": "GHZ010-S",
-          "available": true,
+          "available": false,
           "price": 320000,
           "compare_at_price": null
         },
@@ -24020,7 +24032,7 @@
             "Marble Grey"
           ],
           "sku": "GH063-S",
-          "available": true,
+          "available": false,
           "price": 380000,
           "compare_at_price": null
         },
@@ -24841,106 +24853,6 @@
           "available": true,
           "price": 176000,
           "compare_at_price": 220000
-        }
-      },
-      "available": true
-    },
-    "15520099238124": {
-      "id": "15520099238124",
-      "title": "Mocha Brown | Washed Knit",
-      "handle": "mocha-brown-washed-knit",
-      "url": "https://groovypakistan.com/products/mocha-brown-washed-knit",
-      "vendor": "GROOVY",
-      "type": "Knitwear",
-      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Soft mocha, washed down.</h3>\n<p>A washed mocha-taupe in a ribbed knit, soft to look at and easy over a tee or a shirt. Pairs well with our rust denim.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Warm tone, quiet finish.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "SYNC",
-        "Washed",
-        "hoodies",
-        "season:winter"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00149_b12f5a24-53b6-4ae3-9984-82cdfe4c4464.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00151_d592470e-d4f2-4c17-a8c4-0c70393f6123.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00154_c24b121e-1a75-4190-b665-a7dedc8872a2.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00161_b8638b4a-6100-448f-92eb-b9527a833579.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00165_8504678a-bddf-46b5-9f5a-9a25a6870829.jpg?v=1793602047",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00168_d9e4a635-e759-4fa6-9c67-9279b4174a11.jpg?v=1793602047",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00169_feaa5517-8328-4952-b04f-6f6288e3e624.jpg?v=1793602047",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00171_74dcd325-91b8-4a74-ad18-a146262c023d.jpg?v=1793602047",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00174_5651f853-299d-406b-a00e-2513b0b78eed.jpg?v=1793602047",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00205_c134d4ab-1c5f-43e6-a540-f154f4468f15.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00213_2d8c171d-11fc-4a9b-9321-f8edb23c255d.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00218_baedf359-98d4-4294-ae70-889911e3ea72.jpg?v=1793602046",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00226_d54fd1f4-04c0-4164-8a5f-52fe784a18a9.jpg?v=1793602046"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Brown Washed"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68032005570796": {
-          "id": "68032005570796",
-          "title": "Brown Washed / S",
-          "options": [
-            "Brown Washed",
-            "S"
-          ],
-          "sku": "GSW004-S",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035738829036": {
-          "id": "68035738829036",
-          "title": "Brown Washed / M",
-          "options": [
-            "Brown Washed",
-            "M"
-          ],
-          "sku": "GSW004-M",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035738861804": {
-          "id": "68035738861804",
-          "title": "Brown Washed / L",
-          "options": [
-            "Brown Washed",
-            "L"
-          ],
-          "sku": "GSW004-L",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035738894572": {
-          "id": "68035738894572",
-          "title": "Brown Washed / XL",
-          "options": [
-            "Brown Washed",
-            "XL"
-          ],
-          "sku": "GSW004-XL",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
         }
       },
       "available": true
@@ -25979,104 +25891,6 @@
       },
       "available": true
     },
-    "15520102383852": {
-      "id": "15520102383852",
-      "title": "Olive Green | Washed Knit",
-      "handle": "olive-green-washed-knit",
-      "url": "https://groovypakistan.com/products/olive-green-washed-knit",
-      "vendor": "GROOVY",
-      "type": "Knitwear",
-      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Washed olive, calm and clean.</h3>\n<p>A faded sage-olive in a ribbed knit, with a washed finish that keeps the colour soft and easy.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Easy colour, easy layering.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "SYNC",
-        "Washed",
-        "hoodies",
-        "season:winter"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01551_764ed40b-54bc-43ff-9487-edffe6e0a196.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01553_da883af3-b262-485b-a629-9f26cdfc5f9e.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01555_05cc79a1-9905-4684-aac7-71b2f4a0b720.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01561_d487615b-cd49-4515-a617-8fd416555165.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01566_7cabb037-b99a-49c9-96c9-22c069c7491c.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01575_c007e177-bf66-457d-9f12-12e32093045b.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01577_2b731964-888b-42fd-ac48-cfa98584af34.jpg?v=1793602139",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01584_d18af6f2-dfe5-41db-897b-62e6edfcc5d8.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01586_cc5b8c5c-6b27-4f39-9150-d6e73e19ff63.jpg?v=1793602139",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01591_f1a01b48-21c2-4b7b-8d4b-7848dc19e483.jpg?v=1793602138",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01592_eb98e11d-0a1f-46ff-bf72-0987c0406f47.jpg?v=1793602139"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Green Washed"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68032012124396": {
-          "id": "68032012124396",
-          "title": "Green Washed / S",
-          "options": [
-            "Green Washed",
-            "S"
-          ],
-          "sku": "GSW005-S",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035737583852": {
-          "id": "68035737583852",
-          "title": "Green Washed / M",
-          "options": [
-            "Green Washed",
-            "M"
-          ],
-          "sku": "GSW005-M",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035737616620": {
-          "id": "68035737616620",
-          "title": "Green Washed / L",
-          "options": [
-            "Green Washed",
-            "L"
-          ],
-          "sku": "GSW005-L",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035737649388": {
-          "id": "68035737649388",
-          "title": "Green Washed / XL",
-          "options": [
-            "Green Washed",
-            "XL"
-          ],
-          "sku": "GSW005-XL",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "8756567245036": {
       "id": "8756567245036",
       "title": "One Piece Fire Fist Zipper",
@@ -26156,105 +25970,6 @@
         }
       },
       "available": false
-    },
-    "15520111984876": {
-      "id": "15520111984876",
-      "title": "Onyx Grey | Washed Knit",
-      "handle": "onyx-grey-washed-knit",
-      "url": "https://groovypakistan.com/products/onyx-grey-washed-knit",
-      "vendor": "GROOVY",
-      "type": "Knitwear",
-      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>The Classic Washed Grey.</h3>\n<p>A washed mid-grey in a ribbed knit that works with indigo, black or head-to-toe tonal.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Neutral, never boring.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "SYNC",
-        "Washed",
-        "hoodies",
-        "season:winter"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00236_863fd15a-b703-4da8-93de-abc779df19a9.jpg?v=1793619424",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00244_578379db-a486-4ed9-9f39-6aa3ddcc1b27.jpg?v=1793619424",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00251_631b38aa-c4b5-4223-a505-cdc914f0f1a6.jpg?v=1793619425",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00253_d5777465-3fc3-4b32-801b-72d2bc32ad3c.jpg?v=1793619424",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00258_566ff9e1-535b-4477-a2ee-d128d64ddea9.jpg?v=1793619425",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01596.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01601_1998d248-4119-4f3d-97f4-61234fc40ef3.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01607.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01612.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01617.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01622.jpg?v=1793602205",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01623.jpg?v=1793602205"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Grey Washed"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68032022118636": {
-          "id": "68032022118636",
-          "title": "Grey Washed / S",
-          "options": [
-            "Grey Washed",
-            "S"
-          ],
-          "sku": "GSW006-S",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035723854060": {
-          "id": "68035723854060",
-          "title": "Grey Washed / M",
-          "options": [
-            "Grey Washed",
-            "M"
-          ],
-          "sku": "GSW006-M",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035723886828": {
-          "id": "68035723886828",
-          "title": "Grey Washed / L",
-          "options": [
-            "Grey Washed",
-            "L"
-          ],
-          "sku": "GSW006-L",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        },
-        "68035723919596": {
-          "id": "68035723919596",
-          "title": "Grey Washed / XL",
-          "options": [
-            "Grey Washed",
-            "XL"
-          ],
-          "sku": "GSW006-XL",
-          "available": true,
-          "price": 699900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
     },
     "8894213062892": {
       "id": "8894213062892",
@@ -29793,7 +29508,7 @@
             "S"
           ],
           "sku": "GST035-S",
-          "available": true,
+          "available": false,
           "price": 279200,
           "compare_at_price": 349000
         },
@@ -32216,7 +31931,7 @@
             "M"
           ],
           "sku": "GP018-M",
-          "available": true,
+          "available": false,
           "price": 244300,
           "compare_at_price": 349000
         },
@@ -33504,7 +33219,7 @@
             "S"
           ],
           "sku": "GST027-S",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -33515,7 +33230,7 @@
             "M"
           ],
           "sku": "GST027-M",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -34106,7 +33821,7 @@
             "S"
           ],
           "sku": "GHZ022-S",
-          "available": false,
+          "available": true,
           "price": 329900,
           "compare_at_price": null
         },
@@ -34117,7 +33832,7 @@
             "M"
           ],
           "sku": "GHZ022-M",
-          "available": false,
+          "available": true,
           "price": 329900,
           "compare_at_price": null
         },
@@ -34128,7 +33843,7 @@
             "L"
           ],
           "sku": "GHZ022-L",
-          "available": false,
+          "available": true,
           "price": 329900,
           "compare_at_price": null
         },
@@ -34139,12 +33854,12 @@
             "XL"
           ],
           "sku": "GHZ022-XL",
-          "available": false,
+          "available": true,
           "price": 329900,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "9094339985644": {
       "id": "9094339985644",
@@ -34400,7 +34115,7 @@
             "M"
           ],
           "sku": "GH066-M",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -35900,7 +35615,7 @@
             "M"
           ],
           "sku": "GST076-M",
-          "available": true,
+          "available": false,
           "price": 360000,
           "compare_at_price": null
         },
@@ -37738,7 +37453,7 @@
             "S"
           ],
           "sku": "GB030-S",
-          "available": false,
+          "available": true,
           "price": 299900,
           "compare_at_price": null
         },
@@ -38060,6 +37775,315 @@
           "sku": "GS008-XL",
           "available": true,
           "price": 399000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15520099238124": {
+      "id": "15520099238124",
+      "title": "Washed Knit Sweater | Mocha Brown",
+      "handle": "mocha-brown-washed-knit",
+      "url": "https://groovypakistan.com/products/mocha-brown-washed-knit",
+      "vendor": "GROOVY",
+      "type": "Knitwear",
+      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Soft mocha, washed down.</h3>\n<p>A washed mocha-taupe in a ribbed knit, soft to look at and easy over a tee or a shirt. Pairs well with our rust denim.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Warm tone, quiet finish.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "SYNC",
+        "Washed",
+        "hoodies",
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00149_b12f5a24-53b6-4ae3-9984-82cdfe4c4464.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00151_d592470e-d4f2-4c17-a8c4-0c70393f6123.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00154_c24b121e-1a75-4190-b665-a7dedc8872a2.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00161_b8638b4a-6100-448f-92eb-b9527a833579.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00165_8504678a-bddf-46b5-9f5a-9a25a6870829.jpg?v=1793602047",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00168_d9e4a635-e759-4fa6-9c67-9279b4174a11.jpg?v=1793602047",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00169_feaa5517-8328-4952-b04f-6f6288e3e624.jpg?v=1793602047",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00171_74dcd325-91b8-4a74-ad18-a146262c023d.jpg?v=1793602047",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00174_5651f853-299d-406b-a00e-2513b0b78eed.jpg?v=1793602047",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00205_c134d4ab-1c5f-43e6-a540-f154f4468f15.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00213_2d8c171d-11fc-4a9b-9321-f8edb23c255d.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00218_baedf359-98d4-4294-ae70-889911e3ea72.jpg?v=1793602046",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00226_d54fd1f4-04c0-4164-8a5f-52fe784a18a9.jpg?v=1793602046"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Brown Washed"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68032005570796": {
+          "id": "68032005570796",
+          "title": "Brown Washed / S",
+          "options": [
+            "Brown Washed",
+            "S"
+          ],
+          "sku": "GSW004-S",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035738829036": {
+          "id": "68035738829036",
+          "title": "Brown Washed / M",
+          "options": [
+            "Brown Washed",
+            "M"
+          ],
+          "sku": "GSW004-M",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035738861804": {
+          "id": "68035738861804",
+          "title": "Brown Washed / L",
+          "options": [
+            "Brown Washed",
+            "L"
+          ],
+          "sku": "GSW004-L",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035738894572": {
+          "id": "68035738894572",
+          "title": "Brown Washed / XL",
+          "options": [
+            "Brown Washed",
+            "XL"
+          ],
+          "sku": "GSW004-XL",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15520102383852": {
+      "id": "15520102383852",
+      "title": "Washed Knit Sweater | Olive Green",
+      "handle": "olive-green-washed-knit",
+      "url": "https://groovypakistan.com/products/olive-green-washed-knit",
+      "vendor": "GROOVY",
+      "type": "Knitwear",
+      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Washed olive, calm and clean.</h3>\n<p>A faded sage-olive in a ribbed knit, with a washed finish that keeps the colour soft and easy.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Easy colour, easy layering.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "SYNC",
+        "Washed",
+        "hoodies",
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01551_764ed40b-54bc-43ff-9487-edffe6e0a196.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01553_da883af3-b262-485b-a629-9f26cdfc5f9e.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01555_05cc79a1-9905-4684-aac7-71b2f4a0b720.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01561_d487615b-cd49-4515-a617-8fd416555165.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01566_7cabb037-b99a-49c9-96c9-22c069c7491c.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01575_c007e177-bf66-457d-9f12-12e32093045b.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01577_2b731964-888b-42fd-ac48-cfa98584af34.jpg?v=1793602139",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01584_d18af6f2-dfe5-41db-897b-62e6edfcc5d8.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01586_cc5b8c5c-6b27-4f39-9150-d6e73e19ff63.jpg?v=1793602139",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01591_f1a01b48-21c2-4b7b-8d4b-7848dc19e483.jpg?v=1793602138",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01592_eb98e11d-0a1f-46ff-bf72-0987c0406f47.jpg?v=1793602139"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Green Washed"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68032012124396": {
+          "id": "68032012124396",
+          "title": "Green Washed / S",
+          "options": [
+            "Green Washed",
+            "S"
+          ],
+          "sku": "GSW005-S",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035737583852": {
+          "id": "68035737583852",
+          "title": "Green Washed / M",
+          "options": [
+            "Green Washed",
+            "M"
+          ],
+          "sku": "GSW005-M",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035737616620": {
+          "id": "68035737616620",
+          "title": "Green Washed / L",
+          "options": [
+            "Green Washed",
+            "L"
+          ],
+          "sku": "GSW005-L",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035737649388": {
+          "id": "68035737649388",
+          "title": "Green Washed / XL",
+          "options": [
+            "Green Washed",
+            "XL"
+          ],
+          "sku": "GSW005-XL",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15520111984876": {
+      "id": "15520111984876",
+      "title": "Washed Knit Sweater | Onyx Grey",
+      "handle": "onyx-grey-washed-knit",
+      "url": "https://groovypakistan.com/products/onyx-grey-washed-knit",
+      "vendor": "GROOVY",
+      "type": "Knitwear",
+      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size L<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>The Classic Washed Grey.</h3>\n<p>A washed mid-grey in a ribbed knit that works with indigo, black or head-to-toe tonal.</p>\n<p>Crew neck in a ribbed knit, cut in a relaxed oversized fit with dropped shoulders.</p>\n<p>Neutral, never boring.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "SYNC",
+        "Washed",
+        "hoodies",
+        "knitwear",
+        "mens sweaters pakistan",
+        "season:winter",
+        "sweater for men",
+        "sweaters"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00236_863fd15a-b703-4da8-93de-abc779df19a9.jpg?v=1793619424",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00244_578379db-a486-4ed9-9f39-6aa3ddcc1b27.jpg?v=1793619424",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00251_631b38aa-c4b5-4223-a505-cdc914f0f1a6.jpg?v=1793619425",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00253_d5777465-3fc3-4b32-801b-72d2bc32ad3c.jpg?v=1793619424",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO00258_566ff9e1-535b-4477-a2ee-d128d64ddea9.jpg?v=1793619425",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01596.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01601_1998d248-4119-4f3d-97f4-61234fc40ef3.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01607.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01612.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01617.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01622.jpg?v=1793602205",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/PRO01623.jpg?v=1793602205"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Grey Washed"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68032022118636": {
+          "id": "68032022118636",
+          "title": "Grey Washed / S",
+          "options": [
+            "Grey Washed",
+            "S"
+          ],
+          "sku": "GSW006-S",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035723854060": {
+          "id": "68035723854060",
+          "title": "Grey Washed / M",
+          "options": [
+            "Grey Washed",
+            "M"
+          ],
+          "sku": "GSW006-M",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035723886828": {
+          "id": "68035723886828",
+          "title": "Grey Washed / L",
+          "options": [
+            "Grey Washed",
+            "L"
+          ],
+          "sku": "GSW006-L",
+          "available": true,
+          "price": 699900,
+          "compare_at_price": null
+        },
+        "68035723919596": {
+          "id": "68035723919596",
+          "title": "Grey Washed / XL",
+          "options": [
+            "Grey Washed",
+            "XL"
+          ],
+          "sku": "GSW006-XL",
+          "available": true,
+          "price": 699900,
           "compare_at_price": null
         }
       },
