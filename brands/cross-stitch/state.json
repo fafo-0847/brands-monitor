@@ -3,7 +3,7 @@
   "source": "https://crossstitch.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-08T03:22:55.668102+00:00",
+  "checked_at": "2026-12-09T00:32:27.299920+00:00",
   "products": {
     "6978112815169": {
       "id": "6978112815169",
@@ -664,7 +664,7 @@
             "TEXTILE"
           ],
           "sku": "1000000136933",
-          "available": true,
+          "available": false,
           "price": 258000,
           "compare_at_price": 345000
         }
@@ -803,7 +803,7 @@
             "SYNTHETIC"
           ],
           "sku": "1000000145189",
-          "available": true,
+          "available": false,
           "price": 345000,
           "compare_at_price": 345000
         }
@@ -877,7 +877,7 @@
             "SYNTHETIC"
           ],
           "sku": "1000000145190",
-          "available": true,
+          "available": false,
           "price": 345000,
           "compare_at_price": 345000
         },
@@ -942,7 +942,7 @@
             "SYNTHETIC"
           ],
           "sku": "1000000145195",
-          "available": true,
+          "available": false,
           "price": 345000,
           "compare_at_price": 345000
         }
@@ -6474,12 +6474,12 @@
             "CHIFFON"
           ],
           "sku": "1000000137779",
-          "available": false,
+          "available": true,
           "price": 1895000,
           "compare_at_price": 1895000
         }
       },
-      "available": false
+      "available": true
     },
     "15405716013427": {
       "id": "15405716013427",
@@ -9830,7 +9830,7 @@
             "MARINA"
           ],
           "sku": "1000000147002",
-          "available": true,
+          "available": false,
           "price": 1295000,
           "compare_at_price": 1295000
         },
@@ -11381,7 +11381,7 @@
             "BEIGE"
           ],
           "sku": "1000000133144",
-          "available": true,
+          "available": false,
           "price": 419000,
           "compare_at_price": 645000
         },
@@ -11410,7 +11410,7 @@
           "compare_at_price": 645000
         }
       },
-      "available": true
+      "available": false
     },
     "15039258853747": {
       "id": "15039258853747",
@@ -13418,7 +13418,7 @@
             "LAWN"
           ],
           "sku": "1000000145631",
-          "available": false,
+          "available": true,
           "price": 626000,
           "compare_at_price": 895000
         },
@@ -13462,7 +13462,7 @@
           "compare_at_price": 895000
         }
       },
-      "available": false
+      "available": true
     },
     "7446205988929": {
       "id": "7446205988929",
@@ -15165,7 +15165,7 @@
       "url": "https://crossstitch.pk/products/berry-bloom-rtw",
       "vendor": "CROSS STITCH",
       "type": "VELVET PRET",
-      "description": "<p><strong>SHIRT</strong><br>A-line shirt ( Velvet )<br>Front dyed embroidered<br>Back plain dyed<br>Neckline embroidered crew neck<br>Sleeves flared with embroidered border<br><strong>TROUSER</strong><br>Silk plain dyed Box pants<br><strong>DUPATTA</strong><br>Poly organza embroidered dupatta<br><br><strong>STYLE TIP</strong><br>A-line velvet ensemble featuring a dyed, embroidered front and plain dyed back, finished with an embroidered crew neckline and flared sleeves with embroidered borders. Paired with plain dyed raw silk box pants and an embroidered poly organza dupatta.<br><br><strong>SIZE AND FIT</strong><br>Model Height: 5'3\"<br>Model Wears: XS<br></p>",
+      "description": "<p><strong>SHIRT</strong><br>A-line shirt ( Velvet )<br>Front dyed embroidered<br>Back plain dyed<br>Neckline embroidered crew neck<br>Sleeves flared with embroidered border<br><strong>TROUSER</strong><br>Silk plain dyed Box pants<br><strong>DUPATTA</strong><br>Poly organza embroidered dupatta<br>Dupatta 2.64 yards<br><br><strong>STYLE TIP</strong><br>A-line velvet ensemble featuring a dyed, embroidered front and plain dyed back, finished with an embroidered crew neckline and flared sleeves with embroidered borders. Paired with plain dyed raw silk box pants and an embroidered poly organza dupatta.<br><br><strong>SIZE AND FIT</strong><br>Model Height: 5'3\"<br>Model Wears: XS<br></p>",
       "tags": [
         "0326RTWPRTSLK0106",
         "CLASS: TOP",
@@ -15520,7 +15520,7 @@
           "name": "Color",
           "position": 2,
           "values": [
-            "M PINK"
+            "PINK"
           ]
         },
         {
@@ -15534,10 +15534,10 @@
       "variants": {
         "67197102063987": {
           "id": "67197102063987",
-          "title": "UNSTITCH / M PINK / LINEN",
+          "title": "UNSTITCH / PINK / LINEN",
           "options": [
             "UNSTITCH",
-            "M PINK",
+            "PINK",
             "LINEN"
           ],
           "sku": "1000000145442",
@@ -21428,7 +21428,7 @@
             "LINEN"
           ],
           "sku": "1000000138877",
-          "available": false,
+          "available": true,
           "price": 735000,
           "compare_at_price": 1050000
         },
@@ -21446,7 +21446,7 @@
           "compare_at_price": 1050000
         }
       },
-      "available": false
+      "available": true
     },
     "15404469846387": {
       "id": "15404469846387",
@@ -25536,7 +25536,7 @@
             "KHADDAR"
           ],
           "sku": "1000000144688",
-          "available": false,
+          "available": true,
           "price": 1195000,
           "compare_at_price": 1195000
         },
@@ -25554,42 +25554,41 @@
           "compare_at_price": 1195000
         }
       },
-      "available": false
+      "available": true
     },
-    "15377429889395": {
-      "id": "15377429889395",
+    "15731498156403": {
+      "id": "15731498156403",
       "title": "BURNT ORANGE-3PC (SHIRT, TROUSER & DUPATTA)",
-      "handle": "rtw-burnt-orange",
-      "url": "https://crossstitch.pk/products/rtw-burnt-orange",
+      "handle": "burnt-orange-rtw",
+      "url": "https://crossstitch.pk/products/burnt-orange-rtw",
       "vendor": "CROSS STITCH",
       "type": "EXCLUSIVE PRET",
-      "description": "<div class=\"\" data-turn-id-container=\"0fbea7f5-c295-4d96-840e-1927ed196a44\" data-is-intersecting=\"true\">\n<div class=\"relative w-full overflow-visible\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-(--header-height)\" dir=\"auto\" data-turn-id=\"0fbea7f5-c295-4d96-840e-1927ed196a44\" data-turn-id-container=\"0fbea7f5-c295-4d96-840e-1927ed196a44\" data-testid=\"conversation-turn-201\" data-scroll-anchor=\"false\" data-turn=\"user\"></section>\n<div class=\"contents\"><strong>SHIRT</strong></div>\n</div>\n</div>\n<div class=\"\" data-turn-id-container=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-0\" data-is-intersecting=\"true\">\n<div class=\"relative w-full overflow-visible\">\n<section class=\"text-token-text-primary w-full focus:outline-none has-data-writing-block:pointer-events-none [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-0\" data-turn-id-container=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-0\" data-testid=\"conversation-turn-202\" data-scroll-anchor=\"false\" data-turn=\"assistant\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div data-message-author-role=\"assistant\" data-message-id=\"78af8895-ad81-4281-9af3-19645a17c6c9\" dir=\"auto\" data-message-model-slug=\"gpt-5-5\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-turn-start-message=\"true\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<p data-start=\"0\" data-end=\"230\" data-is-last-node=\"\" data-is-only-node=\"\">Straight long shirt (Cambric)<br data-start=\"29\" data-end=\"32\">Front dyed embroidered<br data-start=\"55\" data-end=\"58\">Back dyed<br data-start=\"68\" data-end=\"71\">Wrap around neckline with lace detail<br data-start=\"109\" data-end=\"112\">Straight fit embroidered sleeves<br><strong>TROUSER</strong><br data-start=\"145\" data-end=\"148\">Box pants (Cambric)<br><strong>DUPATTA</strong><br data-start=\"195\" data-end=\"198\">Chiffon digital printed dupatta.<br><br><strong>STYLE TIP</strong><br>Elegant three-piece ensemble in rich burnt orange. The straight-cut cambric shirt features hand-dyed embroidered front, solid dyed back, and a distinctive wrap-around neckline adorned with delicate lace detailing. Sleeves showcase straight-fit embroidery for added sophistication. Paired with box-fit cambric trousers in dyed fabric with Printex detail for texture and dimension. Complete the look with a flowing chiffon dupatta featuring digital print. Perfect for formal occasions and celebrations.<br><br></p>\n<div class=\"\" data-turn-id-container=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-1\" data-is-intersecting=\"true\">\n<div class=\"relative w-full overflow-visible\">\n<section class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-1\" data-turn-id-container=\"request-69997545-2cc8-8322-9c3c-2647f84192d2-1\" data-testid=\"conversation-turn-192\" data-scroll-anchor=\"false\" data-turn=\"assistant\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div data-message-author-role=\"assistant\" data-message-id=\"63db41b6-ae05-49a6-9a8e-db0d68d4b605\" dir=\"auto\" data-message-model-slug=\"gpt-5-5\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-turn-start-message=\"true\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<p data-start=\"0\" data-end=\"203\" data-is-last-node=\"\" data-is-only-node=\"\"><strong>SIZE AND FIT<br></strong><span>Model Height: 5'3\"</span><br><span>Model Wears: XS</span><br></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>\n<div class=\"product-disclaimer\"><br></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n</div>\n</div>",
+      "description": "<p><strong>SHIRT</strong><br>Straight long shirt ( Cambric )<br>Front dyed embroidered<br>Back dyed<br>Neckline wrap-around with lace detail<br>Sleeves straight fit embroidered<br><strong>TROUSER</strong><br>Cambric dyed with printed detail Box pants<br><strong>DUPATTA</strong><br>Chiffon printed dupatta<br><br><strong>STYLE TIP</strong><br>Straight long cambric shirt featuring dyed embroidery on the front and a dyed back. The wraparound neckline is finished with delicate lace, complemented by straight-fit embroidered sleeves. Paired with cambric box pants featuring dyed and Printed details, and a chiffon dupatta with a print.<br><br><strong>SIZE AND FIT</strong><br>Model Height: 5'3\"<br>Model Wears: XS<br></p>",
       "tags": [
-        "0126RTWEMBCHK0201",
+        "0126RTWEMBCHK0301",
         "CLASS: TOP",
-        "COLLECTION: SS-26 RTW EMB CHIKANKARI EDIT-2",
+        "COLLECTION: SS-26 RTW EMB CHIKANKARI EDIT-3",
         "DCS: PRO TYP: RTWTOPEPR",
         "DCS: RTWTOPEPR",
-        "EID READY TO WEAR",
+        "December 2026",
         "Exclusive Pret",
-        "MAY 2026",
-        "NEW E-PRET",
+        "NEWEXCLUSIVE",
         "New Arrivals",
+        "New article-1",
         "PRO TYP: SEMI FORMAL",
         "Ready To Wear",
         "SEASON: SS-26",
         "SF TRT: EMBROIDERED",
-        "Sale",
-        "chikankaripret",
-        "crossstitch outfit"
+        "newarrivval-2",
+        "newrtw"
       ],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_DSC02957.jpg?v=1778911655",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0003_DSC02922.jpg?v=1778911655",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0004_DSC02908.jpg?v=1778911655",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0005_DSC02903.jpg?v=1778911655",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0007_DSC02879.jpg?v=1778911655",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0008_DSC02968.jpg?v=1778911655"
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0001_DSC02957_acd76aa4-f79e-45d0-8370-3e5f9ca7bd8d.jpg?v=1796731132",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0003_DSC02922_512e91a7-ce4b-483b-9499-eca50a393593.jpg?v=1796731132",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0004_DSC02908_bdb55ab8-c4f9-4498-a0ce-c2e01437a28f.jpg?v=1796731132",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0005_DSC02903_9b2ed676-ada9-45c2-b76f-2ac3c481fe26.jpg?v=1796731132",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0007_DSC02879_4ea7b2c4-cbd2-4630-947b-218f47d855af.jpg?v=1796731132",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-1_0008_DSC02968_3998dfe5-5c08-4b85-b134-f1d231251983.jpg?v=1796731132"
       ],
       "options": [
         {
@@ -25618,60 +25617,60 @@
         }
       ],
       "variants": {
-        "62845819748723": {
-          "id": "62845819748723",
+        "67715228270963": {
+          "id": "67715228270963",
           "title": "XS / ORANGE / CAMBRIC",
           "options": [
             "XS",
             "ORANGE",
             "CAMBRIC"
           ],
-          "sku": "1000000142167",
-          "available": false,
-          "price": 1116000,
+          "sku": "1000000146430",
+          "available": true,
+          "price": 1595000,
           "compare_at_price": 1595000
         },
-        "62845819847027": {
-          "id": "62845819847027",
+        "67715228369267": {
+          "id": "67715228369267",
           "title": "S / ORANGE / CAMBRIC",
           "options": [
             "S",
             "ORANGE",
             "CAMBRIC"
           ],
-          "sku": "1000000142170",
-          "available": false,
-          "price": 1116000,
+          "sku": "1000000146433",
+          "available": true,
+          "price": 1595000,
           "compare_at_price": 1595000
         },
-        "62845819814259": {
-          "id": "62845819814259",
+        "67715228336499": {
+          "id": "67715228336499",
           "title": "M / ORANGE / CAMBRIC",
           "options": [
             "M",
             "ORANGE",
             "CAMBRIC"
           ],
-          "sku": "1000000142169",
-          "available": false,
-          "price": 1116000,
+          "sku": "1000000146432",
+          "available": true,
+          "price": 1595000,
           "compare_at_price": 1595000
         },
-        "62845819781491": {
-          "id": "62845819781491",
+        "67715228303731": {
+          "id": "67715228303731",
           "title": "L / ORANGE / CAMBRIC",
           "options": [
             "L",
             "ORANGE",
             "CAMBRIC"
           ],
-          "sku": "1000000142168",
-          "available": false,
-          "price": 1116000,
+          "sku": "1000000146431",
+          "available": true,
+          "price": 1595000,
           "compare_at_price": 1595000
         }
       },
-      "available": false
+      "available": true
     },
     "15155277660531": {
       "id": "15155277660531",
@@ -28621,7 +28620,7 @@
             "MARINA"
           ],
           "sku": "1000000146998",
-          "available": true,
+          "available": false,
           "price": 1295000,
           "compare_at_price": 1295000
         },
@@ -29995,7 +29994,7 @@
             "RAW SILK"
           ],
           "sku": "1000000144836",
-          "available": false,
+          "available": true,
           "price": 1271000,
           "compare_at_price": 1695000
         },
@@ -30026,7 +30025,7 @@
           "compare_at_price": 1695000
         }
       },
-      "available": false
+      "available": true
     },
     "7438613217345": {
       "id": "7438613217345",
@@ -32181,7 +32180,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000141808",
-          "available": true,
+          "available": false,
           "price": 288000,
           "compare_at_price": 385000
         },
@@ -35018,7 +35017,7 @@
       "url": "https://crossstitch.pk/products/clay-dust-rtw",
       "vendor": "CROSS STITCH",
       "type": "EXCLUSIVE PRET",
-      "description": "<p><strong>SHIRT<br></strong>Style a-line shirt ( Marina )<br>Front dyed embroidered<br>Back dyed<br>Embroidered wrap around neck<br>Embroidered flared sleeves<br><strong>TROUSER</strong><br>Culottes marina dyed trouser<br><strong>DUPATTA</strong><br>Marina dyed embroidered dupatta<br>Dupatta 2.64 yards<br><br><strong>STYLE TIP<br></strong>A graceful three-piece ensemble in a soft marina hue, featuring a flattering A-line shirt with dyed front and back panels. Embroidery across the front, a neckline detail that wraps elegantly around the neck, and embroidered flared sleeves lend the shirt a refined finish. Paired with marina-dyed culottes and a coordinating dyed dupatta enhanced with embroidery, this set brings polished detail to every element.<strong><br><br>SIZE AND FIT<br></strong>Model Height: 5'3\"<br>Model Wears: XS<strong><br></strong></p>",
+      "description": "<p><strong>SHIRT<br></strong>Style a-line shirt ( Marina )<br>Front dyed embroidered<br>Back dyed<br>Embroidered wrap around neck<br>Embroidered flared sleeves<br><strong>TROUSER</strong><br>Marina dyed Culottes<br><strong>DUPATTA</strong><br>Marina dyed embroidered dupatta<br>Dupatta 2.64 yards<br><br><strong>STYLE TIP<br></strong>A graceful three-piece ensemble in a soft marina hue, featuring a flattering A-line shirt with dyed front and back panels. Embroidery across the front, a neckline detail that wraps elegantly around the neck, and embroidered flared sleeves lend the shirt a refined finish. Paired with marina-dyed culottes and a coordinating dyed dupatta enhanced with embroidery, this set brings polished detail to every element.<strong><br><br>SIZE AND FIT<br></strong>Model Height: 5'3\"<br>Model Wears: XS<strong><br></strong></p>",
       "tags": [
         "0326RTWEMBMAR0106",
         "CLASS: TOP",
@@ -39522,7 +39521,7 @@
             "KHADDAR"
           ],
           "sku": "1000000146065",
-          "available": false,
+          "available": true,
           "price": 345000,
           "compare_at_price": 345000
         },
@@ -39852,7 +39851,7 @@
             "SLUB KHADDAR"
           ],
           "sku": "1000000139185",
-          "available": true,
+          "available": false,
           "price": 812000,
           "compare_at_price": 1250000
         },
@@ -44788,7 +44787,7 @@
           "name": "Color",
           "position": 2,
           "values": [
-            "D BROWN"
+            "BROWN"
           ]
         },
         {
@@ -44802,10 +44801,10 @@
       "variants": {
         "67133366141299": {
           "id": "67133366141299",
-          "title": "UNSTITCH / D BROWN / KHADDAR",
+          "title": "UNSTITCH / BROWN / KHADDAR",
           "options": [
             "UNSTITCH",
-            "D BROWN",
+            "BROWN",
             "KHADDAR"
           ],
           "sku": "1000000145448",
@@ -45575,7 +45574,7 @@
             "MARINA"
           ],
           "sku": "1000000146996",
-          "available": true,
+          "available": false,
           "price": 1295000,
           "compare_at_price": 1295000
         },
@@ -52002,7 +52001,7 @@
             "VELVET"
           ],
           "sku": "1000000144731",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         }
@@ -53516,12 +53515,12 @@
             "CAMBRIC"
           ],
           "sku": "1000000144559",
-          "available": true,
+          "available": false,
           "price": 1395000,
           "compare_at_price": 1395000
         }
       },
-      "available": true
+      "available": false
     },
     "15440741630323": {
       "id": "15440741630323",
@@ -55364,7 +55363,7 @@
             "PEACH"
           ],
           "sku": "1000000133263",
-          "available": true,
+          "available": false,
           "price": 371000,
           "compare_at_price": 495000
         },
@@ -55832,7 +55831,7 @@
             "SYNTHETIC"
           ],
           "sku": "1000000139436",
-          "available": true,
+          "available": false,
           "price": 333000,
           "compare_at_price": 445000
         },
@@ -56024,7 +56023,7 @@
             "BLACK"
           ],
           "sku": "1000000139447",
-          "available": true,
+          "available": false,
           "price": 333000,
           "compare_at_price": 445000
         }
@@ -57508,7 +57507,7 @@
             "RAW SILK"
           ],
           "sku": "1000000145845",
-          "available": true,
+          "available": false,
           "price": 1695000,
           "compare_at_price": 1695000
         },
@@ -58126,12 +58125,12 @@
             "LAWN"
           ],
           "sku": "1000000142948",
-          "available": true,
+          "available": false,
           "price": 555000,
           "compare_at_price": 855000
         }
       },
-      "available": true
+      "available": false
     },
     "15460149231987": {
       "id": "15460149231987",
@@ -68366,7 +68365,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000144171",
-          "available": true,
+          "available": false,
           "price": 766000,
           "compare_at_price": 1095000
         }
@@ -83732,12 +83731,12 @@
             "LAWN"
           ],
           "sku": "1000000142934",
-          "available": false,
+          "available": true,
           "price": 646000,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "15312655942003": {
       "id": "15312655942003",
@@ -85055,7 +85054,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000143890",
-          "available": true,
+          "available": false,
           "price": 955000,
           "compare_at_price": 955000
         },
@@ -103367,7 +103366,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000144551",
-          "available": false,
+          "available": true,
           "price": 1395000,
           "compare_at_price": 1395000
         },
@@ -106717,7 +106716,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000143504",
-          "available": false,
+          "available": true,
           "price": 696000,
           "compare_at_price": 995000
         }
@@ -115797,7 +115796,7 @@
             "VELVET"
           ],
           "sku": "1000000147176",
-          "available": true,
+          "available": false,
           "price": 2295000,
           "compare_at_price": 2295000
         },
@@ -118516,7 +118515,7 @@
             "CHIFFON"
           ],
           "sku": "1000000144862",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         }
@@ -122502,7 +122501,7 @@
             "KHADDAR"
           ],
           "sku": "1000000146695",
-          "available": true,
+          "available": false,
           "price": 795000,
           "compare_at_price": 795000
         },
@@ -122528,7 +122527,7 @@
             "KHADDAR"
           ],
           "sku": "1000000146697",
-          "available": true,
+          "available": false,
           "price": 795000,
           "compare_at_price": 795000
         },
@@ -131779,7 +131778,7 @@
       "url": "https://crossstitch.pk/products/orchid-glow-rtw",
       "vendor": "CROSS STITCH",
       "type": "VELVET PRET",
-      "description": "<p><strong>SHIRT</strong><br>Straight shirt ( Velvet )<br>Front dyed embroidered<br>Back plain dyed<br>Neckline crew neck with slit and embellished buttons<br>Sleeves dyed embroidered<br><strong>TROUSER</strong><br>Silk plain dyed Culottes<br><strong>DUPATTA</strong><br>Medium silk dyed embroidered dupatta<br><br><strong>STYLE TIP</strong><br>A refined three-piece ensemble featuring a straight velvet shirt with a dyed embroidered front, plain dyed back, and embroidered sleeves. The crew neckline is finished with a slit and embellished buttons. Paired with plain dyed raw silk culottes and a medium silk dupatta adorned with dyed embroidery.<br><br><strong>SIZE AND FIT</strong><br>Model Height: 5'3\"<br>Model Wears: XS</p>",
+      "description": "<p><strong>SHIRT</strong><br>Straight shirt ( Velvet )<br>Front dyed embroidered<br>Back plain dyed<br>Neckline crew neck with slit and embellished buttons<br>Sleeves dyed embroidered<br><strong>TROUSER</strong><br>Silk plain dyed Culottes<br><strong>DUPATTA</strong><br>Medium silk dyed embroidered dupatta<br>Dupatta 2.64 yards<br><br><strong>STYLE TIP</strong><br>A refined three-piece ensemble featuring a straight velvet shirt with a dyed embroidered front, plain dyed back, and embroidered sleeves. The crew neckline is finished with a slit and embellished buttons. Paired with plain dyed raw silk culottes and a medium silk dupatta adorned with dyed embroidery.<br><br><strong>SIZE AND FIT</strong><br>Model Height: 5'3\"<br>Model Wears: XS</p>",
       "tags": [
         "0326RTWPRTSLK0107",
         "CLASS: TOP",
@@ -134672,7 +134671,7 @@
             "SILK"
           ],
           "sku": "1000000143426",
-          "available": false,
+          "available": true,
           "price": 1462000,
           "compare_at_price": 1950000
         },
@@ -134703,7 +134702,7 @@
           "compare_at_price": 1950000
         }
       },
-      "available": false
+      "available": true
     },
     "15047309951347": {
       "id": "15047309951347",
@@ -136414,7 +136413,7 @@
             "LINEN"
           ],
           "sku": "1000000144671",
-          "available": false,
+          "available": true,
           "price": 836000,
           "compare_at_price": 1195000
         }
@@ -140332,7 +140331,7 @@
             "SILK"
           ],
           "sku": "1000000143766",
-          "available": true,
+          "available": false,
           "price": 906000,
           "compare_at_price": 1295000
         },
@@ -143405,12 +143404,12 @@
             "MARINA"
           ],
           "sku": "1000000145363",
-          "available": false,
+          "available": true,
           "price": 1195000,
           "compare_at_price": 1195000
         }
       },
-      "available": false
+      "available": true
     },
     "15273140846963": {
       "id": "15273140846963",
@@ -146670,7 +146669,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000144236",
-          "available": true,
+          "available": false,
           "price": 245000,
           "compare_at_price": 245000
         },
@@ -154636,7 +154635,7 @@
             "VELVET"
           ],
           "sku": "1000000144840",
-          "available": false,
+          "available": true,
           "price": 1295000,
           "compare_at_price": 1295000
         },
@@ -154667,7 +154666,7 @@
           "compare_at_price": 1295000
         }
       },
-      "available": false
+      "available": true
     },
     "6965442445377": {
       "id": "6965442445377",
@@ -166947,12 +166946,12 @@
             "LAWN"
           ],
           "sku": "1000000139855",
-          "available": true,
+          "available": false,
           "price": 620000,
           "compare_at_price": 955000
         }
       },
-      "available": true
+      "available": false
     },
     "15192813732211": {
       "id": "15192813732211",
@@ -168122,7 +168121,8 @@
       "images": [
         "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/0125RTWDUP0502_1.jpg?v=1751110891",
         "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/0125RTWDUP0502_2.jpg?v=1751110891",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/0125RTWDUP0502_3.jpg?v=1751110891"
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/0125RTWDUP0502_3.jpg?v=1751110891",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-3_0001_PeachFabricwithBlackFloralLaceBorder.jpg?v=1796724463"
       ],
       "options": [
         {
@@ -174871,12 +174871,12 @@
             "CHIFFON"
           ],
           "sku": "1000000143019",
-          "available": false,
+          "available": true,
           "price": 1462000,
           "compare_at_price": 1950000
         }
       },
-      "available": false
+      "available": true
     },
     "15590725026163": {
       "id": "15590725026163",
@@ -180378,7 +180378,7 @@
             "CAMBRIC"
           ],
           "sku": "1000000144214",
-          "available": false,
+          "available": true,
           "price": 395000,
           "compare_at_price": 395000
         },
@@ -184883,7 +184883,7 @@
             "CHARCOAL"
           ],
           "sku": "1000000130700",
-          "available": true,
+          "available": false,
           "price": 371000,
           "compare_at_price": 495000
         },
@@ -188932,7 +188932,8 @@
       "images": [
         "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/14_0000_DSC09679.jpg?v=1746423478",
         "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/14_0001_DSC09678.jpg?v=1746423478",
-        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/14_0002_DSC09677.jpg?v=1746423478"
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/14_0002_DSC09677.jpg?v=1746423478",
+        "https://cdn.shopify.com/s/files/1/0178/4492/8612/files/Untitled-3_0002_PaleYellowFabricwithGoldFloralBorder.jpg?v=1796724557"
       ],
       "options": [
         {
@@ -201255,7 +201256,7 @@
             "SILK"
           ],
           "sku": "1000000144883",
-          "available": false,
+          "available": true,
           "price": 766000,
           "compare_at_price": 1095000
         },
@@ -201273,7 +201274,7 @@
           "compare_at_price": 1095000
         }
       },
-      "available": false
+      "available": true
     },
     "15560779006323": {
       "id": "15560779006323",
