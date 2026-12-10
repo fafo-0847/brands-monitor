@@ -1,1250 +1,169 @@
 {
-  "checked_at": "2026-12-09T17:37:49.512849+00:00",
+  "checked_at": "2026-12-10T08:56:53.826070+00:00",
   "baseline_created": false,
   "product_count": 258,
-  "change_count": 171,
+  "change_count": 23,
   "changes": [
     {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket",
-      "kind": "Product updated",
-      "detail": "Options changed (see changes.json for full before/after)",
-      "field": "options",
-      "before": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "XL",
-            "XXL"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "21 Martini Olive",
-            "27 New Navy",
-            "10 Atom"
-          ]
-        }
-      ],
-      "after": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "21 Martini Olive",
-            "27 New Navy",
-            "10 Atom"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "XL",
-            "XXL"
-          ]
-        }
-      ]
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870021925",
-      "kind": "Price increased",
-      "detail": "27 New Navy / Small: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870021925",
-      "kind": "Compare-at price changed",
-      "detail": "27 New Navy / Small: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870021925",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Small title: Small / 27 New Navy → 27 New Navy / Small"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870021925",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Small options: ['Small', '27 New Navy'] → ['27 New Navy', 'Small']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870054693",
-      "kind": "Price increased",
-      "detail": "10 Atom / Small: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870054693",
-      "kind": "Compare-at price changed",
-      "detail": "10 Atom / Small: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870054693",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Small title: Small / 10 Atom → 10 Atom / Small"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870054693",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Small options: ['Small', '10 Atom'] → ['10 Atom', 'Small']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870120229",
-      "kind": "Price increased",
-      "detail": "27 New Navy / Medium: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870120229",
-      "kind": "Compare-at price changed",
-      "detail": "27 New Navy / Medium: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870120229",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Medium title: Medium / 27 New Navy → 27 New Navy / Medium"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870120229",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Medium options: ['Medium', '27 New Navy'] → ['27 New Navy', 'Medium']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870152997",
-      "kind": "Price increased",
-      "detail": "10 Atom / Medium: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870152997",
-      "kind": "Compare-at price changed",
-      "detail": "10 Atom / Medium: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870152997",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Medium title: Medium / 10 Atom → 10 Atom / Medium"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870152997",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Medium options: ['Medium', '10 Atom'] → ['10 Atom', 'Medium']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870218533",
-      "kind": "Price increased",
-      "detail": "27 New Navy / Large: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870218533",
-      "kind": "Compare-at price changed",
-      "detail": "27 New Navy / Large: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870218533",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Large title: Large / 27 New Navy → 27 New Navy / Large"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870218533",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / Large options: ['Large', '27 New Navy'] → ['27 New Navy', 'Large']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870251301",
-      "kind": "Price increased",
-      "detail": "10 Atom / Large: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870251301",
-      "kind": "Compare-at price changed",
-      "detail": "10 Atom / Large: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870251301",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Large title: Large / 10 Atom → 10 Atom / Large"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870251301",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / Large options: ['Large', '10 Atom'] → ['10 Atom', 'Large']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870316837",
-      "kind": "Price increased",
-      "detail": "27 New Navy / XL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870316837",
-      "kind": "Compare-at price changed",
-      "detail": "27 New Navy / XL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870316837",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / XL title: XL / 27 New Navy → 27 New Navy / XL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870316837",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / XL options: ['XL', '27 New Navy'] → ['27 New Navy', 'XL']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870349605",
-      "kind": "Price increased",
-      "detail": "10 Atom / XL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870349605",
-      "kind": "Compare-at price changed",
-      "detail": "10 Atom / XL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870349605",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / XL title: XL / 10 Atom → 10 Atom / XL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870349605",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / XL options: ['XL', '10 Atom'] → ['10 Atom', 'XL']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870415141",
-      "kind": "Price increased",
-      "detail": "27 New Navy / XXL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870415141",
-      "kind": "Compare-at price changed",
-      "detail": "27 New Navy / XXL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870415141",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / XXL title: XXL / 27 New Navy → 27 New Navy / XXL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870415141",
-      "kind": "Size/option updated",
-      "detail": "27 New Navy / XXL options: ['XXL', '27 New Navy'] → ['27 New Navy', 'XXL']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870447909",
-      "kind": "Price increased",
-      "detail": "10 Atom / XXL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870447909",
-      "kind": "Compare-at price changed",
-      "detail": "10 Atom / XXL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870447909",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / XXL title: XXL / 10 Atom → 10 Atom / XXL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399870447909",
-      "kind": "Size/option updated",
-      "detail": "10 Atom / XXL options: ['XXL', '10 Atom'] → ['10 Atom', 'XXL']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399874969893",
-      "kind": "Price increased",
-      "detail": "21 Martini Olive / Small: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399874969893",
-      "kind": "Compare-at price changed",
-      "detail": "21 Martini Olive / Small: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399874969893",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Small title: Small / 21 Martini Olive → 21 Martini Olive / Small"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399874969893",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Small options: ['Small', '21 Martini Olive'] → ['21 Martini Olive', 'Small']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875002661",
-      "kind": "Price increased",
-      "detail": "21 Martini Olive / Medium: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875002661",
-      "kind": "Compare-at price changed",
-      "detail": "21 Martini Olive / Medium: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875002661",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Medium title: Medium / 21 Martini Olive → 21 Martini Olive / Medium"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875002661",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Medium options: ['Medium', '21 Martini Olive'] → ['21 Martini Olive', 'Medium']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875035429",
-      "kind": "Price increased",
-      "detail": "21 Martini Olive / Large: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875035429",
-      "kind": "Compare-at price changed",
-      "detail": "21 Martini Olive / Large: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875035429",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Large title: Large / 21 Martini Olive → 21 Martini Olive / Large"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875035429",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / Large options: ['Large', '21 Martini Olive'] → ['21 Martini Olive', 'Large']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875068197",
-      "kind": "Price increased",
-      "detail": "21 Martini Olive / XL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875068197",
-      "kind": "Compare-at price changed",
-      "detail": "21 Martini Olive / XL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875068197",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / XL title: XL / 21 Martini Olive → 21 Martini Olive / XL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875068197",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / XL options: ['XL', '21 Martini Olive'] → ['21 Martini Olive', 'XL']"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875100965",
-      "kind": "Price increased",
-      "detail": "21 Martini Olive / XXL: PKR 17,599.00 → PKR 21,999.00"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875100965",
-      "kind": "Compare-at price changed",
-      "detail": "21 Martini Olive / XXL: PKR 21,999.00 → —"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875100965",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / XXL title: XXL / 21 Martini Olive → 21 Martini Olive / XXL"
-    },
-    {
-      "product_id": "10185841606949",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket?variant=51399875100965",
-      "kind": "Size/option updated",
-      "detail": "21 Martini Olive / XXL options: ['XXL', '21 Martini Olive'] → ['21 Martini Olive', 'XXL']"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998079269",
-      "kind": "Price increased",
-      "detail": "Small / 40 Shady Red: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998079269",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 40 Shady Red: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998144805",
-      "kind": "Price increased",
-      "detail": "Small / 09 Signature Black: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998144805",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 09 Signature Black: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998243109",
-      "kind": "Price increased",
-      "detail": "Medium / 40 Shady Red: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998243109",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 40 Shady Red: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998308645",
-      "kind": "Price increased",
-      "detail": "Medium / 09 Signature Black: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998308645",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 09 Signature Black: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998406949",
-      "kind": "Price increased",
-      "detail": "Large / 40 Shady Red: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998406949",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 40 Shady Red: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998472485",
-      "kind": "Price increased",
-      "detail": "Large / 09 Signature Black: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998472485",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 09 Signature Black: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998570789",
-      "kind": "Price increased",
-      "detail": "XL / 40 Shady Red: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998570789",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 40 Shady Red: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998636325",
-      "kind": "Price increased",
-      "detail": "XL / 09 Signature Black: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998636325",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 09 Signature Black: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998734629",
-      "kind": "Price increased",
-      "detail": "XXL / 40 Shady Red: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998734629",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 40 Shady Red: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998800165",
-      "kind": "Price increased",
-      "detail": "XXL / 09 Signature Black: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10185911271717",
-      "title": "Solid High Neck Anti-Static Sweater",
-      "url": "https://giordanopk.com/products/solid-high-neck-anti-static-sweater?variant=51399998800165",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 09 Signature Black: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439558437",
-      "kind": "Price increased",
-      "detail": "Small / 80 Blue Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439558437",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 80 Blue Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439591205",
-      "kind": "Price increased",
-      "detail": "Small / 81 Lava Smoke Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439591205",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 81 Lava Smoke Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439623973",
-      "kind": "Price increased",
-      "detail": "Medium / 80 Blue Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439623973",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 80 Blue Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439656741",
-      "kind": "Price increased",
-      "detail": "Medium / 81 Lava Smoke Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439656741",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 81 Lava Smoke Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439689509",
-      "kind": "Price increased",
-      "detail": "Large / 80 Blue Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439689509",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 80 Blue Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439722277",
-      "kind": "Price increased",
-      "detail": "Large / 81 Lava Smoke Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439722277",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 81 Lava Smoke Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439755045",
-      "kind": "Price increased",
-      "detail": "XL / 80 Blue Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439755045",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 80 Blue Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439787813",
-      "kind": "Price increased",
-      "detail": "XL / 81 Lava Smoke Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439787813",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 81 Lava Smoke Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439820581",
-      "kind": "Price increased",
-      "detail": "XXL / 80 Blue Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439820581",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 80 Blue Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439853349",
-      "kind": "Price increased",
-      "detail": "XXL / 81 Lava Smoke Washing: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "10220888686885",
-      "title": "French Terry CrewNeck Printed Sweatshirt",
-      "url": "https://giordanopk.com/products/french-terry-crewneck-printed-sweatshirt?variant=51504439853349",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 81 Lava Smoke Washing: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445915429",
-      "kind": "Price increased",
-      "detail": "Small / 71 Grisaille: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445915429",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 71 Grisaille: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445948197",
-      "kind": "Price increased",
-      "detail": "Small / 11 Dark Heather Grey: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445948197",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 11 Dark Heather Grey: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445980965",
-      "kind": "Price increased",
-      "detail": "Medium / 71 Grisaille: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504445980965",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 71 Grisaille: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446013733",
-      "kind": "Price increased",
-      "detail": "Medium / 11 Dark Heather Grey: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446013733",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 11 Dark Heather Grey: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446046501",
-      "kind": "Price increased",
-      "detail": "Large / 71 Grisaille: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446046501",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 71 Grisaille: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446079269",
-      "kind": "Price increased",
-      "detail": "Large / 11 Dark Heather Grey: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446079269",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 11 Dark Heather Grey: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446112037",
-      "kind": "Price increased",
-      "detail": "XL / 71 Grisaille: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446112037",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 71 Grisaille: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446144805",
-      "kind": "Price increased",
-      "detail": "XL / 11 Dark Heather Grey: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446144805",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 11 Dark Heather Grey: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446177573",
-      "kind": "Price increased",
-      "detail": "XXL / 71 Grisaille: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446177573",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 71 Grisaille: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446210341",
-      "kind": "Price increased",
-      "detail": "XXL / 11 Dark Heather Grey: PKR 13,599.00 → PKR 16,999.00"
-    },
-    {
-      "product_id": "10220893143333",
-      "title": "CrewNeck Pullover",
-      "url": "https://giordanopk.com/products/crewneck-pullover?variant=51504446210341",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 11 Dark Heather Grey: PKR 16,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515219749",
-      "kind": "Price increased",
-      "detail": "Small / 13 Heather Grey: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515219749",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 13 Heather Grey: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515252517",
-      "kind": "Price increased",
-      "detail": "Small / 57 Mood Indigo: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515252517",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 57 Mood Indigo: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515285285",
-      "kind": "Price increased",
-      "detail": "Medium / 13 Heather Grey: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515285285",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 13 Heather Grey: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515318053",
-      "kind": "Price increased",
-      "detail": "Medium / 57 Mood Indigo: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515318053",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 57 Mood Indigo: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515350821",
-      "kind": "Price increased",
-      "detail": "Large / 13 Heather Grey: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515350821",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 13 Heather Grey: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515383589",
-      "kind": "Price increased",
-      "detail": "Large / 57 Mood Indigo: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515383589",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 57 Mood Indigo: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515416357",
-      "kind": "Price increased",
-      "detail": "XL / 13 Heather Grey: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515416357",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 13 Heather Grey: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515449125",
-      "kind": "Price increased",
-      "detail": "XL / 57 Mood Indigo: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515449125",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 57 Mood Indigo: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515481893",
-      "kind": "Price increased",
-      "detail": "XXL / 13 Heather Grey: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515481893",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 13 Heather Grey: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515514661",
-      "kind": "Price increased",
-      "detail": "XXL / 57 Mood Indigo: PKR 11,999.00 → PKR 14,999.00"
-    },
-    {
-      "product_id": "10220915556645",
-      "title": "V-Neck Pullover",
-      "url": "https://giordanopk.com/products/v-neck-pullover?variant=51504515514661",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 57 Mood Indigo: PKR 14,999.00 → —"
-    },
-    {
-      "product_id": "10346864443685",
-      "title": "Hooded Padded Jacket",
-      "url": "https://giordanopk.com/products/hooded-padded-jacket-1",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "10346866999589",
-      "title": "Interlock Slim Fit Full-Zip Knit Jacket",
-      "url": "https://giordanopk.com/products/interlock-slim-fit-full-zip-knit-jacket",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "10346887872805",
-      "title": "Performance Knitted Cardigan",
-      "url": "https://giordanopk.com/products/performance-knitted-cardigan-1",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "10496967213349",
-      "title": "Cotton Crewneck Slim Fit Tee Short Sleeve",
-      "url": "https://giordanopk.com/products/cotton-crewneck-slim-fit-tee-short-sleeve?variant=52568634786085",
+      "product_id": "10645216198949",
+      "title": "Solid Cotton Lycra Polo",
+      "url": "https://giordanopk.com/products/solid-cotton-lycra-polo-1?variant=53710139359525",
       "kind": "Sold out",
-      "detail": "26 Signature Navy / Medium"
+      "detail": "43 Melange Mid Grey / Small"
     },
     {
-      "product_id": "10572339282213",
-      "title": "Slim Pique Polo With 3D Lion Embroidery",
-      "url": "https://giordanopk.com/products/slim-pique-3d-polo?variant=52830082662693",
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140450085",
+      "kind": "Compare-at price changed",
+      "detail": "Large / 82 Frosty Pine: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140482853",
       "kind": "Sold out",
-      "detail": "20 Dusky Green / XXL"
+      "detail": "Large / 87 Daffodil"
     },
     {
-      "product_id": "10703891595557",
-      "title": "Small Napoleon Polo",
-      "url": "https://giordanopk.com/products/small-napoleon-polo-3?variant=54002019828005",
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140482853",
+      "kind": "Price increased",
+      "detail": "Large / 87 Daffodil: PKR 5,999.00 → PKR 7,999.00"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140482853",
+      "kind": "Compare-at price changed",
+      "detail": "Large / 87 Daffodil: PKR 7,499.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140515621",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 79 Sign Navy: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140548389",
+      "kind": "Price increased",
+      "detail": "XL / 82 Frosty Pine: PKR 5,999.00 → PKR 7,999.00"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140548389",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 82 Frosty Pine: PKR 7,499.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140581157",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 87 Daffodil: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140613925",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 79 Sign Navy: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140646693",
+      "kind": "Price increased",
+      "detail": "XXL / 82 Frosty Pine: PKR 5,999.00 → PKR 7,999.00"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140646693",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 82 Frosty Pine: PKR 7,499.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140679461",
+      "kind": "Price increased",
+      "detail": "XXL / 87 Daffodil: PKR 5,999.00 → PKR 7,999.00"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=45348140679461",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 87 Daffodil: PKR 7,499.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297843462437",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 22 Rose Dawn: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297843495205",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 22 Rose Dawn: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860206885",
+      "kind": "Compare-at price changed",
+      "detail": "Large / 17 Sign White: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860239653",
+      "kind": "Compare-at price changed",
+      "detail": "Large / 27 Buckthron Brown: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860272421",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 17 Sign White: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860305189",
+      "kind": "Compare-at price changed",
+      "detail": "XL / 27 Buckthron Brown: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860337957",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 17 Sign White: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8356357374245",
+      "title": "Women Napoleon Polo",
+      "url": "https://giordanopk.com/products/women-napoleon-polo?variant=47297860370725",
+      "kind": "Compare-at price changed",
+      "detail": "XXL / 27 Buckthron Brown: PKR 7,999.00 → —"
+    },
+    {
+      "product_id": "8672284180773",
+      "title": "Stretchy Low Rise Tapered Fit (Inno Khakis-26)",
+      "url": "https://giordanopk.com/products/stretchy-low-rise-tapered-fit-inno-khakis-26?variant=46810156466469",
       "kind": "Sold out",
-      "detail": "85 Sign White / Medium"
-    },
-    {
-      "product_id": "8384905281829",
-      "title": "Wrinkle Free Shirt",
-      "url": "https://giordanopk.com/products/wrinkle-free-shirt?variant=52033897201957",
-      "kind": "Sold out",
-      "detail": "31 Subdued Blue / XL"
-    },
-    {
-      "product_id": "8856266211621",
-      "title": "Merino Wool Blend Sweater",
-      "url": "https://giordanopk.com/products/tba-2",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "8856286986533",
-      "title": "Relaxed Fit Pullover",
-      "url": "https://giordanopk.com/products/tba-3",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "8856299864357",
-      "title": "Regular Fit Pullover",
-      "url": "https://giordanopk.com/products/tba-4",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143137061",
-      "kind": "Price increased",
-      "detail": "Small / 04 Blue: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143137061",
-      "kind": "Compare-at price changed",
-      "detail": "Small / 04 Blue: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143169829",
-      "kind": "Price increased",
-      "detail": "Small / 02 Black: PKR 14,400.00 → PKR 17,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143202597",
-      "kind": "Price increased",
-      "detail": "Medium / 04 Blue: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143202597",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 04 Blue: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143235365",
-      "kind": "Price increased",
-      "detail": "Medium / 02 Black: PKR 14,400.00 → PKR 17,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143235365",
-      "kind": "Compare-at price changed",
-      "detail": "Medium / 02 Black: — → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143268133",
-      "kind": "Price increased",
-      "detail": "Large / 04 Blue: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143268133",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 04 Blue: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143300901",
-      "kind": "Price increased",
-      "detail": "Large / 02 Black: PKR 14,400.00 → PKR 17,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143300901",
-      "kind": "Compare-at price changed",
-      "detail": "Large / 02 Black: — → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143333669",
-      "kind": "Price increased",
-      "detail": "XL / 04 Blue: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143333669",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 04 Blue: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143366437",
-      "kind": "Price increased",
-      "detail": "XL / 02 Black: PKR 14,400.00 → PKR 17,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143366437",
-      "kind": "Compare-at price changed",
-      "detail": "XL / 02 Black: — → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143399205",
-      "kind": "Price increased",
-      "detail": "XXL / 04 Blue: PKR 15,999.00 → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143399205",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 04 Blue: PKR 19,999.00 → —"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143431973",
-      "kind": "Price increased",
-      "detail": "XXL / 02 Black: PKR 14,400.00 → PKR 17,999.00"
-    },
-    {
-      "product_id": "9695049580837",
-      "title": "Padded Jacket (Sleeveless)",
-      "url": "https://giordanopk.com/products/padded-jacket-sleeveless-1?variant=49956143431973",
-      "kind": "Compare-at price changed",
-      "detail": "XXL / 02 Black: — → PKR 19,999.00"
-    },
-    {
-      "product_id": "9695051252005",
-      "title": "Solid Crewneck Knitwear Pull Over",
-      "url": "https://giordanopk.com/products/merino-wool-blend-sweater?variant=49956147003685",
-      "kind": "Sold out",
-      "detail": "Large / 01 Dark Grey"
+      "detail": "82 Buffalo Brown / 38"
     }
   ]
 }
