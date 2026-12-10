@@ -1,29 +1,883 @@
 {
-  "checked_at": "2026-12-09T12:38:04.366752+00:00",
+  "checked_at": "2026-12-10T04:08:50.422691+00:00",
   "baseline_created": false,
-  "product_count": 228,
-  "change_count": 3,
+  "product_count": 345,
+  "change_count": 124,
   "changes": [
     {
-      "product_id": "000000BML031",
-      "title": "Fierce",
-      "url": "https://pk.sapphireonline.pk/collections/viewall-fragrances/products/000000BML031.html",
-      "kind": "New product",
-      "detail": "Price: PKR 1,690.00; available sizes/options: Default"
-    },
-    {
-      "product_id": "000000FRM041",
-      "title": "Maverick",
-      "url": "https://pk.sapphireonline.pk/collections/viewall-fragrances/products/000000FRM041.html",
+      "product_id": "000000BML012",
+      "title": "Vibe",
+      "url": "https://pk.sapphireonline.pk/collections/viewall-fragrances/products/000000BML012.html",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "000000FRL097",
+      "title": "Kyoto",
+      "url": "https://pk.sapphireonline.pk/collections/viewall-fragrances/products/000000FRL097.html",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "000000FRU001",
+      "title": "NO.8",
+      "url": "https://pk.sapphireonline.pk/collections/fragrances/products/000000FRU001.html",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dwfe7a81fe/images/oct26/fragrances/000000FRU001_2.JPG?sw=1000&sh=1200"
+      ],
+      "after": [
+        "https://pk.sapphireonline.pk/dw/image/v2/BKSB_PRD/on/demandware.static/-/Sites-sapphire-master-catalog/default/dw0fd33a93/images/December26/8thDec26Frag/000000FRU001_2.JPG?sw=1000&sh=1200"
+      ]
+    },
+    {
+      "product_id": "0U3PYS26V117",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/0U3PYS26V117.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1110",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1110.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1111",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1111.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1114",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1114.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1116",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1116.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1119",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1119.html",
+      "kind": "New product",
+      "detail": "Price: PKR 3,690.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1128",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1128.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1141",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1141.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1144",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1144.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PDYS26V1146",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PDYS26V1146.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PELXS26V111",
+      "title": "3 Piece - Embroidered Chiffon Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PELXS26V111.html",
+      "kind": "New product",
+      "detail": "Price: PKR 15,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PELXS26V112",
+      "title": "3 Piece - Embroidered Chiffon Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PELXS26V112.html",
+      "kind": "New product",
+      "detail": "Price: PKR 15,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PELXS26V119",
+      "title": "3 Piece - Embroidered Jacquard Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PELXS26V119.html",
+      "kind": "New product",
+      "detail": "Price: PKR 15,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESGS26V113",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESGS26V113.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESGS26V115",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESGS26V115.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESGS26V116",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESGS26V116.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESGS26V118",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESGS26V118.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESGS26V119",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESGS26V119.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESTS26V939",
+      "title": "3 Piece - Embroidered Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESTS26V939.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PESTS26V946",
+      "title": "3 Piece - Embroidered Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PESTS26V946.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1121",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1121.html",
+      "kind": "New product",
+      "detail": "Price: PKR 3,690.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1122",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1122.html",
+      "kind": "New product",
+      "detail": "Price: PKR 3,690.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1123",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1123.html",
+      "kind": "New product",
+      "detail": "Price: PKR 3,690.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1125",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1125.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1127",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1127.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1133",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1133.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1135",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1135.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1136",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1136.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "3PFUS26V1137",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/3PFUS26V1137.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,290.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PDYS26V1119B",
+      "title": "3 Piece - Printed Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PDYS26V1119B.html",
+      "kind": "New product",
+      "detail": "Price: PKR 3,690.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1068",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1068.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1069",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1069.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1161",
+      "title": "3 Piece - Embroidered Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1161.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1165",
+      "title": "3 Piece - Embroidered Basic Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1165.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1166",
+      "title": "3 Piece - Embroidered Basic Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1166.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1167",
+      "title": "3 Piece - Embroidered Basic Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1167.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1169",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1169.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1170",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1170.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1172",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1172.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1173",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1173.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1176",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1176.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1177",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1177.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1179",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1179.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1181",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1181.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1182",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1182.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1183",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1183.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PEDYS26V1184",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PEDYS26V1184.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PELXS26V1033",
+      "title": "3 Piece - Embroidered Cotton Twill Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PELXS26V1033.html",
+      "kind": "New product",
+      "detail": "Price: PKR 15,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PELXS26V1044",
+      "title": "3 Piece - Embroidered Basic Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PELXS26V1044.html",
+      "kind": "New product",
+      "detail": "Price: PKR 10,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PELXS26V1045",
+      "title": "3 Piece - Embroidered Basic Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PELXS26V1045.html",
+      "kind": "New product",
+      "detail": "Price: PKR 10,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PELXS26V1112",
+      "title": "3 Piece - Embroidered Jacquard Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PELXS26V1112.html",
+      "kind": "New product",
+      "detail": "Price: PKR 15,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PELXS26V1138",
+      "title": "3 Piece - Embroidered Pashmina Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PELXS26V1138.html",
+      "kind": "New product",
+      "detail": "Price: PKR 12,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1110",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1110.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1116",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1116.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1117",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1117.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1118",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1118.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1119",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1119.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1122",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1122.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1124",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1124.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1125",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1125.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1126",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1126.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1127",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1127.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1130",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1130.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1132",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1132.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1133",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1133.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1134",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1134.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1137",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1137.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1141",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1141.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1142",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1142.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1144",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1144.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1145",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1145.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1146",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1146.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1147",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1147.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1148",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1148.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1149",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1149.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1150",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1150.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1152",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1152.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1154",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1154.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1155",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1155.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1157",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1157.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1158",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1158.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1159",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1159.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1161",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1161.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1162",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1162.html",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1165",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1165.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1166",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1166.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1168",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1168.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1169",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1169.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1170",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1170.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1172",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1172.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1173",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1173.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1174",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1174.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1175",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1175.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1177",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1177.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1178",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1178.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V1180",
+      "title": "3 Piece - Embroidered Cotton Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V1180.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V773B",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V773B.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V779B",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V779B.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V781B",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V781B.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESGS26V784B",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESGS26V784B.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
     },
     {
       "product_id": "PESTS26V1037",
       "title": "3 Piece - Embroidered Premium Khaddar Suit",
       "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1037.html",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "PESTS26V1117",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1117.html",
       "kind": "New product",
       "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1118",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1118.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1119",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1119.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1120",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1120.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1121",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1121.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1122",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1122.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1123",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1123.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1128",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1128.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1129",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1129.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1130",
+      "title": "3 Piece - Embroidered Zari Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1130.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1137",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1137.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1139",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1139.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "PESTS26V1140",
+      "title": "3 Piece - Embroidered Viscose Linen Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/PESTS26V1140.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PDYS26V111",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PDYS26V111.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PDYS26V112",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PDYS26V112.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PDYS26V113",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PDYS26V113.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PDYS26V114",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PDYS26V114.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PDYS26V116",
+      "title": "3 Piece - Printed Light Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PDYS26V116.html",
+      "kind": "New product",
+      "detail": "Price: PKR 4,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PESGS26V92",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PESGS26V92.html",
+      "kind": "New product",
+      "detail": "Price: PKR 7,590.00; available sizes/options: Default"
+    },
+    {
+      "product_id": "U3PESGS26V96",
+      "title": "3 Piece - Embroidered Premium Khaddar Suit",
+      "url": "https://pk.sapphireonline.pk/collections/unstitched/products/U3PESGS26V96.html",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: Default"
     }
   ]
 }
