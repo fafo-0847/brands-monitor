@@ -3,7 +3,7 @@
   "source": "https://baroque.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-10T05:14:04.817064+00:00",
+  "checked_at": "2026-12-11T07:36:37.246719+00:00",
   "products": {
     "6541553238083": {
       "id": "6541553238083",
@@ -3970,12 +3970,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4292",
-          "available": false,
+          "available": true,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": false
+      "available": true
     },
     "7474595266627": {
       "id": "7474595266627",
@@ -5080,12 +5080,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4570",
-          "available": false,
+          "available": true,
           "price": 636000,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "7826743558211": {
       "id": "7826743558211",
@@ -6439,7 +6439,7 @@
             "XS"
           ],
           "sku": "EFSF4643-XSM",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -6451,7 +6451,7 @@
             "S"
           ],
           "sku": "EFSF4643-SML",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -6463,7 +6463,7 @@
             "M"
           ],
           "sku": "EFSF4643-MDM",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -6487,12 +6487,12 @@
             "XL"
           ],
           "sku": "EFSF4643-XLG",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": true
+      "available": false
     },
     "15537216880707": {
       "id": "15537216880707",
@@ -7647,108 +7647,6 @@
           "available": true,
           "price": 1395000,
           "compare_at_price": 1395000
-        }
-      },
-      "available": true
-    },
-    "15401803219011": {
-      "id": "15401803219011",
-      "title": "EMBRIODERED VISCOSE SILK SF-4625",
-      "handle": "embriodered-viscose-silk-sf-4625",
-      "url": "https://baroque.pk/products/embriodered-viscose-silk-sf-4625",
-      "vendor": "STITCHED",
-      "type": "WINTER",
-      "description": "<p>Elevate your wardrobe with this stunning ensemble featuring a digital printed viscose silk shirt and trouser set. The collection showcases intricate embroidered organza detailing on the front neckline patch and along the sleeves border, adding sophisticated elegance to every wear. Paired with a complementary digital printed viscose shawl, this three-piece set offers versatility for both casual and formal occasions. Crafted from premium viscose silk, the fabric drapes beautifully while maintaining comfort throughout the day. Perfect for those seeking refined style with traditional craftsmanship.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/92_89d27c39-b5bc-4114-bc7e-01453e61a6f2.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/93_6b71fc73-4858-4885-9be9-f9f76b8db978.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/94_d6d5ba6b-c9e0-4b82-98a9-026d19be2c9a.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/95_1ea40c45-042a-4b11-a9cb-a7de0a52c395.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/97_f5e7eb06-ff7c-4303-ab80-4f35a54cac8c.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/98_75121c66-b620-4916-969c-c28aacf2344a.jpg?v=1791199326",
-        "https://cdn.shopify.com/s/files/1/2277/5269/files/99_f2ca2bd1-2f98-4045-97f6-c76ba4bf8b2e.jpg?v=1791199326"
-      ],
-      "options": [
-        {
-          "name": "Type",
-          "position": 1,
-          "values": [
-            "STITCHED"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "XS",
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67627318607939": {
-          "id": "67627318607939",
-          "title": "STITCHED / XS",
-          "options": [
-            "STITCHED",
-            "XS"
-          ],
-          "sku": "EWSF4625-XSM",
-          "available": true,
-          "price": 1695000,
-          "compare_at_price": 1695000
-        },
-        "67627318640707": {
-          "id": "67627318640707",
-          "title": "STITCHED / S",
-          "options": [
-            "STITCHED",
-            "S"
-          ],
-          "sku": "EWSF4625-SML",
-          "available": true,
-          "price": 1695000,
-          "compare_at_price": 1695000
-        },
-        "67627318673475": {
-          "id": "67627318673475",
-          "title": "STITCHED / M",
-          "options": [
-            "STITCHED",
-            "M"
-          ],
-          "sku": "EWSF4625-MDM",
-          "available": true,
-          "price": 1695000,
-          "compare_at_price": 1695000
-        },
-        "67627318706243": {
-          "id": "67627318706243",
-          "title": "STITCHED / L",
-          "options": [
-            "STITCHED",
-            "L"
-          ],
-          "sku": "EWSF4625-LRG",
-          "available": true,
-          "price": 1695000,
-          "compare_at_price": 1695000
-        },
-        "67627318739011": {
-          "id": "67627318739011",
-          "title": "STITCHED / XL",
-          "options": [
-            "STITCHED",
-            "XL"
-          ],
-          "sku": "EWSF4625-XLG",
-          "available": true,
-          "price": 1695000,
-          "compare_at_price": 1695000
         }
       },
       "available": true
@@ -19994,7 +19892,7 @@
             "XS"
           ],
           "sku": "ECSF0295-101-333",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -20006,7 +19904,7 @@
             "S"
           ],
           "sku": "ECSF0295-102-333",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -20018,7 +19916,7 @@
             "M"
           ],
           "sku": "ECSF0295-103-333",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -20054,12 +19952,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "ECSF0295-106-333",
-          "available": false,
+          "available": true,
           "price": 2695000,
           "compare_at_price": 2695000
         }
       },
-      "available": false
+      "available": true
     },
     "7330761146435": {
       "id": "7330761146435",
@@ -25505,12 +25403,12 @@
             "DEFAULT"
           ],
           "sku": "ECUF0388",
-          "available": false,
+          "available": true,
           "price": 1195000,
           "compare_at_price": 1195000
         }
       },
-      "available": false
+      "available": true
     },
     "7352876400707": {
       "id": "7352876400707",
@@ -25658,12 +25556,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4138",
-          "available": false,
+          "available": true,
           "price": 1295000,
           "compare_at_price": 1295000
         }
       },
-      "available": false
+      "available": true
     },
     "7375312224323": {
       "id": "7375312224323",
@@ -26391,12 +26289,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4369",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         }
       },
-      "available": false
+      "available": true
     },
     "7527221133379": {
       "id": "7527221133379",
@@ -27227,12 +27125,12 @@
             "DEFAULT"
           ],
           "sku": "ECUF0625",
-          "available": false,
+          "available": true,
           "price": 795000,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "7045796626499": {
       "id": "7045796626499",
@@ -29377,12 +29275,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF0300",
-          "available": false,
+          "available": true,
           "price": 746250,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "7089152786499": {
       "id": "7089152786499",
@@ -32895,7 +32793,7 @@
       "url": "https://baroque.pk/products/embroidered-khaddar-sf-4621",
       "vendor": "STITCHED",
       "type": "WINTER",
-      "description": "<p>A refined khaddar ensemble featuring embroidered front and sleeves, paired with a dyed khaddar back and trouser for a balanced look. Organza accents—embroidered front-side and dupatta borders—add delicate detail, while an embroidered khaddar dupatta border and dyed twill wool shawl complete the set.</p>",
+      "description": "<p>Embroidered Khaddar SF-4621 is a thoughtfully detailed ensemble combining embroidered Khaddar with delicate Organza accents. The embroidered front and sleeves are paired with a dyed Khaddar back and trouser for a coordinated look. Organza front-side and shawl borders, an embroidered Khaddar shawl border, and a dyed Khaddar shawl complete the design.</p>",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/2277/5269/files/137_10940c15-bd34-4724-bcfd-abd18723cd60.jpg?v=1794296716",
@@ -34542,12 +34440,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4594",
-          "available": true,
+          "available": false,
           "price": 956000,
           "compare_at_price": 1195000
         }
       },
-      "available": true
+      "available": false
     },
     "7841702510659": {
       "id": "7841702510659",
@@ -34863,12 +34761,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4600",
-          "available": true,
+          "available": false,
           "price": 1196000,
           "compare_at_price": 1495000
         }
       },
-      "available": true
+      "available": false
     },
     "7841706573891": {
       "id": "7841706573891",
@@ -34913,12 +34811,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4615",
-          "available": false,
+          "available": true,
           "price": 796000,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "7841707425859": {
       "id": "7841707425859",
@@ -34977,7 +34875,7 @@
       "url": "https://baroque.pk/products/embroidered-khaddar-uf-4621",
       "vendor": "UNSTITCHED",
       "type": "WINTER",
-      "description": "A refined khaddar ensemble featuring embroidered front and sleeves, paired with a dyed khaddar back and trouser for a balanced look. Organza accents—embroidered front-side and dupatta borders—add delicate detail, while an embroidered khaddar dupatta border and dyed twill wool shawl complete the set.",
+      "description": "Embroidered Khaddar UF-4621 is a thoughtfully detailed ensemble combining embroidered Khaddar with delicate Organza accents. The embroidered front and sleeves are paired with a dyed Khaddar back and trouser for a coordinated look. Organza front-side and shawl borders, an embroidered Khaddar shawl border, and a dyed Khaddar shawl complete the design.",
       "tags": [
         "BQU Sale"
       ],
@@ -35264,12 +35162,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4666",
-          "available": false,
+          "available": true,
           "price": 876000,
           "compare_at_price": 1095000
         }
       },
-      "available": false
+      "available": true
     },
     "15458647277635": {
       "id": "15458647277635",
@@ -35465,12 +35363,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4670",
-          "available": false,
+          "available": true,
           "price": 596000,
           "compare_at_price": 745000
         }
       },
-      "available": false
+      "available": true
     },
     "15458655502403": {
       "id": "15458655502403",
@@ -35515,12 +35413,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4671",
-          "available": true,
+          "available": false,
           "price": 796000,
           "compare_at_price": 995000
         }
       },
-      "available": true
+      "available": false
     },
     "15458656813123": {
       "id": "15458656813123",
@@ -37627,12 +37525,12 @@
             "DEFAULT"
           ],
           "sku": "ELUF0361",
-          "available": false,
+          "available": true,
           "price": 596250,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "6827492180035": {
       "id": "6827492180035",
@@ -37679,12 +37577,12 @@
             "DEFAULT"
           ],
           "sku": "ELUF0406",
-          "available": true,
+          "available": false,
           "price": 596250,
           "compare_at_price": 795000
         }
       },
-      "available": true
+      "available": false
     },
     "7368779235395": {
       "id": "7368779235395",
@@ -37730,12 +37628,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4096",
-          "available": false,
+          "available": true,
           "price": 696500,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "7369182707779": {
       "id": "7369182707779",
@@ -38196,12 +38094,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4276",
-          "available": true,
+          "available": false,
           "price": 477000,
           "compare_at_price": 795000
         }
       },
-      "available": true
+      "available": false
     },
     "7575152492611": {
       "id": "7575152492611",
@@ -38309,6 +38207,56 @@
       },
       "available": false
     },
+    "7575160324163": {
+      "id": "7575160324163",
+      "title": "EMBROIDERED LAWN UF-4397",
+      "handle": "embroidered-lawn-uf-4397",
+      "url": "https://baroque.pk/products/embroidered-lawn-uf-4397",
+      "vendor": "UNSTITCHED",
+      "type": "SUMMER",
+      "description": "<p>Elevate your wardrobe with this sophisticated three-piece lawn ensemble. The embroidered digital printed front showcases intricate detailing, complemented by ornate embroidered organza borders on both the front and sleeves. The sleeves feature matching digital prints for a cohesive aesthetic, while the back displays elegant digital patterns. Complete the look with the coordinating digital printed dupatta and dyed lawn trouser. Crafted from premium lawn fabric, this collection piece combines traditional embroidery techniques with contemporary digital printing for refined everyday elegance.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/49_fea53ac6-6b9d-4349-b003-02ae96023e63.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/50_86177050-4cbc-4c67-a29d-7946e00cc4ac.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/51_eabf6fb4-8653-4150-9072-0099ffcdf81c.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/52_84c09508-349e-41e4-b146-416c94be43fe.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/53_2d313899-8d75-40ce-a64c-a7bc135187f1.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/54_29840dce-5ce5-48b9-bf0d-6f22d16dd9d1.jpg?v=1769423535",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/55_d6660ab2-cf4c-4b55-be11-e74243dd8a29.jpg?v=1769423535"
+      ],
+      "options": [
+        {
+          "name": "Type",
+          "position": 1,
+          "values": [
+            "UNSTITCHED"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "DEFAULT"
+          ]
+        }
+      ],
+      "variants": {
+        "42899560136771": {
+          "id": "42899560136771",
+          "title": "UNSTITCHED / DEFAULT",
+          "options": [
+            "UNSTITCHED",
+            "DEFAULT"
+          ],
+          "sku": "ESUF4397",
+          "available": true,
+          "price": 537000,
+          "compare_at_price": 895000
+        }
+      },
+      "available": true
+    },
     "7575160815683": {
       "id": "7575160815683",
       "title": "EMBROIDERED LAWN UF-4398",
@@ -38316,7 +38264,7 @@
       "url": "https://baroque.pk/products/embroidered-lawn-uf-4398",
       "vendor": "UNSTITCHED",
       "type": "SUMMER",
-      "description": "<p>A sophisticated three-piece ensemble that seamlessly blends traditional craftsmanship with contemporary design. The front features intricate embroidery on premium lawn fabric, while the back and trouser showcase elegant digital prints. Delicate embroidered organza detailing adorns the neckline patch, sleeve borders, trouser hem, and front border, adding refined texture and dimension. Complementing the ensemble is a stunning digital printed silk foil dupatta that elevates the overall aesthetic. This meticulously crafted piece exemplifies expert tailoring and attention to detail, perfect for those who appreciate quality fabrics and artistic embellishment.</p>",
+      "description": "Enjoy an elegant blend of embroidery and digital prints with this embroidered lawn ensemble. It features a digital printed lawn front, matching back and trouser, and a printed silk dupatta. Organza accents—including an embroidered neckline patch, sleeves border, trouser border, and front border—add refined detail to the look.",
       "tags": [
         "BQU Sale"
       ],
@@ -38415,6 +38363,58 @@
         }
       },
       "available": false
+    },
+    "7575162060867": {
+      "id": "7575162060867",
+      "title": "EMBROIDERED LAWN UF-4401",
+      "handle": "embroidered-lawn-uf-4401",
+      "url": "https://baroque.pk/products/embroidered-lawn-uf-4401",
+      "vendor": "UNSTITCHED",
+      "type": "SUMMER",
+      "description": "<p>This sophisticated three-piece ensemble showcases masterful craftsmanship with digitally printed lawn complemented by intricate embroidery work. The front features embroidered digital printed lawn paired with an ornate embroidered organza border, while matching embroidered organza detailing adorns the sleeves. The back and coordinating dupatta are rendered in digital printed lawn for a cohesive aesthetic. Completed with a dyed lawn trouser, this collection piece delivers refined elegance suitable for formal occasions and celebrations.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/82_1b42e928-09d8-4b27-83a3-237662f093f9.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/83_2af563f7-ec38-44b9-94ec-27ccefb0d89f.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/84_91c93c59-653b-46d6-bfb0-05b3c13c98d4.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/85_0178e325-e2a5-4679-b38d-b06749e911d9.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/86_df9002f1-59ad-465f-8c52-9d143df33437.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/87_d026befb-0749-4ec7-95a5-2db95541540c.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/88_8199699e-8a69-41a8-b0ef-aa06396b09f0.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/89_ca527282-c093-4d18-8dd2-bae9949fb07c.jpg?v=1769423645",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/90_7503a2f9-bfe2-4eb7-a7b0-f76feb335e38.jpg?v=1769423645"
+      ],
+      "options": [
+        {
+          "name": "Type",
+          "position": 1,
+          "values": [
+            "UNSTITCHED"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "DEFAULT"
+          ]
+        }
+      ],
+      "variants": {
+        "42899562332227": {
+          "id": "42899562332227",
+          "title": "UNSTITCHED / DEFAULT",
+          "options": [
+            "UNSTITCHED",
+            "DEFAULT"
+          ],
+          "sku": "ESUF4401",
+          "available": true,
+          "price": 626500,
+          "compare_at_price": 895000
+        }
+      },
+      "available": true
     },
     "7575163142211": {
       "id": "7575163142211",
@@ -38677,12 +38677,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4411",
-          "available": false,
+          "available": true,
           "price": 497500,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "7575170678851": {
       "id": "7575170678851",
@@ -39739,12 +39739,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4470",
-          "available": true,
+          "available": false,
           "price": 777000,
           "compare_at_price": 1295000
         }
       },
-      "available": true
+      "available": false
     },
     "7660961169475": {
       "id": "7660961169475",
@@ -40215,12 +40215,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4513",
-          "available": true,
+          "available": false,
           "price": 537000,
           "compare_at_price": 895000
         }
       },
-      "available": true
+      "available": false
     },
     "7672839733315": {
       "id": "7672839733315",
@@ -40532,12 +40532,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4526",
-          "available": false,
+          "available": true,
           "price": 447000,
           "compare_at_price": 745000
         }
       },
-      "available": false
+      "available": true
     },
     "7672847892547": {
       "id": "7672847892547",
@@ -40947,12 +40947,12 @@
             "DEFAULT"
           ],
           "sku": "CHV12D04",
-          "available": true,
+          "available": false,
           "price": 2495000,
           "compare_at_price": 2495000
         }
       },
-      "available": true
+      "available": false
     },
     "7327166726211": {
       "id": "7327166726211",
@@ -48818,7 +48818,7 @@
       "url": "https://baroque.pk/products/embroidered-net-sf-4159",
       "vendor": "STITCHED",
       "type": "FORMAL",
-      "description": "<p>This elegant ensemble features a beautifully embroidered chiffon front paired with a dyed chiffon back, creating a delicate and graceful look. The organza neckline patch and borders on both front and back add refined detail, complemented by embroidered chiffon sleeves with organza borders. The matching embroidered chiffon dupatta with an organza border enhances the outfit’s charm, while the dyed silk trousers provide a smooth, comfortable finish. Perfect for special occasions, this set combines intricate craftsmanship with luxurious fabrics for a stunning appearance.</p>",
+      "description": "<p>This elegant outfit features richly embroidered net on the front and back body, panels, and sleeves, enhanced by delicate organza borders on the front, back, and sleeves. The matching embroidered net dupatta with organza borders adds a graceful touch. Completed with a jamawar trouser and lining, this ensemble offers both beauty and comfort for special occasions.</p>",
       "tags": [
         "3 Piece",
         "Add On | Unstitched | lining-chiffon",
@@ -50737,7 +50737,7 @@
       "url": "https://baroque.pk/products/embroidered-net-uf-4159",
       "vendor": "UNSTITCHED",
       "type": "FORMAL",
-      "description": "<p>This elegant outfit features richly embroidered net on the front and back body, panels, and sleeves, enhanced by delicate organza borders on the front, back, and sleeves. The matching embroidered net dupatta with organza borders adds a graceful touch. Completed with a dyed silk trouser and lining, this ensemble offers both beauty and comfort for special occasions.</p>",
+      "description": "<p>This elegant outfit features richly embroidered net on the front and back body, panels, and sleeves, enhanced by delicate organza borders on the front, back, and sleeves. The matching embroidered net dupatta with organza borders adds a graceful touch. Completed with a jamawar trouser and lining, this ensemble offers both beauty and comfort for special occasions.</p>",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/2277/5269/files/47_064fdb0a-43a0-424a-8dae-5a00566a8aee.jpg?v=1753443982",
@@ -51288,12 +51288,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4448",
-          "available": false,
+          "available": true,
           "price": 1995000,
           "compare_at_price": 1995000
         }
       },
-      "available": false
+      "available": true
     },
     "7673502236739": {
       "id": "7673502236739",
@@ -52062,12 +52062,12 @@
             "DEFAULT"
           ],
           "sku": "EOUF0186",
-          "available": false,
+          "available": true,
           "price": 995000,
           "compare_at_price": 995000
         }
       },
-      "available": false
+      "available": true
     },
     "6730076979267": {
       "id": "6730076979267",
@@ -53431,12 +53431,12 @@
             "DEFAULT"
           ],
           "sku": "EPUF0550",
-          "available": false,
+          "available": true,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": false
+      "available": true
     },
     "7012328144963": {
       "id": "7012328144963",
@@ -53777,12 +53777,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4304",
-          "available": false,
+          "available": true,
           "price": 636000,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "15449209864259": {
       "id": "15449209864259",
@@ -54806,7 +54806,7 @@
             "XS"
           ],
           "sku": "EFSF4366-XSM-333",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -54818,7 +54818,7 @@
             "S"
           ],
           "sku": "EFSF4366-SML-333",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -54830,7 +54830,7 @@
             "M"
           ],
           "sku": "EFSF4366-MDM-333",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -54842,7 +54842,7 @@
             "L"
           ],
           "sku": "EFSF4366-LRG-333",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -54854,7 +54854,7 @@
             "XL"
           ],
           "sku": "EFSF4366-XLG-333",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -54866,12 +54866,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "EFSF4366-CUS-333",
-          "available": false,
+          "available": true,
           "price": 5995000,
           "compare_at_price": 5995000
         }
       },
-      "available": false
+      "available": true
     },
     "7599976316995": {
       "id": "7599976316995",
@@ -55324,12 +55324,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4366",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": false
+      "available": true
     },
     "7551182602307": {
       "id": "7551182602307",
@@ -55482,12 +55482,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4434",
-          "available": false,
+          "available": true,
           "price": 1295000,
           "compare_at_price": 1295000
         }
       },
-      "available": false
+      "available": true
     },
     "7636233257027": {
       "id": "7636233257027",
@@ -58278,7 +58278,7 @@
             "L"
           ],
           "sku": "EVPR1397-LRG",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         }
@@ -58824,7 +58824,7 @@
             "XS"
           ],
           "sku": "EVPR1442-XSM",
-          "available": true,
+          "available": false,
           "price": 2695000,
           "compare_at_price": 2695000
         },
@@ -58857,7 +58857,7 @@
             "L"
           ],
           "sku": "EVPR1442-LRG",
-          "available": false,
+          "available": true,
           "price": 2695000,
           "compare_at_price": 2695000
         }
@@ -60423,7 +60423,7 @@
             "XS"
           ],
           "sku": "EVSF4546-XSM",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -60435,7 +60435,7 @@
             "S"
           ],
           "sku": "EVSF4546-SML",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -60447,7 +60447,7 @@
             "M"
           ],
           "sku": "EVSF4546-MDM",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -60459,7 +60459,7 @@
             "L"
           ],
           "sku": "EVSF4546-LRG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -60471,7 +60471,7 @@
             "XL"
           ],
           "sku": "EVSF4546-XLG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -60483,12 +60483,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "EVSF4546-CUS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": false
+      "available": true
     },
     "15401708650563": {
       "id": "15401708650563",
@@ -62555,12 +62555,12 @@
             "Default Title"
           ],
           "sku": "VSEM0024",
-          "available": true,
+          "available": false,
           "price": 1995000,
           "compare_at_price": 1995000
         }
       },
-      "available": true
+      "available": false
     },
     "6742689939523": {
       "id": "6742689939523",
@@ -62678,12 +62678,12 @@
             "Default Title"
           ],
           "sku": "EVS00057",
-          "available": true,
+          "available": false,
           "price": 1995000,
           "compare_at_price": 1995000
         }
       },
-      "available": true
+      "available": false
     },
     "7485615210563": {
       "id": "7485615210563",
@@ -63042,12 +63042,12 @@
             "Default Title"
           ],
           "sku": "EVS00067",
-          "available": false,
+          "available": true,
           "price": 1995000,
           "compare_at_price": 1995000
         }
       },
-      "available": false
+      "available": true
     },
     "7780963549251": {
       "id": "7780963549251",
@@ -63561,12 +63561,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF0420",
-          "available": false,
+          "available": true,
           "price": 1996000,
           "compare_at_price": 2495000
         }
       },
-      "available": false
+      "available": true
     },
     "7495291830339": {
       "id": "7495291830339",
@@ -64049,12 +64049,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4545",
-          "available": false,
+          "available": true,
           "price": 1356000,
           "compare_at_price": 1695000
         }
       },
-      "available": false
+      "available": true
     },
     "7817633693763": {
       "id": "7817633693763",
@@ -64215,12 +64215,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4548",
-          "available": false,
+          "available": true,
           "price": 1996000,
           "compare_at_price": 2495000
         }
       },
-      "available": false
+      "available": true
     },
     "7817636839491": {
       "id": "7817636839491",
@@ -64639,12 +64639,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF4628",
-          "available": false,
+          "available": true,
           "price": 1756000,
           "compare_at_price": 2195000
         }
       },
-      "available": false
+      "available": true
     },
     "15456660160579": {
       "id": "15456660160579",
@@ -64691,12 +64691,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF4649",
-          "available": false,
+          "available": true,
           "price": 1996000,
           "compare_at_price": 2495000
         }
       },
-      "available": false
+      "available": true
     },
     "15435186765891": {
       "id": "15435186765891",
@@ -64797,12 +64797,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF4653",
-          "available": true,
+          "available": false,
           "price": 1596000,
           "compare_at_price": 1995000
         }
       },
-      "available": true
+      "available": false
     },
     "15456708526147": {
       "id": "15456708526147",
@@ -64845,12 +64845,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF4664",
-          "available": false,
+          "available": true,
           "price": 1756000,
           "compare_at_price": 2195000
         }
       },
-      "available": false
+      "available": true
     },
     "7317221408835": {
       "id": "7317221408835",
@@ -68304,6 +68304,108 @@
       },
       "available": true
     },
+    "15401803219011": {
+      "id": "15401803219011",
+      "title": "EMBROIDERED VISCOSE SILK SF-4625",
+      "handle": "embroidered-viscose-silk-sf-4625",
+      "url": "https://baroque.pk/products/embroidered-viscose-silk-sf-4625",
+      "vendor": "STITCHED",
+      "type": "WINTER",
+      "description": "<p>Elevate your wardrobe with this stunning ensemble featuring a digital printed viscose silk shirt and trouser set. The collection showcases intricate embroidered organza detailing on the front neckline patch and along the sleeves border, adding sophisticated elegance to every wear. Paired with a complementary digital printed viscose shawl, this three-piece set offers versatility for both casual and formal occasions. Crafted from premium viscose silk, the fabric drapes beautifully while maintaining comfort throughout the day. Perfect for those seeking refined style with traditional craftsmanship.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/92_89d27c39-b5bc-4114-bc7e-01453e61a6f2.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/93_6b71fc73-4858-4885-9be9-f9f76b8db978.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/94_d6d5ba6b-c9e0-4b82-98a9-026d19be2c9a.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/95_1ea40c45-042a-4b11-a9cb-a7de0a52c395.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/97_f5e7eb06-ff7c-4303-ab80-4f35a54cac8c.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/98_75121c66-b620-4916-969c-c28aacf2344a.jpg?v=1791199326",
+        "https://cdn.shopify.com/s/files/1/2277/5269/files/99_f2ca2bd1-2f98-4045-97f6-c76ba4bf8b2e.jpg?v=1791199326"
+      ],
+      "options": [
+        {
+          "name": "Type",
+          "position": 1,
+          "values": [
+            "STITCHED"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "67627318607939": {
+          "id": "67627318607939",
+          "title": "STITCHED / XS",
+          "options": [
+            "STITCHED",
+            "XS"
+          ],
+          "sku": "EWSF4625-XSM",
+          "available": true,
+          "price": 1695000,
+          "compare_at_price": 1695000
+        },
+        "67627318640707": {
+          "id": "67627318640707",
+          "title": "STITCHED / S",
+          "options": [
+            "STITCHED",
+            "S"
+          ],
+          "sku": "EWSF4625-SML",
+          "available": true,
+          "price": 1695000,
+          "compare_at_price": 1695000
+        },
+        "67627318673475": {
+          "id": "67627318673475",
+          "title": "STITCHED / M",
+          "options": [
+            "STITCHED",
+            "M"
+          ],
+          "sku": "EWSF4625-MDM",
+          "available": true,
+          "price": 1695000,
+          "compare_at_price": 1695000
+        },
+        "67627318706243": {
+          "id": "67627318706243",
+          "title": "STITCHED / L",
+          "options": [
+            "STITCHED",
+            "L"
+          ],
+          "sku": "EWSF4625-LRG",
+          "available": true,
+          "price": 1695000,
+          "compare_at_price": 1695000
+        },
+        "67627318739011": {
+          "id": "67627318739011",
+          "title": "STITCHED / XL",
+          "options": [
+            "STITCHED",
+            "XL"
+          ],
+          "sku": "EWSF4625-XLG",
+          "available": true,
+          "price": 1695000,
+          "compare_at_price": 1695000
+        }
+      },
+      "available": true
+    },
     "7330750431299": {
       "id": "7330750431299",
       "title": "EMBROIDERED VISCOSE SILK SF-720",
@@ -70106,12 +70208,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF0721",
-          "available": false,
+          "available": true,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": false
+      "available": true
     },
     "7518363287619": {
       "id": "7518363287619",
@@ -70265,12 +70367,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4356",
-          "available": false,
+          "available": true,
           "price": 636000,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "7305011265603": {
       "id": "7305011265603",
@@ -70372,12 +70474,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF0763",
-          "available": false,
+          "available": true,
           "price": 636000,
           "compare_at_price": 795000
         }
       },
-      "available": false
+      "available": true
     },
     "15449205637187": {
       "id": "15449205637187",
@@ -75956,12 +76058,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4307",
-          "available": true,
+          "available": false,
           "price": 716000,
           "compare_at_price": 895000
         }
       },
-      "available": true
+      "available": false
     },
     "7841698742339": {
       "id": "7841698742339",
@@ -76012,12 +76114,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4579",
-          "available": false,
+          "available": true,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": false
+      "available": true
     },
     "7841698906179": {
       "id": "7841698906179",
@@ -76068,12 +76170,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4580",
-          "available": false,
+          "available": true,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": false
+      "available": true
     },
     "7841701363779": {
       "id": "7841701363779",
