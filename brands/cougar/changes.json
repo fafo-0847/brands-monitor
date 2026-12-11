@@ -1,69 +1,697 @@
 {
-  "checked_at": "2026-12-10T06:17:36.939434+00:00",
+  "checked_at": "2026-12-11T08:46:13.107505+00:00",
   "baseline_created": false,
-  "product_count": 3088,
-  "change_count": 41,
+  "product_count": 3074,
+  "change_count": 189,
   "changes": [
     {
-      "product_id": "BSCK09-1Y4-GRY",
-      "title": "Short Crew Striped Socks",
-      "url": "https://cougar.com.pk/products/short-crew-striped-socks-bsck09-gry?variant=BSCK09-1Y4-GRY",
-      "kind": "Sold out",
-      "detail": "BSCK09-1Y4-GRY"
+      "product_id": "BCT601-2Y3-MST",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601-mst",
+      "kind": "Product updated",
+      "detail": "title: Hooded Coat → Hooded Tweed Coat",
+      "field": "title",
+      "before": "Hooded Coat",
+      "after": "Hooded Tweed Coat"
     },
     {
-      "product_id": "GET619-910-PNK",
-      "title": "Striped Shirt",
-      "url": "https://cougar.com.pk/products/striped-shirt-get619",
-      "kind": "New product",
-      "detail": "Price: PKR 1,649.00; available sizes/options: GET619-910-PNK"
+      "product_id": "BCT601-2Y3-MST",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601-mst",
+      "kind": "Product updated",
+      "detail": "handle: bct601-mst → hooded-tweed-coat-bct601-mst",
+      "field": "handle",
+      "before": "bct601-mst",
+      "after": "hooded-tweed-coat-bct601-mst"
     },
     {
-      "product_id": "GSCK18-030-YBG",
-      "title": "Pack of 3 Short Crew Socks",
-      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck18-ybg",
+      "product_id": "BCT601-2Y3-MST",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601-mst",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Hooded Coat",
+      "after": "Design Details: Hood with quilted lining, concealed front placket, large flap patch pockets, long sleevesStyle: CoatFabric: Tweed"
+    },
+    {
+      "product_id": "BCT601-2Y3-NVY",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601",
+      "kind": "Product updated",
+      "detail": "title: Hooded Coat → Hooded Tweed Coat",
+      "field": "title",
+      "before": "Hooded Coat",
+      "after": "Hooded Tweed Coat"
+    },
+    {
+      "product_id": "BCT601-2Y3-NVY",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601",
+      "kind": "Product updated",
+      "detail": "handle: bct601-nvy → hooded-tweed-coat-bct601",
+      "field": "handle",
+      "before": "bct601-nvy",
+      "after": "hooded-tweed-coat-bct601"
+    },
+    {
+      "product_id": "BCT601-2Y3-NVY",
+      "title": "Hooded Tweed Coat",
+      "url": "https://cougar.com.pk/products/hooded-tweed-coat-bct601",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Hooded Coat",
+      "after": "Design Details: Hood with quilted lining, concealed front placket, large flap patch pockets, long sleevesStyle: CoatFabric: Tweed"
+    },
+    {
+      "product_id": "BKS609-5Y6-OFW",
+      "title": "Embroidered Kurta & Trousers",
+      "url": "https://cougar.com.pk/products/embroidered-kurta-trousers-bks609",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GSCK18-038-YBG",
-      "title": "Pack of 3 Short Crew Socks",
-      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck18-ybg",
-      "kind": "New product",
-      "detail": "Price: PKR 349.00; available sizes/options: GSCK18-038-YBG"
+      "product_id": "BSCK09-1Y4-GRY",
+      "title": "Short Crew Striped Socks",
+      "url": "https://cougar.com.pk/products/short-crew-striped-socks-bsck09-gry",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GSH611-w33-Pnk",
-      "title": "Sporty Ballet Flats",
-      "url": "https://cougar.com.pk/products/sporty-ballet-flats-gsh611-pnk",
+      "product_id": "DE2619-w36-BLK",
+      "title": "Straight Jeans",
+      "url": "https://cougar.com.pk/products/straight-jeans-de2619",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GDE611-2Y3-BLU",
+      "title": "Embroidered Melody Jeans",
+      "url": "https://cougar.com.pk/products/embroidered-melody-jeans-gde611",
       "kind": "New product",
-      "detail": "Price: PKR 3,749.00; available sizes/options: GSH611-w33-Pnk"
+      "detail": "Price: PKR 1,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GDE611-4Y5-BLU",
+      "title": "Embroidered Melody Jeans",
+      "url": "https://cougar.com.pk/products/embroidered-melody-jeans-gde611",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GDE614-2Y3-OFW",
+      "title": "Embroidered Jeans",
+      "url": "https://cougar.com.pk/products/embroidered-jeans-gde614",
+      "kind": "New product",
+      "detail": "Price: PKR 1,999.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GDE614-3Y4-OFW",
+      "title": "Embroidered Jeans",
+      "url": "https://cougar.com.pk/products/embroidered-jeans-gde614",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GDE618-2Y3-LBU",
+      "title": "Wide Leg Embroidered Jeans",
+      "url": "https://cougar.com.pk/products/wide-leg-embroidered-jeans-gde618",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GDE618-4Y5-LBU",
+      "title": "Wide Leg Embroidered Jeans",
+      "url": "https://cougar.com.pk/products/wide-leg-embroidered-jeans-gde618",
+      "kind": "New product",
+      "detail": "Price: PKR 2,149.00; available sizes/options: GDE618-4Y5-LBU"
+    },
+    {
+      "product_id": "GDE620-10Y-LBU",
+      "title": "Cargo Jeans",
+      "url": "https://cougar.com.pk/products/cargo-jeans-gde620",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GDE620-2Y3-LBU",
+      "title": "Cargo Jeans",
+      "url": "https://cougar.com.pk/products/cargo-jeans-gde620",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GET005-5Y6-MGR",
+      "title": "Embroidered Puff Sleeved Top",
+      "url": "https://cougar.com.pk/products/embroidered-puff-sleeved-top-get005?variant=GET005-5Y6-MGR",
+      "kind": "Sold out",
+      "detail": "GET005-5Y6-MGR"
+    },
+    {
+      "product_id": "GET610-7Y8-SBU",
+      "title": "Striped Shirt",
+      "url": "https://cougar.com.pk/products/striped-shirt-get610",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET610-910-SBU",
+      "title": "Striped Shirt",
+      "url": "https://cougar.com.pk/products/striped-shirt-get610",
+      "kind": "New product",
+      "detail": "Price: PKR 1,649.00; available sizes/options: GET610-910-SBU"
+    },
+    {
+      "product_id": "GET621-2Y3-PCH",
+      "title": "Printed Floral Dress",
+      "url": "https://cougar.com.pk/products/printed-floral-dress-get621",
+      "kind": "New product",
+      "detail": "Price: PKR 1,649.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GET621-7Y8-PCH",
+      "title": "Printed Floral Dress",
+      "url": "https://cougar.com.pk/products/printed-floral-dress-get621",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET646-5Y6-LPR",
+      "title": "Front Tie Silk Shirt",
+      "url": "https://cougar.com.pk/products/front-tie-silk-shirt-get646",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET646-910-LPR",
+      "title": "Front Tie Silk Shirt",
+      "url": "https://cougar.com.pk/products/front-tie-silk-shirt-get646",
+      "kind": "New product",
+      "detail": "Price: PKR 1,849.00; available sizes/options: GET646-910-LPR"
+    },
+    {
+      "product_id": "GET650-2Y3-OFW",
+      "title": "Embroidered Tier Dress",
+      "url": "https://cougar.com.pk/products/embroidered-tier-dress-get650",
+      "kind": "New product",
+      "detail": "Price: PKR 1,649.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GET650-7Y8-OFW",
+      "title": "Embroidered Tier Dress",
+      "url": "https://cougar.com.pk/products/embroidered-tier-dress-get650",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET651-2Y3-OFW",
+      "title": "Printed Overlapped Dress",
+      "url": "https://cougar.com.pk/products/printed-overlapped-dress-get651",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET651-3Y4-OFW",
+      "title": "Printed Overlapped Dress",
+      "url": "https://cougar.com.pk/products/printed-overlapped-dress-get651",
+      "kind": "New product",
+      "detail": "Price: PKR 1,499.00; available sizes/options: GET651-3Y4-OFW"
+    },
+    {
+      "product_id": "GET655-2Y3-BLK",
+      "title": "French-Cut Jumpsuit",
+      "url": "https://cougar.com.pk/products/french-cut-jumpsuit-get655",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GET655-3Y4-BLK",
+      "title": "French-Cut Jumpsuit",
+      "url": "https://cougar.com.pk/products/french-cut-jumpsuit-get655",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET658-7Y8-BEI",
+      "title": "Top With Waistband",
+      "url": "https://cougar.com.pk/products/sleeveless-top-get658",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET658-910-BEI",
+      "title": "Top With Waistband",
+      "url": "https://cougar.com.pk/products/sleeveless-top-get658",
+      "kind": "New product",
+      "detail": "Price: PKR 1,249.00; available sizes/options: GET658-910-BEI"
+    },
+    {
+      "product_id": "GET659-5Y6-GRY",
+      "title": "Top With Waistband",
+      "url": "https://cougar.com.pk/products/sleeveless-top-get659",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET659-7Y8-GRY",
+      "title": "Top With Waistband",
+      "url": "https://cougar.com.pk/products/sleeveless-top-get659",
+      "kind": "New product",
+      "detail": "Price: PKR 1,249.00; available sizes/options: GET659-7Y8-GRY"
+    },
+    {
+      "product_id": "GET663-2Y3-GRN",
+      "title": "Printed Peplum Top",
+      "url": "https://cougar.com.pk/products/printed-peplum-top-get663",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET663-4Y5-GRN",
+      "title": "Printed Peplum Top",
+      "url": "https://cougar.com.pk/products/printed-peplum-top-get663",
+      "kind": "New product",
+      "detail": "Price: PKR 1,149.00; available sizes/options: GET663-4Y5-GRN"
+    },
+    {
+      "product_id": "GET667-2Y3-TPK",
+      "title": "Ruffled Top",
+      "url": "https://cougar.com.pk/products/ruffled-top-get667",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET667-3Y4-TPK",
+      "title": "Ruffled Top",
+      "url": "https://cougar.com.pk/products/ruffled-top-get667",
+      "kind": "New product",
+      "detail": "Price: PKR 1,499.00; available sizes/options: GET667-3Y4-TPK"
+    },
+    {
+      "product_id": "GET675-4Y5-OFW",
+      "title": "Asymmetrical Smocked Dress",
+      "url": "https://cougar.com.pk/products/asymmetrical-smocked-dress-get675",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET675-7Y8-OFW",
+      "title": "Asymmetrical Smocked Dress",
+      "url": "https://cougar.com.pk/products/asymmetrical-smocked-dress-get675",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: GET675-7Y8-OFW"
+    },
+    {
+      "product_id": "GET688-2Y3-PNK",
+      "title": "Embroidered Top",
+      "url": "https://cougar.com.pk/products/embroidered-top-get688",
+      "kind": "New product",
+      "detail": "Price: PKR 1,649.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GET688-7Y8-PNK",
+      "title": "Embroidered Top",
+      "url": "https://cougar.com.pk/products/embroidered-top-get688",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET695-3Y4-PNK",
+      "title": "Embroidered Front Tie Top",
+      "url": "https://cougar.com.pk/products/embroidered-front-tie-top-get695",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET695-7Y8-PNK",
+      "title": "Embroidered Front Tie Top",
+      "url": "https://cougar.com.pk/products/embroidered-front-tie-top-get695",
+      "kind": "New product",
+      "detail": "Price: PKR 1,349.00; available sizes/options: GET695-7Y8-PNK"
+    },
+    {
+      "product_id": "GET699-2Y3-BLK",
+      "title": "Printed Top With Tie Straps",
+      "url": "https://cougar.com.pk/products/printed-top-with-tie-straps-get699",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GET699-5Y6-BLK",
+      "title": "Printed Top With Tie Straps",
+      "url": "https://cougar.com.pk/products/printed-top-with-tie-straps-get699",
+      "kind": "New product",
+      "detail": "Price: PKR 1,249.00; available sizes/options: GET699-5Y6-BLK"
+    },
+    {
+      "product_id": "GHD614-7Y8-WHT",
+      "title": "Capyfun Hoodie",
+      "url": "https://cougar.com.pk/products/capyfun-hoodie-ghd614",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GHD614-910-WHT",
+      "title": "Capyfun Hoodie",
+      "url": "https://cougar.com.pk/products/capyfun-hoodie-ghd614",
+      "kind": "New product",
+      "detail": "Price: PKR 3,149.00; available sizes/options: GHD614-910-WHT"
+    },
+    {
+      "product_id": "GJK618-2Y3-PRP",
+      "title": "Graphic Plush Zip Jacket",
+      "url": "https://cougar.com.pk/products/gjk618-prp",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GJK618-3Y4-PRP",
+      "title": "Graphic Plush Zip Jacket",
+      "url": "https://cougar.com.pk/products/graphic-plush-zip-jacket-gjk618",
+      "kind": "New product",
+      "detail": "Price: PKR 3,149.00; available sizes/options: GJK618-3Y4-PRP"
+    },
+    {
+      "product_id": "GJK621-2Y3-OFW",
+      "title": "Graphic Plush Zip Jacket",
+      "url": "https://cougar.com.pk/products/graphic-plush-zip-jacket-gjk621-ofw",
+      "kind": "Product updated",
+      "detail": "handle: gjk621-ofw → graphic-plush-zip-jacket-gjk621-ofw",
+      "field": "handle",
+      "before": "gjk621-ofw",
+      "after": "graphic-plush-zip-jacket-gjk621-ofw"
+    },
+    {
+      "product_id": "GJK621-2Y3-OFW",
+      "title": "Graphic Plush Zip Jacket",
+      "url": "https://cougar.com.pk/products/graphic-plush-zip-jacket-gjk621-ofw",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Mock neck, zip front, chest character graphic, long sleeves, elasticated hemStyle: Zip JacketFabric: Plush",
+      "after": "Design Details: Mock neck, zip front, chest character graphic, long sleeves, elasticated hemStyle: Zip JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK625-5Y6-PRP",
+      "title": "Contrast Trim Plush Jacket",
+      "url": "https://cougar.com.pk/products/contrast-trim-plush-jacket-gjk625",
+      "kind": "Product updated",
+      "detail": "handle: gjk625-prp → contrast-trim-plush-jacket-gjk625",
+      "field": "handle",
+      "before": "gjk625-prp",
+      "after": "contrast-trim-plush-jacket-gjk625"
+    },
+    {
+      "product_id": "GJK625-5Y6-PRP",
+      "title": "Contrast Trim Plush Jacket",
+      "url": "https://cougar.com.pk/products/contrast-trim-plush-jacket-gjk625",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Textured curly plush, open front, contrast trim along neckline, front and cuffs, long sleevesStyle: JacketFabric: Plush",
+      "after": "Design Details: Textured curly plush, open front, contrast trim along neckline, front and cuffs, long sleevesStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK626-2Y3-BEI",
+      "title": "Floral Plush Bow Jacket",
+      "url": "https://cougar.com.pk/products/floral-plush-bow-jacket-gjk626",
+      "kind": "Product updated",
+      "detail": "handle: gjk626-bei → floral-plush-bow-jacket-gjk626",
+      "field": "handle",
+      "before": "gjk626-bei",
+      "after": "floral-plush-bow-jacket-gjk626"
+    },
+    {
+      "product_id": "GJK626-2Y3-BEI",
+      "title": "Floral Plush Bow Jacket",
+      "url": "https://cougar.com.pk/products/floral-plush-bow-jacket-gjk626",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: All-over floral pattern, ribbon tie at neckline, open front, long sleeves, cropped lengthStyle: JacketFabric: Plush",
+      "after": "Design Details: All-over floral pattern, ribbon tie at neckline, open front, long sleeves, cropped lengthStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK627-2Y3-OFW",
+      "title": "Curly Plush Cropped Jacket",
+      "url": "https://cougar.com.pk/products/curly-plush-cropped-jacket-gjk627",
+      "kind": "Product updated",
+      "detail": "handle: gjk627-ofw → curly-plush-cropped-jacket-gjk627",
+      "field": "handle",
+      "before": "gjk627-ofw",
+      "after": "curly-plush-cropped-jacket-gjk627"
+    },
+    {
+      "product_id": "GJK627-2Y3-OFW",
+      "title": "Curly Plush Cropped Jacket",
+      "url": "https://cougar.com.pk/products/curly-plush-cropped-jacket-gjk627",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Collarless neckline, textured curly plush, front fastening, long sleeves, cropped lengthStyle: JacketFabric: Plush",
+      "after": "Design Details: Collarless neckline, textured curly plush, front fastening, long sleeves, cropped lengthStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK628-2Y3-GRY",
+      "title": "Bow Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/bow-collar-plush-jacket-gjk628",
+      "kind": "Product updated",
+      "detail": "handle: gjk628-gry → bow-collar-plush-jacket-gjk628",
+      "field": "handle",
+      "before": "gjk628-gry",
+      "after": "bow-collar-plush-jacket-gjk628"
+    },
+    {
+      "product_id": "GJK628-2Y3-GRY",
+      "title": "Bow Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/bow-collar-plush-jacket-gjk628",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Spread collar with bow tie detail, wide sleeves, panelled seamsStyle: JacketFabric: Plush",
+      "after": "Design Details: Spread collar with bow tie detail, wide sleeves, panelled seamsStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK629-2Y3-OFW",
+      "title": "Bow Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/bow-collar-plush-jacket-gjk629",
+      "kind": "Product updated",
+      "detail": "handle: gjk629-ofw → bow-collar-plush-jacket-gjk629",
+      "field": "handle",
+      "before": "gjk629-ofw",
+      "after": "bow-collar-plush-jacket-gjk629"
+    },
+    {
+      "product_id": "GJK629-2Y3-OFW",
+      "title": "Bow Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/bow-collar-plush-jacket-gjk629",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Spread collar with bow tie detail, wide sleeves, panelled seamsStyle: JacketFabric: Plush",
+      "after": "Design Details: Spread collar with bow tie detail, wide sleeves, panelled seamsStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK631-2Y3-BLK",
+      "title": "Fur Trim Faux-Leather Jacket",
+      "url": "https://cougar.com.pk/products/fur-trim-faux-leather-jacket-gjk631",
+      "kind": "Product updated",
+      "detail": "handle: gjk631-blk → fur-trim-faux-leather-jacket-gjk631",
+      "field": "handle",
+      "before": "gjk631-blk",
+      "after": "fur-trim-faux-leather-jacket-gjk631"
+    },
+    {
+      "product_id": "GJK632-2Y3-BEI",
+      "title": "Double-Breasted Tweed Jacket",
+      "url": "https://cougar.com.pk/products/double-breasted-tweed-jacket-gjk632-bei",
+      "kind": "Product updated",
+      "detail": "handle: gjk632-bei → double-breasted-tweed-jacket-gjk632-bei",
+      "field": "handle",
+      "before": "gjk632-bei",
+      "after": "double-breasted-tweed-jacket-gjk632-bei"
+    },
+    {
+      "product_id": "GJK632-2Y3-COF",
+      "title": "Double-Breasted Tweed Jacket",
+      "url": "https://cougar.com.pk/products/gjk632-cof",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GJK632-4Y5-COF",
+      "title": "Double-Breasted Tweed Jacket",
+      "url": "https://cougar.com.pk/products/double-breasted-tweed-jacket-gjk632",
+      "kind": "New product",
+      "detail": "Price: PKR 7,699.00; available sizes/options: GJK632-4Y5-COF"
+    },
+    {
+      "product_id": "GJK637-7Y8-BUE",
+      "title": "Floral Plush Bow Jacket",
+      "url": "https://cougar.com.pk/products/floral-plush-bow-jacket-gjk637",
+      "kind": "Product updated",
+      "detail": "handle: gjk637-bue → floral-plush-bow-jacket-gjk637",
+      "field": "handle",
+      "before": "gjk637-bue",
+      "after": "floral-plush-bow-jacket-gjk637"
+    },
+    {
+      "product_id": "GJK637-7Y8-BUE",
+      "title": "Floral Plush Bow Jacket",
+      "url": "https://cougar.com.pk/products/floral-plush-bow-jacket-gjk637",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: All-over floral pattern, ribbon tie at neckline, open front, long sleeves, cropped lengthStyle: JacketFabric: Plush",
+      "after": "Design Details: All-over floral pattern, ribbon tie at neckline, open front, long sleeves, cropped lengthStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "GJK638-2Y3-PNK",
+      "title": "Quilted Hooded Puffer Jacket",
+      "url": "https://cougar.com.pk/products/quilted-hooded-puffer-jacket-gjk638",
+      "kind": "Product updated",
+      "detail": "handle: gjk638-pnk → quilted-hooded-puffer-jacket-gjk638",
+      "field": "handle",
+      "before": "gjk638-pnk",
+      "after": "quilted-hooded-puffer-jacket-gjk638"
+    },
+    {
+      "product_id": "GJK639-2Y3-BEI",
+      "title": "Fur Collar Suede Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-suede-jacket-gjk639-bei",
+      "kind": "Product updated",
+      "detail": "handle: gjk639-bei → fur-collar-suede-jacket-gjk639-bei",
+      "field": "handle",
+      "before": "gjk639-bei",
+      "after": "fur-collar-suede-jacket-gjk639-bei"
+    },
+    {
+      "product_id": "GJK639-2Y3-KHK",
+      "title": "Fur Collar Suede Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-suede-jacket-gjk639",
+      "kind": "Product updated",
+      "detail": "handle: gjk639-khk → fur-collar-suede-jacket-gjk639",
+      "field": "handle",
+      "before": "gjk639-khk",
+      "after": "fur-collar-suede-jacket-gjk639"
+    },
+    {
+      "product_id": "GJT656-2Y3-GRN",
+      "title": "Printed Balloon Pants",
+      "url": "https://cougar.com.pk/products/printed-balloon-pants-gjt656",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GJT656-4Y5-GRN",
+      "title": "Printed Balloon Pants",
+      "url": "https://cougar.com.pk/products/printed-balloon-pants-gjt656",
+      "kind": "New product",
+      "detail": "Price: PKR 1,349.00; available sizes/options: GJT656-4Y5-GRN"
+    },
+    {
+      "product_id": "GLG604-FSZ-BRN",
+      "title": "Crochet Flower Leg Warmers",
+      "url": "https://cougar.com.pk/products/glg604-brn",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GSCK15-030-CWK",
+      "title": "Pack of 3 Short Crew Socks",
+      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck15-cwk",
+      "kind": "New product",
+      "detail": "Price: PKR 399.00; available sizes/options: GSCK15-030-CWK"
+    },
+    {
+      "product_id": "GSCK19-038-BGB",
+      "title": "Pack of 3 Short Crew Socks",
+      "url": "https://cougar.com.pk/products/pack-of-3-short-crew-socks-gsck19-bgb",
+      "kind": "New product",
+      "detail": "Price: PKR 349.00; available sizes/options: GSCK19-038-BGB"
     },
     {
       "product_id": "GSK702-2Y3-BLK",
       "title": "Checkered Skirt",
       "url": "https://cougar.com.pk/products/checkered-skirt-gsk702",
-      "kind": "New product",
-      "detail": "Price: PKR 2,309.00; available sizes/options: None"
-    },
-    {
-      "product_id": "GSK702-3Y4-BLK",
-      "title": "Checkered Skirt",
-      "url": "https://cougar.com.pk/products/checkered-skirt-gsk702",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GTF610-10Y-LTP",
-      "title": "Plush Wide Leg Trouser",
-      "url": "https://cougar.com.pk/products/plush-wide-leg-trouser-gtf610",
-      "kind": "New product",
-      "detail": "Price: PKR 2,799.00; available sizes/options: GTF610-10Y-LTP"
+      "product_id": "GTE621-5Y6-SKY",
+      "title": "Interlock Text Print T-Shirt",
+      "url": "https://cougar.com.pk/products/interlock-text-print-t-shirt-gte621",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "GTF610-7Y8-LTP",
-      "title": "Plush Wide Leg Trouser",
-      "url": "https://cougar.com.pk/products/plush-wide-leg-trouser-gtf610",
+      "product_id": "GTE621-910-SKY",
+      "title": "Interlock Text Print T-Shirt",
+      "url": "https://cougar.com.pk/products/interlock-text-print-t-shirt-gte621",
+      "kind": "New product",
+      "detail": "Price: PKR 849.00; available sizes/options: GTE621-910-SKY"
+    },
+    {
+      "product_id": "GTE635-12Y-LTP",
+      "title": "Embellished T-Shirt",
+      "url": "https://cougar.com.pk/products/embellished-t-shirt-gte635",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GTE635-2Y3-LTP",
+      "title": "Embellished T-Shirt",
+      "url": "https://cougar.com.pk/products/embellished-t-shirt-gte635",
+      "kind": "New product",
+      "detail": "Price: PKR 1,149.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GTE641-2Y3-OFW",
+      "title": "Polka Dot Bow T-Shirt",
+      "url": "https://cougar.com.pk/products/polka-dot-bow-t-shirt-gte641",
+      "kind": "New product",
+      "detail": "Price: PKR 849.00; available sizes/options: None"
+    },
+    {
+      "product_id": "GTE641-3Y4-OFW",
+      "title": "Polka Dot Bow T-Shirt",
+      "url": "https://cougar.com.pk/products/polka-dot-bow-t-shirt-gte641",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GTF614-2Y3-PRP",
+      "title": "Wool Fleece Trousers",
+      "url": "https://cougar.com.pk/products/wool-fleece-trousers-gtf614",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "GTF614-3Y4-PRP",
+      "title": "Wool Fleece Trousers",
+      "url": "https://cougar.com.pk/products/wool-fleece-trousers-gtf614",
+      "kind": "New product",
+      "detail": "Price: PKR 2,799.00; available sizes/options: GTF614-3Y4-PRP"
+    },
+    {
+      "product_id": "HD2510-0XL-Cho",
+      "title": "Basic Raglan Hoodie",
+      "url": "https://cougar.com.pk/products/basic-hoodie-hd2510",
+      "kind": "New product",
+      "detail": "Price: PKR 3,499.00; available sizes/options: HD2510-0XL-Cho"
+    },
+    {
+      "product_id": "HD2511-00L-PNK",
+      "title": "Sage Valley Hoodie",
+      "url": "https://cougar.com.pk/products/sage-valley-hoodie-hd2511",
+      "kind": "New product",
+      "detail": "Price: PKR 3,149.00; available sizes/options: HD2511-00L-PNK"
+    },
+    {
+      "product_id": "HD2511-00S-PNK",
+      "title": "Sage Valley Hoodie",
+      "url": "https://cougar.com.pk/products/sage-valley-hoodie-hd2511",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
@@ -71,69 +699,399 @@
       "product_id": "HD2534-00S-DIR",
       "title": "Pullover Hoodie",
       "url": "https://cougar.com.pk/products/pullover-hoodie-hd2534?variant=HD2534-00S-DIR",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "HD2534-00S-DIR"
+    },
+    {
+      "product_id": "HD2623-00S-BRN",
+      "title": "Embossed Slogan Hoodie",
+      "url": "https://cougar.com.pk/products/embossed-slogan-hoodie-hd2623",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7521_1copy.webp?v=1795601321"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_db6cf6e1-dca4-4650-b571-d2099bdd8a3d.webp?v=1796910081"
+      ]
+    },
+    {
+      "product_id": "HD2633-00S-BLK",
+      "title": "Zipper Hoodie",
+      "url": "https://cougar.com.pk/products/hd2633-blk",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8503copy.webp?v=1796140102"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_4876bd15-ac42-43d5-9aed-6b437b069740.webp?v=1796910178"
+      ]
+    },
+    {
+      "product_id": "HD2635-00S-NVY",
+      "title": "Boxy Zip Hoodie",
+      "url": "https://cougar.com.pk/products/boxy-zip-hoodie-hd2635",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7585copy.webp?v=1795614115"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_326f4cd3-9463-4710-9e0d-78c3244799f7.webp?v=1796910261"
+      ]
+    },
+    {
+      "product_id": "HD2647-00S-GRY",
+      "title": "Polar Fleece Knit Zip Hoodie",
+      "url": "https://cougar.com.pk/products/polar-fleece-knit-zip-hoodie-hd2647",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8909copy.webp?v=1796132432"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_28006ab4-1b10-49d3-ae04-52e3155b7128.webp?v=1796910328"
+      ]
+    },
+    {
+      "product_id": "JF2605-w26-BLK",
+      "title": "Wide Leg Jeans With Patch Pockets",
+      "url": "https://cougar.com.pk/products/wide-leg-jeans-with-patch-pockets-jf2605",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "JF2605-w30-BLK",
+      "title": "Wide Leg Jeans With Patch Pockets",
+      "url": "https://cougar.com.pk/products/wide-leg-jeans-with-patch-pockets-jf2605",
+      "kind": "New product",
+      "detail": "Price: PKR 4,199.00; available sizes/options: JF2605-w30-BLK"
     },
     {
       "product_id": "JF2607-w26-BLU",
       "title": "Belted Straight Fit Jeans",
       "url": "https://cougar.com.pk/products/jf2607-blu",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 4,409.00; available sizes/options: JF2607-w26-BLU"
     },
     {
       "product_id": "JF2607-w28-BLU",
       "title": "Belted Straight Fit Jeans",
       "url": "https://cougar.com.pk/products/jf2607-blu",
-      "kind": "New product",
-      "detail": "Price: PKR 4,409.00; available sizes/options: JF2607-w28-BLU"
-    },
-    {
-      "product_id": "JM2638-0XL-BRN",
-      "title": "Vintage Suede Jacket",
-      "url": "https://cougar.com.pk/products/vintage-suede-jacket-jm2638",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "JKJ546-12Y-BRN",
+      "title": "Raglan Fleece Jacket",
+      "url": "https://cougar.com.pk/products/mock-neck-raglan-jacket-jkj546",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "JKJ609-7Y8-BEI",
+      "title": "Quarter Zip Fleece Pullover",
+      "url": "https://cougar.com.pk/products/quarter-zip-fleece-pullover-jkj609",
+      "kind": "Product updated",
+      "detail": "handle: jkj609-bei → quarter-zip-fleece-pullover-jkj609",
+      "field": "handle",
+      "before": "jkj609-bei",
+      "after": "quarter-zip-fleece-pullover-jkj609"
+    },
+    {
+      "product_id": "JKJ609-7Y8-BEI",
+      "title": "Quarter Zip Fleece Pullover",
+      "url": "https://cougar.com.pk/products/quarter-zip-fleece-pullover-jkj609",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Mock neck, quarter zip, long sleeves, ribbed cuffs and hemStyle: PulloverFabric: Polar Fleece",
+      "after": "Design Details: Mock neck, quarter zip, long sleeves, ribbed cuffs and hemStyle: PulloverFabric: Polar FleeceComposition: 93% Polyester, 5% Viscose, 2% Spandex"
+    },
+    {
+      "product_id": "JKJ619-2Y3-BRN",
+      "title": "Fur Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-plush-jacket-jkj619",
+      "kind": "Product updated",
+      "detail": "handle: jkj619-brn → fur-collar-plush-jacket-jkj619",
+      "field": "handle",
+      "before": "jkj619-brn",
+      "after": "fur-collar-plush-jacket-jkj619"
+    },
+    {
+      "product_id": "JKJ619-2Y3-BRN",
+      "title": "Fur Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-plush-jacket-jkj619",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Faux fur collar, zip front, panelled plush, long sleevesStyle: JacketFabric: Plush",
+      "after": "Design Details: Faux fur collar, zip front, panelled plush, long sleevesStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "JKJ620-2Y3-BEI",
+      "title": "Fur Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-plush-jacket-jkj620-bei",
+      "kind": "Product updated",
+      "detail": "handle: jkj620-bei → fur-collar-plush-jacket-jkj620-bei",
+      "field": "handle",
+      "before": "jkj620-bei",
+      "after": "fur-collar-plush-jacket-jkj620-bei"
+    },
+    {
+      "product_id": "JKJ620-2Y3-BEI",
+      "title": "Fur Collar Plush Jacket",
+      "url": "https://cougar.com.pk/products/fur-collar-plush-jacket-jkj620-bei",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "Design Details: Faux fur collar, zip front, panelled plush, long sleevesStyle: JacketFabric: Plush",
+      "after": "Design Details: Faux fur collar, zip front, panelled plush, long sleevesStyle: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester"
+    },
+    {
+      "product_id": "JKJ621-7Y8-GRN",
+      "title": "Checkered Cotton Jacket",
+      "url": "https://cougar.com.pk/products/checkered-cotton-jacket-jkj621",
+      "kind": "Product updated",
+      "detail": "handle: jkj621-grn → checkered-cotton-jacket-jkj621",
+      "field": "handle",
+      "before": "jkj621-grn",
+      "after": "checkered-cotton-jacket-jkj621"
+    },
+    {
+      "product_id": "JKJ622-2Y3-NVY",
+      "title": "Fleece Lined Hooded Puffer",
+      "url": "https://cougar.com.pk/products/fleece-lined-hooded-puffer-jkj622",
+      "kind": "Product updated",
+      "detail": "handle: jkj622-nvy → fleece-lined-hooded-puffer-jkj622",
+      "field": "handle",
+      "before": "jkj622-nvy",
+      "after": "fleece-lined-hooded-puffer-jkj622"
+    },
+    {
+      "product_id": "JKJ623-2Y3-KHK",
+      "title": "Sherpa Collar Puffer Jacket",
+      "url": "https://cougar.com.pk/products/sherpa-collar-puffer-jacket-jkj623",
+      "kind": "Product updated",
+      "detail": "handle: jkj623-khk → sherpa-collar-puffer-jacket-jkj623",
+      "field": "handle",
+      "before": "jkj623-khk",
+      "after": "sherpa-collar-puffer-jacket-jkj623"
+    },
+    {
+      "product_id": "JKJ624-2Y3-LTB",
+      "title": "Hooded Fleece Jacket",
+      "url": "https://cougar.com.pk/products/hooded-fleece-jacket-jkj624",
+      "kind": "Product updated",
+      "detail": "handle: jkj624-ltb → hooded-fleece-jacket-jkj624",
+      "field": "handle",
+      "before": "jkj624-ltb",
+      "after": "hooded-fleece-jacket-jkj624"
+    },
+    {
+      "product_id": "JKJ625-7Y8-BEI",
+      "title": "Fleece Trucker Jacket",
+      "url": "https://cougar.com.pk/products/fleece-trucker-jacket-jkj625-bei",
+      "kind": "Product updated",
+      "detail": "handle: jkj625-bei → fleece-trucker-jacket-jkj625-bei",
+      "field": "handle",
+      "before": "jkj625-bei",
+      "after": "fleece-trucker-jacket-jkj625-bei"
+    },
+    {
+      "product_id": "JKJ625-7Y8-GRY",
+      "title": "Fleece Trucker Jacket",
+      "url": "https://cougar.com.pk/products/fleece-trucker-jacket-jkj625",
+      "kind": "Product updated",
+      "detail": "handle: jkj625-gry → fleece-trucker-jacket-jkj625",
+      "field": "handle",
+      "before": "jkj625-gry",
+      "after": "fleece-trucker-jacket-jkj625"
+    },
+    {
+      "product_id": "JM2562-00L-BLK",
+      "title": "Puffer Jacket",
+      "url": "https://cougar.com.pk/products/puffer-jacket-jm2562",
+      "kind": "New product",
+      "detail": "Price: PKR 7,499.00; available sizes/options: JM2562-00L-BLK"
+    },
+    {
+      "product_id": "JM2562-00M-BLK",
+      "title": "Puffer Jacket",
+      "url": "https://cougar.com.pk/products/puffer-jacket-jm2562",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "JM2603-00M-NVY",
+      "title": "Totally Good Track Jacket",
+      "url": "https://cougar.com.pk/products/totally-good-track-jacket-jm2603",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: JM2603-00M-NVY"
+    },
+    {
+      "product_id": "JM2603-00S-NVY",
+      "title": "Totally Good Track Jacket",
+      "url": "https://cougar.com.pk/products/totally-good-track-jacket-jm2603",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "JM2638-00L-BRN",
+      "title": "Vintage Suede Jacket",
+      "url": "https://cougar.com.pk/products/vintage-suede-jacket-jm2638",
+      "kind": "New product",
+      "detail": "Price: PKR 13,299.00; available sizes/options: JM2638-00L-BRN"
     },
     {
       "product_id": "JM2638-2XL-BRN",
       "title": "Vintage Suede Jacket",
       "url": "https://cougar.com.pk/products/vintage-suede-jacket-jm2638",
-      "kind": "New product",
-      "detail": "Price: PKR 13,299.00; available sizes/options: JM2638-2XL-BRN"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "LC2622-00S-GRY",
+      "title": "Wrap Collar Belted Coat",
+      "url": "https://cougar.com.pk/products/wrap-collar-belted-coat-lc2622",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "LHW617-0XS-LBG",
+      "title": "Split Neck Kangaroo Pocket Hoodie",
+      "url": "https://cougar.com.pk/products/split-neck-kangaroo-pocket-hoodie-lhw617",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0000_IMG_8561-sc_1.webp?v=1796044684"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0782_copy.webp?v=1796906261"
+      ]
     },
     {
       "product_id": "LJ2539-00M-KHK",
       "title": "Faux Fur Gilet",
       "url": "https://cougar.com.pk/products/faux-fur-gilet-lj2539-khk",
-      "kind": "New product",
-      "detail": "Price: PKR 5,999.00; available sizes/options: LJ2539-00M-KHK"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "LJ2539-00S-KHK",
       "title": "Faux Fur Gilet",
       "url": "https://cougar.com.pk/products/faux-fur-gilet-lj2539-khk",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "LJ2604-00L-BLU",
-      "title": "Denim Cropped Jacket",
-      "url": "https://cougar.com.pk/products/lj2604-blu",
       "kind": "New product",
-      "detail": "Price: PKR 4,199.00; available sizes/options: LJ2604-00L-BLU"
+      "detail": "Price: PKR 5,999.00; available sizes/options: LJ2539-00S-KHK"
     },
     {
-      "product_id": "LJ2604-0XS-BLU",
-      "title": "Denim Cropped Jacket",
-      "url": "https://cougar.com.pk/products/lj2604-blu",
+      "product_id": "LJ2605-0XS-LPR",
+      "title": "Interlock Zip-Up Jacket",
+      "url": "https://cougar.com.pk/products/lj2605-lpr",
+      "kind": "New product",
+      "detail": "Price: PKR 4,199.00; available sizes/options: None"
+    },
+    {
+      "product_id": "LJ2641-00S-Cof",
+      "title": "Elastic Hem Cropped Bomber",
+      "url": "https://cougar.com.pk/products/elastic-hem-cropped-bomber-lj2641",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8720copy.webp?v=1796641788"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Gemini_Generated_Image_ngu4dhngu4dhngu4.jpg?v=1796900603"
+      ]
+    },
+    {
+      "product_id": "LTR654-0XS-BRN",
+      "title": "Relaxed Drawstring Trousers",
+      "url": "https://cougar.com.pk/products/relaxed-drawstring-trousers-ltr654",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0002_IMG_8538_5d5960e8-ec33-424c-aac9-d1fad1bfcdbd.webp?v=1796042211"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0727_copy.webp?v=1796906416"
+      ]
+    },
+    {
+      "product_id": "LTT605-0XS-BEI",
+      "title": "Ribbed Tank Top",
+      "url": "https://cougar.com.pk/products/ribbed-tank-top-ltt605",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "MSW559-00L-BLK",
-      "title": "Origin Quarter Zip Sweatshirt",
-      "url": "https://cougar.com.pk/products/origin-quarter-zip-sweatshirt-msw559",
+      "product_id": "LTW634-0XS-BLK",
+      "title": "Off-Duty Trousers",
+      "url": "https://cougar.com.pk/products/ltw634-blk",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_2153.webp?v=1794303004"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_5.jpg?v=1796900824"
+      ]
+    },
+    {
+      "product_id": "LTW651-FSZ-CRM",
+      "title": "Ecru Knit Trousers",
+      "url": "https://cougar.com.pk/products/ltw651-crm",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_4398copy.webp?v=1794399280"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0132_copy.webp?v=1796901248"
+      ]
+    },
+    {
+      "product_id": "LW2524-FSZ-GRY",
+      "title": "Knitted Boot Cuffs | Short Leg Warmers",
+      "url": "https://cougar.com.pk/products/knitted-boot-cuffs-short-leg-warmers-lw2524-gry",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "LW2604-FSZ-GRY",
+      "title": "Knitted Leg Warmers",
+      "url": "https://cougar.com.pk/products/knitted-leg-warmers-lw2604",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "MJK523-00M-MEH",
+      "title": "Cropped Bomber Jacket",
+      "url": "https://cougar.com.pk/products/cropped-bomber-jacket-mjk523",
+      "kind": "New product",
+      "detail": "Price: PKR 7,499.00; available sizes/options: MJK523-00M-MEH"
+    },
+    {
+      "product_id": "MSH603-w40-WHT",
+      "title": "Multi-Piece Sneakers",
+      "url": "https://cougar.com.pk/products/contrast-sole-sneakers-msh603-wht",
+      "kind": "New product",
+      "detail": "Price: PKR 6,999.00; available sizes/options: MSH603-w40-WHT"
+    },
+    {
+      "product_id": "MSH603-w41-WHT",
+      "title": "Multi-Piece Sneakers",
+      "url": "https://cougar.com.pk/products/contrast-sole-sneakers-msh603-wht",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
@@ -141,76 +1099,237 @@
       "product_id": "MSW559-00S-BLK",
       "title": "Origin Quarter Zip Sweatshirt",
       "url": "https://cougar.com.pk/products/origin-quarter-zip-sweatshirt-msw559",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "MSW562-0XL-CHL",
+      "title": "Oversized Terry Sweatshirt",
+      "url": "https://cougar.com.pk/products/oversized-terry-sweatshirt-msw562",
       "kind": "New product",
-      "detail": "Price: PKR 3,149.00; available sizes/options: None"
+      "detail": "Price: PKR 2,649.00; available sizes/options: MSW562-0XL-CHL"
+    },
+    {
+      "product_id": "MTF605-w30-KHK",
+      "title": "Wide Leg Pleated Trousers",
+      "url": "https://cougar.com.pk/products/mtf605-khk",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1086_37f886f8-93b9-41fa-b329-72817fb8f758.webp?v=1790763757"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_18ce640a-f366-47a7-8bb6-f7227d362cab.webp?v=1796910422"
+      ]
+    },
+    {
+      "product_id": "MTF617-00S-WHT",
+      "title": "Downtime Trousers",
+      "url": "https://cougar.com.pk/products/downtime-trousers-mtf617?variant=MTF617-00S-WHT",
+      "kind": "Sold out",
+      "detail": "MTF617-00S-WHT"
+    },
+    {
+      "product_id": "MTF623-00S-OTM",
+      "title": "Textured Trousers",
+      "url": "https://cougar.com.pk/products/textured-trousers-mtf623?variant=MTF623-00S-OTM",
+      "kind": "Sold out",
+      "detail": "MTF623-00S-OTM"
+    },
+    {
+      "product_id": "MTT618-00M-GRY",
+      "title": "Basic Tank Top",
+      "url": "https://cougar.com.pk/products/basic-tank-top-mtt618-gry",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "MTT618-0XL-GRY",
+      "title": "Basic Tank Top",
+      "url": "https://cougar.com.pk/products/basic-tank-top-mtt618-gry",
+      "kind": "New product",
+      "detail": "Price: PKR 1,499.00; available sizes/options: MTT618-0XL-GRY"
+    },
+    {
+      "product_id": "MTT621-00L-CWT",
+      "title": "Basic Tank Top",
+      "url": "https://cougar.com.pk/products/basic-tank-top-mtt621",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "MUW512-00S-BGN",
       "title": "Pack of 3 Boxers",
       "url": "https://cougar.com.pk/products/pack-of-3-boxers-muw512-bgn",
-      "kind": "New product",
-      "detail": "Price: PKR 1,499.00; available sizes/options: MUW512-00S-BGN"
-    },
-    {
-      "product_id": "MUW603-00S-NWH",
-      "title": "Pack of 3 Boxers",
-      "url": "https://cougar.com.pk/products/pack-of-3-boxers-muw603-nwh",
-      "kind": "New product",
-      "detail": "Price: PKR 1,499.00; available sizes/options: MUW603-00S-NWH"
-    },
-    {
-      "product_id": "MUW604-2XL-NWG",
-      "title": "Pack of 3 Boxers",
-      "url": "https://cougar.com.pk/products/pack-of-3-boxers-muw604-nwg",
-      "kind": "New product",
-      "detail": "Price: PKR 1,499.00; available sizes/options: MUW604-2XL-NWG"
-    },
-    {
-      "product_id": "PE2657-00M-DKC",
-      "title": "Classic Waffle Polo",
-      "url": "https://cougar.com.pk/products/classic-waffle-polo-pe2657",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "MW2605-FSZ-BRN",
+      "title": "Waffle Knit Scarf",
+      "url": "https://cougar.com.pk/products/waffle-knit-scarf-mw2605",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "NJG625-3Y4-CRM",
+      "title": "Embroidered Denim Skirt",
+      "url": "https://cougar.com.pk/products/embroidered-denim-skirt-njg625",
+      "kind": "New product",
+      "detail": "Price: PKR 1,499.00; available sizes/options: NJG625-3Y4-CRM"
+    },
+    {
+      "product_id": "NJG625-4Y5-CRM",
+      "title": "Embroidered Denim Skirt",
+      "url": "https://cougar.com.pk/products/embroidered-denim-skirt-njg625",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "NJG639-3Y4-BLK",
+      "title": "Checkered Skirt",
+      "url": "https://cougar.com.pk/products/njg639-blk",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "NJG639-5Y6-BLK",
+      "title": "Checkered Skirt",
+      "url": "https://cougar.com.pk/products/njg639-blk",
+      "kind": "New product",
+      "detail": "Price: PKR 2,449.00; available sizes/options: NJG639-5Y6-BLK"
     },
     {
       "product_id": "PE2657-00S-DKC",
       "title": "Classic Waffle Polo",
       "url": "https://cougar.com.pk/products/classic-waffle-polo-pe2657",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "PE2671-00M-GRN",
+      "title": "Embroidered Polo",
+      "url": "https://cougar.com.pk/products/embroidered-polo-pe2671",
       "kind": "New product",
-      "detail": "Price: PKR 2,149.00; available sizes/options: None"
+      "detail": "Price: PKR 1,999.00; available sizes/options: PE2671-00M-GRN"
     },
     {
       "product_id": "PE2679-00M-BLK",
       "title": "Drop Needle Polo",
       "url": "https://cougar.com.pk/products/drop-needle-polo-pe2679",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 2,499.00; available sizes/options: PE2679-00M-BLK"
     },
     {
       "product_id": "PE2679-00S-BLK",
       "title": "Drop Needle Polo",
       "url": "https://cougar.com.pk/products/drop-needle-polo-pe2679",
-      "kind": "New product",
-      "detail": "Price: PKR 2,499.00; available sizes/options: None"
-    },
-    {
-      "product_id": "RTE602-00S-WIN",
-      "title": "Timeless Moment T-Shirt",
-      "url": "https://cougar.com.pk/products/timeless-moment-t-shirt-rte602",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "RTE602-0XL-WIN",
-      "title": "Timeless Moment T-Shirt",
-      "url": "https://cougar.com.pk/products/timeless-moment-t-shirt-rte602",
-      "kind": "New product",
-      "detail": "Price: PKR 1,749.00; available sizes/options: RTE602-0XL-WIN"
+      "product_id": "PE2693-00L-BLK",
+      "title": "Johnny Collar Rib Knit Polo",
+      "url": "https://cougar.com.pk/products/johnny-collar-rib-knit-polo-pe2693",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "TE2666-00L-OLV",
-      "title": "Metro Rib T-Shirt",
-      "url": "https://cougar.com.pk/products/metro-rib-t-shirt-te2666",
+      "product_id": "PE2693-0XL-BLK",
+      "title": "Johnny Collar Rib Knit Polo",
+      "url": "https://cougar.com.pk/products/johnny-collar-rib-knit-polo-pe2693",
+      "kind": "New product",
+      "detail": "Price: PKR 2,749.00; available sizes/options: PE2693-0XL-BLK"
+    },
+    {
+      "product_id": "SFG025-FSZ-SKN",
+      "title": "Longline Open Front Cardigan",
+      "url": "https://cougar.com.pk/products/longline-open-front-cardigan-sfg025-skn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8892copy.webp?v=1796132578"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0069_copy.webp?v=1796905826"
+      ]
+    },
+    {
+      "product_id": "SFG032-FSZ-BLK",
+      "title": "Plush Collar Open Front Cardigan",
+      "url": "https://cougar.com.pk/products/plush-collar-open-front-cardigan-sfg032",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Court_0001_IMG_8881-1.webp?v=1796134878"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/sfg032-blk.webp?v=1796906603"
+      ]
+    },
+    {
+      "product_id": "SFG559-FSZ-TPK",
+      "title": "Raglan Sleeved Knitted Sweater",
+      "url": "https://cougar.com.pk/products/raglan-sleeved-knitted-sweater-sfg559",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "SFG623-FSZ-Cho",
+      "title": "Front-Open Cardigan",
+      "url": "https://cougar.com.pk/products/front-open-cardigan-sfg623",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "SGF534-FSZ-BLK",
+      "title": "Violet Vue Sunglasses",
+      "url": "https://cougar.com.pk/products/violet-vue-sunglasses-sgf534-blk",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "SGS614-FSZ-GDN",
+      "title": "Double Bridge Round Sunglasses",
+      "url": "https://cougar.com.pk/products/sgs614-gdn",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "SHK605-00M-GRY",
+      "title": "Half-Zip Shacket",
+      "url": "https://cougar.com.pk/products/shk605-gry",
+      "kind": "New product",
+      "detail": "Price: PKR 3,999.00; available sizes/options: SHK605-00M-GRY"
+    },
+    {
+      "product_id": "SHK605-00S-GRY",
+      "title": "Half-Zip Shacket",
+      "url": "https://cougar.com.pk/products/shk605-gry",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "SN2615-00S-BEI",
+      "title": "Mock Neck Knit Sweater",
+      "url": "https://cougar.com.pk/products/mock-neck-knit-sweater-sn2615",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8471copy.webp?v=1796039429"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_729829d5-0b5d-49eb-bd63-770d804b9455.webp?v=1796910521"
+      ]
+    },
+    {
+      "product_id": "SWJ605-7Y8-BRN",
+      "title": "Cable Knit Collar Sweater",
+      "url": "https://cougar.com.pk/products/cable-knit-collar-sweater-swj605",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
@@ -218,78 +1337,242 @@
       "product_id": "TE2666-00S-OLV",
       "title": "Metro Rib T-Shirt",
       "url": "https://cougar.com.pk/products/metro-rib-t-shirt-te2666",
-      "kind": "New product",
-      "detail": "Price: PKR 1,749.00; available sizes/options: None"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "TF2503-00L-OFW",
       "title": "Waffle Knit T-Shirt",
       "url": "https://cougar.com.pk/products/waffle-knit-t-shirt-tf2503",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 1,849.00; available sizes/options: TF2503-00L-OFW"
     },
     {
       "product_id": "TF2503-0XL-OFW",
       "title": "Waffle Knit T-Shirt",
       "url": "https://cougar.com.pk/products/waffle-knit-t-shirt-tf2503",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "TLF501-00M-CML",
+      "title": "Wrap Top",
+      "url": "https://cougar.com.pk/products/wrap-top-tlf501",
       "kind": "New product",
-      "detail": "Price: PKR 1,849.00; available sizes/options: TF2503-0XL-OFW"
+      "detail": "Price: PKR 2,749.00; available sizes/options: TLF501-00M-CML"
+    },
+    {
+      "product_id": "TLF501-0XS-CML",
+      "title": "Wrap Top",
+      "url": "https://cougar.com.pk/products/wrap-top-tlf501",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "TLF648-0XS-BLK",
+      "title": "Cropped Shacket With Pockets",
+      "url": "https://cougar.com.pk/products/cropped-shacket-with-pockets-tlf648",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_b096a2af-3de4-433f-b45b-9ad7ecff6dcd.webp?v=1795534040"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Gemini_Generated_Image_16m7vi16m7vi16m7.jpg?v=1796901370"
+      ]
+    },
+    {
+      "product_id": "TW2626-00S-NVY",
+      "title": "Baggy Trousers",
+      "url": "https://cougar.com.pk/products/baggy-trousers-tw2626",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7589copy.webp?v=1795614499"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_aae0d2de-64c2-48f8-a0e2-417091331f82.webp?v=1796910596"
+      ]
+    },
+    {
+      "product_id": "TW2639-00S-BRN",
+      "title": "Drawstring Straight Leg Trousers",
+      "url": "https://cougar.com.pk/products/drawstring-straight-leg-trousers-tw2639",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_8525.webp?v=1796042402"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_a9abeb35-8b8b-48cc-83c4-062fd7e90119.webp?v=1796910708"
+      ]
+    },
+    {
+      "product_id": "WS2601-XSS-KHK",
+      "title": "Ribbed Cropped Cardigan",
+      "url": "https://cougar.com.pk/products/ribbed-cropped-cardigan-ws2601",
+      "kind": "New product",
+      "detail": "Price: PKR 2,999.00; available sizes/options: WS2601-XSS-KHK"
+    },
+    {
+      "product_id": "WS2618-0ML-WHT",
+      "title": "Monochrome Blossom Cardigan",
+      "url": "https://cougar.com.pk/products/ws2618-wht",
+      "kind": "New product",
+      "detail": "Price: PKR 5,599.00; available sizes/options: WS2618-0ML-WHT"
+    },
+    {
+      "product_id": "WS2621-XSS-Cho",
+      "title": "Cropped Cardigan",
+      "url": "https://cougar.com.pk/products/ws2621-cho",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "WS2625-00M-GRY",
       "title": "Wide Collar Zip Cardigan",
       "url": "https://cougar.com.pk/products/ws2625-gry",
-      "kind": "New product",
-      "detail": "Price: PKR 5,599.00; available sizes/options: WS2625-00M-GRY"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "WS2625-00S-GRY",
       "title": "Wide Collar Zip Cardigan",
       "url": "https://cougar.com.pk/products/ws2625-gry",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "WSK609-w30-LBU",
-      "title": "Denim Skirt With Front Slit",
-      "url": "https://cougar.com.pk/products/denim-skirt-with-front-slit-wsk609-lbu",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
-    },
-    {
-      "product_id": "WSK609-w32-LBU",
-      "title": "Denim Skirt With Front Slit",
-      "url": "https://cougar.com.pk/products/denim-skirt-with-front-slit-wsk609-lbu",
       "kind": "New product",
-      "detail": "Price: PKR 2,999.00; available sizes/options: WSK609-w32-LBU"
+      "detail": "Price: PKR 5,599.00; available sizes/options: WS2625-00S-GRY"
     },
     {
-      "product_id": "ZP2607-00L-OTM",
-      "title": "Striped Quarter Zip Sweater",
-      "url": "https://cougar.com.pk/products/striped-quarter-zip-sweater-zp2607",
-      "kind": "New product",
-      "detail": "Price: PKR 4,899.00; available sizes/options: ZP2607-00L-OTM"
-    },
-    {
-      "product_id": "ZP2607-00S-OTM",
-      "title": "Striped Quarter Zip Sweater",
-      "url": "https://cougar.com.pk/products/striped-quarter-zip-sweater-zp2607",
+      "product_id": "WS2626-0SM-SGY",
+      "title": "Cropped Cardigan",
+      "url": "https://cougar.com.pk/products/ws2626-sgy",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "WSG626-FSZ-BLK",
+      "title": "Retro Round Sunglasses",
+      "url": "https://cougar.com.pk/products/retro-round-sunglasses-wsg626-blk",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "WSS625-00M-CHL",
+      "title": "Exposed Seam Raglan Sweatshirt",
+      "url": "https://cougar.com.pk/products/wss625-chl",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "WSS625-0XS-CHL",
+      "title": "Exposed Seam Raglan Sweatshirt",
+      "url": "https://cougar.com.pk/products/wss625-chl",
+      "kind": "New product",
+      "detail": "Price: PKR 4,199.00; available sizes/options: WSS625-0XS-CHL"
+    },
+    {
+      "product_id": "WT2671-00M-SBU",
+      "title": "Applique Embroidered T-Shirt",
+      "url": "https://cougar.com.pk/products/applique-embroidered-t-shirt-wt2671",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "WT2671-0XS-SBU",
+      "title": "Applique Embroidered T-Shirt",
+      "url": "https://cougar.com.pk/products/applique-embroidered-t-shirt-wt2671",
+      "kind": "New product",
+      "detail": "Price: PKR 1,749.00; available sizes/options: WT2671-0XS-SBU"
+    },
+    {
+      "product_id": "WTS618-FSZ-Cof",
+      "title": "Side Tie Co-Ord Set",
+      "url": "https://cougar.com.pk/products/side-tie-co-ord-set-wts618",
+      "kind": "Product updated",
+      "detail": "handle: wts618-cof → side-tie-co-ord-set-wts618",
+      "field": "handle",
+      "before": "wts618-cof",
+      "after": "side-tie-co-ord-set-wts618"
+    },
+    {
+      "product_id": "WTS623-FSZ-KHK",
+      "title": "Fuzzy Cardigan & Vest Set",
+      "url": "https://cougar.com.pk/products/fuzzy-knit-2-pc-sweater",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Co-OrdSet9copy.webp?v=1795159864"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0089_copy.webp?v=1796902083"
+      ]
+    },
+    {
+      "product_id": "WTS652-00M-KHK",
+      "title": "Frostline Utility Co-Ord Set",
+      "url": "https://cougar.com.pk/products/frostline-utility-co-ord-set-wts652-khk",
+      "kind": "New product",
+      "detail": "Price: PKR 15,399.00; available sizes/options: WTS652-00M-KHK"
+    },
+    {
+      "product_id": "WTS652-00S-KHK",
+      "title": "Frostline Utility Co-Ord Set",
+      "url": "https://cougar.com.pk/products/frostline-utility-co-ord-set-wts652-khk",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "ZP2604-00L-Cho",
+      "title": "Cable Knit Zip Cardigan",
+      "url": "https://cougar.com.pk/products/cable-knit-zip-cardigan-zp2604",
+      "kind": "New product",
+      "detail": "Price: PKR 5,599.00; available sizes/options: ZP2604-00L-Cho"
     },
     {
       "product_id": "ZP2617-00M-GRN",
       "title": "Westport Zip Cardigan",
       "url": "https://cougar.com.pk/products/westport-zip-cardigan-zp2617",
-      "kind": "New product",
-      "detail": "Price: PKR 5,249.00; available sizes/options: ZP2617-00M-GRN"
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "ZP2617-00S-GRN",
       "title": "Westport Zip Cardigan",
       "url": "https://cougar.com.pk/products/westport-zip-cardigan-zp2617",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 5,249.00; available sizes/options: ZP2617-00S-GRN"
+    },
+    {
+      "product_id": "ZP2623-00S-BLK",
+      "title": "Lodge Zip Knit Sweater",
+      "url": "https://cougar.com.pk/products/lodge-zip-knit-sweater-zp2623",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7580copy.webp?v=1795614527"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_d5cf0d88-b837-4db5-b84e-1f98a2750f38.webp?v=1796910783"
+      ]
+    },
+    {
+      "product_id": "ZP2627-00S-GRY",
+      "title": "Mock Neck Zip Sweater",
+      "url": "https://cougar.com.pk/products/mock-neck-zip-sweater-zp2627",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/mensshirts_0001_IMG_8855.webp?v=1796135400"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_f233b157-0959-4470-a178-815d06c62f3b.webp?v=1796910866"
+      ]
     }
   ]
 }
