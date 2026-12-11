@@ -3,7 +3,7 @@
   "source": "https://www.threadsandmotifs.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-10T09:05:38.862315+00:00",
+  "checked_at": "2026-12-11T11:30:42.167156+00:00",
   "products": {
     "7330695577635": {
       "id": "7330695577635",
@@ -1065,7 +1065,7 @@
             "Standard"
           ],
           "sku": "9961-L",
-          "available": true,
+          "available": false,
           "price": 3100000,
           "compare_at_price": null
         },
@@ -6523,9 +6523,6 @@
         "newarrivalspret",
         "over-20000",
         "pret",
-        "size-large",
-        "size-medium",
-        "size-small",
         "velvet"
       ],
       "images": [
@@ -6564,7 +6561,7 @@
             "Small"
           ],
           "sku": "12391-S",
-          "available": true,
+          "available": false,
           "price": 2400000,
           "compare_at_price": null
         },
@@ -6575,7 +6572,7 @@
             "Medium"
           ],
           "sku": "12391-M",
-          "available": true,
+          "available": false,
           "price": 2400000,
           "compare_at_price": null
         },
@@ -6586,12 +6583,12 @@
             "Large"
           ],
           "sku": "12391-L",
-          "available": true,
+          "available": false,
           "price": 2400000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7020038258723": {
       "id": "7020038258723",
@@ -29546,7 +29543,7 @@
             "Soft Lilac"
           ],
           "sku": "10547.1 _L",
-          "available": true,
+          "available": false,
           "price": 4390000,
           "compare_at_price": null
         },
@@ -45073,7 +45070,8 @@
         "bestsellerpret",
         "newarrivals",
         "newarrivalspret",
-        "rtwprintedkaftan"
+        "rtwprintedkaftan",
+        "size-large-x-large"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_____M____G_______1_1_jpg.jpg?v=1791204369",
@@ -45112,12 +45110,12 @@
             "Large - X-Large"
           ],
           "sku": "10897",
-          "available": false,
+          "available": true,
           "price": 1640000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "7148532858915": {
       "id": "7148532858915",
@@ -46850,6 +46848,76 @@
           "sku": "10824",
           "available": true,
           "price": 1995000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "7308567838755": {
+      "id": "7308567838755",
+      "title": "Roshanara (Velvet 2PC)",
+      "handle": "roshanara",
+      "url": "https://www.threadsandmotifs.com/products/roshanara",
+      "vendor": "Printed Velvet",
+      "type": "Ready to Wear",
+      "description": "<p data-pm-slice=\"0 0 []\"><span data-prompt-literal-paste=\"\"><strong>Exact Color:</strong> Royal Cobalt Blue with Crimson Red, Coral Pink, Sage Green, and Powder Blue Floral Accents.</span></p>\n<p>Introducing Azure Bloom, a captivating blend of vibrant colors, luxurious textures, and timeless elegance. Crafted from rich royal blue printed velvet, this stunning kaftan showcases an artistic arrangement of blooming florals and lush botanical patterns in striking shades of crimson red, coral pink, soft blue, and green.</p>\n<p>The relaxed, flowing kaftan features a beautifully detailed neckline enhanced with delicate silver lace trimming and decorative button accents. Its wide sleeves are adorned with cascading royal blue fringes, adding graceful movement and a playful touch to the silhouette. The hemline is elegantly finished with shimmering silver scalloped lace and hanging fringes, lending a refined yet contemporary finish.</p>\n<p>Paired with coordinating printed velvet loose-bottom trousers, the ensemble creates a beautifully balanced silhouette that combines comfort with statement-making style.</p>\n<p>Perfect for festive gatherings, evening soirées, and elegant winter occasions, Azure Bloom brings together bold floral artistry and effortless sophistication.<br><br><strong>Details:</strong><br><strong>Model size Small</strong><br><strong>Kaftan Length 44 inches </strong></p>",
+      "tags": [
+        "over-20000",
+        "printedvelvet",
+        "size-large",
+        "size-medium",
+        "size-small"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/1430be08-9c47-4c79-8227-e7eaadd51853.png?v=1793184633",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/2c972f31-96c6-4e83-ba5c-16dbea55f206.png?v=1793184633",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/5081e417-a755-426b-8856-da36f8f5a226_1.png?v=1793184632",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/55a48ed7-a9ef-4aef-a4aa-68d0157492af.png?v=1793184632",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/f64eef21-120b-4078-9c0b-818b778d5f6c.png?v=1793184632"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        }
+      ],
+      "variants": {
+        "44106092412963": {
+          "id": "44106092412963",
+          "title": "Small",
+          "options": [
+            "Small"
+          ],
+          "sku": "12209-S",
+          "available": true,
+          "price": 2830000,
+          "compare_at_price": null
+        },
+        "44106092445731": {
+          "id": "44106092445731",
+          "title": "Medium",
+          "options": [
+            "Medium"
+          ],
+          "sku": "12209-M",
+          "available": true,
+          "price": 2830000,
+          "compare_at_price": null
+        },
+        "44106092478499": {
+          "id": "44106092478499",
+          "title": "Large",
+          "options": [
+            "Large"
+          ],
+          "sku": "12209-L",
+          "available": true,
+          "price": 2830000,
           "compare_at_price": null
         }
       },
@@ -52339,8 +52407,7 @@
       "description": "<p data-pm-slice=\"0 0 []\"><strong>Colour</strong><br>Ice Silver Grey, a pale metallic silver with a cool blue-grey undertone.</p>\n<p>Silver-toned paisleys and curling vines sweep across the sheer net jacket, picked out in pearls, sequins and cut-glass beads. Beaded trim frames the rounded neckline and front opening, while clear teardrop beads fringe the flared cuffs and jacket hem.</p>\n<p>Underneath, a fitted Italian shimmer blouse pairs with a full, floor-length skirt in the same ice silver grey. The skirt falls in soft folds, catching the light with each step.<br><br><strong>Details </strong><br><strong>Size Medium</strong><br><strong>Blouse length, 17 inches</strong><br><strong>Jacket length, 29 inches</strong><br><strong>Skirt length, 48 inches</strong><br></p>",
       "tags": [
         "jacket",
-        "over-20000",
-        "size-medium"
+        "over-20000"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I__M____G________1_jpg.jpg?v=1796802495",
@@ -52370,12 +52437,12 @@
             "Medium"
           ],
           "sku": "10900-M-SS",
-          "available": true,
+          "available": false,
           "price": 4550000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7336664924195": {
       "id": "7336664924195",
