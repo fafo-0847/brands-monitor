@@ -1,1044 +1,2755 @@
 {
-  "checked_at": "2026-12-10T04:18:13.560852+00:00",
+  "checked_at": "2026-12-11T06:44:43.390487+00:00",
   "baseline_created": false,
   "product_count": 25000,
-  "change_count": 144,
+  "change_count": 361,
   "changes": [
     {
-      "product_id": "15278693712032",
-      "title": "ULTRA RICH COLOR EYE PENCIL",
-      "url": "https://www.junaidjamshed.com/products/ultra-rich-color-eye-pencil?variant=53161373991072",
-      "kind": "Sold out",
-      "detail": "10-Ultamarine-232d56"
+      "product_id": "15278693351584",
+      "title": "MATTEMOIST LIPSTICK",
+      "url": "https://www.junaidjamshed.com/products/mattemoist-lipstick?variant=53161369731232",
+      "kind": "Back in stock",
+      "detail": "316 Coco Toffee"
     },
     {
       "product_id": "15278693744800",
       "title": "SMOKEY EYE PENCIL",
       "url": "https://www.junaidjamshed.com/products/smokey-eye-pencil?variant=53161374056608",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "01-Black-2d291f"
     },
     {
       "product_id": "15278693941408",
       "title": "BB CREAM",
-      "url": "https://www.junaidjamshed.com/products/bb-cream?variant=56959123390624",
-      "kind": "Sold out",
-      "detail": "100 / BB CREAM"
+      "url": "https://www.junaidjamshed.com/products/bb-cream?variant=56957300474016",
+      "kind": "Back in stock",
+      "detail": "501 / BB CREAM"
     },
     {
-      "product_id": "15279219146912",
-      "title": "MIDNIGHT POUR HOMME BODY SPRAY",
-      "url": "https://www.junaidjamshed.com/products/midnight?variant=53163073405088",
+      "product_id": "15278694138016",
+      "title": "LUMINOUS SILK COMPACT POWDER",
+      "url": "https://www.junaidjamshed.com/products/luminous-silk-compact-powder",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Shade",
+          "position": 1,
+          "values": [
+            "01 Beige",
+            "02 Natural Beige",
+            "03 Medium Beige",
+            "04-Sand",
+            "05 Honey Beige",
+            "06 Dark Honey",
+            "07 Apricot",
+            "08 Sunny",
+            "09 Light Porcelain",
+            "20",
+            "01",
+            "02"
+          ]
+        },
+        {
+          "name": "Style",
+          "position": 2,
+          "values": [
+            "LUMINOUS SILK COMPACT POWDER"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Shade",
+          "position": 1,
+          "values": [
+            "01",
+            "01 Beige",
+            "02 Natural Beige",
+            "03 Medium Beige",
+            "04-Sand",
+            "05 Honey Beige",
+            "06 Dark Honey",
+            "07 Apricot",
+            "08 Sunny",
+            "09 Light Porcelain",
+            "20",
+            "02"
+          ]
+        },
+        {
+          "name": "Style",
+          "position": 2,
+          "values": [
+            "LUMINOUS SILK COMPACT POWDER"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15278694301856",
+      "title": "LUMINOUS SILK COMPACT BLUSHER",
+      "url": "https://www.junaidjamshed.com/products/luminous-silk-compact-blusher?variant=53161377726624",
+      "kind": "Back in stock",
+      "detail": "02 Pink in Summer / LUMINOUS SILK COMPACT BLUSHER"
+    },
+    {
+      "product_id": "15278694301856",
+      "title": "LUMINOUS SILK COMPACT BLUSHER",
+      "url": "https://www.junaidjamshed.com/products/luminous-silk-compact-blusher?variant=53161377956000",
       "kind": "Sold out",
-      "detail": "200ml / MIDNIGHT"
+      "detail": "09 Dusty Pink / LUMINOUS SILK COMPACT BLUSHER"
+    },
+    {
+      "product_id": "15278908702880",
+      "title": "ZARAR GOLD",
+      "url": "https://www.junaidjamshed.com/products/zarar-gold-100ml",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279201714336",
+      "title": "Black Cotton Brief",
+      "url": "https://www.junaidjamshed.com/products/black-brief-jjuw-cbrief?variant=56933011357856",
+      "kind": "Sold out",
+      "detail": "S / Black / JJUW-CBRIEF - Black"
+    },
+    {
+      "product_id": "15279372239008",
+      "title": "YOUNGER DAYS",
+      "url": "https://www.junaidjamshed.com/products/younger-days",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279401173152",
+      "title": "YELLOW SUSI TEENS 2PC | JYGK-W-JWT-23-3210",
+      "url": "https://www.junaidjamshed.com/products/green-teens-2pc-jygk-w-jwt-23-3210",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279401599136",
+      "title": "YELLOW TEENS REVERSIBLE KOTI | JYGK-W-JWT-23-4017",
+      "url": "https://www.junaidjamshed.com/products/yellow-teens-kurti-jygk-w-jwt-23-4017",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279406579872",
+      "title": "YELLOW LIMINAL KURTA",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-kurti-jjlk-s-jpws-23-3059",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279439380640",
+      "title": "YELLOW NET 3PC STITCHED | JJPW-S-JPWS-23-616",
+      "url": "https://www.junaidjamshed.com/products/yellow-net-3pc-stitched-jjpw-s-jpws-23-616",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279450521760",
+      "title": "WHITE COTTON | JCS-103-R9-J-GM202827",
+      "url": "https://www.junaidjamshed.com/products/white-cotton-jcs-103-r9-j-gm202827?variant=56933517263008",
+      "kind": "Back in stock",
+      "detail": "8 Y / White / JCS-103-R9/S23/JJ8776"
+    },
+    {
+      "product_id": "15279486402720",
+      "title": "YELLOW RAW SILK TEENS 3PC | JGK-S-YGTL-633-23",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-teens-3pc-jgk-s-ygtl-633-23",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279498264736",
+      "title": "YELLOW SILK KURTA",
+      "url": "https://www.junaidjamshed.com/products/yellow-silk-kurti-jjlk-s-jpwk-23-922",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279517237408",
+      "title": "YELLOW-OFF WHITE SILK 3PC STITCHED | CCW-3PS-S-23-016",
+      "url": "https://www.junaidjamshed.com/products/yellow-off-white-silk-3pc-stitched-ccw-3ps-s-23-016",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279517368480",
+      "title": "YELLOW RAW SILK 3PC STITCHED | CCW-3PS-S-23-008",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-3pc-stitched-ccw-3ps-s-23-008",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279518548128",
+      "title": "YELLOW RAW SILK TEENS 3PC | JGK-S-YGTL-611-23",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-teens-3pc-jgk-s-ygtl-611-23",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279543058592",
+      "title": "YELLOW RAW SILK INFANT GIRL STITCHED | JIK-S-JGIN-23-048",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-infant-girl-stitched-jik-s-jgin-23-048",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279545778336",
+      "title": "YELLOW YARN DYED UNSTITCHED 3PC | JLAWN-S-23-143",
+      "url": "https://www.junaidjamshed.com/products/yellow-yarn-dyed-unstitched-3pc-jlawn-s-23-143",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15279580545184",
+      "title": "YELLOW YARN DYED 3PC STITCHED | JJPW-W-JPWS-22-480",
+      "url": "https://www.junaidjamshed.com/products/jjpw-w-jpws-22-480-fb-jashan",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280060399776",
+      "title": "3 IN 1 HEALTHY SKIN TINTED MOISTURIZER",
+      "url": "https://www.junaidjamshed.com/products/3-in-1-healthy-skin-tinted-moisturizer?variant=53165864255648",
+      "kind": "Back in stock",
+      "detail": "30ml / 3 IN 1 HEALTHY SKIN TINTED MOISTURIZER"
     },
     {
       "product_id": "15280067182752",
       "title": "LILIANE POUR FEMME - 30ml",
       "url": "https://www.junaidjamshed.com/products/liliane-pour-femme-30ml?variant=53165904527520",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "30ml / LILIANE POUR FEMME"
     },
     {
-      "product_id": "15280096608416",
-      "title": "LIGHT PURPLE COTTON KAMEEZ SHALWAR | JJIKS-A-34870",
-      "url": "https://www.junaidjamshed.com/products/light-purple-cotton-kameez-shalwar-jjiks-a-34870?variant=53174634545312",
+      "product_id": "15280067281056",
+      "title": "KHUMAR - 30ml",
+      "url": "https://www.junaidjamshed.com/products/khumaar-30ml?variant=53165904625824",
+      "kind": "Sold out",
+      "detail": "30ml / KHUMAR"
+    },
+    {
+      "product_id": "15280067313824",
+      "title": "ZARAR BLEU - 30ml",
+      "url": "https://www.junaidjamshed.com/products/zarar-bleu-30ml",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280067346592",
+      "title": "ZARAR GOLD - 30ml",
+      "url": "https://www.junaidjamshed.com/products/zarar-gold-30ml",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280067379360",
+      "title": "ZARAR - 30ml",
+      "url": "https://www.junaidjamshed.com/products/zarar-30ml",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280075014304",
+      "title": "YELLOW PALACHI PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-polyester-printed-unstitched-3pc-jjls-w-jwu-24-1759",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280087466144",
+      "title": "YELLOW TEXTURED EMBROIDERED KURTI",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-embroidered-kurti-jjlk-w-jws-24-3032",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280092971168",
+      "title": "YELLOW TEXTURED DYED KURTI",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-dyed-kurti-jygk-w-jwt-24-4019",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280096182432",
+      "title": "WHITE BLENDED SHALWAR | JCS-A-102-R13",
+      "url": "https://www.junaidjamshed.com/products/white-blended-shalwar-jcs-a-102-r13?variant=53174635233440",
+      "kind": "Sold out",
+      "detail": "10 Y / White / JCS-A-102-R13/S24/JJ107-A2"
+    },
+    {
+      "product_id": "15280099917984",
+      "title": "CHELSEA BOOTS - BLACK BOOTS",
+      "url": "https://www.junaidjamshed.com/products/chelsea-boots-black-men-boots?variant=53166065090720",
+      "kind": "Sold out",
+      "detail": "43 / Black / CCMFW-CHLBT-001-ACHELSEA BOOTS"
+    },
+    {
+      "product_id": "15280100016288",
+      "title": "YELLOW LIMINAL SHALWAR | JJLT-S-24-3009",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-shalwar-jjlt-s-24-3009",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280100245664",
+      "title": "YELLOW LIMINAL KURTI | JJLK-S-JPWS-24-3009",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-kurti-jjlk-s-jpws-24-3009",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280105160864",
+      "title": "YELLOW LIMINAL TROUSERS | JJLT-S-24-3000",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-trousers-jjlt-s-24-3000",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280106602656",
+      "title": "YELLOW LINEN 3PC EMBROIDERED STITCHED | JJPW-S-JPW-24-004",
+      "url": "https://www.junaidjamshed.com/products/yellow-linen-3pc-stitched-jjpw-s-jpw-24-004",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280106733728",
+      "title": "YELLOW LIMINAL 3PC EMBROIDERED STITCHED | JJPW-S-JPW-24-007",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-3pc-stitched-jjpw-s-jpw-24-007",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280107094176",
+      "title": "YELLOW LIMINAL 2PC PRINTED STITCHED | JJPW-S-JW2-24-2000",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-2pc-stitched-jjpw-s-jw2-24-2000",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280107749536",
+      "title": "YELLOW LIMINAL PRINTED KURTI | JJLK-S-JPWS-24-3000",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-kurti-jjlk-s-jpws-24-3000",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280128393376",
+      "title": "YELLOW TEXTURED 2PC STITCHED | JLAWN-S-JST-24-1697",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-2pc-stitched-jlawn-s-jst-24-1697",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280137011360",
+      "title": "YELLOW TEXTURED 3PC STITCHED | JLAWN-S-24-483",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-3pc-stitched-jlawn-s-24-483",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280154149024",
+      "title": "ELECTRIC BLUE COTTON KURTA | JTK-S-34713",
+      "url": "https://www.junaidjamshed.com/products/electric-blue-cotton-kurta-jtk-s-34713?variant=53174332063904",
+      "kind": "Sold out",
+      "detail": "18 Y / ELECTRIC BLUE / JTK-S-34713/S24/JJ3240-PN"
+    },
+    {
+      "product_id": "15280156999840",
+      "title": "LILAC COTTON KURTA | JCK-S-39018",
+      "url": "https://www.junaidjamshed.com/products/lilac-cotton-kurta-jck-s-39018?variant=53174317973664",
+      "kind": "Sold out",
+      "detail": "2 Y / Lilac / JCK-S-39018/S24/DME3231-PN"
+    },
+    {
+      "product_id": "15280175677600",
+      "title": "ZARAR - GIFT SET",
+      "url": "https://www.junaidjamshed.com/products/zarar-gift-set",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280197894304",
+      "title": "YELLOW TEXTURED 3PC STITCHED | JGKL-S-24-1578",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-3pc-stitched-jgkl-s-24-1578",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280198287520",
+      "title": "YELLOW ORGANZA 3PC STITCHED | JGK-S-24-1932",
+      "url": "https://www.junaidjamshed.com/products/yellow-organza-3pc-stitched-jgk-s-24-1932",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280199893152",
+      "title": "MATTE QUEEN LIQUID LIPSTICK",
+      "url": "https://www.junaidjamshed.com/products/matte-queen-liquid-lipstick?variant=56957171597472",
       "kind": "Back in stock",
-      "detail": "12 M / Light Purple / JJIKS-A-34870/S24/JJ9589-CL"
+      "detail": "09 castle brick / MATTE QUEEN LIQUID LIPSTICK"
     },
     {
-      "product_id": "15280518332576",
-      "title": "GREEN LAWN PRINTED UNSTITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/green-lawn-printed-unstitched-3pc-jlu253320u?variant=53167826108576",
-      "kind": "Sold out",
-      "detail": "3 Piece / Green / JLAWN-S-25-3320 RIWAYAT-6"
+      "product_id": "15280199925920",
+      "title": "FLAWLESS LIPSTICK",
+      "url": "https://www.junaidjamshed.com/products/flawless-lipstick?variant=53166496776352",
+      "kind": "Back in stock",
+      "detail": "05-Nude or More / FLAWLESS LIPSTICK"
     },
     {
-      "product_id": "15280638984352",
-      "title": "Sedna A - Navy Crew Neck Sweater",
-      "url": "https://www.junaidjamshed.com/products/jj-swt-0058-full-sleeve-crew-sweater-jjswt0058?variant=53176737595552",
+      "product_id": "15280200122528",
+      "title": "ZARAR BLEU",
+      "url": "https://www.junaidjamshed.com/products/zarar-bleu-100ml",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280220143776",
+      "title": "YELLOW TEXTURED STITCHED 3PC | JLAWN-S-24-153",
+      "url": "https://www.junaidjamshed.com/products/yellow-textured-stitched-3pc-jlawn-s-24-153",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280237510816",
+      "title": "DULL BLUE BLENDED KURTA | JCK-S-39012",
+      "url": "https://www.junaidjamshed.com/products/dull-blue-blended-kurta-jck-s-39012?variant=53174122250400",
       "kind": "Sold out",
-      "detail": "L / Navy / JJ-SWT-0058-FULL SLEEVE CREW SWEATER"
+      "detail": "2 Y / Dull Blue / JCK-S-39012/S24/JJ8630-CL"
+    },
+    {
+      "product_id": "15280247439520",
+      "title": "CREAM BLENDED UNSTITCHED KAMEEZ SHALWAR FABRIC | JJMS-2404",
+      "url": "https://www.junaidjamshed.com/products/cream-blended-unstitched-kameez-shalwar-fabric-jjms-2404?variant=53166697250976",
+      "kind": "Back in stock",
+      "detail": "4.5 Meters / Cream / JJMS-2404/S23/JJ8743/F"
+    },
+    {
+      "product_id": "15280290824352",
+      "title": "WHITE COTTON SHALWAR | JCS-103-R10",
+      "url": "https://www.junaidjamshed.com/products/white-cotton-shalwar-jcs-103-r10?variant=53173980397728",
+      "kind": "Back in stock",
+      "detail": "6 Y / JCS-103-R10/S23/JJ8775-PN / White"
+    },
+    {
+      "product_id": "15280293216416",
+      "title": "YELLOW VISCOSE 3PC STITCHED | JJPW-W-JPWS-23-649",
+      "url": "https://www.junaidjamshed.com/products/yellow-3pc-stitched-jjpw-w-jpws-23-649",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280294690976",
+      "title": "YELLOW SILK TEENS 3PC | JGK-S-JJTS-23-058",
+      "url": "https://www.junaidjamshed.com/products/yellow-teens-3pc-jgk-s-jjts-23-058",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280461185184",
+      "title": "Black Asymmetrical T-Shirt",
+      "url": "https://www.junaidjamshed.com/products/black-asymmetrical-t-shirt",
+      "kind": "Product updated",
+      "detail": "tags: ['11aprl', '2025', '2025-2026', '3/13/25', 'go-live', 'p2280426', 'sale', 'script-run-image-added', 'script-run-image-added-new', 'sufyan', 'syncc', 'syncc-women', 'tag-not-found-magento', 'women'] → ['11aprl', '2025', '2025-2026', '3/13/25', 'go-live', 'p2280426', 'sale', 'sales tax 15%', 'script-run-image-added', 'script-run-image-added-new', 'sufyan', 'syncc', 'syncc-women', 'tag-not-found-magento', 'women']",
+      "field": "tags",
+      "before": [
+        "11aprl",
+        "2025",
+        "2025-2026",
+        "3/13/25",
+        "go-live",
+        "p2280426",
+        "sale",
+        "script-run-image-added",
+        "script-run-image-added-new",
+        "sufyan",
+        "syncc",
+        "syncc-women",
+        "tag-not-found-magento",
+        "women"
+      ],
+      "after": [
+        "11aprl",
+        "2025",
+        "2025-2026",
+        "3/13/25",
+        "go-live",
+        "p2280426",
+        "sale",
+        "sales tax 15%",
+        "script-run-image-added",
+        "script-run-image-added-new",
+        "sufyan",
+        "syncc",
+        "syncc-women",
+        "tag-not-found-magento",
+        "women"
+      ]
+    },
+    {
+      "product_id": "15280461250720",
+      "title": "White Asymmetrical T-Shirt",
+      "url": "https://www.junaidjamshed.com/products/white-asymmetrical-t-shirt",
+      "kind": "Product updated",
+      "detail": "tags: ['11aprl', '2025', '2025-2026', '3/13/25', 'go-live', 'p2280426', 'sale', 'script-run-image-added', 'script-run-image-added-new', 'sufyan', 'syncc', 'syncc-women', 'tag-not-found-magento', 'women'] → ['11aprl', '2025', '2025-2026', '3/13/25', 'go-live', 'p2280426', 'sale', 'sales tax 15%', 'script-run-image-added', 'script-run-image-added-new', 'sufyan', 'syncc', 'syncc-women', 'tag-not-found-magento', 'women']",
+      "field": "tags",
+      "before": [
+        "11aprl",
+        "2025",
+        "2025-2026",
+        "3/13/25",
+        "go-live",
+        "p2280426",
+        "sale",
+        "script-run-image-added",
+        "script-run-image-added-new",
+        "sufyan",
+        "syncc",
+        "syncc-women",
+        "tag-not-found-magento",
+        "women"
+      ],
+      "after": [
+        "11aprl",
+        "2025",
+        "2025-2026",
+        "3/13/25",
+        "go-live",
+        "p2280426",
+        "sale",
+        "sales tax 15%",
+        "script-run-image-added",
+        "script-run-image-added-new",
+        "sufyan",
+        "syncc",
+        "syncc-women",
+        "tag-not-found-magento",
+        "women"
+      ]
+    },
+    {
+      "product_id": "15280480321696",
+      "title": "BEIGE PLAIN WAISTCOAT|JJVCA33182",
+      "url": "https://www.junaidjamshed.com/products/beige-plain-waistcoat-jjvca33182?variant=53176416829600",
+      "kind": "Sold out",
+      "detail": "XL / BEIGE / JJVC-A-33182/S24/JJ9895-CL"
+    },
+    {
+      "product_id": "15280480583840",
+      "title": "White Boxer",
+      "url": "https://www.junaidjamshed.com/products/white-boxer-jjuwmboxerd?variant=53176415846560",
+      "kind": "Sold out",
+      "detail": "S / White / JJUW-MBOXER-D"
+    },
+    {
+      "product_id": "15280496214176",
+      "title": "MULTICOLOR BRACELET",
+      "url": "https://www.junaidjamshed.com/products/multicolor-bracelet-br25011a?variant=53167760048288",
+      "kind": "Sold out",
+      "detail": "1 Piece / JJLB-BR-25-011-A"
+    },
+    {
+      "product_id": "15280518267040",
+      "title": "GREY LAWN PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/grey-lawn-printed-unstitched-3pc-jlu253322u?variant=53167826043040",
+      "kind": "Sold out",
+      "detail": "3 Piece / Grey / JLAWN-S-25-3322 RIWAYAT-8"
+    },
+    {
+      "product_id": "15280520003744",
+      "title": "MULTICOLOR LAWN DIGITAL PRINTED UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-digital-printed-unstitched-2pc-jds251098u?variant=53167828041888",
+      "kind": "Sold out",
+      "detail": "2 Piece / Multicolor / JLAWN-S-JDS-25-1098 BLOCK COLOR-3"
+    },
+    {
+      "product_id": "15280521380000",
+      "title": "GREEN LAWN PRINTED TROUSERS",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-printed-trousers-jtt254059?variant=53182642618528",
+      "kind": "Back in stock",
+      "detail": "12 Y / Green / JGT-S-JTT-25-4059 FB/ESSENTIALS-T-22"
+    },
+    {
+      "product_id": "15280527769760",
+      "title": "YELLOW RAW SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-3pc-stitched-jtf25770s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280529768608",
+      "title": "YELLOW SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-silk-embroidered-3pc-stitched-jgf251918s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280530227360",
+      "title": "GREEN SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/green-silk-embroidered-3pc-stitched-jgf251920s?variant=53182627479712",
+      "kind": "Back in stock",
+      "detail": "3-4 Y / Green / JGKL-S-JGF-25-1920 FB/SHIREEN-08"
+    },
+    {
+      "product_id": "15280561717408",
+      "title": "PINK MAPLE SILK EMBROIDERED CO-ORD SET",
+      "url": "https://www.junaidjamshed.com/products/pink-silk-embroidered-2pc-stitched-jlawn-s-jst-25-2062-s-floral-07?variant=53176843927712",
+      "kind": "Back in stock",
+      "detail": "M / Pink / JLAWN-S-JST-25-2062/S FLORAL-07"
+    },
+    {
+      "product_id": "15280564502688",
+      "title": "YELLOW PAPER COTTON EMBROIDERED KURTA",
+      "url": "https://www.junaidjamshed.com/products/yellow-paper-cotton-embroidered-kurti-jjlk-s-jfs-25-208-fb-elfesya-8",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280623190176",
+      "title": "YELLOW SILK EMBROIDERED 3PC | JGK-S-JGP-25-1522",
+      "url": "https://www.junaidjamshed.com/products/yellow-silk-embroidered-3pc-jgk-s-jgp-25-1522",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280627679392",
+      "title": "Black Modal Boxer",
+      "url": "https://www.junaidjamshed.com/products/black-modal-boxer-jjuw-mboxer-n7?variant=53176765710496",
+      "kind": "Sold out",
+      "detail": "M / Black / BLACK MODAL BOXER | JJUW-MBOXER - N7"
+    },
+    {
+      "product_id": "15280629940384",
+      "title": "BLACK SEMI-FORMAL KURTA",
+      "url": "https://www.junaidjamshed.com/products/black-semi-formal-kurta-jjka50388?variant=53176755978400",
+      "kind": "Back in stock",
+      "detail": "S / Black / JJK-A-50388/S25/JJ9852-SF"
+    },
+    {
+      "product_id": "15280637313184",
+      "title": "YELLOW SEMI-FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/yellow-blended-semi-formal-infant-kameez-shalwar-jjiksa39563",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280638394528",
+      "title": "MAROON SEMI-FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/maroon-semi-formal-kameez-shalwar-jjiksa50400?variant=53181351329952",
+      "kind": "Sold out",
+      "detail": "18 M / Maroon / JJIKS-A-50400/S26/JJ9821-SF"
+    },
+    {
+      "product_id": "15280638918816",
+      "title": "Mars A - Black V-Neck Sweater",
+      "url": "https://www.junaidjamshed.com/products/jj-swt-0060-full-sleeve-v-neck-sweater-jjswt0060?variant=53176737923232",
+      "kind": "Sold out",
+      "detail": "S / Black / JJ-SWT-0060-FULL SLEEVE V-NECK SWEATER"
+    },
+    {
+      "product_id": "15280639017120",
+      "title": "Sedna A - Olive Crew Neck Sweater",
+      "url": "https://www.junaidjamshed.com/products/jj-swt-0057-full-sleeve-crew-sweater-jjswt0057?variant=53176737398944",
+      "kind": "Sold out",
+      "detail": "L / Olive / JJ-SWT-0057-FULL SLEEVE CREW SWEATER"
+    },
+    {
+      "product_id": "15280639475872",
+      "title": "Saturn D - Stone Crew Neck Sweater",
+      "url": "https://www.junaidjamshed.com/products/cc-swt-0069-full-sleeve-crew-sweater-ccswt0069?variant=53176735531168",
+      "kind": "Sold out",
+      "detail": "M / Stone / CC-SWT-0069-FULL SLEEVE CREW SWEATER"
+    },
+    {
+      "product_id": "15280639508640",
+      "title": "Saturn C - Burgundy Crew Neck Sweater",
+      "url": "https://www.junaidjamshed.com/products/cc-swt-0068-full-sleeve-crew-sweater-ccswt0068?variant=53176735334560",
+      "kind": "Back in stock",
+      "detail": "M / Burgundy / CC-SWT-0068-FULL SLEEVE CREW SWEATER"
+    },
+    {
+      "product_id": "15280645472416",
+      "title": "MULTICOLOR KHADDAR EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-khaddar-slub-embroidered-unstitched-3pc-jl251039u?variant=53168414228640",
+      "kind": "Sold out",
+      "detail": "3 Piece / Multicolor / JLAWN-W-25-1039 BLOCKISTRY-3"
+    },
+    {
+      "product_id": "15280645537952",
+      "title": "MULTICOLOR KHADDAR EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-khaddar-slub-embroidered-unstitched-3pc-jl251037u?variant=53168414326944",
+      "kind": "Back in stock",
+      "detail": "3 Piece / Multicolor / JLAWN-W-25-1037 BLOCKISTRY-1"
     },
     {
       "product_id": "15280651665568",
       "title": "GREEN SILK EMBROIDERED 3PC STITCHED",
-      "url": "https://www.junaidjamshed.com/products/green-silk-embroidered-3pc-stitched-jif251720s?variant=53181339074720",
+      "url": "https://www.junaidjamshed.com/products/green-silk-embroidered-3pc-stitched-jif251720s?variant=53181339140256",
       "kind": "Sold out",
-      "detail": "3-6 M / Green / JGK-W-JIF-25-1720 FB/IRIS-02"
+      "detail": "9-12 M / Green / JGK-W-JIF-25-1720 FB/IRIS-02"
     },
     {
-      "product_id": "15280654287008",
-      "title": "DARK GREY SUITING WAISTCOAT",
-      "url": "https://www.junaidjamshed.com/products/dark-grey-suiting-waistcoat-jjvca33642?variant=53176982339744",
+      "product_id": "15280653009056",
+      "title": "BLUE CAMBRIC EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/blue-cambric-unstitched-3pc-jlu253583u?variant=53168448340128",
       "kind": "Back in stock",
-      "detail": "M / DARK GREY / JJVC-A-33642/S25/JJ10273-CL"
+      "detail": "3 Piece / Blue / JLAWN-W-25-3583 TRADITIONAL-5"
     },
     {
-      "product_id": "15280664477856",
-      "title": "CREAM KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/cream-kurta-trousers-jjkpa33726?variant=53176950489248",
+      "product_id": "15280656253088",
+      "title": "BROWN SEMI FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/brown-semi-formal-kameez-shalwar-jtksa46826?variant=53181321052320",
       "kind": "Sold out",
-      "detail": "L / Cream / JJKP-A-33726/S25/JJ10373-CL"
+      "detail": "16 Y / Brown / JTKS-A-46826/S25/JJ9871-SF"
     },
     {
-      "product_id": "15280673816736",
-      "title": "BROWN COTTON CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/brown-cotton-casual-kameez-shalwar-jjksa33627?variant=53176934695072",
+      "product_id": "15280674570400",
+      "title": "MAROON SEMI-FORMAL KURTA",
+      "url": "https://www.junaidjamshed.com/products/maroon-semi-formal-kurta-jjka50386?variant=53181289693344",
       "kind": "Sold out",
-      "detail": "XL / Brown / JJKS-A-33627/S25/JJ9760-CL"
+      "detail": "S / Maroon / JJK-A-50386/S25/JJ9852-SF"
     },
     {
-      "product_id": "15280674504864",
-      "title": "GREEN SEMI-FORMAL KURTA",
-      "url": "https://www.junaidjamshed.com/products/green-semi-formal-kurta-jjka50431?variant=53181289955488",
+      "product_id": "15280676733088",
+      "title": "BLUE PASHMINA EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/blue-pashmina-embroidered-3pc-stitched-jls25308s?variant=53181282451616",
+      "kind": "Sold out",
+      "detail": "S / Blue / JLAWN-W-25-308/S KASHMIRI-04"
+    },
+    {
+      "product_id": "15280676798624",
+      "title": "RED LIGHT KHADDAR PRINTED UNSTITCHED 1PC",
+      "url": "https://www.junaidjamshed.com/products/red-light-khaddar-slub-printed-unstitched-1pc-jsu25949u?variant=53168550969504",
       "kind": "Back in stock",
-      "detail": "S / Green / JJK-A-50431/S25/JJ10277-SF"
+      "detail": "1 Piece / Red / JLAWN-W-JSU-25-949 BANDHANI-4"
     },
     {
       "product_id": "15280677519520",
       "title": "MULTICOLOR KHADDAR UNSTITCHED 2PC",
       "url": "https://www.junaidjamshed.com/products/multicolor-khaddar-slub-unstitched-2pc-jst252259u?variant=53168552870048",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "2 Piece / Multicolor / JLAWN-W-JST-25-2259 PASHMINA-6"
     },
     {
-      "product_id": "15280691052704",
-      "title": "MULTICOLOR EARRINGS",
-      "url": "https://www.junaidjamshed.com/products/multicolor-earrings-er25044b?variant=53168607396000",
+      "product_id": "15280678633632",
+      "title": "GREEN CAMBRIC PRINTED 2PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/green-cambric-printed-2pc-stitched-jgst265668s?variant=53181278093472",
       "kind": "Sold out",
-      "detail": "1 Pair / JJLE-ER-25-044-B"
+      "detail": "2-3 Y / Green / JGKL-S-JGST-26-5668 FB/ETHNIC COORDS-3"
     },
     {
-      "product_id": "15280694493344",
-      "title": "MULTICOLOR ANKLET",
-      "url": "https://www.junaidjamshed.com/products/multicolor-anklet-ank25021?variant=53168612868256",
-      "kind": "Sold out",
-      "detail": "1 Piece / JJ-ANK-25-021"
-    },
-    {
-      "product_id": "15280698458272",
-      "title": "BLUE DENIM DYED CO-ORD SET",
-      "url": "https://www.junaidjamshed.com/products/blue-denim-dyed-2pc-stitched-jst252247s?variant=53181219242144",
+      "product_id": "15280682369184",
+      "title": "BEIGE FORMAL KURTA",
+      "url": "https://www.junaidjamshed.com/products/beige-polyester-formal-kurta-jjkspa33527?variant=53181266952352",
       "kind": "Back in stock",
-      "detail": "XL / Blue / JLAWN-W-JST-25-2247/S DENIM-02"
+      "detail": "M / BEIGE / JJK-SP-A-33527/S25/JJ9645-FL"
     },
     {
-      "product_id": "15280699277472",
-      "title": "OFF WHITE RAW SILK EMBROIDERED 3PC STITCHED",
-      "url": "https://www.junaidjamshed.com/products/off-white-raw-silk-embroidered-3pc-stitched-jps253967s?variant=53181213573280",
+      "product_id": "15280685351072",
+      "title": "CREAM BLENDED KURTA",
+      "url": "https://www.junaidjamshed.com/products/cream-blended-kurta-jtka39480?variant=53181251813536",
+      "kind": "Back in stock",
+      "detail": "16 Y / Cream / JTK-A-39480/S25/JJ9487-SF"
+    },
+    {
+      "product_id": "15280685351072",
+      "title": "CREAM BLENDED KURTA",
+      "url": "https://www.junaidjamshed.com/products/cream-blended-kurta-jtka39480?variant=53181251846304",
+      "kind": "Back in stock",
+      "detail": "18 Y / Cream / JTK-A-39480/S25/JJ9487-SF"
+    },
+    {
+      "product_id": "15280697639072",
+      "title": "YELLOW RAW SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-3pc-stitched-jtf25764s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280698294432",
+      "title": "YELLOW RAW SILK EMBROIDERED CO-ORD SET",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-2pc-stitched-jst252251s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280700850336",
+      "title": "BEIGE MAPLE SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/beige-maple-silk-embroidered-3pc-stitched-jls25329s?variant=53181203120288",
       "kind": "Sold out",
-      "detail": "M / Off White / JJPW-S-JPS-25-3967 FB/INARA-14"
+      "detail": "L / BEIGE / JLAWN-W-25-329/S DAMASK-01"
     },
     {
       "product_id": "15280701866144",
       "title": "OFF WHITE KHADDAR PRINTED 3PC STITCHED",
       "url": "https://www.junaidjamshed.com/products/off-white-khaddar-slub-printed-3pc-stitched-jls25283s?variant=53181196271776",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "S / Off White / JLAWN-W-25-283/S MADHUBANI-07"
     },
     {
       "product_id": "15280703242400",
       "title": "YELLOW SILK EMBROIDERED INFANT GIRL",
-      "url": "https://www.junaidjamshed.com/products/yellow-silk-embroidered-infant-girl-jif251722s?variant=53181191258272",
-      "kind": "Back in stock",
-      "detail": "12-18 M / Yellow / JGK-W-JIF-25-1722 FB/IRIS-04"
+      "url": "https://www.junaidjamshed.com/products/yellow-silk-embroidered-infant-girl-jif251722s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "15280722772128",
-      "title": "GREEN EMBROIDERED VISCOSE 3PC STITCHED",
-      "url": "https://www.junaidjamshed.com/products/green-embroidered-viscose-3pc-stitched-jps253983s?variant=53181154427040",
+      "product_id": "15280704159904",
+      "title": "YELLOW SILK EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-silk-embroidered-3pc-stitched-jgf251927s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280705994912",
+      "title": "JJFW-JPC-11500/S25-HS-PLN",
+      "url": "https://www.junaidjamshed.com/products/jjfw-jpc-11500-s25-hs-pln",
+      "kind": "New product",
+      "detail": "Price: PKR 2,094.00; available sizes/options: 8 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 9 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 10 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 11 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 12 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 13 / Matt Black / JJFW-JPC-11500/S25-HS-PLN, 14 / Matt Black / JJFW-JPC-11500/S25-HS-PLN"
+    },
+    {
+      "product_id": "15280708419744",
+      "title": "EGGTHER - GREY RUNNING SHOES",
+      "url": "https://www.junaidjamshed.com/products/eggther-grey-men-shoes-cccmf008bear?variant=53168686563488",
+      "kind": "Back in stock",
+      "detail": "43 / Grey / CC-CMF-008/FLYKNIT-BEAR"
+    },
+    {
+      "product_id": "15280713203872",
+      "title": "BLUE HIGH CHROME PESHAWARI SANDALS",
+      "url": "https://www.junaidjamshed.com/products/blue-high-chrome-peshawari-chappal-jpc11504zu?variant=53168695804064",
+      "kind": "Back in stock",
+      "detail": "9 / Blue / JJFW-JPC-11504/S25-ZU-PLN"
+    },
+    {
+      "product_id": "15280714645664",
+      "title": "YELLOW PRINTED LIMINAL UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-liminal-unstitched-2pc-jst252175u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280716611744",
+      "title": "YELLOW PASTE PRINTED CAMBRIC UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-paste-printed-cambric-unstitched-3pc-jl25976u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280718381216",
+      "title": "ORANGE PRINTED DOBBY UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/orange-printed-dobby-unstitched-2pc-jds251163u?variant=53168704454816",
+      "kind": "Back in stock",
+      "detail": "2 Piece / Orange / JLAWN-S-JDS-25-1163 FLORESCENT-4"
+    },
+    {
+      "product_id": "15280718512288",
+      "title": "PINK PRINTED DOBBY UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/pink-printed-dobby-unstitched-2pc-jds251162u?variant=53168704618656",
       "kind": "Sold out",
-      "detail": "L / Green / JJPW-W-JPS-25-3983 FB/DANEEN-3"
+      "detail": "2 Piece / Pink / JLAWN-S-JDS-25-1162 FLORESCENT-3"
     },
     {
-      "product_id": "15280738140320",
-      "title": "SKY BLUE BLENDED KURTA",
-      "url": "https://www.junaidjamshed.com/products/sky-blue-blended-kurta-jtka50281?variant=53181103472800",
-      "kind": "Back in stock",
-      "detail": "16 Y / Sky Blue / JTK-A-50281/S25/JJ10075-FL"
+      "product_id": "15280719888544",
+      "title": "YELLOW PRINTED LAWN 2PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-lawn-2pc-stitched-jtst25491s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "15280752689312",
-      "title": "BLACK DOBBY DYED CO-ORD SET",
-      "url": "https://www.junaidjamshed.com/products/black-dobby-dyed-2pc-stitched-jst252221s?variant=53181014442144",
+      "product_id": "15280726016160",
+      "title": "YELLOW PASTE PRINTED CAMBRIC 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-paste-printed-cambric-3pc-stitched-jl25976s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280727163040",
+      "title": "YELLOW PRINTED LAWN KURTA",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-lawn-kurti-jgs252540s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280730013856",
+      "title": "CAMEL TRENDY PESHAWARI SANDALS",
+      "url": "https://www.junaidjamshed.com/products/camel-trendy-peshawari-chappal-jpc4026scpln?variant=53168754426016",
       "kind": "Back in stock",
-      "detail": "S / Black / JLAWN-S-JST-25-2221/S PRINTED WOVEN CORD-1"
+      "detail": "14 / Camel / JJFW-JPC-4026/S25-SC-PLN"
+    },
+    {
+      "product_id": "15280731488416",
+      "title": "PURPLE BLENDED KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/purple-blended-kameez-shalwar-jtksa50211?variant=53181121659040",
+      "kind": "Sold out",
+      "detail": "18 Y / Purple / JTKS-A-50211/S25/JJ9490-SF"
+    },
+    {
+      "product_id": "15280752492704",
+      "title": "BLUE TEXTURED COTTON EMBROIDERED CO-ORD SET",
+      "url": "https://www.junaidjamshed.com/products/blue-cotton-embroidered-2pc-stitched-jst252226s?variant=53181015523488",
+      "kind": "Sold out",
+      "detail": "M / Blue / JLAWN-S-JST-25-2226/S EMB CORDS-1"
+    },
+    {
+      "product_id": "15280759799968",
+      "title": "YELLOW TOTE BAG",
+      "url": "https://www.junaidjamshed.com/products/yellow-tote-bag-jjbl25135",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280760160416",
+      "title": "YELLOW PRINTED LAWN 2PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-lawn-printed-2pc-jgst255652s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15280760422560",
+      "title": "CREAM LAWN DYED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/cream-lawn-dyed-3pc-jgp251600s?variant=53180980986016",
+      "kind": "Back in stock",
+      "detail": "4-5 Y / Cream / JGK-S-JGP-25-1600 FB/LEHRIYA-3"
+    },
+    {
+      "product_id": "15280760422560",
+      "title": "CREAM LAWN DYED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/cream-lawn-dyed-3pc-jgp251600s?variant=53180981117088",
+      "kind": "Back in stock",
+      "detail": "8-9 Y / Cream / JGK-S-JGP-25-1600 FB/LEHRIYA-3"
     },
     {
       "product_id": "15280760914080",
       "title": "WHITE MUSK - 30ml",
       "url": "https://www.junaidjamshed.com/products/white-musk-30ml?variant=53168902471840",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "30ml / WHITE MUSK"
     },
     {
-      "product_id": "15286347595936",
-      "title": "OFF WHITE LAWN EMBROIDERED CO-ORD SET",
-      "url": "https://www.junaidjamshed.com/products/off-white-lawn-embroidered-2pc-stitched-jst262306s?variant=53189079957664",
-      "kind": "Sold out",
-      "detail": "L / Off White / JLAWN-S-JST-26-2306/S DORI-CORDS-4"
+      "product_id": "15286342516896",
+      "title": "YUMMY GUMMY",
+      "url": "https://www.junaidjamshed.com/products/yummy-gummy",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "15286351659168",
-      "title": "MULTICOLOR LAWN PRINTED 3PC UNSTITCHED",
-      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-printed-3pc-unstitched-jlu263779u?variant=53189093687456",
+      "product_id": "15286344515744",
+      "title": "IVORY LAWN PRINTED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/ivory-lawn-printed-3pc-stitched-jls26361s?variant=53189065048224",
       "kind": "Sold out",
-      "detail": "3 Piece / Multicolor / JLAWN-S-26-3779 ANDAAZ-1"
+      "detail": "M / IVORY / JLAWN-S-26-361/S HIGH CONTRAST-04"
     },
     {
-      "product_id": "15286352642208",
-      "title": "WHITE LAWN JACQUARD EMBROIDERED 3PC STITCHED",
-      "url": "https://www.junaidjamshed.com/products/white-jacquard-embroidered-3pc-stitched-jls26373s?variant=53189097717920",
+      "product_id": "15286346547360",
+      "title": "BLUE LAWN PASTE PRINTED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/blue-lawn-paste-printed-3pc-stitched-jl261100s?variant=53189074911392",
       "kind": "Sold out",
-      "detail": "S / White / JLAWN-S-26-373/S THREAD GARDEN-02"
+      "detail": "M / Blue / JLAWN-S-26-1100/S SHAWDO WORK-02"
     },
     {
-      "product_id": "15286353395872",
-      "title": "OFF WHITE PLAIN JUBBA",
-      "url": "https://www.junaidjamshed.com/products/off-white-plain-jubba-jtjubba33195?variant=53189101027488",
+      "product_id": "15286347399328",
+      "title": "ORANGE LAWN EMBROIDERED 2PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/orange-lawn-embroidered-2pc-stitched-jgst265686s?variant=53189079040160",
       "kind": "Sold out",
-      "detail": "16 Y / Off White / JT-JUBBA-33195/S25/JJ10024-PN"
+      "detail": "9-10 Y / Orange / JGKL-S-JGST-26-5686 FB/SOLIDS-04"
+    },
+    {
+      "product_id": "15286347661472",
+      "title": "PINK LAWN EMBROIDERED KURTA",
+      "url": "https://www.junaidjamshed.com/products/pink-lawn-embroidered-kurti-jts264129s?variant=53189080383648",
+      "kind": "Sold out",
+      "detail": "18 Y / Pink / JYGK-S-JTS-26-4129 FB/PASTALE-01"
+    },
+    {
+      "product_id": "15286352347296",
+      "title": "GREY LAWN EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/grey-lawn-embroidered-unstitched-3pc-jlu263757u?variant=53189096145056",
+      "kind": "Sold out",
+      "detail": "3 Piece / White / JLAWN-S-26-3757 AJRAK-03"
+    },
+    {
+      "product_id": "15286353756320",
+      "title": "BLUE LAWN EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/blue-lawn-embroidered-unstitched-3pc-jlu263760u?variant=53189102502048",
+      "kind": "Back in stock",
+      "detail": "3 Piece / Blue / JLAWN-S-26-3760 AJRAK-06"
     },
     {
       "product_id": "15286356115616",
       "title": "PINK DOBBY EMBROIDERED STITCHED 3PC",
       "url": "https://www.junaidjamshed.com/products/pink-dobby-embroidered-stitched-3pc-jls26392s?variant=53189111808160",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "L / Pink / JLAWN-S-26-392/S CUT WORK-03"
     },
     {
-      "product_id": "15286356770976",
-      "title": "RED LAWN PRINTED STITCHED 2PC",
-      "url": "https://www.junaidjamshed.com/products/red-lawn-printed-stitched-2pc-jtst26516s?variant=53189114953888",
-      "kind": "Sold out",
-      "detail": "14 Y / Red / JGK-S-JTST-26-516 FB/ETHNIC-4"
-    },
-    {
-      "product_id": "15286357524640",
-      "title": "MULTICOLOR LAWN EMBROIDERED UNSTITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-3pc-jlu263754u?variant=53189117214880",
-      "kind": "Sold out",
-      "detail": "3 Piece / Multicolor / JLAWN-S-26-3754 SOFT FLORALS-4"
+      "product_id": "15286359457952",
+      "title": "YELLOW SEMI-FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/yellow-semi-formal-kameez-shalwar-jcksa42072",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "15286359883936",
       "title": "LIGHT PURPLE SEMI-FORMAL KURTA TROUSER",
       "url": "https://www.junaidjamshed.com/products/light-purple-semi-formal-kurta-trouser-jckpa39629?variant=53189125013664",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "8 Y / Light Purple / JCKP-A-39629/S26/JJ10594-SF"
     },
     {
-      "product_id": "15286368469152",
-      "title": "MULTICOLOR LAWN EMBROIDERED UNSTITCHED 2PC",
-      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-2pc-jds261259u?variant=53189149950112",
+      "product_id": "15286360735904",
+      "title": "MIDNIGHT BLUE COTTON THIGH LENGTH KURTA TROUSERS",
+      "url": "https://www.junaidjamshed.com/products/midnight-blue-cotton-thigh-length-kurta-trouser-jjthlkpw47570?variant=53189128487072",
       "kind": "Sold out",
-      "detail": "2 Piece / Multicolor / JLAWN-S-JDS-26-1259 TIEDYE-01"
+      "detail": "M / Midnight Blue / JJTHLKP-W-47570/S25/JJ10485-SF"
     },
     {
-      "product_id": "15286369517728",
-      "title": "CREAM DOBBY EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/cream-dobby-embroidered-stitched-3pc-jls26438s?variant=53189152342176",
-      "kind": "Sold out",
-      "detail": "XL / Cream / JLAWN-S-26-438/S JAIPUR-01"
-    },
-    {
-      "product_id": "15286374006944",
-      "title": "PURPLE LAWN PASTE PRINTED UNSTITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/purple-lawn-paste-printed-unstitched-3pc-jlu263699u?variant=53189163483296",
-      "kind": "Sold out",
-      "detail": "3 Piece / Purple / JLAWN-S-26-3699 BLOSSOM MIST-01"
-    },
-    {
-      "product_id": "15286377775264",
-      "title": "BLACK COTTON SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/black-cotton-semi-formal-kurta-trousers-jjkpa90538?variant=53189176066208",
+      "product_id": "15286361817248",
+      "title": "MULTICOLOR LAWN EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-3pc-jlu263770u?variant=53189132353696",
       "kind": "Back in stock",
-      "detail": "M / Black / JJKP-A-90538/S26/JJ10269-SF"
+      "detail": "3 Piece / Multicolor / JLAWN-S-26-3770 FLORAL MYSTIC-8"
     },
     {
-      "product_id": "15286381117600",
-      "title": "PINK DOBBY EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/pink-dobby-embroidered-stitched-3pc-jgp261647s?variant=53189189763232",
+      "product_id": "15286362341536",
+      "title": "YELLOW LAWN EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/yellow-lawn-embroidered-3pc-stitched-jls26421s?variant=53189134385312",
       "kind": "Sold out",
-      "detail": "6-7 Y / Pink / JGK-S-JGP-26-1647 FB/CHUNRI-4"
+      "detail": "L / Yellow / JLAWN-S-26-421/S TONAL BLOOM-6"
     },
     {
-      "product_id": "15286381707424",
+      "product_id": "15286364307616",
+      "title": "MULTICOLOR LAWN EMBROIDERED WOMEN UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-2pc-jds261254u?variant=53189137727648",
+      "kind": "Back in stock",
+      "detail": "2 Piece / Multicolor / JLAWN-S-JDS-26-1254 SAWERA-4"
+    },
+    {
+      "product_id": "15286364700832",
+      "title": "BLUE LAWN EMBROIDERED WOMEN UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/blue-lawn-embroidered-unstitched-3pc-jlu263789u?variant=53189138120864",
+      "kind": "Sold out",
+      "detail": "3 Piece / Blue / JLAWN-S-26-3789 VIVID-3"
+    },
+    {
+      "product_id": "15286365782176",
+      "title": "GREY LAWN EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/grey-lawn-embroidered-3pc-stitched-jl261110s?variant=53189142741152",
+      "kind": "Sold out",
+      "detail": "M / Grey / JLAWN-S-26-1110/S JARDIN-04"
+    },
+    {
+      "product_id": "15286366109856",
+      "title": "GREEN LAWN EMBROIDERED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-embroidered-3pc-stitched-jtp26660s?variant=53189144510624",
+      "kind": "Sold out",
+      "detail": "18 Y / Green / JGK-S-JTP-26-660 FB/AURORA-04"
+    },
+    {
+      "product_id": "15286366208160",
+      "title": "GREEN LAWN PASTE PRINTED 2PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-paste-printed-2pc-stitched-jtst26524s?variant=53189144871072",
+      "kind": "Sold out",
+      "detail": "16 Y / Green / JGK-S-JTST-26-524 FB/CHALK-04"
+    },
+    {
+      "product_id": "15286369583264",
+      "title": "GREEN DOBBY EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/green-dobby-embroidered-stitched-3pc-jls26440s?variant=53189152702624",
+      "kind": "Sold out",
+      "detail": "S / Green / JLAWN-S-26-440/S JAIPUR-03"
+    },
+    {
+      "product_id": "15286371188896",
+      "title": "MULTICOLOR COTTON VISCOSE PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-cotton-viscose-printed-unstitched-3pc-jlu263691u?variant=53189160501408",
+      "kind": "Sold out",
+      "detail": "3 Piece / Multicolor / JLAWN-S-26-3691 VOGUE-1"
+    },
+    {
+      "product_id": "15286373843104",
+      "title": "MULTICOLOR LAWN DIGITAL PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-digital-printed-unstitched-3pc-jlu263685u?variant=53189163319456",
+      "kind": "Back in stock",
+      "detail": "3 Piece / Multicolor / JLAWN-S-26-3685 SHIBORI-3"
+    },
+    {
+      "product_id": "15286373875872",
+      "title": "MULTICOLOR LAWN DIGITAL PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-digital-printed-unstitched-3pc-jlu263688u?variant=53189163352224",
+      "kind": "Sold out",
+      "detail": "3 Piece / Multicolor / JLAWN-S-26-3688 SHIBORI-6"
+    },
+    {
+      "product_id": "15286374826144",
+      "title": "MULTICOLOR LAWN EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-3pc-jlu263791u?variant=53189164466336",
+      "kind": "Sold out",
+      "detail": "3 Piece / Multicolor / JLAWN-S-26-3791 CHAUBANDI-1"
+    },
+    {
+      "product_id": "15286382166176",
       "title": "PINK LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/pink-lawn-embroidered-stitched-3pc-jls26379s?variant=53189192679584",
+      "url": "https://www.junaidjamshed.com/products/pink-lawn-embroidered-stitched-3pc-jls26423s?variant=53189194940576",
       "kind": "Sold out",
-      "detail": "S / Pink / JLAWN-S-26-379/S FOLK PAISLY-02"
+      "detail": "XL / Pink / JLAWN-S-26-423/S CROCHET-2"
     },
     {
-      "product_id": "15286383149216",
-      "title": "OFF WHITE EXCLUSIVE KAMEEZ SHALWAR + WAISTCOAT",
-      "url": "https://www.junaidjamshed.com/products/off-white-exclusive-kameez-shalwar-waistcoat-jjksvca48338?variant=53189200445600",
+      "product_id": "15286383771808",
+      "title": "GREEN DORIA EMBROIDERED UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/green-doria-embroidered-unstitched-2pc-jds261247u?variant=53189202346144",
       "kind": "Sold out",
-      "detail": "L / Off White / JJKSVC-A-48338/S26/JJ10518-EX"
+      "detail": "2 Piece / Green / JLAWN-S-JDS-26-1247 RIWAYAT-1"
     },
     {
-      "product_id": "15286383509664",
-      "title": "GREEN LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/green-lawn-embroidered-stitched-3pc-jls26418s?variant=53189201690784",
+      "product_id": "15286384033952",
+      "title": "BLUE LAWN DIGITAL PRINTED UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/blue-lawn-digital-printed-unstitched-2pc-jst262342u?variant=53189202608288",
       "kind": "Sold out",
-      "detail": "XS / Green / JLAWN-S-26-418/S TONAL BLOOM-3"
+      "detail": "2 Piece / Blue / JLAWN-S-JST-26-2342 GRADIENT-1"
     },
     {
-      "product_id": "15286385967264",
-      "title": "BEIGE LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/beige-lawn-embroidered-stitched-3pc-jls26419s?variant=53189211881632",
+      "product_id": "15286384197792",
+      "title": "MULTICOLOR LAWN EMBROIDERED UNSTITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-2pc-jst262350u?variant=53189202772128",
       "kind": "Sold out",
-      "detail": "S / BEIGE / JLAWN-S-26-419/S TONAL BLOOM-4"
+      "detail": "2 Piece / Multicolor / JLAWN-S-JST-26-2350 UFAQ-1"
     },
     {
-      "product_id": "15623418904736",
-      "title": "MULTICOLOR LAWN PRINTED UNSTITCHED 2PC",
-      "url": "https://www.junaidjamshed.com/products/jlawn-s-jds-26-1233-nayab-7-jds261233u?variant=56798211506336",
+      "product_id": "15286385868960",
+      "title": "PINK RAW SILK EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/pink-raw-silk-embroidered-stitched-3pc-jls26412s?variant=53189211259040",
       "kind": "Sold out",
-      "detail": "2 Piece / Multicolor / JLAWN-S-JDS-26-1233 NAYAB-7"
+      "detail": "M / Pink / JLAWN-S-26-412/S JEWEL TONE-1"
+    },
+    {
+      "product_id": "15286385901728",
+      "title": "YELLOW RAW SILK EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-stitched-3pc-jls26414s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15286388162720",
+      "title": "FARGO - OFF WHITE CVC EXCLUSIVE KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/fargo-off-white-cvc-exclusive-kameez-shalwar-ccmkss39591c4?variant=53189220892832",
+      "kind": "Sold out",
+      "detail": "S / Off White / CCMKS-S-39591-C4"
     },
     {
       "product_id": "15623421034656",
       "title": "GREY COTTON CASUAL KAMEEZ SHALWAR",
       "url": "https://www.junaidjamshed.com/products/grey-cotton-casual-kameez-shalwar-jjksa33856?variant=56798224810144",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "L / Grey / JJKS-A-33856/S26/JJ10802-CL"
     },
     {
       "product_id": "15623423492256",
       "title": "BROWN PLAIN KAMEEZ SHALWAR",
       "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjksa47607?variant=56798234640544",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "S / Brown / JJKS-A-47607/S26/JJ10616-PN"
+    },
+    {
+      "product_id": "15623423754400",
+      "title": "MAROON LAWN PRINTED 3PC STITCHED",
+      "url": "https://www.junaidjamshed.com/products/maroon-lawn-printed-stitched-3pc-jls26506s?variant=56798235951264",
+      "kind": "Sold out",
+      "detail": "M / Maroon / JLAWN-S-26-506/S TIE DIE-03"
+    },
+    {
+      "product_id": "15623424639136",
+      "title": "CREAM COTTON CASUAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/cream-cotton-casual-kameez-shalwar-jjksa33857?variant=56798240178336",
+      "kind": "Sold out",
+      "detail": "S / Cream / JJKS-A-33857/S26/JJ10665-CL"
     },
     {
       "product_id": "15623425687712",
       "title": "LEMON LAWN EMBROIDERED CO-ORD SET",
-      "url": "https://www.junaidjamshed.com/products/lemon-lawn-embroidered-co-ord-set-jst262381s?variant=56798245060768",
+      "url": "https://www.junaidjamshed.com/products/lemon-lawn-embroidered-co-ord-set-jst262381s?variant=56798244995232",
       "kind": "Sold out",
-      "detail": "M / Lemon / JLAWN-S-JST-26-2381/S BOLD FLORA-03"
+      "detail": "XS / Lemon / JLAWN-S-JST-26-2381/S BOLD FLORA-03"
     },
     {
-      "product_id": "15623427358880",
-      "title": "DEEP BLUE COTTON PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/deep-blue-cotton-plain-kameez-shalwar-jjksa47624?variant=56798252302496",
+      "product_id": "15623425884320",
+      "title": "LILAC LAWN EMBROIDERED STITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/lilac-lawn-embroidered-stitched-2pc-jtst26579s?variant=56798245879968",
       "kind": "Back in stock",
-      "detail": "M / DEEP BLUE / JJKS-A-47624/S26/JJ10640-PN"
+      "detail": "12 Y / Lilac / JGK-S-JTST-26-579 FB/PLAY PRINT-03"
     },
     {
-      "product_id": "15623438434464",
-      "title": "BROWN COTTON CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/brown-cotton-casual-kameez-shalwar-jjksa47623?variant=56798303223968",
-      "kind": "Back in stock",
-      "detail": "L / Brown / JJKS-A-47623/S26/JJ10640-PN"
-    },
-    {
-      "product_id": "15623442235552",
-      "title": "LILAC RAW SILK EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/lilac-raw-silk-embroidered-stitched-3pc-jgf261936s?variant=56798327341216",
+      "product_id": "15623430439072",
+      "title": "GREEN LAWN EMBROIDERED CO-ORD SET",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-embroidered-co-ord-set-jst262382s?variant=56798268686496",
       "kind": "Sold out",
-      "detail": "2-3 Y / Lilac / JGKL-S-JGF-26-1936 FB/SHIREEN-08"
+      "detail": "M / Green / JLAWN-S-JST-26-2382/S BOLD FLORA-04"
     },
     {
-      "product_id": "15623442268320",
-      "title": "MUSTARD MAPLE SILK EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/mustard-maple-silk-embroidered-stitched-3pc-jgf261937s?variant=56798327734432",
+      "product_id": "15623430897824",
+      "title": "YELLOW LAWN EMBROIDERED STITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-lawn-embroidered-stitched-2pc-jtst26578s?variant=56798270062752",
       "kind": "Sold out",
-      "detail": "6-7 Y / Mustard / JGKL-S-JGF-26-1937 FB/SHIREEN-09"
+      "detail": "18 Y / Yellow / JGK-S-JTST-26-578 FB/PLAY PRINT-02"
     },
     {
-      "product_id": "15623443284128",
-      "title": "PURPLE MAPLE SILK EMBROIDERED STITCHED 2PC",
-      "url": "https://www.junaidjamshed.com/products/purple-maple-silk-embroidered-stitched-2pc-jgst265701s?variant=56798336942240",
+      "product_id": "15623440695456",
+      "title": "GREEN LAWN EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-embroidered-stitched-3pc-jls26518s?variant=56798316429472",
       "kind": "Sold out",
-      "detail": "6-7 Y / Purple / JGKL-S-JGST-26-5701 FB/GLITTER-03"
+      "detail": "L / Green / JLAWN-S-26-518/S RIO BOTANICA-01"
     },
     {
-      "product_id": "15623444070560",
-      "title": "YELLOW LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/yellow-lawn-embroidered-stitched-3pc-jls26466s?variant=56798343168160",
+      "product_id": "15623440793760",
+      "title": "BLACK MAPLE SILK DYED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/black-maple-silk-dyed-stitched-3pc-jls26567s?variant=56798317052064",
       "kind": "Sold out",
-      "detail": "XL / Yellow / JLAWN-S-26-466/S DORI-1"
+      "detail": "M / Black / JLAWN-S-26-567/S MUKESH-02"
     },
     {
-      "product_id": "15623444201632",
-      "title": "PINK LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/pink-lawn-embroidered-stitched-3pc-jls26469s?variant=56798343757984",
+      "product_id": "15623441154208",
+      "title": "LILAC LAWN EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/lilac-lawn-embroidered-stitched-3pc-jtp26673s?variant=56798320197792",
       "kind": "Sold out",
-      "detail": "L / Pink / JLAWN-S-26-469/S DORI-4"
+      "detail": "18 Y / Lilac / JGK-S-JTP-26-673 FB/MUGHAL BAGH-01"
     },
     {
-      "product_id": "15623444496544",
-      "title": "GREEN DOBBY EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/green-dobby-embroidered-stitched-3pc-jls26477s?variant=56798346018976",
+      "product_id": "15623442170016",
+      "title": "CREAM RAW SILK EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/cream-raw-silk-embroidered-stitched-3pc-jgf261934s?variant=56798326915232",
       "kind": "Sold out",
-      "detail": "M / Green / JLAWN-S-26-477/S AARI-03"
+      "detail": "5-6 Y / Cream / JGKL-S-JGF-26-1934 FB/SHIREEN-06"
     },
     {
-      "product_id": "15623444496544",
-      "title": "GREEN DOBBY EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/green-dobby-embroidered-stitched-3pc-jls26477s?variant=56798346051744",
-      "kind": "Back in stock",
-      "detail": "L / Green / JLAWN-S-26-477/S AARI-03"
+      "product_id": "15623442202784",
+      "title": "YELLOW RAW SILK EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-stitched-3pc-jgf261935s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "15623445053600",
-      "title": "SEA GREEN LAWN SCHIFFLI STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/sea-green-lawn-schiffli-stitched-3pc-jls26499s?variant=56798350540960",
+      "product_id": "15623443218592",
+      "title": "YELLOW MAPLE SILK EMBROIDERED STITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/yellow-maple-silk-embroidered-stitched-2pc-jgst265699s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15623444824224",
+      "title": "RED DOBBY EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/red-dobby-embroidered-stitched-3pc-jls26486s?variant=56798348443808",
       "kind": "Sold out",
-      "detail": "M / Sea Green / JLAWN-S-26-499/S SCHIFFIL-B-04"
+      "detail": "XL / Red / JLAWN-S-26-486/S KASHAMKIRI-1"
     },
     {
-      "product_id": "15623446200480",
-      "title": "PINK LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/pink-lawn-embroidered-stitched-3pc-jls26539s?variant=56798357061792",
-      "kind": "Back in stock",
-      "detail": "XL / Pink / JLAWN-S-26-539/S TURKISH-4"
-    },
-    {
-      "product_id": "15623453442208",
-      "title": "DARK BROWN COTTON SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/dark-brown-cotton-semi-formal-kurta-trousers-jjkpa33838?variant=56798396219552",
-      "kind": "Back in stock",
-      "detail": "L / DARK BROWN / JJKP-A-33838/S26/JJ10420-SF"
-    },
-    {
-      "product_id": "15623453606048",
-      "title": "PLUM COTTON SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/plum-cotton-semi-formal-kurta-trousers-jjkpa33902?variant=56798397464736",
-      "kind": "Back in stock",
-      "detail": "S / PLUM / JJKP-A-33902/S26/JJ10830-SF"
-    },
-    {
-      "product_id": "15623453606048",
-      "title": "PLUM COTTON SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/plum-cotton-semi-formal-kurta-trousers-jjkpa33902?variant=56798397497504",
-      "kind": "Back in stock",
-      "detail": "M / PLUM / JJKP-A-33902/S26/JJ10830-SF"
-    },
-    {
-      "product_id": "15623453737120",
-      "title": "RUST BROWN COTTON SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/rust-brown-cotton-semi-formal-kurta-trousers-jjkpa33905?variant=56798398611616",
+      "product_id": "15623451377824",
+      "title": "PARROT GREEN CASUAL KURTA TROUSERS",
+      "url": "https://www.junaidjamshed.com/products/parrot-green-casual-kurta-trousers-jckpa39608?variant=56798383145120",
       "kind": "Sold out",
-      "detail": "L / Rust Brown / JJKP-A-33905/S26/JJ10802-SF"
+      "detail": "2 Y / Parrot Green / JCKP-A-39608/S26/JJ10438-CL"
     },
     {
-      "product_id": "15623456391328",
-      "title": "BROWN COTTON SEMI-FORMAL KURTA",
-      "url": "https://www.junaidjamshed.com/products/brown-cotton-semi-formal-kurta-jjks47602?variant=56798415323296",
-      "kind": "Back in stock",
-      "detail": "S / Brown / JJK-S-47602/S26/JJ10903-SF"
-    },
-    {
-      "product_id": "15623457013920",
-      "title": "DARK BROWN SEMI-FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/dark-brown-semi-formal-kameez-shalwar-jjksa33838?variant=56798419484832",
-      "kind": "Back in stock",
-      "detail": "L / DARK BROWN / JJKS-A-33838/S26/JJ10420-SF"
-    },
-    {
-      "product_id": "15623457341600",
-      "title": "CREAM CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/cream-casual-kameez-shalwar-jjksa33941?variant=56798421549216",
-      "kind": "Back in stock",
-      "detail": "L / Cream / JJKS-A-33941/S26/JJ10591-CL"
-    },
-    {
-      "product_id": "15623457865888",
-      "title": "BLUE SEMI-FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/blue-semi-formal-kameez-shalwar-jjksa33980?variant=56798425350304",
-      "kind": "Back in stock",
-      "detail": "S / Blue / JJKS-A-33980/S26/JJ10893-SF"
-    },
-    {
-      "product_id": "15623457865888",
-      "title": "BLUE SEMI-FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/blue-semi-formal-kameez-shalwar-jjksa33980?variant=56798425415840",
-      "kind": "Back in stock",
-      "detail": "L / Blue / JJKS-A-33980/S26/JJ10893-SF"
-    },
-    {
-      "product_id": "15623458914464",
-      "title": "CREAM FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/cream-formal-kameez-shalwar-jjksa50568?variant=56798432624800",
-      "kind": "Back in stock",
-      "detail": "M / Cream / JJKS-A-50568/S26/JJ10582-FL"
-    },
-    {
-      "product_id": "15623459930272",
-      "title": "BLACK PLAIN KAMEEZ SHALWAR + WAISTCOAT",
-      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-waistcoat-jjksvca47638?variant=56798438326432",
-      "kind": "Back in stock",
-      "detail": "M / Black / JJKSVC-A-47638/S26/JJ10664-PN"
-    },
-    {
-      "product_id": "15623461830816",
-      "title": "WHITE SEMI-FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/white-semi-formal-kameez-shalwar-jtksa39713?variant=56798446682272",
-      "kind": "Back in stock",
-      "detail": "18 Y / White / JTKS-A-39713/S26/JJ10962-SF"
-    },
-    {
-      "product_id": "15623464616096",
-      "title": "MAROON LAWN EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/maroon-lawn-embroidered-stitched-3pc-jls26459s?variant=56798451826848",
-      "kind": "Back in stock",
-      "detail": "M / Maroon / JLAWN-S-26-459/S ETHNIC-06"
-    },
-    {
-      "product_id": "15623476150432",
-      "title": "BROWN PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjksa47631?variant=56798503469216",
-      "kind": "Back in stock",
-      "detail": "L / Brown / JJKS-A-47631/S26/JJ10886-PN"
-    },
-    {
-      "product_id": "15623476150432",
-      "title": "BROWN PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjksa47631?variant=56798503501984",
+      "product_id": "15623452524704",
+      "title": "MAROON PLAIN PESHAWARI SANDALS",
+      "url": "https://www.junaidjamshed.com/products/maroon-plain-peshawari-sandals-jpc21362gkpln?variant=56798390419616",
       "kind": "Sold out",
-      "detail": "XL / Brown / JJKS-A-47631/S26/JJ10886-PN"
+      "detail": "9 / Maroon / JJFW-JPC-21362/S26-GK-PLN"
     },
     {
-      "product_id": "15623476183200",
-      "title": "DARK GREEN PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/dark-green-plain-kameez-shalwar-jjksa47633?variant=56798503600288",
+      "product_id": "15623465435296",
+      "title": "CHARCOAL CASUAL JUBBA",
+      "url": "https://www.junaidjamshed.com/products/charcoal-casual-jubba-jjjubba33846?variant=56798455398560",
       "kind": "Back in stock",
-      "detail": "L / Dark GREEN / JJKS-A-47633/S26/JJ10886-PN"
+      "detail": "L / Charcoal / JJ-JUBBA-A-33846/S26/JJ9825-CL"
     },
     {
-      "product_id": "15653646041248",
+      "product_id": "15623466287264",
+      "title": "Black Knit T-Shirt",
+      "url": "https://www.junaidjamshed.com/products/black-short-t-shirt-wtop250054s?variant=56798460346528",
+      "kind": "Sold out",
+      "detail": "S / Black / WTOP-25-0054"
+    },
+    {
+      "product_id": "15623468023968",
+      "title": "PINK DOBBY EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/pink-dobby-embroidered-stitched-3pc-jls26493s?variant=56798466637984",
+      "kind": "Sold out",
+      "detail": "XL / Pink / JLAWN-S-26-493/S FLORAL GARDEN-04"
+    },
+    {
+      "product_id": "15653645385888",
+      "title": "BROWN PESHAWARI SANDALS",
+      "url": "https://www.junaidjamshed.com/products/brown-peshawari-sandals-jpc058puzapln",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: 8 / JJFW-JPC-058-PU/S26-ZA-PLN, 9 / JJFW-JPC-058-PU/S26-ZA-PLN, 10 / JJFW-JPC-058-PU/S26-ZA-PLN, 11 / JJFW-JPC-058-PU/S26-ZA-PLN, 13 / JJFW-JPC-058-PU/S26-ZA-PLN, 14 / JJFW-JPC-058-PU/S26-ZA-PLN"
+    },
+    {
+      "product_id": "15653646139552",
+      "title": "Black Plain Kurta Trousers",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kurta-trousers-jjkpa47570apr1?variant=56893322199200",
+      "kind": "Sold out",
+      "detail": "M / Black / JJKP-A-47570-R1-AP/S25/JJ10551-PN"
+    },
+    {
+      "product_id": "15653647876256",
+      "title": "BLUE LAWN EMBROIDERED STITCHED 2PC",
+      "url": "https://www.junaidjamshed.com/products/blue-lawn-embroidered-stitched-2pc-jtst264158s?variant=56893330325664",
+      "kind": "Sold out",
+      "detail": "18 Y / JGK-S-JTST-26-4158 FB/CHARRY BLOOM-2"
+    },
+    {
+      "product_id": "15653653119136",
+      "title": "GREY SEMI-FORMAL KURTA TROUSERS",
+      "url": "https://www.junaidjamshed.com/products/grey-semi-formal-kurta-trousers-jckpa39726?variant=56893354115232",
+      "kind": "Back in stock",
+      "detail": "6 Y / JCKP-A-39726/S26/JJ10780-SF"
+    },
+    {
+      "product_id": "15653653282976",
+      "title": "DARK GREY BLENDED CASUAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/dark-grey-blended-casual-kameez-shalwar-jjksa20002?variant=56893354901664",
+      "kind": "Back in stock",
+      "detail": "XL / JJKS-A-20002/S26/JJ10748-CL"
+    },
+    {
+      "product_id": "15653661114528",
       "title": "MATT BLACK PLAIN PESHAWARI SANDALS",
-      "url": "https://www.junaidjamshed.com/products/matt-black-plain-peshawari-sandals-jpc143kczapln?variant=56893321707680",
-      "kind": "Back in stock",
-      "detail": "8 / Matt Black / JJFW-JPC-143-KC/S26-ZA-PLN"
+      "url": "https://www.junaidjamshed.com/products/matt-black-plain-peshawari-chappal-jpc11500hs",
+      "kind": "New product",
+      "detail": "Price: PKR 2,094.00; available sizes/options: None"
     },
     {
-      "product_id": "15653648466080",
-      "title": "ELECTRIC BLUE BLENDED CASUAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/electric-blue-blended-casual-kurta-trousers-jjkpa33988?variant=56893335503008",
+      "product_id": "15653663211680",
+      "title": "MATTIFYING EXTREME WEAR FOUNDATION",
+      "url": "https://www.junaidjamshed.com/products/j-note-mattifying-extreme-wear-foundation?variant=56893409329312",
+      "kind": "Back in stock",
+      "detail": "01 Beige / MATTIFYING EXTREME WEAR FOUNDATION"
+    },
+    {
+      "product_id": "15653663211680",
+      "title": "MATTIFYING EXTREME WEAR FOUNDATION",
+      "url": "https://www.junaidjamshed.com/products/j-note-mattifying-extreme-wear-foundation?variant=56956458434720",
+      "kind": "Back in stock",
+      "detail": "103 Pale Almond / MATTIFYING EXTREME WEAR FOUNDATION"
+    },
+    {
+      "product_id": "15664575971488",
+      "title": "WHITE CHIFFON DYED DUPATTA",
+      "url": "https://www.junaidjamshed.com/products/white-chiffon-dyed-dupatta-jldp262744?variant=56930633089184",
       "kind": "Sold out",
-      "detail": "S / JJKP-A-33988/S26/JJ10885-CL"
+      "detail": "1 Piece / White / JLDP-S-26-2744 FB/CHIFFON EMB-01"
     },
     {
-      "product_id": "15653648793760",
-      "title": "RUST SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/rust-semi-formal-kurta-trousers-jckpa39689?variant=56893337075872",
-      "kind": "Back in stock",
-      "detail": "6 Y / JCKP-A-39689/S26/JJ10851-SF"
-    },
-    {
-      "product_id": "15653648793760",
-      "title": "RUST SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/rust-semi-formal-kurta-trousers-jckpa39689?variant=56893337141408",
-      "kind": "Back in stock",
-      "detail": "10 Y / JCKP-A-39689/S26/JJ10851-SF"
-    },
-    {
-      "product_id": "15653653151904",
-      "title": "SEA GREEN SEMI-FORMAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/sea-green-semi-formal-kameez-shalwar-jckpa39727?variant=56893354344608",
-      "kind": "Back in stock",
-      "detail": "10 Y / JCKP-A-39727/S26/JJ10780-SF"
-    },
-    {
-      "product_id": "15653653250208",
-      "title": "MUD BROWN BLENDED CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/mud-brown-blended-casual-kameez-shalwar-jjksa47655?variant=56893354705056",
-      "kind": "Back in stock",
-      "detail": "M / JJKS-A-47655/S26/JJ10791-CL"
-    },
-    {
-      "product_id": "15653653348512",
-      "title": "TEAL BLUE PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/teal-blue-plain-kameez-shalwar-jjksa47654?variant=56893355163808",
-      "kind": "Back in stock",
-      "detail": "M / JJKS-A-47654/S26/JJ10791-PN"
-    },
-    {
-      "product_id": "15653655576736",
-      "title": "TEA PINK PLAIN KURTA",
-      "url": "https://www.junaidjamshed.com/products/tea-pink-plain-kurta-jcka90598?variant=56893364175008",
+      "product_id": "15664587800736",
+      "title": "OFF WHITE LAWN EMBROIDERED STITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/off-white-lawn-embroidered-stitched-3pc-jls26610s?variant=56930676342944",
       "kind": "Sold out",
-      "detail": "2 Y / JCK-A-90598/S26/JJ10737-PN"
+      "detail": "L / OFF WHITE / JLAWN-S-26-610/S POLISH-6"
     },
     {
-      "product_id": "15653656428704",
-      "title": "TRISCENT POUR FEMME - GIFTSET",
-      "url": "https://www.junaidjamshed.com/products/triscent-pour-femme-giftset?variant=56893369385120",
-      "kind": "Sold out",
-      "detail": "30ml x 3 / TRISCENT POUR FEMME - GIFTSET"
-    },
-    {
-      "product_id": "15664586784928",
-      "title": "LIGHT PINK COTTON VISCOSE EMBROIDERED STITCHED 3PC",
-      "url": "https://www.junaidjamshed.com/products/light-pink-cotton-viscose-embroidered-stitched-3pc-jls26708s?variant=56930671919264",
+      "product_id": "15665277304992",
+      "title": "CREAM PLAIN KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/cream-plain-kameez-shalwar-jjksa47670?variant=56933704335520",
       "kind": "Back in stock",
-      "detail": "XL / LIGHT PINK / JLS-S-26-708/S MINIMAL KASMIRI-04"
+      "detail": "XL / Cream / JJKS-A-47670/S26/JJ10911-PN"
     },
     {
-      "product_id": "15672902516896",
-      "title": "TRANSLUCENT SETTING POWDER",
-      "url": "https://www.junaidjamshed.com/products/translucent-setting-powder?variant=56957172580512",
+      "product_id": "15672940429472",
+      "title": "BEIGE SATCHEL",
+      "url": "https://www.junaidjamshed.com/products/beige-casual-side-bag-wbag260081?variant=56957397172384",
       "kind": "Sold out",
-      "detail": "10 Grams / TRANSLUCENT SETTING POWDER"
+      "detail": "1 Piece / BEIGE / WBAG-26-0081 FB/VENDOR"
     },
     {
-      "product_id": "15672964415648",
-      "title": "Brown Semi-Formal Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/brown-semi-formal-kameez-shalwar-jcksa39779?variant=56957551444128",
-      "kind": "Back in stock",
-      "detail": "10 Y / BROWN / JCKS-A-39779/S26/JJ9766-SF"
-    },
-    {
-      "product_id": "15672966185120",
-      "title": "BLACK SIDE BAG",
-      "url": "https://www.junaidjamshed.com/products/black-side-bag-jjbl26173?variant=56957557932192",
-      "kind": "Back in stock",
-      "detail": "1 Piece / BLACK / JJBL-26-173 FB/VENDOR"
-    },
-    {
-      "product_id": "15672969265312",
-      "title": "DARK GREY COTTON CASUAL KURTA TROUSERS",
-      "url": "https://www.junaidjamshed.com/products/dark-grey-cotton-casual-kurta-trousers-jjkpa60064?variant=56957576741024",
-      "kind": "Back in stock",
-      "detail": "M / DARK GREY / JJKP-A-60064/S26/JJ10811-CL"
-    },
-    {
-      "product_id": "15672970608800",
-      "title": "WHITE COTTON SEMI-FORMAL KURTA",
-      "url": "https://www.junaidjamshed.com/products/white-cotton-semi-formal-kurta-jjks60087?variant=56957584703648",
+      "product_id": "15672964645024",
+      "title": "Cream Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/cream-semi-formal-kameez-shalwar-jcksa90571?variant=56957552230560",
       "kind": "Sold out",
-      "detail": "L / WHITE / JJK-S-60087/S26/JJ11069-SF"
+      "detail": "2 Y / CREAM / JCKS-A-90571/S26/JJ10662-SF"
     },
     {
-      "product_id": "15672971755680",
-      "title": "BLACK CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/black-casual-kameez-shalwar-jjksa47688?variant=56957591650464",
+      "product_id": "15672967168160",
+      "title": "BLUE PLAIN PESHAWARI SANDALS",
+      "url": "https://www.junaidjamshed.com/products/blue-plain-peshawari-sandals-jpc4033scpln",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: Size 08 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 09 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 10 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 11 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 12 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 13 / BLUE / JJFW-JPC-4033/S26-SC-PLN, Size 14 / BLUE / JJFW-JPC-4033/S26-SC-PLN"
+    },
+    {
+      "product_id": "15672967397536",
+      "title": "DULL GREEN CASUAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/dull-green-casual-kameez-shalwar-jiksa20017?variant=56957566845088",
       "kind": "Sold out",
-      "detail": "L / BLACK / JJKS-A-47688/S26/JJ10940-CL"
+      "detail": "18 M / DULL GREEN / JJIKS-A-20017/S26/JJ10949-CL"
+    },
+    {
+      "product_id": "15672968151200",
+      "title": "KHAKI SEMI-FORMAL KURTA",
+      "url": "https://www.junaidjamshed.com/products/khaki-semi-formal-kurta-jjka30017?variant=56957569761440",
+      "kind": "Sold out",
+      "detail": "S / KHAKI / JJK-A-30017/S26/JJ10719-SF"
+    },
+    {
+      "product_id": "15672971788448",
+      "title": "WHITE FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/white-formal-kameez-shalwar-jjksa50594?variant=56957591847072",
+      "kind": "Back in stock",
+      "detail": "L / WHITE / JJKS-A-50594/S26/JJ10629-FL"
+    },
+    {
+      "product_id": "15672971821216",
+      "title": "WHITE AYUDIA JACQUARD FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/white-formal-kameez-shalwar-jjksa50595?variant=56957591978144",
+      "kind": "Back in stock",
+      "detail": "S / WHITE / JJKS-A-50595/S26/JJ10629-FL"
     },
     {
       "product_id": "15672972083360",
       "title": "GREY SEMI-FORMAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/grey-semi-formal-kameez-shalwar-jjksa60053?variant=56957593551008",
+      "url": "https://www.junaidjamshed.com/products/grey-semi-formal-kameez-shalwar-jjksa60053?variant=56957593583776",
       "kind": "Back in stock",
-      "detail": "S / GREY / JJKS-A-60053/S26/JJ10754-SF"
+      "detail": "M / GREY / JJKS-A-60053/S26/JJ10754-SF"
+    },
+    {
+      "product_id": "15672972411040",
+      "title": "DEEP GREEN COTTON CASUAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/deep-green-cotton-casual-kameez-shalwar-jjksa60067?variant=56957595320480",
+      "kind": "Back in stock",
+      "detail": "L / DEEP GREEN / JJKS-A-60067/S26/JJ10810-CL"
+    },
+    {
+      "product_id": "15672972542112",
+      "title": "GREEN SEMI-FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/green-semi-formal-kameez-shalwar-jjksa60071?variant=56957595910304",
+      "kind": "Back in stock",
+      "detail": "S / GREEN / JJKS-A-60071/S26/JJ10893-SF"
+    },
+    {
+      "product_id": "15672972542112",
+      "title": "GREEN SEMI-FORMAL KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/green-semi-formal-kameez-shalwar-jjksa60071?variant=56957595943072",
+      "kind": "Back in stock",
+      "detail": "M / GREEN / JJKS-A-60071/S26/JJ10893-SF"
     },
     {
       "product_id": "15672973328544",
       "title": "CREAM PLAIN KAMEEZ SHALWAR",
       "url": "https://www.junaidjamshed.com/products/cream-plain-kameez-shalwar-jjksa60124?variant=56957600661664",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "M / CREAM / JJKS-A-60124/S26/JJ10896-PN"
     },
     {
-      "product_id": "15672973394080",
-      "title": "DARK BROWN PLAIN KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/dark-brown-plain-kameez-shalwar-jjksa60127?variant=56957601022112",
-      "kind": "Back in stock",
-      "detail": "S / DARK BROWN / JJKS-A-60127/S26/JJ10892-PN"
-    },
-    {
-      "product_id": "15672981061792",
-      "title": "SKY BLUE CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/sky-blue-casual-kameez-shalwar-jtksa20020?variant=56957632512160",
-      "kind": "Back in stock",
-      "detail": "18 Y / SKY BLUE / JTKS-A-20020/S26/JJ10773-CL"
-    },
-    {
-      "product_id": "15672982208672",
-      "title": "WHITE CASUAL KAMEEZ SHALWAR",
-      "url": "https://www.junaidjamshed.com/products/white-casual-kameez-shalwar-jtksa50559?variant=56957636804768",
-      "kind": "Back in stock",
-      "detail": "14 Y / WHITE / JTKS-A-50559/S26/JJ10583-CL"
-    },
-    {
-      "product_id": "15686549700768",
-      "title": "Fawn Casual Jubba",
-      "url": "https://www.junaidjamshed.com/products/fawn-casual-jubba-jcjubba60030?variant=57003516723360",
-      "kind": "Back in stock",
-      "detail": "08 Y / JC-JUBBA-60030/S26/JJ10697-CL"
-    },
-    {
-      "product_id": "15686553796768",
-      "title": "Black Semi-Formal Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/black-semi-formal-kameez-shalwar-jcksa20104?variant=57003543396512",
+      "product_id": "15672974016672",
+      "title": "OFF WHITE FORMAL SUIT WITH WAISTCOAT",
+      "url": "https://www.junaidjamshed.com/products/off-white-formal-suit-with-waistcoat-jjksvca50557?variant=56957604724896",
       "kind": "Sold out",
-      "detail": "04 Y / JCKS-A-20104/S26/JJ10662-FL"
+      "detail": "L / OFF WHITE / JJKSVC-A-50557/S26/JJ10582-FL"
     },
     {
-      "product_id": "15686554189984",
-      "title": "Camel Casual Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/camel-casual-kameez-shalwar-jcksa30050?variant=57003546083488",
-      "kind": "Sold out",
-      "detail": "10 Y / JCKS-A-30050/S26/JJ10752-CL"
+      "product_id": "15672978178208",
+      "title": "PURPLE LAWN PASTE PRINTED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/purple-lawn-paste-printed-unstitched-3pc-jlu263894u?variant=56957623795872",
+      "kind": "Back in stock",
+      "detail": "3 Piece / PURPLE / JLU-26-3894 SIYAH-4"
     },
     {
-      "product_id": "15686554812576",
-      "title": "Black Plain Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35842r21ap?variant=57003549589664",
+      "product_id": "15672979062944",
+      "title": "PINK JACQUARD EMBROIDERED UNSTITCHED 3PC",
+      "url": "https://www.junaidjamshed.com/products/pink-jacquard-embroidered-unstitched-3pc-jlu264067u?variant=56957625663648",
+      "kind": "Back in stock",
+      "detail": "3 Piece / PINK / JLU-S-26-4067 ETHNIC KASHMIRI-1"
+    },
+    {
+      "product_id": "15672979587232",
+      "title": "Purple Plain Jubba",
+      "url": "https://www.junaidjamshed.com/products/jt-jubba-33456-s25-jj10211-pn?variant=56957627105440",
+      "kind": "Back in stock",
+      "detail": "18 Y / PURPLE / JT-JUBBA-33456/S25/JJ10211-PN"
+    },
+    {
+      "product_id": "15672981356704",
+      "title": "DULL PURPLE PLAIN KAMEEZ SHALWAR",
+      "url": "https://www.junaidjamshed.com/products/dull-purple-plain-kameez-shalwar-jtksa30033?variant=56957633462432",
       "kind": "Sold out",
-      "detail": "10 Y / JCKS-A-35842-R21/S26/JJ11041-PN"
+      "detail": "12 Y / DULL PURPLE / JTKS-A-30033/S26/JJ10958-PN"
+    },
+    {
+      "product_id": "15672982241440",
+      "title": "Deep Grey Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/deep-grey-formal-kurta-jtkspa45404",
+      "kind": "New product",
+      "detail": "Price: PKR 2,100.00; available sizes/options: 16 Y / DEEP GREY / JTK-SP-A-45404/S24/JJ8800-FL"
+    },
+    {
+      "product_id": "15672982306976",
+      "title": "Maroon Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/maroon-formal-kurta-jtkspa45421",
+      "kind": "New product",
+      "detail": "Price: PKR 1,845.00; available sizes/options: 16 Y / MAROON / JTK-SP-A-45421/S24/JJ1093-FL, 18 Y / MAROON / JTK-SP-A-45421/S24/JJ1093-FL"
+    },
+    {
+      "product_id": "15672982372512",
+      "title": "Pista Green Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/pista-green-formal-kurta-jtkspa45460",
+      "kind": "New product",
+      "detail": "Price: PKR 4,360.00; available sizes/options: 12 Y / PISTA GREEN / JTK-SP-A-45460/S24/JJ1070-FL, 14 Y / PISTA GREEN / JTK-SP-A-45460/S24/JJ1070-FL"
+    },
+    {
+      "product_id": "15672982405280",
+      "title": "Off White Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/off-white-formal-kurta-jtkspa45465",
+      "kind": "New product",
+      "detail": "Price: PKR 1,795.00; available sizes/options: 14 Y / OFF WHITE / JTK-SP-A-45465/S24/JJ9286-FL"
+    },
+    {
+      "product_id": "15672982667424",
+      "title": "Bottle Green Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/jtk-sp-a-50331-s25-jj10001-fl?variant=56957638901920",
+      "kind": "Back in stock",
+      "detail": "18 Y / BOTTLE GREEN / JTK-SP-A-50331/S25/JJ10001-FL"
+    },
+    {
+      "product_id": "15685244584096",
+      "title": "Olive Leather Sandals",
+      "url": "https://www.junaidjamshed.com/products/men-sandals-olive-leather-sandals-ccmfwsandals07?variant=56998516949152",
+      "kind": "Sold out",
+      "detail": "45 / CCMFW-SND-007-SANDALS"
+    },
+    {
+      "product_id": "15685247860896",
+      "title": "NINGBO - Olive Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/ningbo-olive-kameez-shalwar-ccmkss39688c3?variant=56998531301536",
+      "kind": "Sold out",
+      "detail": "M / CCMKS-S-39688-C3"
+    },
+    {
+      "product_id": "15685248876704",
+      "title": "BALTIMORE - Black Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/baltimore-black-kameez-shalwar-ccmkss39693d6?variant=56998535626912",
+      "kind": "Sold out",
+      "detail": "S / CCMKS-S-39693-D6"
+    },
+    {
+      "product_id": "15686555599008",
+      "title": "Midnight Blue Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/midnight-blue-semi-formal-kameez-shalwar-jcksa39736?variant=57003553390752",
+      "kind": "Sold out",
+      "detail": "06 Y / JCKS-A-39736/S26/JJ10865-SF"
     },
     {
       "product_id": "15686555599008",
       "title": "Midnight Blue Semi-Formal Kameez Shalwar",
       "url": "https://www.junaidjamshed.com/products/midnight-blue-semi-formal-kameez-shalwar-jcksa39736?variant=57003553423520",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "08 Y / JCKS-A-39736/S26/JJ10865-SF"
     },
     {
-      "product_id": "15686572736672",
-      "title": "Black Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/black-kameez-shalwar-jjiksa39740?variant=57003679088800",
+      "product_id": "15686573392032",
+      "title": "Grey Sports Jubba",
+      "url": "https://www.junaidjamshed.com/products/grey-sports-jubba-jjjubba60039?variant=57003685937312",
       "kind": "Back in stock",
-      "detail": "18 M / JJIKS-A-39740/S26/JJ10865-SF"
+      "detail": "L / JJ-JUBBA-60039/S26/JJ10698-SP"
     },
     {
-      "product_id": "15686580699296",
-      "title": "Blue Cotton Semi-Formal Kurta",
-      "url": "https://www.junaidjamshed.com/products/blue-cotton-semi-formal-kurta-jjks60160?variant=57003762712736",
+      "product_id": "15686573654176",
+      "title": "White Casual Jubba",
+      "url": "https://www.junaidjamshed.com/products/white-casual-jubba-jjjubba60043",
+      "kind": "New product",
+      "detail": "Price: PKR 7,490.00; available sizes/options: S / JJ-JUBBA-A-60043/S26/JJ10698-CL, M / JJ-JUBBA-A-60043/S26/JJ10698-CL, L / JJ-JUBBA-A-60043/S26/JJ10698-CL, XL / JJ-JUBBA-A-60043/S26/JJ10698-CL, XXL / JJ-JUBBA-A-60043/S26/JJ10698-CL"
+    },
+    {
+      "product_id": "15686573719712",
+      "title": "Grey Casual Jubba",
+      "url": "https://www.junaidjamshed.com/products/grey-casual-jubba-jjjubba60045",
+      "kind": "New product",
+      "detail": "Price: PKR 8,490.00; available sizes/options: S / JJ-JUBBA-60045/S26/JJ10698-CL, M / JJ-JUBBA-60045/S26/JJ10698-CL, L / JJ-JUBBA-60045/S26/JJ10698-CL, XL / JJ-JUBBA-60045/S26/JJ10698-CL, XXL / JJ-JUBBA-60045/S26/JJ10698-CL"
+    },
+    {
+      "product_id": "15686580863136",
+      "title": "Camel Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/camel-casual-kameez-shalwar-jjksa20003?variant=57003763564704",
+      "kind": "Back in stock",
+      "detail": "M / JJKS-A-20003/S26/JJ10748-CL"
+    },
+    {
+      "product_id": "15686582010016",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jjksa30727r35ap",
+      "kind": "New product",
+      "detail": "Price: PKR 6,690.00; available sizes/options: S / JJKS-A-30727-R35-AP/S26/JJ10575-PN, M / JJKS-A-30727-R35-AP/S26/JJ10575-PN, L / JJKS-A-30727-R35-AP/S26/JJ10575-PN, XL / JJKS-A-30727-R35-AP/S26/JJ10575-PN"
+    },
+    {
+      "product_id": "15686584860832",
+      "title": "Midnight Blue Viscose Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/midnight-blue-viscose-casual-kameez-shalwar-jjksa47704?variant=57003805802656",
       "kind": "Sold out",
-      "detail": "XL / JJK-S-60160/S26/JJ10636-SF"
+      "detail": "XL / JJKS-A-47704/S26/JJ10910-CL"
     },
     {
-      "product_id": "15686586532000",
-      "title": "Peach Formal Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/peach-formal-kameez-shalwar-jjksa50657?variant=57003825430688",
+      "product_id": "15686586302624",
+      "title": "Black Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-formal-kameez-shalwar-jjksa50616?variant=57003823857824",
+      "kind": "Back in stock",
+      "detail": "XL / JJKS-A-50616/S26/JJ10628-FL"
+    },
+    {
+      "product_id": "15686588301472",
+      "title": "Blue Cotton Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/blue-cotton-casual-kameez-shalwar-jjksa60131?variant=57003843813536",
+      "kind": "Back in stock",
+      "detail": "XL / JJKS-A-60131/S26/JJ10800-CL"
+    },
+    {
+      "product_id": "15686588825760",
+      "title": "Brown Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/brown-casual-kameez-shalwar-jjksa60162?variant=57003849875616",
+      "kind": "Back in stock",
+      "detail": "L / JJKS-A-60162/S26/JJ10764-CL"
+    },
+    {
+      "product_id": "15686590890144",
+      "title": "Green Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/green-formal-kurta-jjkspa48376",
+      "kind": "New product",
+      "detail": "Price: PKR 14,990.00; available sizes/options: S / JJK-SP-A-48376/S26/JJ10323-FL, M / JJK-SP-A-48376/S26/JJ10323-FL, L / JJK-SP-A-48376/S26/JJ10323-FL, XL / JJK-SP-A-48376/S26/JJ10323-FL, XXL / JJK-SP-A-48376/S26/JJ10323-FL"
+    },
+    {
+      "product_id": "15686591905952",
+      "title": "Grey Cotton Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/grey-cotton-plain-kameez-shalwar-jjkss47686apc",
+      "kind": "New product",
+      "detail": "Price: PKR 6,690.00; available sizes/options: S / JJKS-S-47686-APC/S26/JJ10804-PN, M / JJKS-S-47686-APC/S26/JJ10804-PN, L / JJKS-S-47686-APC/S26/JJ10804-PN, XL / JJKS-S-47686-APC/S26/JJ10804-PN"
+    },
+    {
+      "product_id": "15686592299168",
+      "title": "Pink Suede Basic Khussa",
+      "url": "https://www.junaidjamshed.com/products/pink-suede-basic-khussa-jjlkh26379?variant=57003895685280",
       "kind": "Sold out",
-      "detail": "XL / JJKS-A-50657/S26/JJ10774-FL"
+      "detail": "Size 05 / JJ-LKH-26-379 FB/SWEAT"
     },
     {
-      "product_id": "15686588596384",
-      "title": "Olive Green Casual Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/olive-green-casual-kameez-shalwar-jjksa60136?variant=57003847680160",
-      "kind": "Back in stock",
-      "detail": "M / JJKS-A-60136/S26/JJ10771-CL"
-    },
-    {
-      "product_id": "15686589218976",
-      "title": "Black Plain Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jjksa60168?variant=57003855446176",
+      "product_id": "15686605635744",
+      "title": "Olive Green Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/olive-green-unstitched-fabric-jjms3848jj11021?variant=57003943395488",
       "kind": "Sold out",
-      "detail": "M / JJKS-A-60168/S26/JJ10892-PN"
+      "detail": "4.5 Meters / JJMS-3848/S26/JJ11021-B"
     },
     {
-      "product_id": "15686606946464",
-      "title": "Grey Unstitched Fabric",
-      "url": "https://www.junaidjamshed.com/products/grey-unstitched-fabric-jjms3888jj10971?variant=57003947491488",
+      "product_id": "15686610419872",
+      "title": "Brown Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/brown-unstitched-fabric-jjms3945jj11021?variant=57003958468768",
+      "kind": "Back in stock",
+      "detail": "4.5 Meters / JJMS-3945/S26/JJ11021-E"
+    },
+    {
+      "product_id": "15686622707872",
+      "title": "Green Lawn Embroidered Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/green-lawn-embroidered-stitched-3pc-jls26688s?variant=57004031541408",
+      "kind": "Back in stock",
+      "detail": "L / JLAWN-S-26-688/S CHIKANKARI-04"
+    },
+    {
+      "product_id": "15686623133856",
+      "title": "Black Embroidered Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-stitched-3pc-jls26696s?variant=57004035342496",
+      "kind": "Back in stock",
+      "detail": "L / JLS-S-26-696/S GARA-04"
+    },
+    {
+      "product_id": "15686623953056",
+      "title": "Yellow Liminal Digital Printed Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-liminal-digital-printed-stitched-3pc-jls26715s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15686632571040",
+      "title": "Yellow Raw Silk Embroidered Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-embroidered-stitched-3pc-jps264069s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15686637191328",
+      "title": "Black Lawn Embroidered Kurta",
+      "url": "https://www.junaidjamshed.com/products/black-lawn-embroidered-kurta-jss26695s?variant=57004178342048",
       "kind": "Sold out",
-      "detail": "4.5 Meters / JJMS-3888/S26/JJ10971-C"
+      "detail": "M / JSS-S-26-695 FB/UZBEK-04"
     },
     {
-      "product_id": "15686619922592",
-      "title": "Light Beige Lawn Dyed Dupatta",
-      "url": "https://www.junaidjamshed.com/products/light-beige-lawn-dyed-dupatta-jldp262759?variant=57004002541728",
+      "product_id": "15686641189024",
+      "title": "Black Casual Jubba",
+      "url": "https://www.junaidjamshed.com/products/black-casual-jubba-jtjubba60033",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: 12 Y / JT-JUBBA-A-60033/S26/JJ10697-CL, 14 Y / JT-JUBBA-A-60033/S26/JJ10697-CL, 16 Y / JT-JUBBA-A-60033/S26/JJ10697-CL, 18 Y / JT-JUBBA-A-60033/S26/JJ10697-CL"
+    },
+    {
+      "product_id": "15686642565280",
+      "title": "Off White Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/off-white-semi-formal-kameez-shalwar-jtksa39773?variant=57004202459296",
       "kind": "Back in stock",
-      "detail": "1 Piece / JLDP-S-26-2759 FB/DYED EMB-04"
+      "detail": "14 Y / JTKS-A-39773/S26/JJ10882-SF"
     },
     {
-      "product_id": "15686623035552",
-      "title": "Blue Lawn Embroidered Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-stitched-3pc-jls26693s?variant=57004034785440",
+      "product_id": "15686643843232",
+      "title": "Navy Blue Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-casual-kameez-shalwar-jtksa40198r21ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40198-R21-AP/S26/JJ10552-CL, 14 Y / JTKS-A-40198-R21-AP/S26/JJ10552-CL, 16 Y / JTKS-A-40198-R21-AP/S26/JJ10552-CL, 18 Y / JTKS-A-40198-R21-AP/S26/JJ10552-CL"
+    },
+    {
+      "product_id": "15686644400288",
+      "title": "Sky Blue Casual Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/sky-blue-casual-kameez-shalwar-jtksa42175?variant=57004221300896",
       "kind": "Back in stock",
-      "detail": "XL / JLS-S-26-693/S GARA-01"
+      "detail": "16 Y / JTKS-A-42175/S26/JJ11023-CL"
     },
     {
-      "product_id": "15686631620768",
-      "title": "Brown Peshawari Sandals",
-      "url": "https://www.junaidjamshed.com/products/brown-peshawari-sandals-jpc7012locpln?variant=57004119589024",
+      "product_id": "15686644531360",
+      "title": "Sea Green Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/sea-green-plain-kameez-shalwar-jtksa42183?variant=57004221857952",
       "kind": "Sold out",
-      "detail": "Size 47 / JJFW-JPC-7012-S26-LOC-PLN"
+      "detail": "18 Y / JTKS-A-42183/S26/JJ10959-PN"
     },
     {
-      "product_id": "15686632374432",
-      "title": "Mauve Raw Silk Embroidered Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/mauve-raw-silk-embroidered-co-ord-set-jps264052s?variant=57004129386656",
-      "kind": "Back in stock",
-      "detail": "XS / JPS-S-26-4052 FB/NAYYAB-03"
-    },
-    {
-      "product_id": "15686632374432",
-      "title": "Mauve Raw Silk Embroidered Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/mauve-raw-silk-embroidered-co-ord-set-jps264052s?variant=57004129419424",
-      "kind": "Back in stock",
-      "detail": "S / JPS-S-26-4052 FB/NAYYAB-03"
-    },
-    {
-      "product_id": "15686632374432",
-      "title": "Mauve Raw Silk Embroidered Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/mauve-raw-silk-embroidered-co-ord-set-jps264052s?variant=57004129517728",
-      "kind": "Back in stock",
-      "detail": "XL / JPS-S-26-4052 FB/NAYYAB-03"
-    },
-    {
-      "product_id": "15686633226400",
-      "title": "Red Raw Silk Embroidered Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/red-raw-silk-embroidered-stitched-3pc-jps264100s?variant=57004134170784",
+      "product_id": "15686644596896",
+      "title": "Dark Green Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/dark-green-formal-kameez-shalwar-jtksa50640?variant=57004222087328",
       "kind": "Sold out",
-      "detail": "S / JPS-S-26-4100/S DNEEN-08"
+      "detail": "14 Y / JTKS-A-50640/S26/JJ9957-FL"
     },
     {
-      "product_id": "15693356859552",
-      "title": "Multicolor Lawn Embroidered Unstitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/multicolor-lawn-embroidered-unstitched-3pc-jlu264160u?variant=57029144412320",
-      "kind": "Back in stock",
-      "detail": "3 Piece / JLU-S-26-4160 PHULKAAR-6"
+      "product_id": "15766853157024",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jtksa40223r22ap?variant=58102185492640",
+      "kind": "Sold out",
+      "detail": "16 Y / JTKS-A-40223-R22-AP/S26/JJ10575-PN"
+    },
+    {
+      "product_id": "15777263747232",
+      "title": "Deep Mauve Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/deep-mauve-unstitched-fabric-jjms3849jj11021?variant=58135948198048",
+      "kind": "Sold out",
+      "detail": "4.5 Meters / JJMS-3849/S26/JJ11021-C"
+    },
+    {
+      "product_id": "15777264795808",
+      "title": "Black Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/black-unstitched-fabric-jjms4047jj11177?variant=58135949377696",
+      "kind": "Sold out",
+      "detail": "4.5 Meters / JJMS-4047/S26JJ11177-E"
     },
     {
       "product_id": "15777264926880",
       "title": "Navy Blue Unstitched Fabric",
       "url": "https://www.junaidjamshed.com/products/navy-blue-unstitched-fabric-jjms4067jj10779?variant=58135949541536",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "4.5 Meters / JJMS-4067/S26JJ10779-D"
     },
     {
-      "product_id": "15791738290336",
-      "title": "Oyster Gathered Belt Shirt Dress",
-      "url": "https://www.junaidjamshed.com/products/oyster-gathered-belt-shirt-dress-wtop260164as?variant=58182431408288",
-      "kind": "Back in stock",
-      "detail": "L / WTOP-26-0164-A"
+      "product_id": "15778896216224",
+      "title": "LUMINOUS SILK COMPACT POWDER",
+      "url": "https://www.junaidjamshed.com/products/luminous-silk-compact-powder-3760237854100",
+      "kind": "New product",
+      "detail": "Price: PKR 2,600.00; available sizes/options: 01-Beige-f1b792-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER, 02-Natural Beige-f1ae84-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER, 03-Medium Beige-e5a47a-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER, 04-Sand-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER, 04-Sand-d09269-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER, 05-Honey Beige-cb7f5b-LS COMPACT POWDER / LUMINOUS SILK COMPACT POWDER"
     },
     {
-      "product_id": "15798699983008",
-      "title": "Olive Semi-Formal Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/olive-semi-formal-kameez-shalwar-jcksa39807?variant=58199508975776",
+      "product_id": "15785404989600",
+      "title": "Brown Casual Jubba",
+      "url": "https://www.junaidjamshed.com/products/brown-casual-jubba-jjjubba37864?variant=58160126132384",
       "kind": "Sold out",
-      "detail": "6 Y / JCKS-A-39807/S26/JJ11074-SF"
+      "detail": "L / JJ-JUBBA-A-37864/S24/JJ1002-CL"
     },
     {
-      "product_id": "15802021445792",
-      "title": "Blue Plain Kameez Shalwar & Waistcoat",
-      "url": "https://www.junaidjamshed.com/products/blue-plain-kameez-shalwar-waistcoat-jjksvca47717?variant=58312074395808",
+      "product_id": "15785404989600",
+      "title": "Brown Casual Jubba",
+      "url": "https://www.junaidjamshed.com/products/brown-casual-jubba-jjjubba37864?variant=58160126165152",
+      "kind": "Sold out",
+      "detail": "XL / JJ-JUBBA-A-37864/S24/JJ1002-CL"
+    },
+    {
+      "product_id": "15798699688096",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35834r23ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35834-R23-AP/S26/JJ10553-PN, 4 Y / JCKS-A-35834-R23-AP/S26/JJ10553-PN, 6 Y / JCKS-A-35834-R23-AP/S26/JJ10553-PN, 8 Y / JCKS-A-35834-R23-AP/S26/JJ10553-PN, 10 Y / JCKS-A-35834-R23-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798699720864",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35835r28ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35835-R28-AP/S26/JJ11062-PN, 4 Y / JCKS-A-35835-R28-AP/S26/JJ11062-PN, 6 Y / JCKS-A-35835-R28-AP/S26/JJ11062-PN, 8 Y / JCKS-A-35835-R28-AP/S26/JJ11062-PN, 10 Y / JCKS-A-35835-R28-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798699753632",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35842r23ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35842-R23-AP/S26/JJ10553-PN, 4 Y / JCKS-A-35842-R23-AP/S26/JJ10553-PN, 6 Y / JCKS-A-35842-R23-AP/S26/JJ10553-PN, 8 Y / JCKS-A-35842-R23-AP/S26/JJ10553-PN, 10 Y / JCKS-A-35842-R23-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798699819168",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35842r24ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35842-R24-AP/S26/JJ10553-PN, 4 Y / JCKS-A-35842-R24-AP/S26/JJ10553-PN, 6 Y / JCKS-A-35842-R24-AP/S26/JJ10553-PN, 8 Y / JCKS-A-35842-R24-AP/S26/JJ10553-PN, 10 Y / JCKS-A-35842-R24-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798699851936",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35843r28ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35843-R28-AP/S26/JJ10553-PN, 4 Y / JCKS-A-35843-R28-AP/S26/JJ10553-PN, 6 Y / JCKS-A-35843-R28-AP/S26/JJ10553-PN, 8 Y / JCKS-A-35843-R28-AP/S26/JJ10553-PN, 10 Y / JCKS-A-35843-R28-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798701883552",
+      "title": "Blue Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/blue-semi-formal-kameez-shalwar-jjiksa20080",
+      "kind": "New product",
+      "detail": "Price: PKR 3,290.00; available sizes/options: 8 M / JJIKS-A-20080/S26/JJ11042-SF, 12 M / JJIKS-A-20080/S26/JJ11042-SF, 18 M / JJIKS-A-20080/S26/JJ11042-SF"
+    },
+    {
+      "product_id": "15798702211232",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jiksa35836r15ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,590.00 – PKR 2,790.00; available sizes/options: 8 M / JJIKS-A-35836-R15-AP/S26/JJ11062-PN, 12 M / JJIKS-A-35836-R15-AP/S26/JJ11062-PN, 18 M / JJIKS-A-35836-R15-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798702244000",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jiksa35840r15ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,590.00 – PKR 2,790.00; available sizes/options: 8 M / JJIKS-A-35840-R15-AP/S26/JJ11062-PN, 12 M / JJIKS-A-35840-R15-AP/S26/JJ11062-PN, 18 M / JJIKS-A-35840-R15-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798702932128",
+      "title": "Beige Semi-Formal Cotton Kurta Trousers",
+      "url": "https://www.junaidjamshed.com/products/beige-semi-formal-cotton-kurta-trousers-jjkpa60118",
+      "kind": "New product",
+      "detail": "Price: PKR 8,490.00; available sizes/options: S / JJKP-A-60118/S26/JJ10667-SF, M / JJKP-A-60118/S26/JJ10667-SF, L / JJKP-A-60118/S26/JJ10667-SF, XL / JJKP-A-60118/S26/JJ10667-SF"
+    },
+    {
+      "product_id": "15798704439456",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jjksa30728r38ap",
+      "kind": "New product",
+      "detail": "Price: PKR 6,390.00; available sizes/options: S / JJKS-A-30728-R38-AP/S26/JJ11062-PN, M / JJKS-A-30728-R38-AP/S26/JJ11062-PN, L / JJKS-A-30728-R38-AP/S26/JJ11062-PN, XL / JJKS-A-30728-R38-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798704767136",
+      "title": "Brown Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjksa47005r20ap",
+      "kind": "New product",
+      "detail": "Price: PKR 6,690.00; available sizes/options: S / JJKS-A-47005-R20-AP/S26/JJ10553-PN, M / JJKS-A-47005-R20-AP/S26/JJ10553-PN, L / JJKS-A-47005-R20-AP/S26/JJ10553-PN, XL / JJKS-A-47005-R20-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798704832672",
+      "title": "Brown Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjksa47005r21ap",
+      "kind": "New product",
+      "detail": "Price: PKR 6,690.00; available sizes/options: S / JJKS-A-47005-R21-AP/S26/JJ11062-PN, M / JJKS-A-47005-R21-AP/S26/JJ11062-PN, L / JJKS-A-47005-R21-AP/S26/JJ11062-PN, XL / JJKS-A-47005-R21-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798711255200",
+      "title": "Green Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/green-embroidered-raw-silk-stitched-3pc-jps264098s?variant=58199585489056",
       "kind": "Back in stock",
-      "detail": "XL / JJKSVC-A-47717/S26/JJ11175-PN"
+      "detail": "XXL / JPS-S-26-4098 DANEEN-06"
     },
     {
-      "product_id": "15802027442336",
-      "title": "Rust Embroidered Raw Silk Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/rust-embroidered-raw-silk-co-ord-set-jps264109s?variant=58312202191008",
+      "product_id": "15798713680032",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jtksa40198r27ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40198-R27-AP/S26/JJ11062-PN, 14 Y / JTKS-A-40198-R27-AP/S26/JJ11062-PN, 16 Y / JTKS-A-40198-R27-AP/S26/JJ11062-PN, 18 Y / JTKS-A-40198-R27-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798713778336",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jtksa40200r26ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40200-R26-AP/S26/JJ10553-PN, 14 Y / JTKS-A-40200-R26-AP/S26/JJ10553-PN, 16 Y / JTKS-A-40200-R26-AP/S26/JJ10553-PN, 18 Y / JTKS-A-40200-R26-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798713811104",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jtksa40200r27ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40200-R27-AP/S26/JJ11062-PN, 14 Y / JTKS-A-40200-R27-AP/S26/JJ11062-PN, 16 Y / JTKS-A-40200-R27-AP/S26/JJ11062-PN, 18 Y / JTKS-A-40200-R27-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798713876640",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jtksa40201r25ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40201-R25-AP/S26/JJ10553-PN, 14 Y / JTKS-A-40201-R25-AP/S26/JJ10553-PN, 16 Y / JTKS-A-40201-R25-AP/S26/JJ10553-PN, 18 Y / JTKS-A-40201-R25-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15798713909408",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jtksa40223r23ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40223-R23-AP/S26/JJ11062-PN, 14 Y / JTKS-A-40223-R23-AP/S26/JJ11062-PN, 16 Y / JTKS-A-40223-R23-AP/S26/JJ11062-PN, 18 Y / JTKS-A-40223-R23-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798713974944",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jtksa40224r22ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40224-R22-AP/S26/JJ10575-PN, 14 Y / JTKS-A-40224-R22-AP/S26/JJ10575-PN, 16 Y / JTKS-A-40224-R22-AP/S26/JJ10575-PN, 18 Y / JTKS-A-40224-R22-AP/S26/JJ10575-PN"
+    },
+    {
+      "product_id": "15798714040480",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jtksa40224r23ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40224-R23-AP/S26/JJ11062-PN, 14 Y / JTKS-A-40224-R23-AP/S26/JJ11062-PN, 16 Y / JTKS-A-40224-R23-AP/S26/JJ11062-PN, 18 Y / JTKS-A-40224-R23-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15798721151136",
+      "title": "Black Rexine Side Bag",
+      "url": "https://www.junaidjamshed.com/products/black-rexine-side-bag-jjbl26192",
+      "kind": "New product",
+      "detail": "Price: PKR 3,990.00; available sizes/options: 1 Piece / JJBL-26-192 FB/VENDOR"
+    },
+    {
+      "product_id": "15798721183904",
+      "title": "Burgundy Rexine Side Bag",
+      "url": "https://www.junaidjamshed.com/products/burgundy-rexine-side-bag-jjbl26196",
+      "kind": "New product",
+      "detail": "Price: PKR 5,990.00; available sizes/options: 1 Piece / JJBL-26-196 FB/VENDOR"
+    },
+    {
+      "product_id": "15798723018912",
+      "title": "Navy Blue Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-unstitched-fabric-jjms4062jj11293?variant=58199654957216",
+      "kind": "Sold out",
+      "detail": "4.5 Meters / JJMS-4062/S26JJ11293-A"
+    },
+    {
+      "product_id": "15802010075296",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35835r29ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35835-R29-AP/S26/JJ11304-PN, 4 Y / JCKS-A-35835-R29-AP/S26/JJ11304-PN, 6 Y / JCKS-A-35835-R29-AP/S26/JJ11304-PN, 8 Y / JCKS-A-35835-R29-AP/S26/JJ11304-PN, 10 Y / JCKS-A-35835-R29-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15802010140832",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35842r25ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35842-R25-AP/S26/JJ11304-PN, 6 Y / JCKS-A-35842-R25-AP/S26/JJ11304-PN, 8 Y / JCKS-A-35842-R25-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15802011975840",
+      "title": "Yellow Raw Silk Stitched 2Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-raw-silk-stitched-2pc-jgsd261966s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15802012369056",
+      "title": "Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/pink-embroidered-raw-silk-stitched-3pc-jif261741s?variant=58311732232352",
+      "kind": "Sold out",
+      "detail": "12-18 M / JIF-S-26-1741 IRIS-1"
+    },
+    {
+      "product_id": "15802026557600",
+      "title": "Green Embroidered Dobby Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/green-embroidered-dobby-stitched-3pc-jls26897s?variant=58312197144736",
       "kind": "Back in stock",
-      "detail": "XS / JPS-W-26-4109 NAYYAB-1"
+      "detail": "XXL / JLS-W-26-897/S BOHO-1"
     },
     {
-      "product_id": "15802027442336",
-      "title": "Rust Embroidered Raw Silk Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/rust-embroidered-raw-silk-co-ord-set-jps264109s?variant=58312202223776",
+      "product_id": "15802026885280",
+      "title": "Pink Embroidered Khaddar Slub Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/pink-embroidered-khaddar-slub-stitched-3pc-jls26916s?variant=58312199733408",
       "kind": "Back in stock",
-      "detail": "S / JPS-W-26-4109 NAYYAB-1"
+      "detail": "L / JLS-W-26-916/S ETHNIC-4"
     },
     {
-      "product_id": "15802027442336",
-      "title": "Rust Embroidered Raw Silk Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/rust-embroidered-raw-silk-co-ord-set-jps264109s?variant=58312202256544",
+      "product_id": "15802027212960",
+      "title": "Red Embroidered Dyed Co-Ord Set",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-dyed-co-ord-set-jps264110s?variant=58312200945824",
       "kind": "Back in stock",
-      "detail": "M / JPS-W-26-4109 NAYYAB-1"
+      "detail": "XS / JPS-S-26-4110 NAYYAB-2"
     },
     {
-      "product_id": "15802027442336",
-      "title": "Rust Embroidered Raw Silk Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/rust-embroidered-raw-silk-co-ord-set-jps264109s?variant=58312202289312",
+      "product_id": "15802027212960",
+      "title": "Red Embroidered Dyed Co-Ord Set",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-dyed-co-ord-set-jps264110s?variant=58312200978592",
       "kind": "Back in stock",
-      "detail": "L / JPS-W-26-4109 NAYYAB-1"
+      "detail": "S / JPS-S-26-4110 NAYYAB-2"
     },
     {
-      "product_id": "15860201914528",
-      "title": "Blue Plain Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/blue-plain-kameez-shalwar-jjksw47733",
+      "product_id": "15802027212960",
+      "title": "Red Embroidered Dyed Co-Ord Set",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-dyed-co-ord-set-jps264110s?variant=58312201044128",
+      "kind": "Back in stock",
+      "detail": "L / JPS-S-26-4110 NAYYAB-2"
+    },
+    {
+      "product_id": "15802027212960",
+      "title": "Red Embroidered Dyed Co-Ord Set",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-dyed-co-ord-set-jps264110s?variant=58312201076896",
+      "kind": "Back in stock",
+      "detail": "XL / JPS-S-26-4110 NAYYAB-2"
+    },
+    {
+      "product_id": "15802027311264",
+      "title": "Tea Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-raw-silk-stitched-3pc-jps264117s?variant=58312201535648",
+      "kind": "Back in stock",
+      "detail": "XS / JPS-S-26-4117 DANEEN-3"
+    },
+    {
+      "product_id": "15802027311264",
+      "title": "Tea Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-raw-silk-stitched-3pc-jps264117s?variant=58312201568416",
+      "kind": "Back in stock",
+      "detail": "S / JPS-S-26-4117 DANEEN-3"
+    },
+    {
+      "product_id": "15802027311264",
+      "title": "Tea Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-raw-silk-stitched-3pc-jps264117s?variant=58312201633952",
+      "kind": "Back in stock",
+      "detail": "L / JPS-S-26-4117 DANEEN-3"
+    },
+    {
+      "product_id": "15802027311264",
+      "title": "Tea Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-raw-silk-stitched-3pc-jps264117s?variant=58312201666720",
+      "kind": "Back in stock",
+      "detail": "XL / JPS-S-26-4117 DANEEN-3"
+    },
+    {
+      "product_id": "15802027311264",
+      "title": "Tea Pink Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-embroidered-raw-silk-stitched-3pc-jps264117s?variant=58312201699488",
+      "kind": "Back in stock",
+      "detail": "XXL / JPS-S-26-4117 DANEEN-3"
+    },
+    {
+      "product_id": "15802027999392",
+      "title": "Tea Pink Printed Viscose Linen Co-Ord Set",
+      "url": "https://www.junaidjamshed.com/products/tea-pink-printed-viscose-linen-co-ord-set-jst262540s?variant=58312205271200",
+      "kind": "Sold out",
+      "detail": "XXL / JST-W-26-2540/S KELIDSCCOPE-04"
+    },
+    {
+      "product_id": "15802029408416",
+      "title": "Beige Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/beige-semi-formal-kameez-shalwar-jtksa20140?variant=58312211923104",
+      "kind": "Sold out",
+      "detail": "12 Y / JTKS-A-20140/S26/JJ11018-SF"
+    },
+    {
+      "product_id": "15802029801632",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jtksa40198r28ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40198-R28-AP/S26/JJ11304-PN, 14 Y / JTKS-A-40198-R28-AP/S26/JJ11304-PN, 16 Y / JTKS-A-40198-R28-AP/S26/JJ11304-PN, 18 Y / JTKS-A-40198-R28-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15802029867168",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jtksa40200r28ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40200-R28-AP/S26/JJ11304-PN, 14 Y / JTKS-A-40200-R28-AP/S26/JJ11304-PN, 16 Y / JTKS-A-40200-R28-AP/S26/JJ11304-PN, 18 Y / JTKS-A-40200-R28-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15807796838560",
+      "title": "Black Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/black-unstitched-3-piece-jplu991047u?variant=58558637277344",
+      "kind": "Back in stock",
+      "detail": "3 Piece / JPLU-99-1047 ROGAN 2"
+    },
+    {
+      "product_id": "15807805128864",
+      "title": "Yellow Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-unstitched-3-piece-jplu991215u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15812645060768",
+      "title": "Yellow Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-unstitched-3-piece-jplu991192u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15813520130208",
+      "title": "Brown Plain Peshawari Sandals",
+      "url": "https://www.junaidjamshed.com/products/brown-plain-peshawari-sandals-jpc081kczaint",
+      "kind": "New product",
+      "detail": "Price: PKR 2,516.00; available sizes/options: 7 / JJFW-JPC-081-KC/S24-ZA-PLN-INT, 8 / JJFW-JPC-081-KC/S24-ZA-PLN-INT, 10 / JJFW-JPC-081-KC/S24-ZA-PLN-INT, 11 / JJFW-JPC-081-KC/S24-ZA-PLN-INT"
+    },
+    {
+      "product_id": "15813520195744",
+      "title": "Matt Black Plain Peshawari Sandals",
+      "url": "https://www.junaidjamshed.com/products/matt-black-plain-peshawari-sandals-jpc11500haint",
+      "kind": "New product",
+      "detail": "Price: PKR 1,516.00; available sizes/options: 7 / JJFW-JPC-11500/S24-HA-PLN-INT, 9 / JJFW-JPC-11500/S24-HA-PLN-INT, 10 / JJFW-JPC-11500/S24-HA-PLN-INT, 11 / JJFW-JPC-11500/S24-HA-PLN-INT, 12 / JJFW-JPC-11500/S24-HA-PLN-INT, 13 / JJFW-JPC-11500/S24-HA-PLN-INT"
+    },
+    {
+      "product_id": "15817953181856",
+      "title": "ZARAR - 100ml",
+      "url": "https://www.junaidjamshed.com/products/zarar",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15824071524512",
+      "title": "ZARAR METALLIC",
+      "url": "https://www.junaidjamshed.com/products/zarar-metallic-pm300185-wnbc",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15838833967264",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwarjcksa40221r25ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-40221-R25-AP/S26/JJ11305-PN, 4 Y / JCKS-A-40221-R25-AP/S26/JJ11305-PN, 6 Y / JCKS-A-40221-R25-AP/S26/JJ11305-PN, 8 Y / JCKS-A-40221-R25-AP/S26/JJ11305-PN, 10 Y / JCKS-A-40221-R25-AP/S26/JJ11305-PN"
+    },
+    {
+      "product_id": "15838834032800",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwarjtksa40200r29ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40200-R29-AP/S26/JJ10553-PN, 14 Y / JTKS-A-40200-R29-AP/S26/JJ10553-PN, 16 Y / JTKS-A-40200-R29-AP/S26/JJ10553-PN, 18 Y / JTKS-A-40200-R29-AP/S26/JJ10553-PN"
+    },
+    {
+      "product_id": "15838834065568",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwarjtksa40223r24ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,990.00; available sizes/options: 12 Y / JTKS-A-40223-R24-AP/S26/JJ11305-PN, 14 Y / JTKS-A-40223-R24-AP/S26/JJ11305-PN, 16 Y / JTKS-A-40223-R24-AP/S26/JJ11305-PN, 18 Y / JTKS-A-40223-R24-AP/S26/JJ11305-PN"
+    },
+    {
+      "product_id": "15838834098336",
+      "title": "Sand Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/sand-semi-formal-kameez-shalwarjtksa42207?variant=58745549062304",
+      "kind": "Sold out",
+      "detail": "12 Y / JTKS-A-42207/S26/JJ10953-SF"
+    },
+    {
+      "product_id": "15846326567072",
+      "title": "Mustard Plain Peshawari Sandals",
+      "url": "https://www.junaidjamshed.com/products/mustard-plain-peshawari-sandals-jpc11505zu",
+      "kind": "New product",
+      "detail": "Price: PKR 3,745.00; available sizes/options: 10 / JJFW-JPC-11505/S25-ZU-PLN, 11 / JJFW-JPC-11505/S25-ZU-PLN, 12 / JJFW-JPC-11505/S25-ZU-PLN, 13 / JJFW-JPC-11505/S25-ZU-PLN"
+    },
+    {
+      "product_id": "15853354647712",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jcksa40222r24ap?variant=58797235503264",
+      "kind": "Back in stock",
+      "detail": "6 Y / JCKS-A-40222-R24-AP/S26/JJ11305-PN"
+    },
+    {
+      "product_id": "15860201259168",
+      "title": "White Boski Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/white-boski-unstitched-fabric-jjms3002r85",
+      "kind": "New product",
+      "detail": "Price: PKR 3,990.00; available sizes/options: 4.5 Meters / JJMS-3002-R85/S26/JJ10579"
+    },
+    {
+      "product_id": "15865213845664",
+      "title": "White Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/white-plain-kameez-shalwar-jcksa40222r26ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-40222-R26-AP/S26/JJ9737-PN, 4 Y / JCKS-A-40222-R26-AP/S26/JJ9737-PN, 8 Y / JCKS-A-40222-R26-AP/S26/JJ9737-PN, 10 Y / JCKS-A-40222-R26-AP/S26/JJ9737-PN"
+    },
+    {
+      "product_id": "15865214042272",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jjiksa35836r17ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,790.00; available sizes/options: 8 M / JJIKS-A-35836-R17-AP/S26/JJ11304-PN, 12 M / JJIKS-A-35836-R17-AP/S26/JJ11304-PN, 18 M / JJIKS-A-35836-R17-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15868930818208",
+      "title": "Brown Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/brown-plain-kameez-shalwar-jjkpa47504r6ap",
+      "kind": "New product",
+      "detail": "Price: PKR 7,190.00; available sizes/options: S / JJKP-A-47504-R6-AP/S26/JJ11304-PN, M / JJKP-A-47504-R6-AP/S26/JJ11304-PN, L / JJKP-A-47504-R6-AP/S26/JJ11304-PN, XL / JJKP-A-47504-R6-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15872636256416",
+      "title": "Lilac Suede Khussa",
+      "url": "https://www.junaidjamshed.com/products/purple-suede-khussa-jjlkh26384",
       "kind": "Product updated",
-      "detail": "tags: ['2026', '7/9/2026', 'NEW', 'Sepetember 2026', 'Volume 5 2026', 'men', 'men-kameezshalwar', 'men-kameezshalwar-casual', 'men-new-in-wintertales', 'men-rtw', 'men-wintertales-kameezshalwar'] → ['2026', '7/9/2026', 'NEW', 'Sepetember 2026', 'Volume 5 2026', 'men', 'men-kameezshalwar', 'men-kameezshalwar-casual', 'men-new-in-wintertales', 'men-rtw', 'men-wintertales-kameezshalwar', 'sales tax 15%']",
+      "detail": "tags: ['16/9/2026', '2026', 'NEW', 'September 2026', 'Volume 5 2026', 'W-Khussa', 'women', 'women-footwear'] → ['16/9/2026', '2026', 'NEW', 'September 2026', 'Volume 5 2026', 'W-Khussa', 'sales tax 15%', 'women', 'women-footwear']",
+      "field": "tags",
+      "before": [
+        "16/9/2026",
+        "2026",
+        "NEW",
+        "September 2026",
+        "Volume 5 2026",
+        "W-Khussa",
+        "women",
+        "women-footwear"
+      ],
+      "after": [
+        "16/9/2026",
+        "2026",
+        "NEW",
+        "September 2026",
+        "Volume 5 2026",
+        "W-Khussa",
+        "sales tax 15%",
+        "women",
+        "women-footwear"
+      ]
+    },
+    {
+      "product_id": "15875997237408",
+      "title": "Yellow Printed Linen Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-linen-stitched-3pc-jls26824s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15882603135136",
+      "title": "Black Semi-Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/black-semi-formal-kurta-jcka50318",
+      "kind": "New product",
+      "detail": "Price: PKR 2,093.00 – PKR 2,373.00; available sizes/options: 2 Y / JCK-A-50318/S25/JJ9375-SF, 4 Y / JCK-A-50318/S25/JJ9375-SF, 6 Y / JCK-A-50318/S25/JJ9375-SF, 8 Y / JCK-A-50318/S25/JJ9375-SF, 10 Y / JCK-A-50318/S25/JJ9375-SF"
+    },
+    {
+      "product_id": "15882604216480",
+      "title": "Sand Casual Kurta Trousers",
+      "url": "https://www.junaidjamshed.com/products/sand-casual-kurta-trousers-jjkpw60226",
+      "kind": "Product updated",
+      "detail": "tags: ['2026', '21/9/2026', 'NEW', 'September 2026', 'Volume 5 2026', 'men', 'men-kurtatrouser', 'men-new-in-wintertales', 'men-rtw', 'men-wintertales-kurtatrousers'] → ['2026', '21/9/2026', 'NEW', 'September 2026', 'Volume 5 2026', 'men', 'men-kurtatrouser', 'men-new-in-wintertales', 'men-rtw', 'men-wintertales-kurtatrousers', 'sales tax 15%']",
       "field": "tags",
       "before": [
         "2026",
-        "7/9/2026",
+        "21/9/2026",
         "NEW",
-        "Sepetember 2026",
+        "September 2026",
         "Volume 5 2026",
         "men",
-        "men-kameezshalwar",
-        "men-kameezshalwar-casual",
+        "men-kurtatrouser",
         "men-new-in-wintertales",
         "men-rtw",
-        "men-wintertales-kameezshalwar"
+        "men-wintertales-kurtatrousers"
       ],
       "after": [
         "2026",
-        "7/9/2026",
+        "21/9/2026",
         "NEW",
-        "Sepetember 2026",
+        "September 2026",
         "Volume 5 2026",
         "men",
-        "men-kameezshalwar",
-        "men-kameezshalwar-casual",
+        "men-kurtatrouser",
         "men-new-in-wintertales",
         "men-rtw",
-        "men-wintertales-kameezshalwar",
+        "men-wintertales-kurtatrousers",
         "sales tax 15%"
       ]
     },
     {
-      "product_id": "15865213878432",
+      "product_id": "15882604544160",
       "title": "Navy Blue Plain Kameez Shalwar",
-      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa60307?variant=58898175099040",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jjksa47392",
+      "kind": "New product",
+      "detail": "Price: PKR 5,394.00; available sizes/options: XS / JJKS-A-47392/S25/JJ9582-PN, M / JJKS-A-47392/S25/JJ9582-PN"
+    },
+    {
+      "product_id": "15882605068448",
+      "title": "Yellow Printed Cambric Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-cambric-unstitched-3pc-jlu264368u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15882674241696",
+      "title": "ZARAR FIRE",
+      "url": "https://www.junaidjamshed.com/products/zarar-fire-wnb",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15887485337760",
+      "title": "Army Green Cotton Semi-Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/army-green-cotton-semi-formal-kurta-jcka50778?variant=58960743989408",
       "kind": "Sold out",
-      "detail": "4 Y / JCKS-A-60307/S26/JJ10434-PN"
+      "detail": "4 Y / JCK-A-50778/S26/JJ10673-SF"
     },
     {
-      "product_id": "15888424730784",
-      "title": "Black Printed Lawn Unstitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/black-unstitched-3pc-jplu991307u?variant=67575738073248",
+      "product_id": "15887485403296",
+      "title": "Black Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/black-plain-kameez-shalwar-jcksa35834r25ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35834-R25-AP/S26/JJ11304-PN, 4 Y / JCKS-A-35834-R25-AP/S26/JJ11304-PN, 6 Y / JCKS-A-35834-R25-AP/S26/JJ11304-PN, 8 Y / JCKS-A-35834-R25-AP/S26/JJ11304-PN, 10 Y / JCKS-A-35834-R25-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15887485468832",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35835r30ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35835-R30-AP/S26/JJ11062-PN, 4 Y / JCKS-A-35835-R30-AP/S26/JJ11062-PN, 6 Y / JCKS-A-35835-R30-AP/S26/JJ11062-PN, 8 Y / JCKS-A-35835-R30-AP/S26/JJ11062-PN, 10 Y / JCKS-A-35835-R30-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15887485534368",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35843r30ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35843-R30-AP/S26/JJ11062-PN, 4 Y / JCKS-A-35843-R30-AP/S26/JJ11062-PN, 6 Y / JCKS-A-35843-R30-AP/S26/JJ11062-PN, 8 Y / JCKS-A-35843-R30-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15887485993120",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jtksa40198r29ap",
+      "kind": "New product",
+      "detail": "Price: PKR 5,490.00; available sizes/options: 12 Y / JTKS-A-40198-R29-AP/S26/JJ11062-PN, 14 Y / JTKS-A-40198-R29-AP/S26/JJ11062-PN, 16 Y / JTKS-A-40198-R29-AP/S26/JJ11062-PN, 18 Y / JTKS-A-40198-R29-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15888424173728",
+      "title": "Yellow Printed Lawn Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-unstitched-3pc-jplu991186u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15888424665248",
+      "title": "Yellow Printed Lawn Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-unstitched-3pc-jplu991292bu",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15888424927392",
+      "title": "Yellow Printed Lawn Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-unstitched-3pc-jplu991330u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15888425222304",
+      "title": "Pink Printed Lawn Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/pink-unstitched-3pc-jplu991491u?variant=67575738564768",
       "kind": "Back in stock",
-      "detail": "3 Piece / JPLU-99-1307"
+      "detail": "3 Piece / JPLU-99-1491"
     },
     {
-      "product_id": "15888424763552",
-      "title": "Maroon Printed Lawn Unstitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/maroon-unstitched-3pc-jplu991311u?variant=67575738106016",
-      "kind": "Back in stock",
-      "detail": "3 Piece / JPLU-99-1311"
-    },
-    {
-      "product_id": "15888425058464",
-      "title": "Blue Printed Lawn Unstitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-unstitched-3pc-jplu991479u?variant=67575738400928",
-      "kind": "Back in stock",
-      "detail": "3 Piece / JPLU-99-1479"
-    },
-    {
-      "product_id": "15904538984608",
-      "title": "Brown Embroidered Khaddar Slub Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/brown-embroidered-khaddar-slub-stitched-3pc-jls26845s?variant=67646560534688",
-      "kind": "Back in stock",
-      "detail": "XS / JLS-W-26-845/S ETRO-01"
-    },
-    {
-      "product_id": "15904538984608",
-      "title": "Brown Embroidered Khaddar Slub Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/brown-embroidered-khaddar-slub-stitched-3pc-jls26845s?variant=67646560698528",
-      "kind": "Back in stock",
-      "detail": "XXL / JLS-W-26-845/S ETRO-01"
-    },
-    {
-      "product_id": "15904556712096",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264119s?variant=67646655004832",
-      "kind": "Back in stock",
-      "detail": "XS / JPS-W-26-4119 DANEEN-5"
-    },
-    {
-      "product_id": "15904556712096",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264119s?variant=67646655037600",
-      "kind": "Back in stock",
-      "detail": "S / JPS-W-26-4119 DANEEN-5"
-    },
-    {
-      "product_id": "15904556712096",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264119s?variant=67646655070368",
-      "kind": "Back in stock",
-      "detail": "M / JPS-W-26-4119 DANEEN-5"
-    },
-    {
-      "product_id": "15904556712096",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264119s?variant=67646655103136",
-      "kind": "Back in stock",
-      "detail": "L / JPS-W-26-4119 DANEEN-5"
-    },
-    {
-      "product_id": "15904556712096",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264119s?variant=67646655135904",
-      "kind": "Back in stock",
-      "detail": "XL / JPS-W-26-4119 DANEEN-5"
-    },
-    {
-      "product_id": "15904557793440",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264133s?variant=67646664081568",
-      "kind": "Back in stock",
-      "detail": "XS / JPS-W-26-4133 INARA-7"
-    },
-    {
-      "product_id": "15904557793440",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264133s?variant=67646664114336",
-      "kind": "Back in stock",
-      "detail": "S / JPS-W-26-4133 INARA-7"
-    },
-    {
-      "product_id": "15904557793440",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264133s?variant=67646664147104",
-      "kind": "Back in stock",
-      "detail": "M / JPS-W-26-4133 INARA-7"
-    },
-    {
-      "product_id": "15904557793440",
-      "title": "Blue Embroidered Raw Silk Stitched 3Pc",
-      "url": "https://www.junaidjamshed.com/products/blue-embroidered-raw-silk-stitched-3pc-jps264133s?variant=67646664212640",
-      "kind": "Back in stock",
-      "detail": "XL / JPS-W-26-4133 INARA-7"
-    },
-    {
-      "product_id": "15904560480416",
-      "title": "Black Embroidered Khaddar Slub Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/black-embroidered-khaddar-slub-co-ord-set-jst262527s?variant=67646684954784",
+      "product_id": "15896924094624",
+      "title": "White Blended Boski Unstitched Fabric",
+      "url": "https://www.junaidjamshed.com/products/white-blended-boski-unstitched-fabric-jjms3002r88?variant=67617249034400",
       "kind": "Sold out",
-      "detail": "M / JST-W-26-2527/S BUTTER SCOTCH THEORY-5"
+      "detail": "4.5 Meters / JJMS-3002-R88/S26/JJ11000"
     },
     {
-      "product_id": "15932657926304",
-      "title": "Monochrome Swirl Print Knit Pullover",
-      "url": "https://www.junaidjamshed.com/products/monochrome-swirl-print-knit-pullover-wtop2602432as?variant=67763150323872",
+      "product_id": "15896924487840",
+      "title": "Red Yarn Dyed Jacquard Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-yarn-dyed-jacquard-unstitched-3pc-jlu264308u",
+      "kind": "Product updated",
+      "detail": "tags: ['2026', '30/9/2026', 'September 2026', 'sales tax 15%', 'women', 'women-midsummer26-unstitched', 'women-new-in-midsummer26', 'women-unstitched', 'women-unstitched-3piece'] → ['2026', '30/9/2026', 'September 2026', 'sales tax 15%', 'women', 'women-featuredcollection-unstitched(luxe)', 'women-midsummer26-unstitched', 'women-new-in-midsummer26', 'women-unstitched', 'women-unstitched-3piece']",
+      "field": "tags",
+      "before": [
+        "2026",
+        "30/9/2026",
+        "September 2026",
+        "sales tax 15%",
+        "women",
+        "women-midsummer26-unstitched",
+        "women-new-in-midsummer26",
+        "women-unstitched",
+        "women-unstitched-3piece"
+      ],
+      "after": [
+        "2026",
+        "30/9/2026",
+        "September 2026",
+        "sales tax 15%",
+        "women",
+        "women-featuredcollection-unstitched(luxe)",
+        "women-midsummer26-unstitched",
+        "women-new-in-midsummer26",
+        "women-unstitched",
+        "women-unstitched-3piece"
+      ]
+    },
+    {
+      "product_id": "15898503479456",
+      "title": "Beige Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/beige-formal-kurta-jjkspa50131",
+      "kind": "New product",
+      "detail": "Price: PKR 10,490.00; available sizes/options: XS / JJK-SP-A-50131/S25/JJ9965-FL, S / JJK-SP-A-50131/S25/JJ9965-FL, M / JJK-SP-A-50131/S25/JJ9965-FL, L / JJK-SP-A-50131/S25/JJ9965-FL, XL / JJK-SP-A-50131/S25/JJ9965-FL"
+    },
+    {
+      "product_id": "15904529285280",
+      "title": "YUMMY GUMMY BODY SPRAY",
+      "url": "https://www.junaidjamshed.com/products/yummy-gummy-body-spray-pm300310",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15904537804960",
+      "title": "Yellow Printed Dobby Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-dobby-stitched-3pc-jls26894s",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15904538460320",
+      "title": "Purple Embroidered Acrylic Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/purple-embroidered-acrylic-stitched-3pc-jls26937s?variant=67646557094048",
       "kind": "Sold out",
-      "detail": "S / WTOP-26-0243-2A"
+      "detail": "S / JLS-S-26-937/S PALACHI-01"
     },
     {
-      "product_id": "15957104132256",
-      "title": "CYLINDER MAKE UP BAG WITH BRUSH",
-      "url": "https://www.junaidjamshed.com/products/cylinder-make-up-bag-with-brush-cl400150?variant=68280898257056",
+      "product_id": "15904538460320",
+      "title": "Purple Embroidered Acrylic Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/purple-embroidered-acrylic-stitched-3pc-jls26937s?variant=67646557192352",
       "kind": "Sold out",
-      "detail": "1 Piece"
+      "detail": "XL / JLS-S-26-937/S PALACHI-01"
     },
     {
-      "product_id": "15967671681184",
-      "title": "Pink Embroidered Velvet Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/pink-embroidered-velvet-co-ord-set-jst262521s?variant=68556841025696",
-      "kind": "Back in stock",
-      "detail": "XS / JST-W-26-2521/S VELVET DUSK-3"
+      "product_id": "15904541966496",
+      "title": "RANI PINK - Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/pink-embroidered-raw-silk-stitched-3pc-jls26970s?variant=67646580523168",
+      "kind": "Sold out",
+      "detail": "L / JLS-W-26-970/S LAHRIA-1"
     },
     {
-      "product_id": "15967671681184",
-      "title": "Pink Embroidered Velvet Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/pink-embroidered-velvet-co-ord-set-jst262521s?variant=68556841058464",
+      "product_id": "15904545177760",
+      "title": "Green Dyed Palachi Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/green-dyed-palachi-unstitched-3pc-jlu264348u?variant=67646606344352",
       "kind": "Back in stock",
-      "detail": "S / JST-W-26-2521/S VELVET DUSK-3"
+      "detail": "3 Piece / JLU-W-26-4348 SUZANKARI-2"
     },
     {
-      "product_id": "15967671681184",
-      "title": "Pink Embroidered Velvet Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/pink-embroidered-velvet-co-ord-set-jst262521s?variant=68556841091232",
+      "product_id": "15904545374368",
+      "title": "Silver Grey Dyed Palachi Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/silver-grey-dyed-palachi-unstitched-3pc-jlu264350u?variant=67646608113824",
       "kind": "Back in stock",
-      "detail": "M / JST-W-26-2521/S VELVET DUSK-3"
+      "detail": "3 Piece / JLU-W-26-4350  SUZANKARI-4"
     },
     {
-      "product_id": "15967671681184",
-      "title": "Pink Embroidered Velvet Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/pink-embroidered-velvet-co-ord-set-jst262521s?variant=68556841124000",
+      "product_id": "15904549634208",
+      "title": "Peal Grey Embroidered Silk Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/peal-grey-embroidered-silk-unstitched-3pc-jlu264468u?variant=67646620729504",
       "kind": "Back in stock",
-      "detail": "L / JST-W-26-2521/S VELVET DUSK-3"
+      "detail": "3 Piece / JLU-W-26-4468 ROYAL WEAVE-6"
     },
     {
-      "product_id": "15967671681184",
-      "title": "Pink Embroidered Velvet Co-Ord Set",
-      "url": "https://www.junaidjamshed.com/products/pink-embroidered-velvet-co-ord-set-jst262521s?variant=68556841156768",
+      "product_id": "15904550158496",
+      "title": "Blue Embroidered Khaddar Slub Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/blue-embroidered-khaddar-slub-unstitched-3pc-jlu264478u?variant=67646621155488",
       "kind": "Back in stock",
-      "detail": "XL / JST-W-26-2521/S VELVET DUSK-3"
+      "detail": "3 Piece / JLU-W-26-4478 AARI SUZANI-2"
+    },
+    {
+      "product_id": "15904551174304",
+      "title": "Yellow Printed Light Khaddar Slub Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-light-khaddar-slub-unstitched-3pc-jlu264504u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15904552943776",
+      "title": "Yellow Printed Khaddar Slub Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/yellow-printed-khaddar-slub-unstitched-3pc-jlu264590u",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15904554811552",
+      "title": "Off White Embroidered Khaddar Slub Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/off-white-embroidered-khaddar-slub-stitched-3pc-jl261194s?variant=67646640292000",
+      "kind": "Back in stock",
+      "detail": "S / JL-W-26-1194/S FLORAL MIST-4"
+    },
+    {
+      "product_id": "15904556449952",
+      "title": "Red Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-raw-silk-stitched-3pc-jps264129s?variant=67646653071520",
+      "kind": "Back in stock",
+      "detail": "XS / JPS-S-26-4129 INARA-3"
+    },
+    {
+      "product_id": "15904556449952",
+      "title": "Red Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-raw-silk-stitched-3pc-jps264129s?variant=67646653104288",
+      "kind": "Back in stock",
+      "detail": "S / JPS-S-26-4129 INARA-3"
+    },
+    {
+      "product_id": "15904556449952",
+      "title": "Red Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-raw-silk-stitched-3pc-jps264129s?variant=67646653137056",
+      "kind": "Back in stock",
+      "detail": "M / JPS-S-26-4129 INARA-3"
+    },
+    {
+      "product_id": "15904556449952",
+      "title": "Red Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-raw-silk-stitched-3pc-jps264129s?variant=67646653169824",
+      "kind": "Back in stock",
+      "detail": "L / JPS-S-26-4129 INARA-3"
+    },
+    {
+      "product_id": "15904556449952",
+      "title": "Red Embroidered Raw Silk Stitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/red-embroidered-raw-silk-stitched-3pc-jps264129s?variant=67646653202592",
+      "kind": "Back in stock",
+      "detail": "XL / JPS-S-26-4129 INARA-3"
+    },
+    {
+      "product_id": "15904559038624",
+      "title": "White Dyed Woven Shawl",
+      "url": "https://www.junaidjamshed.com/products/white-dyed-woven-shawl-jshw264928?variant=67646672437408",
+      "kind": "Sold out",
+      "detail": "1 Piece / JSHW-W-26-4928 DYED SHAWL-5"
+    },
+    {
+      "product_id": "15909510807712",
+      "title": "Neon Green Semi-Formal Cotton Kurta",
+      "url": "https://www.junaidjamshed.com/products/neon-green-semi-formal-cotton-kurta-jcks20119",
+      "kind": "New product",
+      "detail": "Price: PKR 3,290.00; available sizes/options: 2 Y / JCK-S-20119/S26/JJ10636-SF, 4 Y / JCK-S-20119/S26/JJ10636-SF, 6 Y / JCK-S-20119/S26/JJ10636-SF, 8 Y / JCK-S-20119/S26/JJ10636-SF, 10 Y / JCK-S-20119/S26/JJ10636-SF"
+    },
+    {
+      "product_id": "15909511069856",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35835r31ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35835-R31-AP/S26/JJ11062-PN, 4 Y / JCKS-A-35835-R31-AP/S26/JJ11062-PN, 6 Y / JCKS-A-35835-R31-AP/S26/JJ11062-PN, 8 Y / JCKS-A-35835-R31-AP/S26/JJ11062-PN, 10 Y / JCKS-A-35835-R31-AP/S26/JJ11062-PN"
+    },
+    {
+      "product_id": "15909511135392",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35835r32ap",
+      "kind": "New product",
+      "detail": "Price: PKR 3,790.00; available sizes/options: 2 Y / JCKS-A-35835-R32-AP/S26/JJ11304-PN, 4 Y / JCKS-A-35835-R32-AP/S26/JJ11304-PN, 6 Y / JCKS-A-35835-R32-AP/S26/JJ11304-PN, 8 Y / JCKS-A-35835-R32-AP/S26/JJ11304-PN, 10 Y / JCKS-A-35835-R32-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15909511168160",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jjiks35833r18ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,790.00; available sizes/options: 08 M / JJIKS-A-35833-R18-AP/S26/JJ11304-PN, 12 M / JJIKS-A-35833-R18-AP/S26/JJ11304-PN, 18 M / JJIKS-A-35833-R18-AP/S26/JJ11304-PN"
+    },
+    {
+      "product_id": "15917748224160",
+      "title": "Off White Cotton Silk Shalwar",
+      "url": "https://www.junaidjamshed.com/products/off-white-cotton-silk-shalwar-jjs102r21",
+      "kind": "New product",
+      "detail": "Price: PKR 1,890.00; available sizes/options: S / JJS-102-R21/S26/JJ107, L / JJS-102-R21/S26/JJ107, XL / JJS-102-R21/S26/JJ107"
+    },
+    {
+      "product_id": "15917748453536",
+      "title": "Matt Black Plain Peshawari Sandals",
+      "url": "https://www.junaidjamshed.com/products/matt-black-plain-peshawari-sandals-jpc11514hatxt",
+      "kind": "New product",
+      "detail": "Price: PKR 3,490.00; available sizes/options: 10 / JJFW-JPC-11514-/S25-HA-TXT, 11 / JJFW-JPC-11514-/S25-HA-TXT, 12 / JJFW-JPC-11514-/S25-HA-TXT"
+    },
+    {
+      "product_id": "15932614213792",
+      "title": "Off White Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/off-white-formal-kurta-jjkspa48336?variant=67762535301280",
+      "kind": "Sold out",
+      "detail": "L / JJK-SP-A-48336/S26/JJ10297-FL"
+    },
+    {
+      "product_id": "15932657303712",
+      "title": "The Zebra Stripe Lace-Up Pullover",
+      "url": "https://www.junaidjamshed.com/products/the-zebra-stripe-lace-up-pullover-wswt260237s?variant=67763145867424",
+      "kind": "Sold out",
+      "detail": "M / WSWT-26-0237"
+    },
+    {
+      "product_id": "15932657533088",
+      "title": "The Camel Tie-Front Knit Vest",
+      "url": "https://www.junaidjamshed.com/products/the-camel-tie-front-knit-vest-wswt260239s?variant=67763147473056",
+      "kind": "Sold out",
+      "detail": "M / WSWT-26-0239"
+    },
+    {
+      "product_id": "15933767418016",
+      "title": "Ivory Sherwani",
+      "url": "https://www.junaidjamshed.com/products/ivory-sherwani-jjswa618",
+      "kind": "Product updated",
+      "detail": "tags: ['22/10/2026', 'October 2026', 'men-featuredcollection-ceremonial', 'men-groomscollection', 'men-groomscollection-sherwani'] → ['22/10/2026', 'October 2026', 'men-featuredcollection-ceremonial', 'men-groomscollection', 'men-groomscollection-sherwani', 'sales tax 15%']",
+      "field": "tags",
+      "before": [
+        "22/10/2026",
+        "October 2026",
+        "men-featuredcollection-ceremonial",
+        "men-groomscollection",
+        "men-groomscollection-sherwani"
+      ],
+      "after": [
+        "22/10/2026",
+        "October 2026",
+        "men-featuredcollection-ceremonial",
+        "men-groomscollection",
+        "men-groomscollection-sherwani",
+        "sales tax 15%"
+      ]
+    },
+    {
+      "product_id": "15934850662560",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jcksa35843r32ap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,090.00; available sizes/options: 2 Y / JCKS-A-35843-R32-AP/S26/JJ10552-PN, 4 Y / JCKS-A-35843-R32-AP/S26/JJ10552-PN, 6 Y / JCKS-A-35843-R32-AP/S26/JJ10552-PN, 8 Y / JCKS-A-35843-R32-AP/S26/JJ10552-PN, 10 Y / JCKS-A-35843-R32-AP/S26/JJ10552-PN"
+    },
+    {
+      "product_id": "15934850891936",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jjiks35833r20ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,790.00; available sizes/options: 8 M / JJIKS-A-35833-R20-AP/S26/JJ10552-PN, 12 M / JJIKS-A-35833-R20-AP/S26/JJ10552-PN, 18 M / JJIKS-A-35833-R20-AP/S26/JJ10552-PN"
+    },
+    {
+      "product_id": "15934850957472",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jjiks35841r20ap",
+      "kind": "New product",
+      "detail": "Price: PKR 2,790.00; available sizes/options: 8 M / JJIKS-A-35841-R20-AP/S26/JJ10552-PN, 12 M / JJIKS-A-35841-R20-AP/S26/JJ10552-PN, 18 M / JJIKS-A-35841-R20-AP/S26/JJ10552-PN"
+    },
+    {
+      "product_id": "15934852006048",
+      "title": "Green Embroidered Jacquard Unstitched 3Pc",
+      "url": "https://www.junaidjamshed.com/products/green-embroidered-jacquard-unstitched-3pc-jlu264458u?variant=67785187786912",
+      "kind": "Back in stock",
+      "detail": "3 Piece / JLU-W-26-4458 BROCADE-4"
+    },
+    {
+      "product_id": "15935919915168",
+      "title": "ZARAR BLEU BODY SPRAY",
+      "url": "https://www.junaidjamshed.com/products/zarar-bleu-body-spray-pm300326",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15951516860576",
+      "title": "SAMARA - Khaki Exclusive Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/samara-khaki-exclusive-kameez-shalwar-ccmkss39707c4?variant=68217463210144",
+      "kind": "Sold out",
+      "detail": "M / CCMKS-S-39707-C4"
+    },
+    {
+      "product_id": "15958824878240",
+      "title": "Midnight Blue Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/midnight-blue-formal-kameez-shalwar-jcksa70001?variant=68291084976288",
+      "kind": "Sold out",
+      "detail": "2 Y / JCKS-A-70001/S26/JJ10746-FL"
+    },
+    {
+      "product_id": "15958825107616",
+      "title": "Black Plain Cap",
+      "url": "https://www.junaidjamshed.com/products/black-plain-cap-jjcap0018r80?variant=68291086287008",
+      "kind": "Sold out",
+      "detail": "XL / JJ-CAP-0018-R80/S26/JJ-11041-J1"
+    },
+    {
+      "product_id": "15967095095456",
+      "title": "Resort Shirt",
+      "url": "https://www.junaidjamshed.com/products/resort-polo-shirt-wtop2602131as",
+      "kind": "Product updated",
+      "detail": "title: Resort Polo Shirt → Resort Shirt",
+      "field": "title",
+      "before": "Resort Polo Shirt",
+      "after": "Resort Shirt"
+    },
+    {
+      "product_id": "15967095193760",
+      "title": "Resort Shirt",
+      "url": "https://www.junaidjamshed.com/products/resort-polo-shirt-wtop2602132as",
+      "kind": "Product updated",
+      "detail": "title: Resort Polo Shirt → Resort Shirt",
+      "field": "title",
+      "before": "Resort Polo Shirt",
+      "after": "Resort Shirt"
+    },
+    {
+      "product_id": "15985615110304",
+      "title": "Relaxed Elbow-Sleeve Top",
+      "url": "https://www.junaidjamshed.com/products/relaxed-elbow-sleeve-polo-top-wtop-26-0205-a",
+      "kind": "Product updated",
+      "detail": "title: Relaxed Elbow-Sleeve Polo Top → Relaxed Elbow-Sleeve Top",
+      "field": "title",
+      "before": "Relaxed Elbow-Sleeve Polo Top",
+      "after": "Relaxed Elbow-Sleeve Top"
+    },
+    {
+      "product_id": "15986134483104",
+      "title": "Wild Berry Cotton Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/wild-berry-cotton-semi-formal-kameez-shalwar-jjiksw30121",
+      "kind": "New product",
+      "detail": "Price: PKR 2,990.00; available sizes/options: 8 M / JJIKS-W-30121/S26/JJ11248-SF, 12 M / JJIKS-W-30121/S26/JJ11248-SF, 18 M / JJIKS-W-30121/S26/JJ11248-SF"
+    },
+    {
+      "product_id": "15990523396256",
+      "title": "Fawn Wool Shawl",
+      "url": "https://www.junaidjamshed.com/products/fawn-wool-shawl-jjid11503c?variant=68649336373408",
+      "kind": "Sold out",
+      "detail": "1 Piece / JJID-SHAWL-W-11503-C/S26/JJ11503"
+    },
+    {
+      "product_id": "15998668636320",
+      "title": "Black Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/black-formal-kurta-jtkspa48210",
+      "kind": "New product",
+      "detail": "Price: PKR 19,990.00; available sizes/options: 12 Y / JTK-SP-A-48210/S25/JJ8483-FL, 14 Y / JTK-SP-A-48210/S25/JJ8483-FL, 16 Y / JTK-SP-A-48210/S25/JJ8483-FL, 18 Y / JTK-SP-A-48210/S25/JJ8483-FL"
+    },
+    {
+      "product_id": "15998862950560",
+      "title": "Black Leather Peshawari Sandals",
+      "url": "https://www.junaidjamshed.com/products/black-leather-peshawari-sandals-jpc8005adpln",
+      "kind": "New product",
+      "detail": "Price: PKR 7,290.00; available sizes/options: 8 / JJFW-JPC-8005-S27-AD-PLN, 9 / JJFW-JPC-8005-S27-AD-PLN, 10 / JJFW-JPC-8005-S27-AD-PLN, 11 / JJFW-JPC-8005-S27-AD-PLN, 12 / JJFW-JPC-8005-S27-AD-PLN, 13 / JJFW-JPC-8005-S27-AD-PLN, 14 / JJFW-JPC-8005-S27-AD-PLN"
+    },
+    {
+      "product_id": "16001169260704",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/navy-blue-plain-kameez-shalwar-jjksa30779r63ap",
+      "kind": "New product",
+      "detail": "Price: PKR 6,990.00; available sizes/options: S / JJKS-A-30779-R63-AP/S26/JJ9973-PN, M / JJKS-A-30779-R63-AP/S26/JJ9973-PN, L / JJKS-A-30779-R63-AP/S26/JJ9973-PN, XL / JJKS-A-30779-R63-AP/S26/JJ9973-PN"
+    },
+    {
+      "product_id": "16001169719456",
+      "title": "Off White Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/off-white-formal-kameez-shalwar-jjksa50747",
+      "kind": "New product",
+      "detail": "Price: PKR 8,490.00; available sizes/options: S / JJKS-A-50747/S26/JJ10631-FL, M / JJKS-A-50747/S26/JJ10631-FL, L / JJKS-A-50747/S26/JJ10631-FL, XL / JJKS-A-50747/S26/JJ10631-FL"
+    },
+    {
+      "product_id": "16003920756896",
+      "title": "Blue Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/blue-formal-kurta-jjkspa48377",
+      "kind": "New product",
+      "detail": "Price: PKR 13,490.00; available sizes/options: S / JJK-SP-A-48377/S26/JJ10296-FL, M / JJK-SP-A-48377/S26/JJ10296-FL, L / JJK-SP-A-48377/S26/JJ10296-FL, XL / JJK-SP-A-48377/S26/JJ10296-FL"
+    },
+    {
+      "product_id": "16003920789664",
+      "title": "Gold Formal Kurta",
+      "url": "https://www.junaidjamshed.com/products/gold-formal-kurta-jjkspa50147",
+      "kind": "New product",
+      "detail": "Price: PKR 11,990.00; available sizes/options: S / JJK-SP-A-50147/S25/JJ10014-FL, M / JJK-SP-A-50147/S25/JJ10014-FL, L / JJK-SP-A-50147/S25/JJ10014-FL, XL / JJK-SP-A-50147/S25/JJ10014-FL, XXL / JJK-SP-A-50147/S25/JJ10014-FL"
+    },
+    {
+      "product_id": "16019730890912",
+      "title": "Almond Brown Cotton Semi-Formal Kameez Shalwar",
+      "url": "https://www.junaidjamshed.com/products/almond-brown-cotton-semi-formal-kameez-shalwar-jjiksw30123",
+      "kind": "New product",
+      "detail": "Price: PKR 2,990.00; available sizes/options: 8 M / JJIKS-W-30123/S26/JJ11248-SF, 12 M / JJIKS-W-30123/S26/JJ11248-SF, 18 M / JJIKS-W-30123/S26/JJ11248-SF"
     }
   ]
 }
