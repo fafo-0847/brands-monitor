@@ -3,7 +3,7 @@
   "source": "https://giordanopk.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-11T11:20:21.992589+00:00",
+  "checked_at": "2026-12-12T11:24:12.336568+00:00",
   "products": {
     "9585262362917": {
       "id": "9585262362917",
@@ -1846,7 +1846,7 @@
             "09 Sign Black"
           ],
           "sku": "ABR03-S26A",
-          "available": true,
+          "available": false,
           "price": 749900,
           "compare_at_price": null
         },
@@ -2065,8 +2065,17 @@
       ],
       "options": [
         {
-          "name": "Size",
+          "name": "Color",
           "position": 1,
+          "values": [
+            "09 (Sign Black)",
+            "71 L.Grey/D.Grey/Black",
+            "72 L.Blue/D.Blue/Navy"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
           "values": [
             "Small",
             "Medium",
@@ -2074,60 +2083,75 @@
             "XL",
             "XXL"
           ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "09 (Sign Black)",
-            "71 L.Grey/D.Grey/Black",
-            "72 L.Blue/D.Blue/Navy"
-          ]
         }
       ],
       "variants": {
         "52033950974245": {
           "id": "52033950974245",
-          "title": "Small / 09 (Sign Black)",
+          "title": "09 (Sign Black) / Small",
           "options": [
-            "Small",
-            "09 (Sign Black)"
+            "09 (Sign Black)",
+            "Small"
           ],
           "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951007013": {
-          "id": "52033951007013",
-          "title": "Small / 71 L.Grey/D.Grey/Black",
-          "options": [
-            "Small",
-            "71 L.Grey/D.Grey/Black"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951039781": {
-          "id": "52033951039781",
-          "title": "Small / 72 L.Blue/D.Blue/Navy",
-          "options": [
-            "Small",
-            "72 L.Blue/D.Blue/Navy"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
+          "available": true,
           "price": 899900,
           "compare_at_price": null
         },
         "52033951138085": {
           "id": "52033951138085",
-          "title": "Medium / 09 (Sign Black)",
+          "title": "09 (Sign Black) / Medium",
           "options": [
-            "Medium",
-            "09 (Sign Black)"
+            "09 (Sign Black)",
+            "Medium"
+          ],
+          "sku": "ABX03-S26A",
+          "available": true,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951301925": {
+          "id": "52033951301925",
+          "title": "09 (Sign Black) / Large",
+          "options": [
+            "09 (Sign Black)",
+            "Large"
+          ],
+          "sku": "ABX03-S26A",
+          "available": true,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951465765": {
+          "id": "52033951465765",
+          "title": "09 (Sign Black) / XL",
+          "options": [
+            "09 (Sign Black)",
+            "XL"
+          ],
+          "sku": "ABX03-S26A",
+          "available": true,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951629605": {
+          "id": "52033951629605",
+          "title": "09 (Sign Black) / XXL",
+          "options": [
+            "09 (Sign Black)",
+            "XXL"
+          ],
+          "sku": "ABX03-S26A",
+          "available": true,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951007013": {
+          "id": "52033951007013",
+          "title": "71 L.Grey/D.Grey/Black / Small",
+          "options": [
+            "71 L.Grey/D.Grey/Black",
+            "Small"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2136,34 +2160,10 @@
         },
         "52033951170853": {
           "id": "52033951170853",
-          "title": "Medium / 71 L.Grey/D.Grey/Black",
+          "title": "71 L.Grey/D.Grey/Black / Medium",
           "options": [
-            "Medium",
-            "71 L.Grey/D.Grey/Black"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951203621": {
-          "id": "52033951203621",
-          "title": "Medium / 72 L.Blue/D.Blue/Navy",
-          "options": [
-            "Medium",
-            "72 L.Blue/D.Blue/Navy"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951301925": {
-          "id": "52033951301925",
-          "title": "Large / 09 (Sign Black)",
-          "options": [
-            "Large",
-            "09 (Sign Black)"
+            "71 L.Grey/D.Grey/Black",
+            "Medium"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2172,34 +2172,10 @@
         },
         "52033951334693": {
           "id": "52033951334693",
-          "title": "Large / 71 L.Grey/D.Grey/Black",
+          "title": "71 L.Grey/D.Grey/Black / Large",
           "options": [
-            "Large",
-            "71 L.Grey/D.Grey/Black"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951367461": {
-          "id": "52033951367461",
-          "title": "Large / 72 L.Blue/D.Blue/Navy",
-          "options": [
-            "Large",
-            "72 L.Blue/D.Blue/Navy"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951465765": {
-          "id": "52033951465765",
-          "title": "XL / 09 (Sign Black)",
-          "options": [
-            "XL",
-            "09 (Sign Black)"
+            "71 L.Grey/D.Grey/Black",
+            "Large"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2208,34 +2184,10 @@
         },
         "52033951498533": {
           "id": "52033951498533",
-          "title": "XL / 71 L.Grey/D.Grey/Black",
+          "title": "71 L.Grey/D.Grey/Black / XL",
           "options": [
-            "XL",
-            "71 L.Grey/D.Grey/Black"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951531301": {
-          "id": "52033951531301",
-          "title": "XL / 72 L.Blue/D.Blue/Navy",
-          "options": [
-            "XL",
-            "72 L.Blue/D.Blue/Navy"
-          ],
-          "sku": "ABX03-S26A",
-          "available": false,
-          "price": 899900,
-          "compare_at_price": null
-        },
-        "52033951629605": {
-          "id": "52033951629605",
-          "title": "XXL / 09 (Sign Black)",
-          "options": [
-            "XXL",
-            "09 (Sign Black)"
+            "71 L.Grey/D.Grey/Black",
+            "XL"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2244,10 +2196,58 @@
         },
         "52033951662373": {
           "id": "52033951662373",
-          "title": "XXL / 71 L.Grey/D.Grey/Black",
+          "title": "71 L.Grey/D.Grey/Black / XXL",
           "options": [
-            "XXL",
-            "71 L.Grey/D.Grey/Black"
+            "71 L.Grey/D.Grey/Black",
+            "XXL"
+          ],
+          "sku": "ABX03-S26A",
+          "available": false,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951039781": {
+          "id": "52033951039781",
+          "title": "72 L.Blue/D.Blue/Navy / Small",
+          "options": [
+            "72 L.Blue/D.Blue/Navy",
+            "Small"
+          ],
+          "sku": "ABX03-S26A",
+          "available": false,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951203621": {
+          "id": "52033951203621",
+          "title": "72 L.Blue/D.Blue/Navy / Medium",
+          "options": [
+            "72 L.Blue/D.Blue/Navy",
+            "Medium"
+          ],
+          "sku": "ABX03-S26A",
+          "available": false,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951367461": {
+          "id": "52033951367461",
+          "title": "72 L.Blue/D.Blue/Navy / Large",
+          "options": [
+            "72 L.Blue/D.Blue/Navy",
+            "Large"
+          ],
+          "sku": "ABX03-S26A",
+          "available": false,
+          "price": 899900,
+          "compare_at_price": null
+        },
+        "52033951531301": {
+          "id": "52033951531301",
+          "title": "72 L.Blue/D.Blue/Navy / XL",
+          "options": [
+            "72 L.Blue/D.Blue/Navy",
+            "XL"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2256,10 +2256,10 @@
         },
         "52033951695141": {
           "id": "52033951695141",
-          "title": "XXL / 72 L.Blue/D.Blue/Navy",
+          "title": "72 L.Blue/D.Blue/Navy / XXL",
           "options": [
-            "XXL",
-            "72 L.Blue/D.Blue/Navy"
+            "72 L.Blue/D.Blue/Navy",
+            "XXL"
           ],
           "sku": "ABX03-S26A",
           "available": false,
@@ -2267,7 +2267,372 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
+    },
+    "10878941987109": {
+      "id": "10878941987109",
+      "title": "3D Lion Embroidery Lycra Pique Polo",
+      "handle": "3d-lion-embroidery-lycra-pique-polo",
+      "url": "https://giordanopk.com/products/3d-lion-embroidery-lycra-pique-polo",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p data-mce-fragment=\"1\">Introducing the 3D Lion Polo: a classic staple that offers short sleeves and ribbed cuffs with a modern twist. Featuring a unique, 3D Lion embroidery at the chest and number embroidery at the sleeve, along with button placket and a ribbed turn-down collar, this polo is sure to keep you looking sharp. Made from 97% Cotton 3% Lycra fabric, it comes in melange color fabric of 48% Cotton 48% Polyester 4% Lycra for a slim fit that is both comfortable and stylish.</p>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162222301-2.webp?v=1796994316",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162222301-3.webp?v=1796994316",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162222301-4.webp?v=1796994316",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162222301-5.jpg?v=1796994316",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162222301-6.webp?v=1796994316",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162227101-3.webp?v=1796994327",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162227101-4.webp?v=1796994327",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162227101-5.jpg?v=1796994327",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162227101-6.webp?v=1796994327",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162228701-1.webp?v=1796994335",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162228701-2.webp?v=1796994335",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/10162228701-3.webp?v=1796994335",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/22-80SignatureBlack_1.webp?v=1797019073",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/22-80SignatureBlack_2.webp?v=1797019073",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/22-80SignatureBlack_3.webp?v=1797019073",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/22-80SignatureBlack_4.webp?v=1797019073",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/22-80SignatureBlack_5.webp?v=1797019073",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/2256AmberGold_1.webp?v=1796994416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/2256AmberGold_2.webp?v=1796994416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/2256AmberGold_3.webp?v=1796994416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/2256AmberGold_4.webp?v=1796994417",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/2256AmberGold_5.webp?v=1796994416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/56AmberGold.webp?v=1796994416"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "56 Amber Gold",
+            "23 Frosty Pine",
+            "71 Delphinium Blue",
+            "87 Haute Red",
+            "80 Sign Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54916239720741": {
+          "id": "54916239720741",
+          "title": "56 Amber Gold / Small",
+          "options": [
+            "56 Amber Gold",
+            "Small"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239753509": {
+          "id": "54916239753509",
+          "title": "56 Amber Gold / Medium",
+          "options": [
+            "56 Amber Gold",
+            "Medium"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239786277": {
+          "id": "54916239786277",
+          "title": "56 Amber Gold / Large",
+          "options": [
+            "56 Amber Gold",
+            "Large"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239819045": {
+          "id": "54916239819045",
+          "title": "56 Amber Gold / XL",
+          "options": [
+            "56 Amber Gold",
+            "XL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239851813": {
+          "id": "54916239851813",
+          "title": "56 Amber Gold / XXL",
+          "options": [
+            "56 Amber Gold",
+            "XXL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239884581": {
+          "id": "54916239884581",
+          "title": "23 Frosty Pine / Small",
+          "options": [
+            "23 Frosty Pine",
+            "Small"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239917349": {
+          "id": "54916239917349",
+          "title": "23 Frosty Pine / Medium",
+          "options": [
+            "23 Frosty Pine",
+            "Medium"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239950117": {
+          "id": "54916239950117",
+          "title": "23 Frosty Pine / Large",
+          "options": [
+            "23 Frosty Pine",
+            "Large"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916239982885": {
+          "id": "54916239982885",
+          "title": "23 Frosty Pine / XL",
+          "options": [
+            "23 Frosty Pine",
+            "XL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240015653": {
+          "id": "54916240015653",
+          "title": "23 Frosty Pine / XXL",
+          "options": [
+            "23 Frosty Pine",
+            "XXL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240048421": {
+          "id": "54916240048421",
+          "title": "71 Delphinium Blue / Small",
+          "options": [
+            "71 Delphinium Blue",
+            "Small"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240081189": {
+          "id": "54916240081189",
+          "title": "71 Delphinium Blue / Medium",
+          "options": [
+            "71 Delphinium Blue",
+            "Medium"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240113957": {
+          "id": "54916240113957",
+          "title": "71 Delphinium Blue / Large",
+          "options": [
+            "71 Delphinium Blue",
+            "Large"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240146725": {
+          "id": "54916240146725",
+          "title": "71 Delphinium Blue / XL",
+          "options": [
+            "71 Delphinium Blue",
+            "XL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240179493": {
+          "id": "54916240179493",
+          "title": "71 Delphinium Blue / XXL",
+          "options": [
+            "71 Delphinium Blue",
+            "XXL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240539941": {
+          "id": "54916240539941",
+          "title": "87 Haute Red / Small",
+          "options": [
+            "87 Haute Red",
+            "Small"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240572709": {
+          "id": "54916240572709",
+          "title": "87 Haute Red / Medium",
+          "options": [
+            "87 Haute Red",
+            "Medium"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240605477": {
+          "id": "54916240605477",
+          "title": "87 Haute Red / Large",
+          "options": [
+            "87 Haute Red",
+            "Large"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240638245": {
+          "id": "54916240638245",
+          "title": "87 Haute Red / XL",
+          "options": [
+            "87 Haute Red",
+            "XL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54916240671013": {
+          "id": "54916240671013",
+          "title": "87 Haute Red / XXL",
+          "options": [
+            "87 Haute Red",
+            "XXL"
+          ],
+          "sku": "MBP05-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923017158949": {
+          "id": "54923017158949",
+          "title": "80 Sign Black / Small",
+          "options": [
+            "80 Sign Black",
+            "Small"
+          ],
+          "sku": "MBP05-S26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923017191717": {
+          "id": "54923017191717",
+          "title": "80 Sign Black / Medium",
+          "options": [
+            "80 Sign Black",
+            "Medium"
+          ],
+          "sku": "MBP05-S26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923017224485": {
+          "id": "54923017224485",
+          "title": "80 Sign Black / Large",
+          "options": [
+            "80 Sign Black",
+            "Large"
+          ],
+          "sku": "MBP05-S26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923017257253": {
+          "id": "54923017257253",
+          "title": "80 Sign Black / XL",
+          "options": [
+            "80 Sign Black",
+            "XL"
+          ],
+          "sku": "MBP05-S26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923017290021": {
+          "id": "54923017290021",
+          "title": "80 Sign Black / XXL",
+          "options": [
+            "80 Sign Black",
+            "XXL"
+          ],
+          "sku": "MBP05-S26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
     },
     "10443798741285": {
       "id": "10443798741285",
@@ -3173,7 +3538,7 @@
             "Medium"
           ],
           "sku": "MBP05-S25A",
-          "available": true,
+          "available": false,
           "price": 649900,
           "compare_at_price": 1099900
         },
@@ -3214,7 +3579,7 @@
           "compare_at_price": 1099900
         }
       },
-      "available": true
+      "available": false
     },
     "9081955057957": {
       "id": "9081955057957",
@@ -7620,7 +7985,7 @@
             "Small"
           ],
           "sku": "GMT07-S26A",
-          "available": true,
+          "available": false,
           "price": 699900,
           "compare_at_price": 1499900
         },
@@ -7673,7 +8038,7 @@
           "compare_at_price": 1499900
         }
       },
-      "available": true
+      "available": false
     },
     "10764604834085": {
       "id": "10764604834085",
@@ -9484,7 +9849,7 @@
             "Large"
           ],
           "sku": "MJF27-F26A",
-          "available": true,
+          "available": false,
           "price": 1999900,
           "compare_at_price": null
         },
@@ -18384,7 +18749,7 @@
             "Small"
           ],
           "sku": "MJF29-F26A",
-          "available": true,
+          "available": false,
           "price": 1599900,
           "compare_at_price": null
         },
@@ -18434,6 +18799,109 @@
           "sku": "MJF29-F26A",
           "available": true,
           "price": 1599900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "10880063504677": {
+      "id": "10880063504677",
+      "title": "G All-Over-Print Polo",
+      "handle": "g-all-over-print-polo-1",
+      "url": "https://giordanopk.com/products/g-all-over-print-polo-1",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p><meta charset=\"utf-8\">Add playful style to your wardrobe with this Slim Fit Polo Shirt, crafted from a soft and breathable cotton-lycra pique blend. Featuring a flat knit collar, short sleeves, and a slim fit silhouette, this tee is designed for comfort and movement with a modern look. The vibrant all-over print brings energy and personality to the design, while the piece-dyed reactive finish ensures lasting color vibrancy. With a 210gsm fabric weight, it offers a premium feel thats perfect for weekends, or casual outings.</p>\n<div>\n<ul>\n<li>64% cotton 36% lycra</li>\n<li>Cotton-Lycra Pique Fabric : Soft, breathable, and stretchable for active kids.</li>\n<li>Slim Fit Silhouette : Tailored for a modern look with freedom to move.</li>\n<li>Flat Knit Collar &amp; Button PlacketÂ : Adds a polished touch to everyday wear.</li>\n<li>All-Over Print Design : Fun and expressive pattern for standout style.</li>\n<li>Piece-Dyed Reactive FinishÂ : Ensures vibrant, fade-resistant color wash after wash.</li>\n<li>Slim Fit</li>\n</ul>\n</div>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9601SignatureWhite.webp?v=1797022237",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9601SignatureWhite_1.webp?v=1797022258",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9601SignatureWhite_2.webp?v=1797022257",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9601SignatureWhite_4.webp?v=1797022257",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9601SignatureWhite_5.webp?v=1797022257"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "01 Sign White"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54923649384741": {
+          "id": "54923649384741",
+          "title": "01 Sign White / Small",
+          "options": [
+            "01 Sign White",
+            "Small"
+          ],
+          "sku": "MFP44-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923649417509": {
+          "id": "54923649417509",
+          "title": "01 Sign White / Medium",
+          "options": [
+            "01 Sign White",
+            "Medium"
+          ],
+          "sku": "MFP44-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923649450277": {
+          "id": "54923649450277",
+          "title": "01 Sign White / Large",
+          "options": [
+            "01 Sign White",
+            "Large"
+          ],
+          "sku": "MFP44-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923649483045": {
+          "id": "54923649483045",
+          "title": "01 Sign White / XL",
+          "options": [
+            "01 Sign White",
+            "XL"
+          ],
+          "sku": "MFP44-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923649515813": {
+          "id": "54923649515813",
+          "title": "01 Sign White / XXL",
+          "options": [
+            "01 Sign White",
+            "XXL"
+          ],
+          "sku": "MFP44-F26C",
+          "available": true,
+          "price": 1199900,
           "compare_at_price": null
         }
       },
@@ -26900,6 +27368,175 @@
       },
       "available": true
     },
+    "10880068452645": {
+      "id": "10880068452645",
+      "title": "GRDN Polo",
+      "handle": "grdn-polo",
+      "url": "https://giordanopk.com/products/grdn-polo",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p><meta charset=\"utf-8\">Add playful style to your wardrobe with this Slim Fit Polo Shirt, crafted from a soft and breathable cotton-lycra pique blend. Featuring a flat knit collar, short sleeves, and a slim fit silhouette, this tee is designed for comfort and movement with a modern look. The vibrant all-over print brings energy and personality to the design, while the piece-dyed reactive finish ensures lasting color vibrancy. With a 210gsm fabric weight, it offers a premium feel thats perfect for weekends, or casual outings.</p>\n<div>\n<ul>\n<li>100% cotton</li>\n<li>Cotton-Lycra Pique Fabric : Soft, breathable, and stretchable for active kids.</li>\n<li>Slim Fit Silhouette : Tailored for a modern look with freedom to move.</li>\n<li>Flat Knit Collar &amp; Button PlacketÂ : Adds a polished touch to everyday wear.</li>\n<li>All-Over Print Design : Fun and expressive pattern for standout style.</li>\n<li>Piece-Dyed Reactive FinishÂ : Ensures vibrant, fade-resistant color wash after wash.</li>\n<li>Slim Fit</li>\n</ul>\n</div>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/01SignatureWhite_504dcc6b-9e83-493a-82e5-b2b3be65b09c.webp?v=1797022746",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/61UtilityGreen.webp?v=1797022729",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8301SignatureWhite_1.webp?v=1797022746",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8301SignatureWhite_2.webp?v=1797022746",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8301SignatureWhite_3.webp?v=1797022746",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8301SignatureWhite_4.webp?v=1797022747",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8361UtilityGreen_1.webp?v=1797022729",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8361UtilityGreen_2.webp?v=1797022729",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8361UtilityGreen_3.webp?v=1797022729",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/8361UtilityGreen_4.webp?v=1797022729"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "61 Utility Green",
+            "01 Sign White"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54923729404197": {
+          "id": "54923729404197",
+          "title": "61 Utility Green / Small",
+          "options": [
+            "61 Utility Green",
+            "Small"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923729436965": {
+          "id": "54923729436965",
+          "title": "61 Utility Green / Medium",
+          "options": [
+            "61 Utility Green",
+            "Medium"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923729469733": {
+          "id": "54923729469733",
+          "title": "61 Utility Green / Large",
+          "options": [
+            "61 Utility Green",
+            "Large"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923729502501": {
+          "id": "54923729502501",
+          "title": "61 Utility Green / XL",
+          "options": [
+            "61 Utility Green",
+            "XL"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923729535269": {
+          "id": "54923729535269",
+          "title": "61 Utility Green / XXL",
+          "options": [
+            "61 Utility Green",
+            "XXL"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923723309349": {
+          "id": "54923723309349",
+          "title": "01 Sign White / Small",
+          "options": [
+            "01 Sign White",
+            "Small"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923723342117": {
+          "id": "54923723342117",
+          "title": "01 Sign White / Medium",
+          "options": [
+            "01 Sign White",
+            "Medium"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923723374885": {
+          "id": "54923723374885",
+          "title": "01 Sign White / Large",
+          "options": [
+            "01 Sign White",
+            "Large"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923723407653": {
+          "id": "54923723407653",
+          "title": "01 Sign White / XL",
+          "options": [
+            "01 Sign White",
+            "XL"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923723440421": {
+          "id": "54923723440421",
+          "title": "01 Sign White / XXL",
+          "options": [
+            "01 Sign White",
+            "XXL"
+          ],
+          "sku": "MFP57-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "10702124187941": {
       "id": "10702124187941",
       "title": "Half-Zipper Viscose Sweater",
@@ -27428,6 +28065,241 @@
           "sku": "MBT04-S26B",
           "available": false,
           "price": 549900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "10880048791845": {
+      "id": "10880048791845",
+      "title": "Heritage Crest Woven Collar Regular Polo",
+      "handle": "heritage-crest-woven-collar-regular-polo",
+      "url": "https://giordanopk.com/products/heritage-crest-woven-collar-regular-polo",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p style=\"margin-bottom: .0001pt; line-height: normal;\" class=\"MsoNormal\"><meta charset=\"utf-8\"></p>\n<div id=\"shopify-block-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"shopify-block\">\n<div class=\"seo-inline-block\" id=\"SeoBlock-AbFRkb3M1VVlqU2RkW__text_cVWwqx\">\n<div class=\"seo-inline-wrapper\">\n<div id=\"TextWrapper-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"seo-text-content is-collapsed\">\n<div class=\"rte\">A men's regular fit pique polo with a woven collar, tipped edges and a large heritage crest embroidered on the chest. The crest shows a lion shield inside a laurel wreath, stitched large so it stands out on the chest. A cotton-poly blend with a little Lycra keeps it easy to care for and comfortable to move in. The regular fit sits straight through the body, and tipping on the collar and cuffs adds a neat finish. Wear it to work with trousers or at the weekend with shorts.</div>\n</div>\n</div>\n</div>\n</div>\n<div>\n<ul>\n<li>48% Cotton 48% Polyester 4% Lycra</li>\n<li>Heritage Crest Embroidery: A lion shield and laurel wreath stitched on the chest.</li>\n<li>Easy-Care Blend: 48% cotton, 48% polyester and 4% Lycra.</li>\n<li>Woven Collar: A structured collar that keeps a clean edge.</li>\n<li>Regular Fit: Straight and comfortable without clinging.</li>\n<li>Tipped Edges: Contrast stripes on the collar and cuffs.</li>\n<li>Regular Fit</li>\n</ul>\n</div>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/01SignatureWhite.webp?v=1797021659",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/57MoodIndigo_551cfbcb-da1c-45c6-94e0-09e0bc670fc3.webp?v=1797021700",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6001SignatureWhite_1.webp?v=1797021659",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6001SignatureWhite_2.webp?v=1797021659",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6001SignatureWhite_3.webp?v=1797021659",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6001SignatureWhite_5.webp?v=1797021659",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6057MoodIndigo_1.webp?v=1797021700",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6057MoodIndigo_2.webp?v=1797021700",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6057MoodIndigo_3.webp?v=1797021701",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6057MoodIndigo_6.webp?v=1797021700",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6180MelangeMidIndigo_1.webp?v=1797021631",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6180MelangeMidIndigo_2.webp?v=1797021632",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6180MelangeMidIndigo_3.webp?v=1797021632",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/6180MelangeMidIndigo_6.webp?v=1797021632",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/80MelangeMidIndigo.webp?v=1797021586"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "80 Melange Mid Indigo",
+            "01 Sign White",
+            "57 Mood Indigo"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54923528241445": {
+          "id": "54923528241445",
+          "title": "80 Melange Mid Indigo / Small",
+          "options": [
+            "80 Melange Mid Indigo",
+            "Small"
+          ],
+          "sku": "MFP41-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528306981": {
+          "id": "54923528306981",
+          "title": "80 Melange Mid Indigo / Medium",
+          "options": [
+            "80 Melange Mid Indigo",
+            "Medium"
+          ],
+          "sku": "MFP41-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528372517": {
+          "id": "54923528372517",
+          "title": "80 Melange Mid Indigo / Large",
+          "options": [
+            "80 Melange Mid Indigo",
+            "Large"
+          ],
+          "sku": "MFP41-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528438053": {
+          "id": "54923528438053",
+          "title": "80 Melange Mid Indigo / XL",
+          "options": [
+            "80 Melange Mid Indigo",
+            "XL"
+          ],
+          "sku": "MFP41-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528503589": {
+          "id": "54923528503589",
+          "title": "80 Melange Mid Indigo / XXL",
+          "options": [
+            "80 Melange Mid Indigo",
+            "XXL"
+          ],
+          "sku": "MFP41-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528274213": {
+          "id": "54923528274213",
+          "title": "01 Sign White / Small",
+          "options": [
+            "01 Sign White",
+            "Small"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528339749": {
+          "id": "54923528339749",
+          "title": "01 Sign White / Medium",
+          "options": [
+            "01 Sign White",
+            "Medium"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528405285": {
+          "id": "54923528405285",
+          "title": "01 Sign White / Large",
+          "options": [
+            "01 Sign White",
+            "Large"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528470821": {
+          "id": "54923528470821",
+          "title": "01 Sign White / XL",
+          "options": [
+            "01 Sign White",
+            "XL"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923528536357": {
+          "id": "54923528536357",
+          "title": "01 Sign White / XXL",
+          "options": [
+            "01 Sign White",
+            "XXL"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923536761125": {
+          "id": "54923536761125",
+          "title": "57 Mood Indigo / Small",
+          "options": [
+            "57 Mood Indigo",
+            "Small"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923536793893": {
+          "id": "54923536793893",
+          "title": "57 Mood Indigo / Medium",
+          "options": [
+            "57 Mood Indigo",
+            "Medium"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923536826661": {
+          "id": "54923536826661",
+          "title": "57 Mood Indigo / Large",
+          "options": [
+            "57 Mood Indigo",
+            "Large"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923536859429": {
+          "id": "54923536859429",
+          "title": "57 Mood Indigo / XL",
+          "options": [
+            "57 Mood Indigo",
+            "XL"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923536892197": {
+          "id": "54923536892197",
+          "title": "57 Mood Indigo / XXL",
+          "options": [
+            "57 Mood Indigo",
+            "XXL"
+          ],
+          "sku": "MFP41B-F26C",
+          "available": true,
+          "price": 1199900,
           "compare_at_price": null
         }
       },
@@ -38445,7 +39317,7 @@
             "Medium"
           ],
           "sku": "MCP09-S25C",
-          "available": true,
+          "available": false,
           "price": 649900,
           "compare_at_price": 1199900
         },
@@ -43479,7 +44351,7 @@
             "Medium"
           ],
           "sku": "MSW33-F26A",
-          "available": true,
+          "available": false,
           "price": 1799900,
           "compare_at_price": null
         },
@@ -43491,7 +44363,7 @@
             "Large"
           ],
           "sku": "MSW33-F26A",
-          "available": true,
+          "available": false,
           "price": 1799900,
           "compare_at_price": null
         },
@@ -43685,6 +44557,241 @@
           "sku": "MSW31-F26A",
           "available": true,
           "price": 1499900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "10880074449189": {
+      "id": "10880074449189",
+      "title": "Performance Oxford Bushirt",
+      "handle": "performance-oxford-bushirt",
+      "url": "https://giordanopk.com/products/performance-oxford-bushirt",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p><span>This Performance Oxford Bushirt is perfect for your wardrobe! Crafted from high-cotton content, it is comfortable and easy to wear all year round. The sophisticated embroidery on the chest adds style features without sacrificing a sense of formality - it is Relaxed Fit!<br><meta charset=\"utf-8\"> <br><br></span></p>",
+      "tags": [
+        "shirt",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/39-01SignatureWhite.webp?v=1797023373",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/39-01SignatureWhite_1.webp?v=1797023404",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/39-01SignatureWhite_2.webp?v=1797023404",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/39-01SignatureWhite_3.webp?v=1797023404",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/39-01SignatureWhite_4.webp?v=1797023404",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3923FrostyPine.webp?v=1797023433",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3923FrostyPine_1.webp?v=1797023497",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3923FrostyPine_2.webp?v=1797023497",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3923FrostyPine_3.webp?v=1797023497",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3923FrostyPine_4.webp?v=1797023498",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3927Newnavy.webp?v=1797023325",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3927Newnavy_1.webp?v=1797023362",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3927Newnavy_3.webp?v=1797023362",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3927Newnavy_4.webp?v=1797023362",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/3927Newnavy_5.webp?v=1797023362"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "27 New Navy",
+            "01 Signature White",
+            "23 Frosty Pine"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54923795824933": {
+          "id": "54923795824933",
+          "title": "27 New Navy / Small",
+          "options": [
+            "27 New Navy",
+            "Small"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923795857701": {
+          "id": "54923795857701",
+          "title": "27 New Navy / Medium",
+          "options": [
+            "27 New Navy",
+            "Medium"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": 1099900
+        },
+        "54923795890469": {
+          "id": "54923795890469",
+          "title": "27 New Navy / Large",
+          "options": [
+            "27 New Navy",
+            "Large"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": 1099900
+        },
+        "54923795923237": {
+          "id": "54923795923237",
+          "title": "27 New Navy / XL",
+          "options": [
+            "27 New Navy",
+            "XL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": 1099900
+        },
+        "54923795956005": {
+          "id": "54923795956005",
+          "title": "27 New Navy / XXL",
+          "options": [
+            "27 New Navy",
+            "XXL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": 1099900
+        },
+        "54923795988773": {
+          "id": "54923795988773",
+          "title": "01 Signature White / Small",
+          "options": [
+            "01 Signature White",
+            "Small"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923796021541": {
+          "id": "54923796021541",
+          "title": "01 Signature White / Medium",
+          "options": [
+            "01 Signature White",
+            "Medium"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923796054309": {
+          "id": "54923796054309",
+          "title": "01 Signature White / Large",
+          "options": [
+            "01 Signature White",
+            "Large"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923796087077": {
+          "id": "54923796087077",
+          "title": "01 Signature White / XL",
+          "options": [
+            "01 Signature White",
+            "XL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923796119845": {
+          "id": "54923796119845",
+          "title": "01 Signature White / XXL",
+          "options": [
+            "01 Signature White",
+            "XXL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923854446885": {
+          "id": "54923854446885",
+          "title": "23 Frosty Pine / Small",
+          "options": [
+            "23 Frosty Pine",
+            "Small"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923854479653": {
+          "id": "54923854479653",
+          "title": "23 Frosty Pine / Medium",
+          "options": [
+            "23 Frosty Pine",
+            "Medium"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923854512421": {
+          "id": "54923854512421",
+          "title": "23 Frosty Pine / Large",
+          "options": [
+            "23 Frosty Pine",
+            "Large"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923854545189": {
+          "id": "54923854545189",
+          "title": "23 Frosty Pine / XL",
+          "options": [
+            "23 Frosty Pine",
+            "XL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923854577957": {
+          "id": "54923854577957",
+          "title": "23 Frosty Pine / XXL",
+          "options": [
+            "23 Frosty Pine",
+            "XXL"
+          ],
+          "sku": "MFS20-F26C",
+          "available": true,
+          "price": 1199900,
           "compare_at_price": null
         }
       },
@@ -46561,6 +47668,7 @@
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-04.jpg?v=1793613529",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-05.jpg?v=1793613529",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-06.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/46VintageVelvet.webp?v=1797023078",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-1.webp?v=1793613593",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-2.webp?v=1793613593",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-3.webp?v=1793613593",
@@ -46569,6 +47677,10 @@
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_2.webp?v=1793613416",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_3.webp?v=1793613416",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_5.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_1.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_2.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_3.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_6.webp?v=1797023078",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_1.webp?v=1793613439",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_2.webp?v=1793613439",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_3.webp?v=1793613439",
@@ -46579,6 +47691,7 @@
           "name": "Color",
           "position": 1,
           "values": [
+            "46 Vintage Velvet",
             "01 Signature White",
             "09 Signature Black",
             "27 New Navy",
@@ -46601,6 +47714,66 @@
         }
       ],
       "variants": {
+        "54923775901989": {
+          "id": "54923775901989",
+          "title": "46 Vintage Velvet / Small",
+          "options": [
+            "46 Vintage Velvet",
+            "Small"
+          ],
+          "sku": "MFS14-F26C",
+          "available": true,
+          "price": 1299900,
+          "compare_at_price": null
+        },
+        "54923775934757": {
+          "id": "54923775934757",
+          "title": "46 Vintage Velvet / Medium",
+          "options": [
+            "46 Vintage Velvet",
+            "Medium"
+          ],
+          "sku": "MFS14-F26C",
+          "available": true,
+          "price": 1299900,
+          "compare_at_price": null
+        },
+        "54923775967525": {
+          "id": "54923775967525",
+          "title": "46 Vintage Velvet / Large",
+          "options": [
+            "46 Vintage Velvet",
+            "Large"
+          ],
+          "sku": "MFS14-F26C",
+          "available": true,
+          "price": 1299900,
+          "compare_at_price": null
+        },
+        "54923776000293": {
+          "id": "54923776000293",
+          "title": "46 Vintage Velvet / XL",
+          "options": [
+            "46 Vintage Velvet",
+            "XL"
+          ],
+          "sku": "MFS14-F26C",
+          "available": true,
+          "price": 1299900,
+          "compare_at_price": null
+        },
+        "54923776033061": {
+          "id": "54923776033061",
+          "title": "46 Vintage Velvet / XXL",
+          "options": [
+            "46 Vintage Velvet",
+            "XXL"
+          ],
+          "sku": "MFS14-F26C",
+          "available": true,
+          "price": 1299900,
+          "compare_at_price": null
+        },
         "54373147902245": {
           "id": "54373147902245",
           "title": "01 Signature White / Small",
@@ -46873,7 +48046,7 @@
             "Large"
           ],
           "sku": "MFS14-F26B",
-          "available": true,
+          "available": false,
           "price": 1299900,
           "compare_at_price": null
         },
@@ -51588,6 +52761,304 @@
       },
       "available": true
     },
+    "10878904041765": {
+      "id": "10878904041765",
+      "title": "Performance Polo With Small Lion Embroidery (Slim Fit)",
+      "handle": "performance-polo-with-small-lion-embroidery-slim-fit-2",
+      "url": "https://giordanopk.com/products/performance-polo-with-small-lion-embroidery-slim-fit-2",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<div id=\"shopify-block-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"shopify-block\">\n<div class=\"seo-inline-block\" id=\"SeoBlock-AbFRkb3M1VVlqU2RkW__text_cVWwqx\">\n<div class=\"seo-inline-wrapper\">\n<div id=\"TextWrapper-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"seo-text-content is-collapsed\">\n<div class=\"rte\">Upgrade your smart-casual essentials with this men’s slim-fit polo, crafted from premium cotton pique for a breathable, structured, and comfortable feel. Designed with a flat knit contrast collar and sleeve tipping, it adds a stylish edge to a classic silhouette. The subtle chest embroidery delivers a refined, premium touch. Perfect for daily wear, office-casual looks, or weekend outings.</div>\n</div>\n</div>\n</div>\n</div>\n<div>\n<ul>\n<li>100% Cotton</li>\n<li>Cotton Pique Fabric: Breathable and structured for all-day comfort.</li>\n<li>Slim Fit Design: Creates a clean, sharp, and modern silhouette.</li>\n<li>Contrast Flat Knit Collar: Adds elevated style and visual interest.</li>\n<li>Short Sleeve Style: Ideal for warm weather and casual versatility.</li>\n<li>Premium Embroidery: Refined chest detail enhances the polished look.</li>\n<li>Slim Fit</li>\n</ul>\n</div>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09signblack.avif?v=1796993683",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09signblack1.avif?v=1796993683",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09signblack2.avif?v=1796993683",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09signblack3.avif?v=1796993684",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09signblack4.avif?v=1796993684",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/26SignatureNavy_10.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/26SignatureNavy_12.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/26SignatureNavy_2_1ff30a50-3830-4c66-bf4e-75d4ea0a9430.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/26SignatureNavy_3.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/26SignatureNavy_4_770dce39-5e04-4dfb-a594-1ec159037fd8.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/42PureCashmere_11.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/42PureCashmere_3_55ab2640-6722-4628-8f5a-0b92eddf3fde.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/42PureCashmere_6_16d3c87b-9fb3-4699-9e64-cbeb658a5e8c.webp?v=1796993760",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/duskygreen-1.avif?v=1796993705",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/duskygreen-2.avif?v=1796993705",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/duskygreen-3.jpg?v=1796993705",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/duskygreen-4.avif?v=1796993705"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "09 Sign Black",
+            "20 Dusky Green",
+            "26 Sign Navy",
+            "42 Pure Cashmere"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54915995009317": {
+          "id": "54915995009317",
+          "title": "09 Sign Black / Small",
+          "options": [
+            "09 Sign Black",
+            "Small"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995042085": {
+          "id": "54915995042085",
+          "title": "09 Sign Black / Medium",
+          "options": [
+            "09 Sign Black",
+            "Medium"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995074853": {
+          "id": "54915995074853",
+          "title": "09 Sign Black / Large",
+          "options": [
+            "09 Sign Black",
+            "Large"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995107621": {
+          "id": "54915995107621",
+          "title": "09 Sign Black / XL",
+          "options": [
+            "09 Sign Black",
+            "XL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995140389": {
+          "id": "54915995140389",
+          "title": "09 Sign Black / XXL",
+          "options": [
+            "09 Sign Black",
+            "XXL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995173157": {
+          "id": "54915995173157",
+          "title": "20 Dusky Green / Small",
+          "options": [
+            "20 Dusky Green",
+            "Small"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995205925": {
+          "id": "54915995205925",
+          "title": "20 Dusky Green / Medium",
+          "options": [
+            "20 Dusky Green",
+            "Medium"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995238693": {
+          "id": "54915995238693",
+          "title": "20 Dusky Green / Large",
+          "options": [
+            "20 Dusky Green",
+            "Large"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995271461": {
+          "id": "54915995271461",
+          "title": "20 Dusky Green / XL",
+          "options": [
+            "20 Dusky Green",
+            "XL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995304229": {
+          "id": "54915995304229",
+          "title": "20 Dusky Green / XXL",
+          "options": [
+            "20 Dusky Green",
+            "XXL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995336997": {
+          "id": "54915995336997",
+          "title": "26 Sign Navy / Small",
+          "options": [
+            "26 Sign Navy",
+            "Small"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995369765": {
+          "id": "54915995369765",
+          "title": "26 Sign Navy / Medium",
+          "options": [
+            "26 Sign Navy",
+            "Medium"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995402533": {
+          "id": "54915995402533",
+          "title": "26 Sign Navy / Large",
+          "options": [
+            "26 Sign Navy",
+            "Large"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995435301": {
+          "id": "54915995435301",
+          "title": "26 Sign Navy / XL",
+          "options": [
+            "26 Sign Navy",
+            "XL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995468069": {
+          "id": "54915995468069",
+          "title": "26 Sign Navy / XXL",
+          "options": [
+            "26 Sign Navy",
+            "XXL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995500837": {
+          "id": "54915995500837",
+          "title": "42 Pure Cashmere / Small",
+          "options": [
+            "42 Pure Cashmere",
+            "Small"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995533605": {
+          "id": "54915995533605",
+          "title": "42 Pure Cashmere / Medium",
+          "options": [
+            "42 Pure Cashmere",
+            "Medium"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995566373": {
+          "id": "54915995566373",
+          "title": "42 Pure Cashmere / Large",
+          "options": [
+            "42 Pure Cashmere",
+            "Large"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995599141": {
+          "id": "54915995599141",
+          "title": "42 Pure Cashmere / XL",
+          "options": [
+            "42 Pure Cashmere",
+            "XL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        },
+        "54915995631909": {
+          "id": "54915995631909",
+          "title": "42 Pure Cashmere / XXL",
+          "options": [
+            "42 Pure Cashmere",
+            "XXL"
+          ],
+          "sku": "MBP02B-S26B",
+          "available": true,
+          "price": 1049900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "10702142210341": {
       "id": "10702142210341",
       "title": "Performance Round-Neck Viscose Pull Over",
@@ -52911,6 +54382,15 @@
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-3-690cc4db911ab.webp?v=1762444595",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-4-690cc4dc48d2f.webp?v=1762444596",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-5-690cc4dc73a2b.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-1.avif?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-2.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-3.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-4.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-1.avif?v=1797021275",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-2.jpg?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-3.jpg?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-4.avif?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/ancientwater.webp?v=1797021285",
         "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/blackwaffle.webp?v=1793774618"
       ],
       "options": [
@@ -52918,8 +54398,11 @@
           "name": "Color",
           "position": 1,
           "values": [
-            "09 Sign Black",
-            "02 Snow White"
+            "58 Shadow",
+            "64 Ancient Water",
+            "26 Signature Navy",
+            "02 Snow White",
+            "09 Sign Black"
           ]
         },
         {
@@ -52935,6 +54418,246 @@
         }
       ],
       "variants": {
+        "54923290444069": {
+          "id": "54923290444069",
+          "title": "58 Shadow / Small",
+          "options": [
+            "58 Shadow",
+            "Small"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290476837": {
+          "id": "54923290476837",
+          "title": "58 Shadow / Medium",
+          "options": [
+            "58 Shadow",
+            "Medium"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290509605": {
+          "id": "54923290509605",
+          "title": "58 Shadow / Large",
+          "options": [
+            "58 Shadow",
+            "Large"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290542373": {
+          "id": "54923290542373",
+          "title": "58 Shadow / XL",
+          "options": [
+            "58 Shadow",
+            "XL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290575141": {
+          "id": "54923290575141",
+          "title": "58 Shadow / XXL",
+          "options": [
+            "58 Shadow",
+            "XXL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290607909": {
+          "id": "54923290607909",
+          "title": "64 Ancient Water / Small",
+          "options": [
+            "64 Ancient Water",
+            "Small"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290640677": {
+          "id": "54923290640677",
+          "title": "64 Ancient Water / Medium",
+          "options": [
+            "64 Ancient Water",
+            "Medium"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290673445": {
+          "id": "54923290673445",
+          "title": "64 Ancient Water / Large",
+          "options": [
+            "64 Ancient Water",
+            "Large"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290706213": {
+          "id": "54923290706213",
+          "title": "64 Ancient Water / XL",
+          "options": [
+            "64 Ancient Water",
+            "XL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290738981": {
+          "id": "54923290738981",
+          "title": "64 Ancient Water / XXL",
+          "options": [
+            "64 Ancient Water",
+            "XXL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290771749": {
+          "id": "54923290771749",
+          "title": "26 Signature Navy / Small",
+          "options": [
+            "26 Signature Navy",
+            "Small"
+          ],
+          "sku": null,
+          "available": false,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290804517": {
+          "id": "54923290804517",
+          "title": "26 Signature Navy / Medium",
+          "options": [
+            "26 Signature Navy",
+            "Medium"
+          ],
+          "sku": null,
+          "available": false,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290837285": {
+          "id": "54923290837285",
+          "title": "26 Signature Navy / Large",
+          "options": [
+            "26 Signature Navy",
+            "Large"
+          ],
+          "sku": null,
+          "available": false,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290870053": {
+          "id": "54923290870053",
+          "title": "26 Signature Navy / XL",
+          "options": [
+            "26 Signature Navy",
+            "XL"
+          ],
+          "sku": null,
+          "available": false,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "54923290902821": {
+          "id": "54923290902821",
+          "title": "26 Signature Navy / XXL",
+          "options": [
+            "26 Signature Navy",
+            "XXL"
+          ],
+          "sku": null,
+          "available": false,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "53610848223525": {
+          "id": "53610848223525",
+          "title": "02 Snow White / Small",
+          "options": [
+            "02 Snow White",
+            "Small"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "53610848256293": {
+          "id": "53610848256293",
+          "title": "02 Snow White / Medium",
+          "options": [
+            "02 Snow White",
+            "Medium"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "53610848289061": {
+          "id": "53610848289061",
+          "title": "02 Snow White / Large",
+          "options": [
+            "02 Snow White",
+            "Large"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "53610848321829": {
+          "id": "53610848321829",
+          "title": "02 Snow White / XL",
+          "options": [
+            "02 Snow White",
+            "XL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
+        "53610848354597": {
+          "id": "53610848354597",
+          "title": "02 Snow White / XXL",
+          "options": [
+            "02 Snow White",
+            "XXL"
+          ],
+          "sku": "MBP17-F26C",
+          "available": true,
+          "price": 1199900,
+          "compare_at_price": null
+        },
         "53610848059685": {
           "id": "53610848059685",
           "title": "09 Sign Black / Small",
@@ -52988,66 +54711,6 @@
           "title": "09 Sign Black / XXL",
           "options": [
             "09 Sign Black",
-            "XXL"
-          ],
-          "sku": "MBP17B-S26B",
-          "available": true,
-          "price": 1199900,
-          "compare_at_price": null
-        },
-        "53610848223525": {
-          "id": "53610848223525",
-          "title": "02 Snow White / Small",
-          "options": [
-            "02 Snow White",
-            "Small"
-          ],
-          "sku": "MBP17B-S26B",
-          "available": true,
-          "price": 1199900,
-          "compare_at_price": null
-        },
-        "53610848256293": {
-          "id": "53610848256293",
-          "title": "02 Snow White / Medium",
-          "options": [
-            "02 Snow White",
-            "Medium"
-          ],
-          "sku": "MBP17B-S26B",
-          "available": true,
-          "price": 1199900,
-          "compare_at_price": null
-        },
-        "53610848289061": {
-          "id": "53610848289061",
-          "title": "02 Snow White / Large",
-          "options": [
-            "02 Snow White",
-            "Large"
-          ],
-          "sku": "MBP17B-S26B",
-          "available": true,
-          "price": 1199900,
-          "compare_at_price": null
-        },
-        "53610848321829": {
-          "id": "53610848321829",
-          "title": "02 Snow White / XL",
-          "options": [
-            "02 Snow White",
-            "XL"
-          ],
-          "sku": "MBP17B-S26B",
-          "available": true,
-          "price": 1199900,
-          "compare_at_price": null
-        },
-        "53610848354597": {
-          "id": "53610848354597",
-          "title": "02 Snow White / XXL",
-          "options": [
-            "02 Snow White",
             "XXL"
           ],
           "sku": "MBP17B-S26B",
@@ -55235,6 +56898,304 @@
         }
       },
       "available": false
+    },
+    "10879994757413": {
+      "id": "10879994757413",
+      "title": "Slim 3D Napoleon Embroidery Pique Polo",
+      "handle": "slim-3d-napoleon-embroidery-pique-polo",
+      "url": "https://giordanopk.com/products/slim-3d-napoleon-embroidery-pique-polo",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<p data-mce-fragment=\"1\">Introducing the 3D Napoleon Polo: a classic staple that offers short sleeves and ribbed cuffs with a modern twist. Featuring a unique, 3D Napoleon embroidery at the chest and number embroidery at the sleeve, along with button placket and a ribbed turn-down collar, this polo is sure to keep you looking sharp. Made from 97% Cotton 3% Lycra fabric, it comes in melange color fabric of 48% Cotton 48% Polyester 4% Lycra for a slim fit that is both comfortable and stylish.</p>",
+      "tags": [
+        "polo",
+        "top"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0101621080-01.webp?v=1797019611",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0101621080-02.webp?v=1797019611",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1054MochaBisque_1_253c61a9-f021-43db-a36e-4747799d1e56.webp?v=1797020285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1054MochaBisque_2_e5886b95-66ec-4d4e-b656-4fefef66572f.webp?v=1797020285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1054MochaBisque_4_e3cb0dc0-4ed9-407a-93ec-377953a9abe5.webp?v=1797020285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1054MochaBisque_5_ad229692-4773-4829-9c2d-695cb66d3a46.webp?v=1797020285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1054MochaBisque_e0e583a1-e3da-42ed-8fd2-20bd23a59837.webp?v=1797020285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1061UtilityGreen_1_5b0a1ebb-c802-4345-b4f2-a71132a226fd.webp?v=1797020433",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1061UtilityGreen_2_1c5b2413-81b9-480a-a4f7-46bb9cd63b77.webp?v=1797020434",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1061UtilityGreen_4_26562b32-67de-49de-8954-f01df27315a1.webp?v=1797020434",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1061UtilityGreen_5_e2255f7b-ac6b-4ac1-8c09-705a698ccbe6.webp?v=1797020433",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1061UtilityGreen_7361c3ca-29d6-4374-ab08-e811f35aac64.webp?v=1797020433",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1085DazzlingBlue_1.webp?v=1797020570",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1085DazzlingBlue_2.webp?v=1797020571",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1085DazzlingBlue_4.webp?v=1797020571",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/1085DazzlingBlue_5.webp?v=1797020570",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/85DazzlingBlue.webp?v=1797020570"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "54 Mocha Bisque",
+            "61 Utility Green",
+            "80 Signature Black",
+            "85 Dazzling Blue"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "54923089740069": {
+          "id": "54923089740069",
+          "title": "54 Mocha Bisque / Small",
+          "options": [
+            "54 Mocha Bisque",
+            "Small"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089772837": {
+          "id": "54923089772837",
+          "title": "54 Mocha Bisque / Medium",
+          "options": [
+            "54 Mocha Bisque",
+            "Medium"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089805605": {
+          "id": "54923089805605",
+          "title": "54 Mocha Bisque / Large",
+          "options": [
+            "54 Mocha Bisque",
+            "Large"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089838373": {
+          "id": "54923089838373",
+          "title": "54 Mocha Bisque / XL",
+          "options": [
+            "54 Mocha Bisque",
+            "XL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089871141": {
+          "id": "54923089871141",
+          "title": "54 Mocha Bisque / XXL",
+          "options": [
+            "54 Mocha Bisque",
+            "XXL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089903909": {
+          "id": "54923089903909",
+          "title": "61 Utility Green / Small",
+          "options": [
+            "61 Utility Green",
+            "Small"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089936677": {
+          "id": "54923089936677",
+          "title": "61 Utility Green / Medium",
+          "options": [
+            "61 Utility Green",
+            "Medium"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923089969445": {
+          "id": "54923089969445",
+          "title": "61 Utility Green / Large",
+          "options": [
+            "61 Utility Green",
+            "Large"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090002213": {
+          "id": "54923090002213",
+          "title": "61 Utility Green / XL",
+          "options": [
+            "61 Utility Green",
+            "XL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090034981": {
+          "id": "54923090034981",
+          "title": "61 Utility Green / XXL",
+          "options": [
+            "61 Utility Green",
+            "XXL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090067749": {
+          "id": "54923090067749",
+          "title": "80 Signature Black / Small",
+          "options": [
+            "80 Signature Black",
+            "Small"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090100517": {
+          "id": "54923090100517",
+          "title": "80 Signature Black / Medium",
+          "options": [
+            "80 Signature Black",
+            "Medium"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090133285": {
+          "id": "54923090133285",
+          "title": "80 Signature Black / Large",
+          "options": [
+            "80 Signature Black",
+            "Large"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090166053": {
+          "id": "54923090166053",
+          "title": "80 Signature Black / XL",
+          "options": [
+            "80 Signature Black",
+            "XL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923090198821": {
+          "id": "54923090198821",
+          "title": "80 Signature Black / XXL",
+          "options": [
+            "80 Signature Black",
+            "XXL"
+          ],
+          "sku": "MBP06-F26B",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923237556517": {
+          "id": "54923237556517",
+          "title": "85 Dazzling Blue / Small",
+          "options": [
+            "85 Dazzling Blue",
+            "Small"
+          ],
+          "sku": "MBP06-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923237589285": {
+          "id": "54923237589285",
+          "title": "85 Dazzling Blue / Medium",
+          "options": [
+            "85 Dazzling Blue",
+            "Medium"
+          ],
+          "sku": "MBP06-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923237622053": {
+          "id": "54923237622053",
+          "title": "85 Dazzling Blue / Large",
+          "options": [
+            "85 Dazzling Blue",
+            "Large"
+          ],
+          "sku": "MBP06-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923237654821": {
+          "id": "54923237654821",
+          "title": "85 Dazzling Blue / XL",
+          "options": [
+            "85 Dazzling Blue",
+            "XL"
+          ],
+          "sku": "MBP06-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        },
+        "54923237687589": {
+          "id": "54923237687589",
+          "title": "85 Dazzling Blue / XXL",
+          "options": [
+            "85 Dazzling Blue",
+            "XXL"
+          ],
+          "sku": "MBP06-F26C",
+          "available": true,
+          "price": 949900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
     },
     "10572339282213": {
       "id": "10572339282213",
@@ -65866,6 +67827,96 @@
       },
       "available": false
     },
+    "10878893621541": {
+      "id": "10878893621541",
+      "title": "Unisex Giordano Badge Cap",
+      "handle": "unisex-giordano-badge-cap",
+      "url": "https://giordanopk.com/products/unisex-giordano-badge-cap",
+      "vendor": "Giordano Pakistan",
+      "type": "",
+      "description": "<div id=\"shopify-block-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"shopify-block\">\n<div class=\"seo-inline-block\" id=\"SeoBlock-AbFRkb3M1VVlqU2RkW__text_cVWwqx\">\n<div class=\"seo-inline-wrapper\">\n<div id=\"TextWrapper-AbFRkb3M1VVlqU2RkW__text_cVWwqx\" class=\"seo-text-content is-collapsed\">\n<div class=\"rte\">\n<meta charset=\"utf-8\">\n<p>offers reliable sun protection and all-day breathable comfort. Featuring a structured design and highlighted by signature embroidery on the front panel, it adds an effortlessly stylish and sporty touch to your everyday wardrobe.</p>\n<ul>\n<li>Crafted from premium 100% cotton twill (285gm/m2) for breathable comfort and structural durability</li>\n<li>Features a robust woven construction (108x56, 16x10 yarn count) ensuring long-lasting shape retention</li>\n<li>Detailed with signature front embroidery for a classic, elevated aesthetic</li>\n<li>A versatile, everyday accessory ideal for sun protection and casual styling</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>",
+      "tags": [
+        "cap",
+        "essential"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0201SignatureWhite.webp?v=1796993025",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0201SignatureWhite_1_0c221956-0f47-415a-932c-4c75a14e0ac9.webp?v=1796993041",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0201SignatureWhite_2_e5266163-91c8-434a-9f9e-35f0f896f31c.webp?v=1796993041",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0201SignatureWhite_3_0eebf162-9b13-4099-9af5-c6fae6f26ac8.webp?v=1796993041",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0207Crockery.webp?v=1796993049",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0207Crockery_1.webp?v=1796993065",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0207Crockery_2.webp?v=1796993064",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0207Crockery_3.webp?v=1796993064",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0209SignatureBlack.webp?v=1796993072",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0209SignatureBlack_1.webp?v=1796993065",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0209SignatureBlack_2.webp?v=1796993064",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0209SignatureBlack_3.webp?v=1796993072",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0226SignatureNavy.webp?v=1796993081",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0226SignatureNavy_1_a05510e9-0466-488d-9109-2ffe670d283e.webp?v=1796993094",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0226SignatureNavy_2_8a035a11-3c8a-4ee2-9cb8-45aaa764c072.webp?v=1796993093",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0226SignatureNavy_3.webp?v=1796993093"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "01 Sign White",
+            "07 Crockery",
+            "09 Signature Black",
+            "26 Signature Navy"
+          ]
+        }
+      ],
+      "variants": {
+        "54915945070885": {
+          "id": "54915945070885",
+          "title": "01 Sign White",
+          "options": [
+            "01 Sign White"
+          ],
+          "sku": "ACP56-F26C",
+          "available": true,
+          "price": 479900,
+          "compare_at_price": null
+        },
+        "54915945103653": {
+          "id": "54915945103653",
+          "title": "07 Crockery",
+          "options": [
+            "07 Crockery"
+          ],
+          "sku": "ACP56-F26C",
+          "available": true,
+          "price": 479900,
+          "compare_at_price": null
+        },
+        "54915945136421": {
+          "id": "54915945136421",
+          "title": "09 Signature Black",
+          "options": [
+            "09 Signature Black"
+          ],
+          "sku": "ACP56-F26C",
+          "available": true,
+          "price": 479900,
+          "compare_at_price": null
+        },
+        "54915945169189": {
+          "id": "54915945169189",
+          "title": "26 Signature Navy",
+          "options": [
+            "26 Signature Navy"
+          ],
+          "sku": "ACP56-F26C",
+          "available": true,
+          "price": 479900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "10759340359973": {
       "id": "10759340359973",
       "title": "Unisex Giordano Signature Cap",
@@ -66029,7 +68080,7 @@
             "09 Signature Black"
           ],
           "sku": "ACP55-F26B",
-          "available": true,
+          "available": false,
           "price": 479900,
           "compare_at_price": null
         }

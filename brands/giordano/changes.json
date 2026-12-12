@@ -1,50 +1,848 @@
 {
-  "checked_at": "2026-12-11T11:20:21.992589+00:00",
+  "checked_at": "2026-12-12T11:24:12.336568+00:00",
   "baseline_created": false,
-  "product_count": 258,
-  "change_count": 6,
+  "product_count": 266,
+  "change_count": 83,
   "changes": [
     {
-      "product_id": "10443793727781",
-      "title": "Performance Polo With Small Lion Embroidery (Slim Fit)",
-      "url": "https://giordanopk.com/products/performance-polo-with-small-lion-embroidery-slim-fit?variant=53610494918949",
-      "kind": "Sold out",
-      "detail": "60 Medieval Blue / XXL"
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "09 (Sign Black)",
+            "71 L.Grey/D.Grey/Black",
+            "72 L.Blue/D.Blue/Navy"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "09 (Sign Black)",
+            "71 L.Grey/D.Grey/Black",
+            "72 L.Blue/D.Blue/Navy"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ]
     },
     {
-      "product_id": "10702124187941",
-      "title": "Half-Zipper Viscose Sweater",
-      "url": "https://giordanopk.com/products/half-zipper-viscose-sweater?variant=53989029708069",
-      "kind": "Sold out",
-      "detail": "27 New Navy / Large"
-    },
-    {
-      "product_id": "10703891595557",
-      "title": "Small Napoleon Polo",
-      "url": "https://giordanopk.com/products/small-napoleon-polo-3?variant=54002019762469",
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033950974245",
       "kind": "Back in stock",
-      "detail": "86 Grapemist / XXL"
+      "detail": "09 (Sign Black) / Small"
     },
     {
-      "product_id": "10703895265573",
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033950974245",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Small title: Small / 09 (Sign Black) → 09 (Sign Black) / Small"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033950974245",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Small options: ['Small', '09 (Sign Black)'] → ['09 (Sign Black)', 'Small']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951007013",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Small title: Small / 71 L.Grey/D.Grey/Black → 71 L.Grey/D.Grey/Black / Small"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951007013",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Small options: ['Small', '71 L.Grey/D.Grey/Black'] → ['71 L.Grey/D.Grey/Black', 'Small']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951039781",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Small title: Small / 72 L.Blue/D.Blue/Navy → 72 L.Blue/D.Blue/Navy / Small"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951039781",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Small options: ['Small', '72 L.Blue/D.Blue/Navy'] → ['72 L.Blue/D.Blue/Navy', 'Small']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951138085",
+      "kind": "Back in stock",
+      "detail": "09 (Sign Black) / Medium"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951138085",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Medium title: Medium / 09 (Sign Black) → 09 (Sign Black) / Medium"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951138085",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Medium options: ['Medium', '09 (Sign Black)'] → ['09 (Sign Black)', 'Medium']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951170853",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Medium title: Medium / 71 L.Grey/D.Grey/Black → 71 L.Grey/D.Grey/Black / Medium"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951170853",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Medium options: ['Medium', '71 L.Grey/D.Grey/Black'] → ['71 L.Grey/D.Grey/Black', 'Medium']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951203621",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Medium title: Medium / 72 L.Blue/D.Blue/Navy → 72 L.Blue/D.Blue/Navy / Medium"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951203621",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Medium options: ['Medium', '72 L.Blue/D.Blue/Navy'] → ['72 L.Blue/D.Blue/Navy', 'Medium']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951301925",
+      "kind": "Back in stock",
+      "detail": "09 (Sign Black) / Large"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951301925",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Large title: Large / 09 (Sign Black) → 09 (Sign Black) / Large"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951301925",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / Large options: ['Large', '09 (Sign Black)'] → ['09 (Sign Black)', 'Large']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951334693",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Large title: Large / 71 L.Grey/D.Grey/Black → 71 L.Grey/D.Grey/Black / Large"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951334693",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / Large options: ['Large', '71 L.Grey/D.Grey/Black'] → ['71 L.Grey/D.Grey/Black', 'Large']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951367461",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Large title: Large / 72 L.Blue/D.Blue/Navy → 72 L.Blue/D.Blue/Navy / Large"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951367461",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / Large options: ['Large', '72 L.Blue/D.Blue/Navy'] → ['72 L.Blue/D.Blue/Navy', 'Large']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951465765",
+      "kind": "Back in stock",
+      "detail": "09 (Sign Black) / XL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951465765",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / XL title: XL / 09 (Sign Black) → 09 (Sign Black) / XL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951465765",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / XL options: ['XL', '09 (Sign Black)'] → ['09 (Sign Black)', 'XL']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951498533",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / XL title: XL / 71 L.Grey/D.Grey/Black → 71 L.Grey/D.Grey/Black / XL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951498533",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / XL options: ['XL', '71 L.Grey/D.Grey/Black'] → ['71 L.Grey/D.Grey/Black', 'XL']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951531301",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / XL title: XL / 72 L.Blue/D.Blue/Navy → 72 L.Blue/D.Blue/Navy / XL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951531301",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / XL options: ['XL', '72 L.Blue/D.Blue/Navy'] → ['72 L.Blue/D.Blue/Navy', 'XL']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951629605",
+      "kind": "Back in stock",
+      "detail": "09 (Sign Black) / XXL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951629605",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / XXL title: XXL / 09 (Sign Black) → 09 (Sign Black) / XXL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951629605",
+      "kind": "Size/option updated",
+      "detail": "09 (Sign Black) / XXL options: ['XXL', '09 (Sign Black)'] → ['09 (Sign Black)', 'XXL']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951662373",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / XXL title: XXL / 71 L.Grey/D.Grey/Black → 71 L.Grey/D.Grey/Black / XXL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951662373",
+      "kind": "Size/option updated",
+      "detail": "71 L.Grey/D.Grey/Black / XXL options: ['XXL', '71 L.Grey/D.Grey/Black'] → ['71 L.Grey/D.Grey/Black', 'XXL']"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951695141",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / XXL title: XXL / 72 L.Blue/D.Blue/Navy → 72 L.Blue/D.Blue/Navy / XXL"
+    },
+    {
+      "product_id": "10360964546853",
+      "title": "3-Pack Modal Stretch Trunks",
+      "url": "https://giordanopk.com/products/3-pack-modal-stretch-trunks?variant=52033951695141",
+      "kind": "Size/option updated",
+      "detail": "72 L.Blue/D.Blue/Navy / XXL options: ['XXL', '72 L.Blue/D.Blue/Navy'] → ['72 L.Blue/D.Blue/Navy', 'XXL']"
+    },
+    {
+      "product_id": "10362179191077",
+      "title": "3-Pack Modal Briefs",
+      "url": "https://giordanopk.com/products/3-pack-modal-briefs?variant=52037199003941",
+      "kind": "Sold out",
+      "detail": "Medium / 09 Sign Black"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-1-690cc4d78f4f4_b4099963-f336-4c24-bcef-3119f3482b74.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-2-690cc4d7def34_2f14d0c0-d9ff-4ebc-98dd-7bedba64fa85.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-3-690cc4d8b6fc6_788fea41-a73a-4bed-9edd-f2d05e7dd245.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-4-690cc4d9840aa_a62276ab-76b6-4d0a-ad38-51e822b4dcf3.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-5-690cc4d9c033f_5215ddcf-2c3a-43f9-9967-5660151f135c.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02snowwhite-waffle.webp?v=1793774705",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-1-690cc4da63cbc.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-2-690cc4db2067a.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-3-690cc4db911ab.webp?v=1762444595",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-4-690cc4dc48d2f.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-5-690cc4dc73a2b.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/blackwaffle.webp?v=1793774618"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-1-690cc4d78f4f4_b4099963-f336-4c24-bcef-3119f3482b74.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-2-690cc4d7def34_2f14d0c0-d9ff-4ebc-98dd-7bedba64fa85.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-3-690cc4d8b6fc6_788fea41-a73a-4bed-9edd-f2d05e7dd245.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-4-690cc4d9840aa_a62276ab-76b6-4d0a-ad38-51e822b4dcf3.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02-snow-white-5-690cc4d9c033f_5215ddcf-2c3a-43f9-9967-5660151f135c.webp?v=1762444673",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/02snowwhite-waffle.webp?v=1793774705",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-1-690cc4da63cbc.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-2-690cc4db2067a.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-3-690cc4db911ab.webp?v=1762444595",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-4-690cc4dc48d2f.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/09-sign-black-5-690cc4dc73a2b.webp?v=1762444596",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-1.avif?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-2.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-3.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629558-4.jpg?v=1797021202",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-1.avif?v=1797021275",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-2.jpg?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-3.jpg?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/101629564-4.avif?v=1797021274",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/ancientwater.webp?v=1797021285",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/blackwaffle.webp?v=1793774618"
+      ]
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "09 Sign Black",
+            "02 Snow White"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "58 Shadow",
+            "64 Ancient Water",
+            "26 Signature Navy",
+            "02 Snow White",
+            "09 Sign Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=53610848223525",
+      "kind": "Size/option updated",
+      "detail": "02 Snow White / Small sku: MBP17B-S26B → MBP17-F26C"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=53610848256293",
+      "kind": "Size/option updated",
+      "detail": "02 Snow White / Medium sku: MBP17B-S26B → MBP17-F26C"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=53610848289061",
+      "kind": "Size/option updated",
+      "detail": "02 Snow White / Large sku: MBP17B-S26B → MBP17-F26C"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=53610848321829",
+      "kind": "Size/option updated",
+      "detail": "02 Snow White / XL sku: MBP17B-S26B → MBP17-F26C"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=53610848354597",
+      "kind": "Size/option updated",
+      "detail": "02 Snow White / XXL sku: MBP17B-S26B → MBP17-F26C"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290444069",
+      "kind": "Size/option added",
+      "detail": "58 Shadow / Small: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290476837",
+      "kind": "Size/option added",
+      "detail": "58 Shadow / Medium: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290509605",
+      "kind": "Size/option added",
+      "detail": "58 Shadow / Large: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290542373",
+      "kind": "Size/option added",
+      "detail": "58 Shadow / XL: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290575141",
+      "kind": "Size/option added",
+      "detail": "58 Shadow / XXL: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290607909",
+      "kind": "Size/option added",
+      "detail": "64 Ancient Water / Small: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290640677",
+      "kind": "Size/option added",
+      "detail": "64 Ancient Water / Medium: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290673445",
+      "kind": "Size/option added",
+      "detail": "64 Ancient Water / Large: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290706213",
+      "kind": "Size/option added",
+      "detail": "64 Ancient Water / XL: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290738981",
+      "kind": "Size/option added",
+      "detail": "64 Ancient Water / XXL: Available, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290771749",
+      "kind": "Size/option added",
+      "detail": "26 Signature Navy / Small: Unavailable, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290804517",
+      "kind": "Size/option added",
+      "detail": "26 Signature Navy / Medium: Unavailable, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290837285",
+      "kind": "Size/option added",
+      "detail": "26 Signature Navy / Large: Unavailable, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290870053",
+      "kind": "Size/option added",
+      "detail": "26 Signature Navy / XL: Unavailable, PKR 11,999.00"
+    },
+    {
+      "product_id": "10630121816357",
+      "title": "Premium Stretch Waffle Polo",
+      "url": "https://giordanopk.com/products/premium-stretch-waffle-polo-1?variant=54923290902821",
+      "kind": "Size/option added",
+      "detail": "26 Signature Navy / XXL: Unavailable, PKR 11,999.00"
+    },
+    {
+      "product_id": "10702160298277",
+      "title": "Full-Zip Fleece Jacket",
+      "url": "https://giordanopk.com/products/full-zip-fleece-jacket?variant=53989525422373",
+      "kind": "Sold out",
+      "detail": "09 Signature Black / Small"
+    },
+    {
+      "product_id": "10702167507237",
+      "title": "Performance Cable Knit Crew Neck Sweater",
+      "url": "https://giordanopk.com/products/cable-knit?variant=53989613207845",
+      "kind": "Sold out",
+      "detail": "03 Milk White / Medium"
+    },
+    {
+      "product_id": "10702167507237",
+      "title": "Performance Cable Knit Crew Neck Sweater",
+      "url": "https://giordanopk.com/products/cable-knit?variant=53989613240613",
+      "kind": "Sold out",
+      "detail": "03 Milk White / Large"
+    },
+    {
+      "product_id": "10702443643173",
+      "title": "Classic Bomber Jacket",
+      "url": "https://giordanopk.com/products/classic-bomber-jacket?variant=53992540406053",
+      "kind": "Sold out",
+      "detail": "09 Signature Black / Large"
+    },
+    {
+      "product_id": "10703683387685",
+      "title": "Air Double Knit Jogger Pants",
+      "url": "https://giordanopk.com/products/air-double-knit-jogger-pants-1?variant=54001328259365",
+      "kind": "Sold out",
+      "detail": "14 Light Grey / Small"
+    },
+    {
+      "product_id": "10703886975269",
+      "title": "3D Lion Polo (Exclusive)",
+      "url": "https://giordanopk.com/products/3d-lion-polo-exclusive-5?variant=54001975853349",
+      "kind": "Sold out",
+      "detail": "80 Sign White / Medium"
+    },
+    {
+      "product_id": "10733116227877",
       "title": "Liquid Touch Polo (Premium Cotton)",
-      "url": "https://giordanopk.com/products/liquid-touch-polo-premium-cotton-5?variant=54002053939493",
+      "url": "https://giordanopk.com/products/liquid-touch-polo-premium-cotton-6?variant=54201015435557",
       "kind": "Sold out",
-      "detail": "10 Atom / XXL"
+      "detail": "30 Colony Blue / Medium"
     },
     {
-      "product_id": "8356407378213",
-      "title": "Performance Polo",
-      "url": "https://giordanopk.com/products/performance-polo?variant=52033867743525",
-      "kind": "Back in stock",
-      "detail": "66 Etherea / Large"
+      "product_id": "10759206273317",
+      "title": "Unisex GRDN Atheletic Cap",
+      "url": "https://giordanopk.com/products/unisex-grdn-atheletic-cap?variant=54357269414181",
+      "kind": "Sold out",
+      "detail": "09 Signature Black"
     },
     {
-      "product_id": "9538255356197",
-      "title": "WWS Polo",
-      "url": "https://giordanopk.com/products/wws-polo?variant=49350857163045",
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-01.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-02.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-03.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-04.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-05.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-06.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-01.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-02.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-03.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-04.jpg?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-05.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364-1.webp?v=1794459197",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364-2.jpg?v=1794459198",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364_3.jpg?v=1794459198",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364_4.webp?v=1794459197",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-01.webp?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-02.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-03.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-04.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-05.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-06.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-1.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-2.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-3.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-4.webp?v=1793613594",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_1.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_2.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_3.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_5.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_1.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_2.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_3.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_4.webp?v=1793613439"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-01.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-02.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-03.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-04.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-05.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609301-06.webp?v=1793613377",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-01.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-02.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-03.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-04.jpg?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609327-05.webp?v=1793613429",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364-1.webp?v=1794459197",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364-2.jpg?v=1794459198",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364_3.jpg?v=1794459198",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609364_4.webp?v=1794459197",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-01.webp?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-02.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-03.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-04.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-05.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/0104609386-06.jpg?v=1793613529",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/46VintageVelvet.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-1.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-2.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-3.webp?v=1793613593",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/87-4.webp?v=1793613594",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_1.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_2.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_3.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9309SignatureBlack_5.webp?v=1793613416",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_1.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_2.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_3.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9346VintageVelvet_6.webp?v=1797023078",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_1.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_2.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_3.webp?v=1793613439",
+        "https://cdn.shopify.com/s/files/1/0768/3076/9445/files/9359SaltwaterSlide_4.webp?v=1793613439"
+      ]
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "01 Signature White",
+            "09 Signature Black",
+            "27 New Navy",
+            "59 Saltwater Slide",
+            "64 Ancient Water",
+            "86 White x Navy x Green",
+            "87 White x Navy x Red"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "46 Vintage Velvet",
+            "01 Signature White",
+            "09 Signature Black",
+            "27 New Navy",
+            "59 Saltwater Slide",
+            "64 Ancient Water",
+            "86 White x Navy x Green",
+            "87 White x Navy x Red"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54373149999397",
       "kind": "Sold out",
-      "detail": "XL / 07 Hauted Red"
+      "detail": "64 Ancient Water / Large"
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54923775901989",
+      "kind": "Size/option added",
+      "detail": "46 Vintage Velvet / Small: Available, PKR 12,999.00"
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54923775934757",
+      "kind": "Size/option added",
+      "detail": "46 Vintage Velvet / Medium: Available, PKR 12,999.00"
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54923775967525",
+      "kind": "Size/option added",
+      "detail": "46 Vintage Velvet / Large: Available, PKR 12,999.00"
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54923776000293",
+      "kind": "Size/option added",
+      "detail": "46 Vintage Velvet / XL: Available, PKR 12,999.00"
+    },
+    {
+      "product_id": "10764999229733",
+      "title": "Performance Oxford Shirt (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-oxford-shirt-slim-fit-5?variant=54923776033061",
+      "kind": "Size/option added",
+      "detail": "46 Vintage Velvet / XXL: Available, PKR 12,999.00"
+    },
+    {
+      "product_id": "10878893621541",
+      "title": "Unisex Giordano Badge Cap",
+      "url": "https://giordanopk.com/products/unisex-giordano-badge-cap",
+      "kind": "New product",
+      "detail": "Price: PKR 4,799.00; available sizes/options: 01 Sign White, 07 Crockery, 09 Signature Black, 26 Signature Navy"
+    },
+    {
+      "product_id": "10878904041765",
+      "title": "Performance Polo With Small Lion Embroidery (Slim Fit)",
+      "url": "https://giordanopk.com/products/performance-polo-with-small-lion-embroidery-slim-fit-2",
+      "kind": "New product",
+      "detail": "Price: PKR 10,499.00; available sizes/options: 09 Sign Black / Small, 09 Sign Black / Medium, 09 Sign Black / Large, 09 Sign Black / XL, 09 Sign Black / XXL, 20 Dusky Green / Small, 20 Dusky Green / Medium, 20 Dusky Green / Large, 20 Dusky Green / XL, 20 Dusky Green / XXL, 26 Sign Navy / Small, 26 Sign Navy / Medium, 26 Sign Navy / Large, 26 Sign Navy / XL, 26 Sign Navy / XXL, 42 Pure Cashmere / Small, 42 Pure Cashmere / Medium, 42 Pure Cashmere / Large, 42 Pure Cashmere / XL, 42 Pure Cashmere / XXL"
+    },
+    {
+      "product_id": "10878941987109",
+      "title": "3D Lion Embroidery Lycra Pique Polo",
+      "url": "https://giordanopk.com/products/3d-lion-embroidery-lycra-pique-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 9,499.00; available sizes/options: 56 Amber Gold / Small, 56 Amber Gold / Medium, 56 Amber Gold / Large, 56 Amber Gold / XL, 56 Amber Gold / XXL, 23 Frosty Pine / Small, 23 Frosty Pine / Medium, 23 Frosty Pine / Large, 23 Frosty Pine / XL, 23 Frosty Pine / XXL, 71 Delphinium Blue / Small, 71 Delphinium Blue / Medium, 71 Delphinium Blue / Large, 71 Delphinium Blue / XL, 71 Delphinium Blue / XXL, 87 Haute Red / Small, 87 Haute Red / Medium, 87 Haute Red / Large, 87 Haute Red / XL, 87 Haute Red / XXL, 80 Sign Black / Small, 80 Sign Black / Medium, 80 Sign Black / Large, 80 Sign Black / XL, 80 Sign Black / XXL"
+    },
+    {
+      "product_id": "10879994757413",
+      "title": "Slim 3D Napoleon Embroidery Pique Polo",
+      "url": "https://giordanopk.com/products/slim-3d-napoleon-embroidery-pique-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 9,499.00; available sizes/options: 54 Mocha Bisque / Small, 54 Mocha Bisque / Medium, 54 Mocha Bisque / Large, 54 Mocha Bisque / XL, 54 Mocha Bisque / XXL, 61 Utility Green / Small, 61 Utility Green / Medium, 61 Utility Green / Large, 61 Utility Green / XL, 61 Utility Green / XXL, 80 Signature Black / Small, 80 Signature Black / Medium, 80 Signature Black / Large, 80 Signature Black / XL, 80 Signature Black / XXL, 85 Dazzling Blue / Small, 85 Dazzling Blue / Medium, 85 Dazzling Blue / Large, 85 Dazzling Blue / XL, 85 Dazzling Blue / XXL"
+    },
+    {
+      "product_id": "10880048791845",
+      "title": "Heritage Crest Woven Collar Regular Polo",
+      "url": "https://giordanopk.com/products/heritage-crest-woven-collar-regular-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 11,999.00; available sizes/options: 80 Melange Mid Indigo / Small, 80 Melange Mid Indigo / Medium, 80 Melange Mid Indigo / Large, 80 Melange Mid Indigo / XL, 80 Melange Mid Indigo / XXL, 01 Sign White / Small, 01 Sign White / Medium, 01 Sign White / Large, 01 Sign White / XL, 01 Sign White / XXL, 57 Mood Indigo / Small, 57 Mood Indigo / Medium, 57 Mood Indigo / Large, 57 Mood Indigo / XL, 57 Mood Indigo / XXL"
+    },
+    {
+      "product_id": "10880063504677",
+      "title": "G All-Over-Print Polo",
+      "url": "https://giordanopk.com/products/g-all-over-print-polo-1",
+      "kind": "New product",
+      "detail": "Price: PKR 11,999.00; available sizes/options: 01 Sign White / Small, 01 Sign White / Medium, 01 Sign White / Large, 01 Sign White / XL, 01 Sign White / XXL"
+    },
+    {
+      "product_id": "10880068452645",
+      "title": "GRDN Polo",
+      "url": "https://giordanopk.com/products/grdn-polo",
+      "kind": "New product",
+      "detail": "Price: PKR 11,999.00; available sizes/options: 61 Utility Green / Small, 61 Utility Green / Medium, 61 Utility Green / Large, 61 Utility Green / XL, 61 Utility Green / XXL, 01 Sign White / Small, 01 Sign White / Medium, 01 Sign White / Large, 01 Sign White / XL, 01 Sign White / XXL"
+    },
+    {
+      "product_id": "10880074449189",
+      "title": "Performance Oxford Bushirt",
+      "url": "https://giordanopk.com/products/performance-oxford-bushirt",
+      "kind": "New product",
+      "detail": "Price: PKR 11,999.00; available sizes/options: 27 New Navy / Small, 27 New Navy / Medium, 27 New Navy / Large, 27 New Navy / XL, 27 New Navy / XXL, 01 Signature White / Small, 01 Signature White / Medium, 01 Signature White / Large, 01 Signature White / XL, 01 Signature White / XXL, 23 Frosty Pine / Small, 23 Frosty Pine / Medium, 23 Frosty Pine / Large, 23 Frosty Pine / XL, 23 Frosty Pine / XXL"
     }
   ]
 }
