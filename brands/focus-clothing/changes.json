@@ -1,64 +1,171 @@
 {
-  "checked_at": "2026-12-12T11:26:12.485254+00:00",
+  "checked_at": "2026-12-13T10:07:52.610679+00:00",
   "baseline_created": false,
-  "product_count": 471,
-  "change_count": 8,
+  "product_count": 477,
+  "change_count": 17,
   "changes": [
     {
-      "product_id": "15266732277978",
-      "title": "Gray Side-Stripe Track Pants",
-      "url": "https://focusclothing.pk/products/mens-gray-side-stripe-track-pants?variant=67521130856666",
-      "kind": "Sold out",
-      "detail": "Light gray / XL"
-    },
-    {
-      "product_id": "15402005496026",
-      "title": "Midnight Navy Paisley Necktie",
-      "url": "https://focusclothing.pk/products/midnight-navy-paisley-necktie?variant=69186079719642",
+      "product_id": "15274461135066",
+      "title": "Olive Green Long Sleeve Henley",
+      "url": "https://focusclothing.pk/products/mens-dark-brown-long-sleeve-henley-shirt?variant=69185539801306",
       "kind": "Price increased",
-      "detail": "Navy: PKR 0.00 → PKR 2,695.00"
+      "detail": "Dark Brown / 2XL: PKR 0.00 → PKR 4,016.65"
     },
     {
-      "product_id": "15402005496026",
-      "title": "Midnight Navy Paisley Necktie",
-      "url": "https://focusclothing.pk/products/midnight-navy-paisley-necktie?variant=69186079719642",
-      "kind": "Size/option updated",
-      "detail": "Navy sku: None → ATE2601-00S-00C"
+      "product_id": "15274527490266",
+      "title": "Maroon Dress Shirt",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Maroon"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "14.5",
+            "15",
+            "15.5",
+            "16",
+            "16.5",
+            "17"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Maroon"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "14.5",
+            "15",
+            "15.5",
+            "16",
+            "16.5",
+            "17",
+            "17.5"
+          ]
+        }
+      ]
     },
     {
-      "product_id": "15406993572058",
-      "title": "Charcoal V-Neck Sweater Vest",
-      "url": "https://focusclothing.pk/products/charcoal-v-neck-sweater-vest?variant=69188357193946",
-      "kind": "Back in stock",
-      "detail": "Charcoal / M"
-    },
-    {
-      "product_id": "8695066788058",
-      "title": "Slim Fit Dark Blue Denim Pant",
-      "url": "https://focusclothing.pk/products/dark-blue-denim-pant?variant=45895876444378",
+      "product_id": "15274527490266",
+      "title": "Maroon Dress Shirt",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=67563217584346",
       "kind": "Sold out",
-      "detail": "Navy / 32 / Slim"
+      "detail": "Maroon / 16"
     },
     {
-      "product_id": "8775517077722",
-      "title": "Light Pink Dress Shirt",
-      "url": "https://focusclothing.pk/products/light-pink-dress-shirt?variant=46154622894298",
-      "kind": "Sold out",
-      "detail": "Light pink / 16"
+      "product_id": "15274527490266",
+      "title": "Maroon Dress Shirt",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=69351942389978",
+      "kind": "Size/option added",
+      "detail": "Maroon / 17.5: Unavailable, PKR 2,799.50"
     },
     {
-      "product_id": "9233476387034",
-      "title": "Cream Dress Shirt",
-      "url": "https://focusclothing.pk/products/dress-shirt-15?variant=47789038600410",
-      "kind": "Sold out",
-      "detail": "Cream / 17"
+      "product_id": "15281139843290",
+      "title": "Olive Grey Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-olive-grey-crewneck-graphic-sweatshirt?variant=69096280490202",
+      "kind": "Price increased",
+      "detail": "Light Brown / 2XL: PKR 0.00 → PKR 3,346.65"
     },
     {
-      "product_id": "9399395713242",
-      "title": "Off White Cotton Trouser",
-      "url": "https://focusclothing.pk/products/cream-cotton-trouser?variant=48233574531290",
+      "product_id": "15304582463706",
+      "title": "Unisex Stone Grey Quarter Zip Hoodie",
+      "url": "https://focusclothing.pk/products/focus-unisex-stone-grey-half-zip-pullover-hoodie?variant=69096263221466",
+      "kind": "Price increased",
+      "detail": "Gray / 2XL: PKR 0.00 → PKR 4,686.65"
+    },
+    {
+      "product_id": "15335371866330",
+      "title": "Brown Ribbed Quarter-Zip Hoodie",
+      "url": "https://focusclothing.pk/products/brown-ribbed-quarter-zip-hoodie?variant=69096246739162",
+      "kind": "Price increased",
+      "detail": "Brown / 2XL: PKR 0.00 → PKR 4,016.65"
+    },
+    {
+      "product_id": "15350504784090",
+      "title": "Men's Burgundy Graphic Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-burgundy-graphic-sweatshirt?variant=69185525711066",
+      "kind": "Price increased",
+      "detail": "Maroon / 2XL: PKR 0.00 → PKR 3,681.65"
+    },
+    {
+      "product_id": "15355336523994",
+      "title": "Forest Green Full-Zip Hoodie for Men",
+      "url": "https://focusclothing.pk/products/forest-green-full-zip-hoodie-for-men?variant=69096251916506",
+      "kind": "Price increased",
+      "detail": "Green / 2XL: PKR 0.00 → PKR 4,686.65"
+    },
+    {
+      "product_id": "15378061230298",
+      "title": "Mocha Brown Zip-Up Hoodie",
+      "url": "https://focusclothing.pk/products/mocha-brown-zip-up-hoodie?variant=69096255717594",
+      "kind": "Price increased",
+      "detail": "Brown / 2XL: PKR 0.00 → PKR 4,686.65"
+    },
+    {
+      "product_id": "15401992421594",
+      "title": "Men's Burgundy Geometric Tie Set",
+      "url": "https://focusclothing.pk/products/mens-burgundy-geometric-tie-set?variant=69184286752986",
       "kind": "Sold out",
-      "detail": "Cream / 2XL"
+      "detail": "Burgundy"
+    },
+    {
+      "product_id": "15447572578522",
+      "title": "Beige Dress Shirt",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-3",
+      "kind": "New product",
+      "detail": "Price: PKR 2,799.50; available sizes/options: Beige / 14.5, Beige / 15, Beige / 15.5, Beige / 16, Beige / 16.5, Beige / 17, Beige / 17.5"
+    },
+    {
+      "product_id": "15448523899098",
+      "title": "Navy Dress Pant",
+      "url": "https://focusclothing.pk/products/new-navy-dress-pant",
+      "kind": "New product",
+      "detail": "Price: PKR 5,246.25; available sizes/options: Navy / 32, Navy / 33, Navy / 34, Navy / 36, Navy / 38, Navy / 40"
+    },
+    {
+      "product_id": "15448593400026",
+      "title": "Light Brown Dress pant",
+      "url": "https://focusclothing.pk/products/light-brown-dress-pant",
+      "kind": "New product",
+      "detail": "Price: PKR 5,246.25; available sizes/options: Light Brown / 32, Light Brown / 33, Light Brown / 34, Light Brown / 36, Light Brown / 38, Light Brown / 40"
+    },
+    {
+      "product_id": "15448823365850",
+      "title": "Mouse Grey Dress pant",
+      "url": "https://focusclothing.pk/products/mouse-grey-dress-pant",
+      "kind": "New product",
+      "detail": "Price: PKR 5,246.25; available sizes/options: Mouse / 32, Mouse / 33, Mouse / 34, Mouse / 36, Mouse / 38, Mouse / 40"
+    },
+    {
+      "product_id": "15448870650074",
+      "title": "Black Dress Pant",
+      "url": "https://focusclothing.pk/products/new-black-dress-pant",
+      "kind": "New product",
+      "detail": "Price: PKR 5,246.25; available sizes/options: BLACK / 32, BLACK / 33, BLACK / 34, BLACK / 36, BLACK / 38, BLACK / 40"
+    },
+    {
+      "product_id": "15448919802074",
+      "title": "Brown Dress Pant",
+      "url": "https://focusclothing.pk/products/men-dress-pant-4",
+      "kind": "New product",
+      "detail": "Price: PKR 5,246.25; available sizes/options: Brown / 32, Brown / 33, Brown / 34, Brown / 36, Brown / 38, Brown / 40"
     }
   ]
 }
