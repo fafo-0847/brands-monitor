@@ -3,7 +3,7 @@
   "source": "https://groovypakistan.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-12T09:55:20.156821+00:00",
+  "checked_at": "2026-12-13T08:36:48.773150+00:00",
   "products": {
     "8989896114412": {
       "id": "8989896114412",
@@ -359,7 +359,7 @@
             "L"
           ],
           "sku": "GH037-L",
-          "available": true,
+          "available": false,
           "price": 320000,
           "compare_at_price": null
         },
@@ -3092,8 +3092,8 @@
           ],
           "sku": "GO004-S",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         },
         "68032070648044": {
           "id": "68032070648044",
@@ -3104,8 +3104,8 @@
           ],
           "sku": "GO004-M",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         },
         "68032070680812": {
           "id": "68032070680812",
@@ -3116,8 +3116,8 @@
           ],
           "sku": "GO004-L",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         },
         "68032070713580": {
           "id": "68032070713580",
@@ -3128,8 +3128,8 @@
           ],
           "sku": "GO004-XL",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         }
       },
       "available": true
@@ -3291,7 +3291,7 @@
             "ACID WASHED"
           ],
           "sku": "GH061-M",
-          "available": true,
+          "available": false,
           "price": 380000,
           "compare_at_price": null
         },
@@ -3320,7 +3320,7 @@
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7728774807788": {
       "id": "7728774807788",
@@ -5331,8 +5331,8 @@
           ],
           "sku": "GSW002-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031992168684": {
           "id": "68031992168684",
@@ -5343,8 +5343,8 @@
           ],
           "sku": "GSW002-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031992201452": {
           "id": "68031992201452",
@@ -5355,8 +5355,8 @@
           ],
           "sku": "GSW002-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031992234220": {
           "id": "68031992234220",
@@ -5367,8 +5367,8 @@
           ],
           "sku": "GSW002-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -5450,7 +5450,7 @@
             "L"
           ],
           "sku": "GHZ023-L",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -6360,8 +6360,8 @@
           ],
           "sku": "GSW001-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 549000,
+          "compare_at_price": 699900
         },
         "68031982076140": {
           "id": "68031982076140",
@@ -6372,8 +6372,8 @@
           ],
           "sku": "GSW001-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 549000,
+          "compare_at_price": 699900
         },
         "68031982108908": {
           "id": "68031982108908",
@@ -6384,8 +6384,8 @@
           ],
           "sku": "GSW001-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 549000,
+          "compare_at_price": 699900
         },
         "68031982141676": {
           "id": "68031982141676",
@@ -6396,8 +6396,8 @@
           ],
           "sku": "GSW001-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 549000,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -9009,7 +9009,7 @@
             "S"
           ],
           "sku": "GH053-S",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -10001,7 +10001,7 @@
             "M"
           ],
           "sku": "GST082-M",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -14273,8 +14273,8 @@
           ],
           "sku": "GSW003-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031999312108": {
           "id": "68031999312108",
@@ -14285,8 +14285,8 @@
           ],
           "sku": "GSW003-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031999344876": {
           "id": "68031999344876",
@@ -14297,8 +14297,8 @@
           ],
           "sku": "GSW003-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68031999377644": {
           "id": "68031999377644",
@@ -14309,8 +14309,8 @@
           ],
           "sku": "GSW003-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -14678,7 +14678,7 @@
             "Dusty Olive"
           ],
           "sku": "GH062-S",
-          "available": true,
+          "available": false,
           "price": 380000,
           "compare_at_price": null
         },
@@ -14702,7 +14702,7 @@
             "Dusty Olive"
           ],
           "sku": "GH062-L",
-          "available": true,
+          "available": false,
           "price": 380000,
           "compare_at_price": null
         },
@@ -14719,7 +14719,7 @@
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8757223162092": {
       "id": "8757223162092",
@@ -16772,7 +16772,7 @@
             "Chalk"
           ],
           "sku": "GST026-M",
-          "available": false,
+          "available": true,
           "price": 260000,
           "compare_at_price": null
         },
@@ -16801,7 +16801,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8894216470764": {
       "id": "8894216470764",
@@ -24544,7 +24544,7 @@
             "M"
           ],
           "sku": "GC008-M",
-          "available": true,
+          "available": false,
           "price": 299000,
           "compare_at_price": 299900
         },
@@ -24660,7 +24660,7 @@
             "M"
           ],
           "sku": "GC007-M",
-          "available": true,
+          "available": false,
           "price": 299000,
           "compare_at_price": 299900
         },
@@ -24732,7 +24732,7 @@
             "S"
           ],
           "sku": "GH006-S",
-          "available": true,
+          "available": false,
           "price": 320000,
           "compare_at_price": null
         },
@@ -27222,7 +27222,7 @@
             "S"
           ],
           "sku": "GST047-S",
-          "available": true,
+          "available": false,
           "price": 279200,
           "compare_at_price": 349000
         },
@@ -27418,8 +27418,8 @@
           ],
           "sku": "GO007-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 599900,
+          "compare_at_price": 699900
         },
         "68032167313644": {
           "id": "68032167313644",
@@ -27430,8 +27430,8 @@
           ],
           "sku": "GO007-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 599900,
+          "compare_at_price": 699900
         },
         "68032167346412": {
           "id": "68032167346412",
@@ -27442,8 +27442,8 @@
           ],
           "sku": "GO007-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 599900,
+          "compare_at_price": 699900
         },
         "68032167379180": {
           "id": "68032167379180",
@@ -27454,8 +27454,8 @@
           ],
           "sku": "GO007-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 599900,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -28711,7 +28711,7 @@
             "S"
           ],
           "sku": "GC015-S",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -33147,8 +33147,8 @@
           ],
           "sku": "GO003-S",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         },
         "47168841089260": {
           "id": "47168841089260",
@@ -33158,8 +33158,8 @@
           ],
           "sku": "GO003-M",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         },
         "47168841122028": {
           "id": "47168841122028",
@@ -33169,8 +33169,8 @@
           ],
           "sku": "GO003-L",
           "available": true,
-          "price": 599900,
-          "compare_at_price": null
+          "price": 499000,
+          "compare_at_price": 599900
         }
       },
       "available": true
@@ -34006,7 +34006,7 @@
             "S"
           ],
           "sku": "GO001-S",
-          "available": true,
+          "available": false,
           "price": 600000,
           "compare_at_price": null
         },
@@ -34103,7 +34103,7 @@
             "S"
           ],
           "sku": "GH066-S",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -34115,7 +34115,7 @@
             "M"
           ],
           "sku": "GH066-M",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -34144,7 +34144,7 @@
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "9122948382956": {
       "id": "9122948382956",
@@ -37842,8 +37842,8 @@
           ],
           "sku": "GSW004-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035738829036": {
           "id": "68035738829036",
@@ -37854,8 +37854,8 @@
           ],
           "sku": "GSW004-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035738861804": {
           "id": "68035738861804",
@@ -37866,8 +37866,8 @@
           ],
           "sku": "GSW004-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035738894572": {
           "id": "68035738894572",
@@ -37878,8 +37878,8 @@
           ],
           "sku": "GSW004-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -37944,8 +37944,8 @@
           ],
           "sku": "GSW005-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035737583852": {
           "id": "68035737583852",
@@ -37956,8 +37956,8 @@
           ],
           "sku": "GSW005-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035737616620": {
           "id": "68035737616620",
@@ -37968,8 +37968,8 @@
           ],
           "sku": "GSW005-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035737649388": {
           "id": "68035737649388",
@@ -37980,8 +37980,8 @@
           ],
           "sku": "GSW005-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         }
       },
       "available": true
@@ -38047,8 +38047,8 @@
           ],
           "sku": "GSW006-S",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035723854060": {
           "id": "68035723854060",
@@ -38059,8 +38059,8 @@
           ],
           "sku": "GSW006-M",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035723886828": {
           "id": "68035723886828",
@@ -38071,8 +38071,8 @@
           ],
           "sku": "GSW006-L",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         },
         "68035723919596": {
           "id": "68035723919596",
@@ -38083,8 +38083,8 @@
           ],
           "sku": "GSW006-XL",
           "available": true,
-          "price": 699900,
-          "compare_at_price": null
+          "price": 449000,
+          "compare_at_price": 699900
         }
       },
       "available": true
