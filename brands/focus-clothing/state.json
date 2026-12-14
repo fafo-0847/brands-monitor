@@ -3,7 +3,7 @@
   "source": "https://focusclothing.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-13T10:07:52.610679+00:00",
+  "checked_at": "2026-12-14T09:21:09.230128+00:00",
   "products": {
     "9239567958234": {
       "id": "9239567958234",
@@ -1007,7 +1007,7 @@
             "XL"
           ],
           "sku": "MCS2615-EXL-SKN",
-          "available": false,
+          "available": true,
           "price": 487125,
           "compare_at_price": 649500
         }
@@ -2074,137 +2074,6 @@
       },
       "available": true
     },
-    "15448870650074": {
-      "id": "15448870650074",
-      "title": "Black Dress Pant",
-      "handle": "new-black-dress-pant",
-      "url": "https://focusclothing.pk/products/new-black-dress-pant",
-      "vendor": "Men",
-      "type": "Men Dress Pant",
-      "description": "<p>A versatile wardrobe essential, these black dress pants bring a polished finish to workwear and formal outfits. Their classic color pairs effortlessly with dress shirts, blazers, and a range of footwear, making them easy to style for different occasions.</p>",
-      "tags": [
-        "ALL",
-        "BOTTOM 1",
-        "DF",
-        "Dress DF",
-        "Dress Pant",
-        "MENS",
-        "Men",
-        "Men C Grade",
-        "Men Dress Pant",
-        "NEW PANTS AND JEANS",
-        "NIMS",
-        "New In Men",
-        "PANTS & JEANS ON SALE",
-        "Sale",
-        "Sale Products",
-        "ShMen C Grade All New In Men",
-        "ShMen C Grade All Pants & Jeans",
-        "dresspant",
-        "mws_fee_generated"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_687d13ad-a306-4e78-b06e-eb9de4cfb75b.jpg?v=1797085327",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_ce8ff1bc-92a6-4383-9604-0a6494ae09f5.jpg?v=1797085329",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_8d52acd3-a924-4468-98bf-46d082fc2a38.jpg?v=1797085328"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "BLACK"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "32",
-            "33",
-            "34",
-            "36",
-            "38",
-            "40"
-          ]
-        }
-      ],
-      "variants": {
-        "69351586431194": {
-          "id": "69351586431194",
-          "title": "BLACK / 32",
-          "options": [
-            "BLACK",
-            "32"
-          ],
-          "sku": "MDP2608-W32-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351586463962": {
-          "id": "69351586463962",
-          "title": "BLACK / 33",
-          "options": [
-            "BLACK",
-            "33"
-          ],
-          "sku": "MDP2608-W33-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351586496730": {
-          "id": "69351586496730",
-          "title": "BLACK / 34",
-          "options": [
-            "BLACK",
-            "34"
-          ],
-          "sku": "MDP2608-W34-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351586529498": {
-          "id": "69351586529498",
-          "title": "BLACK / 36",
-          "options": [
-            "BLACK",
-            "36"
-          ],
-          "sku": "MDP2608-W36-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351586562266": {
-          "id": "69351586562266",
-          "title": "BLACK / 38",
-          "options": [
-            "BLACK",
-            "38"
-          ],
-          "sku": "MDP2608-W38-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351586595034": {
-          "id": "69351586595034",
-          "title": "BLACK / 40",
-          "options": [
-            "BLACK",
-            "40"
-          ],
-          "sku": "MDP2608-W40-BLK",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        }
-      },
-      "available": true
-    },
     "8775592804570": {
       "id": "8775592804570",
       "title": "Black Dress Shirt",
@@ -2969,7 +2838,7 @@
             "L"
           ],
           "sku": "MUP2604-LRG-BLK",
-          "available": true,
+          "available": false,
           "price": 468665,
           "compare_at_price": 699500
         },
@@ -3506,6 +3375,137 @@
           "available": true,
           "price": 803665,
           "compare_at_price": 1199500
+        }
+      },
+      "available": true
+    },
+    "15448870650074": {
+      "id": "15448870650074",
+      "title": "Black Pleated Dress Pant",
+      "handle": "new-black-dress-pant",
+      "url": "https://focusclothing.pk/products/new-black-dress-pant",
+      "vendor": "Men",
+      "type": "Men Dress Pant",
+      "description": "<p>A versatile wardrobe essential, these black dress pants bring a polished finish to workwear and formal outfits. Their classic color pairs effortlessly with dress shirts, blazers, and a range of footwear, making them easy to style for different occasions.</p>",
+      "tags": [
+        "ALL",
+        "BOTTOM 1",
+        "DF",
+        "Dress DF",
+        "Dress Pant",
+        "MENS",
+        "Men",
+        "Men C Grade",
+        "Men Dress Pant",
+        "NEW PANTS AND JEANS",
+        "NIMS",
+        "New In Men",
+        "PANTS & JEANS ON SALE",
+        "Sale",
+        "Sale Products",
+        "ShMen C Grade All New In Men",
+        "ShMen C Grade All Pants & Jeans",
+        "dresspant",
+        "mws_fee_generated"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_687d13ad-a306-4e78-b06e-eb9de4cfb75b.jpg?v=1797085327",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_ce8ff1bc-92a6-4383-9604-0a6494ae09f5.jpg?v=1797085329",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_jpg_dcd2597f-9b40-4767-a479-5698fd370e2a.jpg?v=1797229891"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "BLACK"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "32",
+            "33",
+            "34",
+            "36",
+            "38",
+            "40"
+          ]
+        }
+      ],
+      "variants": {
+        "69351586431194": {
+          "id": "69351586431194",
+          "title": "BLACK / 32",
+          "options": [
+            "BLACK",
+            "32"
+          ],
+          "sku": "MDP2608-W32-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351586463962": {
+          "id": "69351586463962",
+          "title": "BLACK / 33",
+          "options": [
+            "BLACK",
+            "33"
+          ],
+          "sku": "MDP2608-W33-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351586496730": {
+          "id": "69351586496730",
+          "title": "BLACK / 34",
+          "options": [
+            "BLACK",
+            "34"
+          ],
+          "sku": "MDP2608-W34-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351586529498": {
+          "id": "69351586529498",
+          "title": "BLACK / 36",
+          "options": [
+            "BLACK",
+            "36"
+          ],
+          "sku": "MDP2608-W36-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351586562266": {
+          "id": "69351586562266",
+          "title": "BLACK / 38",
+          "options": [
+            "BLACK",
+            "38"
+          ],
+          "sku": "MDP2608-W38-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351586595034": {
+          "id": "69351586595034",
+          "title": "BLACK / 40",
+          "options": [
+            "BLACK",
+            "40"
+          ],
+          "sku": "MDP2608-W40-BLK",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
         }
       },
       "available": true
@@ -4462,7 +4462,7 @@
             "34"
           ],
           "sku": "MJN2611-W34-BLK",
-          "available": false,
+          "available": true,
           "price": 412125,
           "compare_at_price": 549500
         },
@@ -4474,7 +4474,7 @@
             "36"
           ],
           "sku": "MJN2611-W36-BLK",
-          "available": false,
+          "available": true,
           "price": 412125,
           "compare_at_price": 549500
         },
@@ -6695,137 +6695,6 @@
       },
       "available": true
     },
-    "15448919802074": {
-      "id": "15448919802074",
-      "title": "Brown Dress Pant",
-      "handle": "men-dress-pant-4",
-      "url": "https://focusclothing.pk/products/men-dress-pant-4",
-      "vendor": "Men",
-      "type": "Men Dress Pant",
-      "description": "<p>A polished wardrobe essential in a versatile brown shade, these dress pants bring a refined touch to everyday and formal outfits. Pair them with a crisp shirt for a smart look or style them with a casual top for easy, put-together wear.</p>",
-      "tags": [
-        "ALL",
-        "BOTTOM 1",
-        "DF",
-        "Dress DF",
-        "Dress Pant",
-        "MENS",
-        "Men",
-        "Men C Grade",
-        "Men Dress Pant",
-        "NEW PANTS AND JEANS",
-        "NIMS",
-        "New In Men",
-        "PANTS & JEANS ON SALE",
-        "Sale",
-        "Sale Products",
-        "ShMen C Grade All New In Men",
-        "ShMen C Grade All Pants & Jeans",
-        "dresspant",
-        "mws_fee_generated"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_8b68b022-cf21-4872-b797-931d98c588b0.jpg?v=1797085341",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_1a72666c-d460-454f-8c8e-960bf4bfeb89.jpg?v=1797085341",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_c38c2d88-9972-42cf-a43d-9364f519a758.jpg?v=1797085341"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Brown"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "32",
-            "33",
-            "34",
-            "36",
-            "38",
-            "40"
-          ]
-        }
-      ],
-      "variants": {
-        "69351842414810": {
-          "id": "69351842414810",
-          "title": "Brown / 32",
-          "options": [
-            "Brown",
-            "32"
-          ],
-          "sku": "MDP2608-W32-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351842447578": {
-          "id": "69351842447578",
-          "title": "Brown / 33",
-          "options": [
-            "Brown",
-            "33"
-          ],
-          "sku": "MDP2608-W33-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351842480346": {
-          "id": "69351842480346",
-          "title": "Brown / 34",
-          "options": [
-            "Brown",
-            "34"
-          ],
-          "sku": "MDP2608-W34-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351842513114": {
-          "id": "69351842513114",
-          "title": "Brown / 36",
-          "options": [
-            "Brown",
-            "36"
-          ],
-          "sku": "MDP2608-W36-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351842545882": {
-          "id": "69351842545882",
-          "title": "Brown / 38",
-          "options": [
-            "Brown",
-            "38"
-          ],
-          "sku": "MDP2608-W38-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69351842578650": {
-          "id": "69351842578650",
-          "title": "Brown / 40",
-          "options": [
-            "Brown",
-            "40"
-          ],
-          "sku": "MDP2608-W40-BRN",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        }
-      },
-      "available": true
-    },
     "9403484209370": {
       "id": "9403484209370",
       "title": "Brown Graphic T-Shirt",
@@ -7219,6 +7088,137 @@
           "available": false,
           "price": 249750,
           "compare_at_price": 499500
+        }
+      },
+      "available": true
+    },
+    "15448919802074": {
+      "id": "15448919802074",
+      "title": "Brown Pleated  Dress Pant",
+      "handle": "men-dress-pant-4",
+      "url": "https://focusclothing.pk/products/men-dress-pant-4",
+      "vendor": "Men",
+      "type": "Men Dress Pant",
+      "description": "<p>A polished wardrobe essential in a versatile brown shade, these dress pants bring a refined touch to everyday and formal outfits. Pair them with a crisp shirt for a smart look or style them with a casual top for easy, put-together wear.</p>",
+      "tags": [
+        "ALL",
+        "BOTTOM 1",
+        "DF",
+        "Dress DF",
+        "Dress Pant",
+        "MENS",
+        "Men",
+        "Men C Grade",
+        "Men Dress Pant",
+        "NEW PANTS AND JEANS",
+        "NIMS",
+        "New In Men",
+        "PANTS & JEANS ON SALE",
+        "Sale",
+        "Sale Products",
+        "ShMen C Grade All New In Men",
+        "ShMen C Grade All Pants & Jeans",
+        "dresspant",
+        "mws_fee_generated"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_8b68b022-cf21-4872-b797-931d98c588b0.jpg?v=1797085341",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_1a72666c-d460-454f-8c8e-960bf4bfeb89.jpg?v=1797085341",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_c38c2d88-9972-42cf-a43d-9364f519a758.jpg?v=1797085341"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Brown"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "32",
+            "33",
+            "34",
+            "36",
+            "38",
+            "40"
+          ]
+        }
+      ],
+      "variants": {
+        "69351842414810": {
+          "id": "69351842414810",
+          "title": "Brown / 32",
+          "options": [
+            "Brown",
+            "32"
+          ],
+          "sku": "MDP2608-W32-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351842447578": {
+          "id": "69351842447578",
+          "title": "Brown / 33",
+          "options": [
+            "Brown",
+            "33"
+          ],
+          "sku": "MDP2608-W33-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351842480346": {
+          "id": "69351842480346",
+          "title": "Brown / 34",
+          "options": [
+            "Brown",
+            "34"
+          ],
+          "sku": "MDP2608-W34-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351842513114": {
+          "id": "69351842513114",
+          "title": "Brown / 36",
+          "options": [
+            "Brown",
+            "36"
+          ],
+          "sku": "MDP2608-W36-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351842545882": {
+          "id": "69351842545882",
+          "title": "Brown / 38",
+          "options": [
+            "Brown",
+            "38"
+          ],
+          "sku": "MDP2608-W38-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69351842578650": {
+          "id": "69351842578650",
+          "title": "Brown / 40",
+          "options": [
+            "Brown",
+            "40"
+          ],
+          "sku": "MDP2608-W40-BRN",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
         }
       },
       "available": true
@@ -9461,7 +9461,7 @@
             "M"
           ],
           "sku": "MSW2601-MED-CHA",
-          "available": true,
+          "available": false,
           "price": 349750,
           "compare_at_price": 699500
         },
@@ -9473,7 +9473,7 @@
             "L"
           ],
           "sku": "MSW2601-LRG-CHA",
-          "available": true,
+          "available": false,
           "price": 349750,
           "compare_at_price": 699500
         },
@@ -11764,7 +11764,7 @@
             "40"
           ],
           "sku": "MJN2616-W40-DBU",
-          "available": false,
+          "available": true,
           "price": 411750,
           "compare_at_price": 549000
         }
@@ -11992,7 +11992,7 @@
             "M"
           ],
           "sku": "MJK2620-MED-CFE",
-          "available": false,
+          "available": true,
           "price": 1205665,
           "compare_at_price": 1799500
         },
@@ -14785,7 +14785,7 @@
             "XL"
           ],
           "sku": "MJK2613-EXL-BRN",
-          "available": false,
+          "available": true,
           "price": 937665,
           "compare_at_price": 1399500
         },
@@ -19134,7 +19134,7 @@
             "36"
           ],
           "sku": "MDP2603-W36-GRY",
-          "available": false,
+          "available": true,
           "price": 449250,
           "compare_at_price": 599000
         },
@@ -19146,7 +19146,7 @@
             "38"
           ],
           "sku": "MDP2603-W38-GRY",
-          "available": false,
+          "available": true,
           "price": 449250,
           "compare_at_price": 599000
         },
@@ -20491,7 +20491,7 @@
             "L"
           ],
           "sku": "MJK2511-LRG-GRN",
-          "available": false,
+          "available": true,
           "price": 736665,
           "compare_at_price": 1099500
         },
@@ -24095,137 +24095,6 @@
       },
       "available": true
     },
-    "15448593400026": {
-      "id": "15448593400026",
-      "title": "Light Brown Dress pant",
-      "handle": "light-brown-dress-pant",
-      "url": "https://focusclothing.pk/products/light-brown-dress-pant",
-      "vendor": "Men",
-      "type": "Men Dress Pant",
-      "description": "<p>Refresh your formal wardrobe with these light brown dress pants. Their versatile neutral shade pairs effortlessly with shirts and blazers, making them a polished choice for work, events, and everyday smart dressing.</p>",
-      "tags": [
-        "ALL",
-        "BOTTOM 1",
-        "DF",
-        "Dress DF",
-        "Dress Pant",
-        "MENS",
-        "Men",
-        "Men C Grade",
-        "Men Dress Pant",
-        "NEW PANTS AND JEANS",
-        "NIMS",
-        "New In Men",
-        "PANTS & JEANS ON SALE",
-        "Sale",
-        "Sale Products",
-        "ShMen C Grade All New In Men",
-        "ShMen C Grade All Pants & Jeans",
-        "dresspant",
-        "mws_fee_generated"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_9900c6e6-140a-4e6e-bb82-c53e1080075e.jpg?v=1797085121",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_5c702568-fa4f-4793-8ae2-a48ec3af2923.jpg?v=1797085121",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_760bf32f-7874-44f7-ba5e-21945913b023.jpg?v=1797085122"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Light Brown"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "32",
-            "33",
-            "34",
-            "36",
-            "38",
-            "40"
-          ]
-        }
-      ],
-      "variants": {
-        "69349967528154": {
-          "id": "69349967528154",
-          "title": "Light Brown / 32",
-          "options": [
-            "Light Brown",
-            "32"
-          ],
-          "sku": "MDP2608-W32-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349967560922": {
-          "id": "69349967560922",
-          "title": "Light Brown / 33",
-          "options": [
-            "Light Brown",
-            "33"
-          ],
-          "sku": "MDP2608-W33-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349967593690": {
-          "id": "69349967593690",
-          "title": "Light Brown / 34",
-          "options": [
-            "Light Brown",
-            "34"
-          ],
-          "sku": "MDP2608-W34-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349967626458": {
-          "id": "69349967626458",
-          "title": "Light Brown / 36",
-          "options": [
-            "Light Brown",
-            "36"
-          ],
-          "sku": "MDP2608-W36-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349967659226": {
-          "id": "69349967659226",
-          "title": "Light Brown / 38",
-          "options": [
-            "Light Brown",
-            "38"
-          ],
-          "sku": "MDP2608-W38-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349967691994": {
-          "id": "69349967691994",
-          "title": "Light Brown / 40",
-          "options": [
-            "Light Brown",
-            "40"
-          ],
-          "sku": "MDP2608-W40-LBR",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        }
-      },
-      "available": true
-    },
     "9079447617754": {
       "id": "9079447617754",
       "title": "Light Brown Plaid Classic Shirt",
@@ -24428,6 +24297,137 @@
           "available": true,
           "price": 159750,
           "compare_at_price": 319500
+        }
+      },
+      "available": true
+    },
+    "15448593400026": {
+      "id": "15448593400026",
+      "title": "Light Brown Pleated  Dress pant",
+      "handle": "light-brown-dress-pant",
+      "url": "https://focusclothing.pk/products/light-brown-dress-pant",
+      "vendor": "Men",
+      "type": "Men Dress Pant",
+      "description": "<p>Refresh your formal wardrobe with these light brown dress pants. Their versatile neutral shade pairs effortlessly with shirts and blazers, making them a polished choice for work, events, and everyday smart dressing.</p>",
+      "tags": [
+        "ALL",
+        "BOTTOM 1",
+        "DF",
+        "Dress DF",
+        "Dress Pant",
+        "MENS",
+        "Men",
+        "Men C Grade",
+        "Men Dress Pant",
+        "NEW PANTS AND JEANS",
+        "NIMS",
+        "New In Men",
+        "PANTS & JEANS ON SALE",
+        "Sale",
+        "Sale Products",
+        "ShMen C Grade All New In Men",
+        "ShMen C Grade All Pants & Jeans",
+        "dresspant",
+        "mws_fee_generated"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_9900c6e6-140a-4e6e-bb82-c53e1080075e.jpg?v=1797085121",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_5c702568-fa4f-4793-8ae2-a48ec3af2923.jpg?v=1797085121",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_760bf32f-7874-44f7-ba5e-21945913b023.jpg?v=1797085122"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Light Brown"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "32",
+            "33",
+            "34",
+            "36",
+            "38",
+            "40"
+          ]
+        }
+      ],
+      "variants": {
+        "69349967528154": {
+          "id": "69349967528154",
+          "title": "Light Brown / 32",
+          "options": [
+            "Light Brown",
+            "32"
+          ],
+          "sku": "MDP2608-W32-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349967560922": {
+          "id": "69349967560922",
+          "title": "Light Brown / 33",
+          "options": [
+            "Light Brown",
+            "33"
+          ],
+          "sku": "MDP2608-W33-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349967593690": {
+          "id": "69349967593690",
+          "title": "Light Brown / 34",
+          "options": [
+            "Light Brown",
+            "34"
+          ],
+          "sku": "MDP2608-W34-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349967626458": {
+          "id": "69349967626458",
+          "title": "Light Brown / 36",
+          "options": [
+            "Light Brown",
+            "36"
+          ],
+          "sku": "MDP2608-W36-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349967659226": {
+          "id": "69349967659226",
+          "title": "Light Brown / 38",
+          "options": [
+            "Light Brown",
+            "38"
+          ],
+          "sku": "MDP2608-W38-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349967691994": {
+          "id": "69349967691994",
+          "title": "Light Brown / 40",
+          "options": [
+            "Light Brown",
+            "40"
+          ],
+          "sku": "MDP2608-W40-LBR",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
         }
       },
       "available": true
@@ -27898,7 +27898,7 @@
             "14.5"
           ],
           "sku": "MDS5086-145-MRN",
-          "available": true,
+          "available": false,
           "price": 279950,
           "compare_at_price": 559900
         },
@@ -27910,7 +27910,7 @@
             "15"
           ],
           "sku": "MDS5086-015-MRN",
-          "available": true,
+          "available": false,
           "price": 279950,
           "compare_at_price": 559900
         },
@@ -29509,7 +29509,7 @@
             "S"
           ],
           "sku": "KMT2695-SML-BLK",
-          "available": false,
+          "available": true,
           "price": 435165,
           "compare_at_price": 649500
         },
@@ -29521,7 +29521,7 @@
             "M"
           ],
           "sku": "KMT2695-MED-BLK",
-          "available": false,
+          "available": true,
           "price": 435165,
           "compare_at_price": 649500
         },
@@ -29545,7 +29545,7 @@
             "XL"
           ],
           "sku": "KMT2695-EXL-BLK",
-          "available": false,
+          "available": true,
           "price": 435165,
           "compare_at_price": 649500
         }
@@ -31455,99 +31455,6 @@
       },
       "available": true
     },
-    "9175686054106": {
-      "id": "9175686054106",
-      "title": "Men’s Blue Micro Floral Casual Shirt",
-      "handle": "1-2",
-      "url": "https://focusclothing.pk/products/1-2",
-      "vendor": "Men",
-      "type": "Men Casual Shirt",
-      "description": "<p>Elevate your casual wardrobe with this refined men's blue micro floral shirt. The delicate floral pattern adds visual interest while maintaining a polished, understated aesthetic—perfect for weekend outings or relaxed professional settings. Crafted for comfort and style, this piece bridges the gap between everyday wear and elevated casual dressing. Pair it with chinos or tailored trousers for effortless sophistication.</p>",
-      "tags": [
-        "Men Best Seller",
-        "New",
-        "New In",
-        "New In Men",
-        "New Summer Men",
-        "STRS",
-        "W-Casual Shirt"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/20.1_c40ec34e-e23f-4184-b6fd-0dae486f4b22.jpg?v=1771663524",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/20.2_49b5bf4b-b6dc-45c7-9a70-29f94162a11b.jpg?v=1771663524",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/20_667c91ee-8f2d-46af-85cf-b4c42dc5f569.jpg?v=1771663524"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Sky Blue"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "47618147614938": {
-          "id": "47618147614938",
-          "title": "Sky Blue / S",
-          "options": [
-            "Sky Blue",
-            "S"
-          ],
-          "sku": "MCS2511-SML-BLU",
-          "available": true,
-          "price": 249750,
-          "compare_at_price": 499500
-        },
-        "47618147647706": {
-          "id": "47618147647706",
-          "title": "Sky Blue / M",
-          "options": [
-            "Sky Blue",
-            "M"
-          ],
-          "sku": "MCS2511-MED-BLU",
-          "available": true,
-          "price": 249750,
-          "compare_at_price": 499500
-        },
-        "47618147680474": {
-          "id": "47618147680474",
-          "title": "Sky Blue / L",
-          "options": [
-            "Sky Blue",
-            "L"
-          ],
-          "sku": "MCS2511-LRG-BLU",
-          "available": true,
-          "price": 249750,
-          "compare_at_price": 499500
-        },
-        "47618147713242": {
-          "id": "47618147713242",
-          "title": "Sky Blue / XL",
-          "options": [
-            "Sky Blue",
-            "XL"
-          ],
-          "sku": "MCS2511-EXL-BLU",
-          "available": true,
-          "price": 249750,
-          "compare_at_price": 499500
-        }
-      },
-      "available": true
-    },
     "15363887956186": {
       "id": "15363887956186",
       "title": "Men’s Blue Micro Floral Casual Shirt",
@@ -33014,7 +32921,7 @@
     },
     "15448823365850": {
       "id": "15448823365850",
-      "title": "Mouse Grey Dress pant",
+      "title": "Mouse Grey Pleated  Dress pant",
       "handle": "mouse-grey-dress-pant",
       "url": "https://focusclothing.pk/products/mouse-grey-dress-pant",
       "vendor": "Men",
@@ -33863,137 +33770,6 @@
       },
       "available": true
     },
-    "15448523899098": {
-      "id": "15448523899098",
-      "title": "Navy Dress Pant",
-      "handle": "new-navy-dress-pant",
-      "url": "https://focusclothing.pk/products/new-navy-dress-pant",
-      "vendor": "Men",
-      "type": "Men Dress Pant",
-      "description": "<p>Elevate formal and smart-casual outfits with these navy dress pants. Their versatile color pairs effortlessly with shirts, blazers, and dress shoes, making them a polished choice for work, events, and everyday occasions.</p>",
-      "tags": [
-        "ALL",
-        "BOTTOM 1",
-        "DF",
-        "Dress DF",
-        "Dress Pant",
-        "MENS",
-        "Men",
-        "Men C Grade",
-        "Men Dress Pant",
-        "NEW PANTS AND JEANS",
-        "NIMS",
-        "New In Men",
-        "PANTS & JEANS ON SALE",
-        "Sale",
-        "Sale Products",
-        "ShMen C Grade All New In Men",
-        "ShMen C Grade All Pants & Jeans",
-        "dresspant",
-        "mws_fee_generated"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_6a90b304-7bca-41eb-88bc-7d96d6bf7561.jpg?v=1797084894",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_dc36d59b-6251-4594-bd65-10de48c658b2.jpg?v=1797084893",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_eae20717-d680-4751-8585-26ee00316e39.jpg?v=1797084893"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Navy"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "32",
-            "33",
-            "34",
-            "36",
-            "38",
-            "40"
-          ]
-        }
-      ],
-      "variants": {
-        "69349975523546": {
-          "id": "69349975523546",
-          "title": "Navy / 32",
-          "options": [
-            "Navy",
-            "32"
-          ],
-          "sku": "MDP2608-W32-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349975556314": {
-          "id": "69349975556314",
-          "title": "Navy / 33",
-          "options": [
-            "Navy",
-            "33"
-          ],
-          "sku": "MDP2608-W33-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349975589082": {
-          "id": "69349975589082",
-          "title": "Navy / 34",
-          "options": [
-            "Navy",
-            "34"
-          ],
-          "sku": "MDP2608-W34-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349975621850": {
-          "id": "69349975621850",
-          "title": "Navy / 36",
-          "options": [
-            "Navy",
-            "36"
-          ],
-          "sku": "MDP2608-W36-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349975654618": {
-          "id": "69349975654618",
-          "title": "Navy / 38",
-          "options": [
-            "Navy",
-            "38"
-          ],
-          "sku": "MDP2608-W38-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        },
-        "69349975687386": {
-          "id": "69349975687386",
-          "title": "Navy / 40",
-          "options": [
-            "Navy",
-            "40"
-          ],
-          "sku": "MDP2608-W40-NVY",
-          "available": true,
-          "price": 524625,
-          "compare_at_price": 699500
-        }
-      },
-      "available": true
-    },
     "9084501688538": {
       "id": "9084501688538",
       "title": "Navy Dress Shirt",
@@ -34666,6 +34442,137 @@
           "available": false,
           "price": 204750,
           "compare_at_price": 409500
+        }
+      },
+      "available": true
+    },
+    "15448523899098": {
+      "id": "15448523899098",
+      "title": "Navy Pleated  Dress Pant",
+      "handle": "new-navy-dress-pant",
+      "url": "https://focusclothing.pk/products/new-navy-dress-pant",
+      "vendor": "Men",
+      "type": "Men Dress Pant",
+      "description": "<p>Elevate formal and smart-casual outfits with these navy dress pants. Their versatile color pairs effortlessly with shirts, blazers, and dress shoes, making them a polished choice for work, events, and everyday occasions.</p>",
+      "tags": [
+        "ALL",
+        "BOTTOM 1",
+        "DF",
+        "Dress DF",
+        "Dress Pant",
+        "MENS",
+        "Men",
+        "Men C Grade",
+        "Men Dress Pant",
+        "NEW PANTS AND JEANS",
+        "NIMS",
+        "New In Men",
+        "PANTS & JEANS ON SALE",
+        "Sale",
+        "Sale Products",
+        "ShMen C Grade All New In Men",
+        "ShMen C Grade All Pants & Jeans",
+        "dresspant",
+        "mws_fee_generated"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_6a90b304-7bca-41eb-88bc-7d96d6bf7561.jpg?v=1797084894",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_dc36d59b-6251-4594-bd65-10de48c658b2.jpg?v=1797084893",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_eae20717-d680-4751-8585-26ee00316e39.jpg?v=1797084893"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Navy"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "32",
+            "33",
+            "34",
+            "36",
+            "38",
+            "40"
+          ]
+        }
+      ],
+      "variants": {
+        "69349975523546": {
+          "id": "69349975523546",
+          "title": "Navy / 32",
+          "options": [
+            "Navy",
+            "32"
+          ],
+          "sku": "MDP2608-W32-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349975556314": {
+          "id": "69349975556314",
+          "title": "Navy / 33",
+          "options": [
+            "Navy",
+            "33"
+          ],
+          "sku": "MDP2608-W33-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349975589082": {
+          "id": "69349975589082",
+          "title": "Navy / 34",
+          "options": [
+            "Navy",
+            "34"
+          ],
+          "sku": "MDP2608-W34-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349975621850": {
+          "id": "69349975621850",
+          "title": "Navy / 36",
+          "options": [
+            "Navy",
+            "36"
+          ],
+          "sku": "MDP2608-W36-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349975654618": {
+          "id": "69349975654618",
+          "title": "Navy / 38",
+          "options": [
+            "Navy",
+            "38"
+          ],
+          "sku": "MDP2608-W38-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
+        },
+        "69349975687386": {
+          "id": "69349975687386",
+          "title": "Navy / 40",
+          "options": [
+            "Navy",
+            "40"
+          ],
+          "sku": "MDP2608-W40-NVY",
+          "available": true,
+          "price": 524625,
+          "compare_at_price": 699500
         }
       },
       "available": true
@@ -35877,7 +35784,7 @@
             "2XL"
           ],
           "sku": "MTR2608-2XL-NVY",
-          "available": true,
+          "available": false,
           "price": 468665,
           "compare_at_price": 699500
         }
@@ -44361,8 +44268,8 @@
         }
       ],
       "variants": {
-        "69325191905498": {
-          "id": "69325191905498",
+        "69382685130970": {
+          "id": "69382685130970",
           "title": "Sky / S",
           "options": [
             "Sky",
@@ -44373,8 +44280,8 @@
           "price": 124750,
           "compare_at_price": 249500
         },
-        "69325191938266": {
-          "id": "69325191938266",
+        "69382685163738": {
+          "id": "69382685163738",
           "title": "Sky / M",
           "options": [
             "Sky",
@@ -44385,8 +44292,8 @@
           "price": 124750,
           "compare_at_price": 249500
         },
-        "69325191971034": {
-          "id": "69325191971034",
+        "69382685196506": {
+          "id": "69382685196506",
           "title": "Sky / L",
           "options": [
             "Sky",
@@ -44397,8 +44304,8 @@
           "price": 124750,
           "compare_at_price": 249500
         },
-        "69325192003802": {
-          "id": "69325192003802",
+        "69382685229274": {
+          "id": "69382685229274",
           "title": "Sky / XL",
           "options": [
             "Sky",
@@ -44409,8 +44316,8 @@
           "price": 124750,
           "compare_at_price": 249500
         },
-        "69325192036570": {
-          "id": "69325192036570",
+        "69382685262042": {
+          "id": "69382685262042",
           "title": "Sky / 2XL",
           "options": [
             "Sky",

@@ -1,171 +1,279 @@
 {
-  "checked_at": "2026-12-13T10:07:52.610679+00:00",
+  "checked_at": "2026-12-14T09:21:09.230128+00:00",
   "baseline_created": false,
-  "product_count": 477,
-  "change_count": 17,
+  "product_count": 476,
+  "change_count": 35,
   "changes": [
     {
-      "product_id": "15274461135066",
-      "title": "Olive Green Long Sleeve Henley",
-      "url": "https://focusclothing.pk/products/mens-dark-brown-long-sleeve-henley-shirt?variant=69185539801306",
-      "kind": "Price increased",
-      "detail": "Dark Brown / 2XL: PKR 0.00 → PKR 4,016.65"
+      "product_id": "10299715879130",
+      "title": "Green Jacket",
+      "url": "https://focusclothing.pk/products/green-jacket?variant=50481606983898",
+      "kind": "Back in stock",
+      "detail": "Green / L"
+    },
+    {
+      "product_id": "15260325544154",
+      "title": "Dark Blue Relax fit Denim",
+      "url": "https://focusclothing.pk/products/dark-blue-relax-fit-denim?variant=67494640976090",
+      "kind": "Back in stock",
+      "detail": "Dark Blue / 40"
+    },
+    {
+      "product_id": "15260330983642",
+      "title": "Black Slim fit Denim",
+      "url": "https://focusclothing.pk/products/black-slim-fit-denim?variant=67494641107162",
+      "kind": "Back in stock",
+      "detail": "BLACK / 34"
+    },
+    {
+      "product_id": "15260330983642",
+      "title": "Black Slim fit Denim",
+      "url": "https://focusclothing.pk/products/black-slim-fit-denim?variant=67494641139930",
+      "kind": "Back in stock",
+      "detail": "BLACK / 36"
     },
     {
       "product_id": "15274527490266",
       "title": "Maroon Dress Shirt",
-      "url": "https://focusclothing.pk/products/men-dress-shirt-1",
-      "kind": "Product updated",
-      "detail": "Options changed (see changes.json for full before/after)",
-      "field": "options",
-      "before": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Maroon"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "14.5",
-            "15",
-            "15.5",
-            "16",
-            "16.5",
-            "17"
-          ]
-        }
-      ],
-      "after": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Maroon"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "14.5",
-            "15",
-            "15.5",
-            "16",
-            "16.5",
-            "17",
-            "17.5"
-          ]
-        }
-      ]
-    },
-    {
-      "product_id": "15274527490266",
-      "title": "Maroon Dress Shirt",
-      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=67563217584346",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=67563217486042",
       "kind": "Sold out",
-      "detail": "Maroon / 16"
+      "detail": "Maroon / 14.5"
     },
     {
       "product_id": "15274527490266",
       "title": "Maroon Dress Shirt",
-      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=69351942389978",
+      "url": "https://focusclothing.pk/products/men-dress-shirt-1?variant=67563217518810",
+      "kind": "Sold out",
+      "detail": "Maroon / 15"
+    },
+    {
+      "product_id": "15281159405786",
+      "title": "Black Hoodie",
+      "url": "https://focusclothing.pk/products/essential-men-s-black-hoodie?variant=67593802481882",
+      "kind": "Sold out",
+      "detail": "BLACK / L"
+    },
+    {
+      "product_id": "15307102060762",
+      "title": "Espresso Brown Suede Jacket",
+      "url": "https://focusclothing.pk/products/espresso-brown-faux-suede-jacket?variant=67983146975450",
+      "kind": "Back in stock",
+      "detail": "Brown / XL"
+    },
+    {
+      "product_id": "15307166941402",
+      "title": "Beige Riviera Pleated Shacket",
+      "url": "https://focusclothing.pk/products/beige-riviera-pleated-shacket?variant=67984258695386",
+      "kind": "Back in stock",
+      "detail": "skin / XL"
+    },
+    {
+      "product_id": "15355556790490",
+      "title": "Men's Black Straight-Leg Sweatpants",
+      "url": "https://focusclothing.pk/products/mens-black-straight-leg-sweatpants?variant=68912564666586",
+      "kind": "Back in stock",
+      "detail": "BLACK / S"
+    },
+    {
+      "product_id": "15355556790490",
+      "title": "Men's Black Straight-Leg Sweatpants",
+      "url": "https://focusclothing.pk/products/mens-black-straight-leg-sweatpants?variant=68912808493274",
+      "kind": "Back in stock",
+      "detail": "BLACK / M"
+    },
+    {
+      "product_id": "15355556790490",
+      "title": "Men's Black Straight-Leg Sweatpants",
+      "url": "https://focusclothing.pk/products/mens-black-straight-leg-sweatpants?variant=68912808558810",
+      "kind": "Back in stock",
+      "detail": "BLACK / XL"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69325191905498",
+      "kind": "Size/option removed",
+      "detail": "Sky / S"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69325191938266",
+      "kind": "Size/option removed",
+      "detail": "Sky / M"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69325191971034",
+      "kind": "Size/option removed",
+      "detail": "Sky / L"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69325192003802",
+      "kind": "Size/option removed",
+      "detail": "Sky / XL"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69325192036570",
+      "kind": "Size/option removed",
+      "detail": "Sky / 2XL"
+    },
+    {
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69382685130970",
       "kind": "Size/option added",
-      "detail": "Maroon / 17.5: Unavailable, PKR 2,799.50"
+      "detail": "Sky / S: Available, PKR 1,247.50"
     },
     {
-      "product_id": "15281139843290",
-      "title": "Olive Grey Sweatshirt",
-      "url": "https://focusclothing.pk/products/mens-olive-grey-crewneck-graphic-sweatshirt?variant=69096280490202",
-      "kind": "Price increased",
-      "detail": "Light Brown / 2XL: PKR 0.00 → PKR 3,346.65"
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69382685163738",
+      "kind": "Size/option added",
+      "detail": "Sky / M: Unavailable, PKR 1,247.50"
     },
     {
-      "product_id": "15304582463706",
-      "title": "Unisex Stone Grey Quarter Zip Hoodie",
-      "url": "https://focusclothing.pk/products/focus-unisex-stone-grey-half-zip-pullover-hoodie?variant=69096263221466",
-      "kind": "Price increased",
-      "detail": "Gray / 2XL: PKR 0.00 → PKR 4,686.65"
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69382685196506",
+      "kind": "Size/option added",
+      "detail": "Sky / L: Unavailable, PKR 1,247.50"
     },
     {
-      "product_id": "15335371866330",
-      "title": "Brown Ribbed Quarter-Zip Hoodie",
-      "url": "https://focusclothing.pk/products/brown-ribbed-quarter-zip-hoodie?variant=69096246739162",
-      "kind": "Price increased",
-      "detail": "Brown / 2XL: PKR 0.00 → PKR 4,016.65"
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69382685229274",
+      "kind": "Size/option added",
+      "detail": "Sky / XL: Available, PKR 1,247.50"
     },
     {
-      "product_id": "15350504784090",
-      "title": "Men's Burgundy Graphic Sweatshirt",
-      "url": "https://focusclothing.pk/products/mens-burgundy-graphic-sweatshirt?variant=69185525711066",
-      "kind": "Price increased",
-      "detail": "Maroon / 2XL: PKR 0.00 → PKR 3,681.65"
+      "product_id": "15363887530202",
+      "title": "Sky Plain T-Shirt",
+      "url": "https://focusclothing.pk/products/03-mar?variant=69382685262042",
+      "kind": "Size/option added",
+      "detail": "Sky / 2XL: Unavailable, PKR 1,247.50"
     },
     {
-      "product_id": "15355336523994",
-      "title": "Forest Green Full-Zip Hoodie for Men",
-      "url": "https://focusclothing.pk/products/forest-green-full-zip-hoodie-for-men?variant=69096251916506",
-      "kind": "Price increased",
-      "detail": "Green / 2XL: PKR 0.00 → PKR 4,686.65"
-    },
-    {
-      "product_id": "15378061230298",
-      "title": "Mocha Brown Zip-Up Hoodie",
-      "url": "https://focusclothing.pk/products/mocha-brown-zip-up-hoodie?variant=69096255717594",
-      "kind": "Price increased",
-      "detail": "Brown / 2XL: PKR 0.00 → PKR 4,686.65"
-    },
-    {
-      "product_id": "15401992421594",
-      "title": "Men's Burgundy Geometric Tie Set",
-      "url": "https://focusclothing.pk/products/mens-burgundy-geometric-tie-set?variant=69184286752986",
+      "product_id": "15387416002778",
+      "title": "Navy Tailored Track Pants",
+      "url": "https://focusclothing.pk/products/navy-tailored-track-pants?variant=69098218389722",
       "kind": "Sold out",
-      "detail": "Burgundy"
+      "detail": "Navy / 2XL"
     },
     {
-      "product_id": "15447572578522",
-      "title": "Beige Dress Shirt",
-      "url": "https://focusclothing.pk/products/men-dress-shirt-3",
-      "kind": "New product",
-      "detail": "Price: PKR 2,799.50; available sizes/options: Beige / 14.5, Beige / 15, Beige / 15.5, Beige / 16, Beige / 16.5, Beige / 17, Beige / 17.5"
+      "product_id": "15406993572058",
+      "title": "Charcoal V-Neck Sweater Vest",
+      "url": "https://focusclothing.pk/products/charcoal-v-neck-sweater-vest?variant=69188357193946",
+      "kind": "Sold out",
+      "detail": "Charcoal / M"
+    },
+    {
+      "product_id": "15406993572058",
+      "title": "Charcoal V-Neck Sweater Vest",
+      "url": "https://focusclothing.pk/products/charcoal-v-neck-sweater-vest?variant=69188357226714",
+      "kind": "Sold out",
+      "detail": "Charcoal / L"
+    },
+    {
+      "product_id": "15412867367130",
+      "title": "Dark Brown Faux Suede Jacket",
+      "url": "https://focusclothing.pk/products/dark-brown-faux-suede-jacket?variant=69212392587482",
+      "kind": "Back in stock",
+      "detail": "Coffee / M"
     },
     {
       "product_id": "15448523899098",
-      "title": "Navy Dress Pant",
+      "title": "Navy Pleated  Dress Pant",
       "url": "https://focusclothing.pk/products/new-navy-dress-pant",
-      "kind": "New product",
-      "detail": "Price: PKR 5,246.25; available sizes/options: Navy / 32, Navy / 33, Navy / 34, Navy / 36, Navy / 38, Navy / 40"
+      "kind": "Product updated",
+      "detail": "title: Navy Dress Pant → Navy Pleated  Dress Pant",
+      "field": "title",
+      "before": "Navy Dress Pant",
+      "after": "Navy Pleated  Dress Pant"
     },
     {
       "product_id": "15448593400026",
-      "title": "Light Brown Dress pant",
+      "title": "Light Brown Pleated  Dress pant",
       "url": "https://focusclothing.pk/products/light-brown-dress-pant",
-      "kind": "New product",
-      "detail": "Price: PKR 5,246.25; available sizes/options: Light Brown / 32, Light Brown / 33, Light Brown / 34, Light Brown / 36, Light Brown / 38, Light Brown / 40"
+      "kind": "Product updated",
+      "detail": "title: Light Brown Dress pant → Light Brown Pleated  Dress pant",
+      "field": "title",
+      "before": "Light Brown Dress pant",
+      "after": "Light Brown Pleated  Dress pant"
     },
     {
       "product_id": "15448823365850",
-      "title": "Mouse Grey Dress pant",
+      "title": "Mouse Grey Pleated  Dress pant",
       "url": "https://focusclothing.pk/products/mouse-grey-dress-pant",
-      "kind": "New product",
-      "detail": "Price: PKR 5,246.25; available sizes/options: Mouse / 32, Mouse / 33, Mouse / 34, Mouse / 36, Mouse / 38, Mouse / 40"
+      "kind": "Product updated",
+      "detail": "title: Mouse Grey Dress pant → Mouse Grey Pleated  Dress pant",
+      "field": "title",
+      "before": "Mouse Grey Dress pant",
+      "after": "Mouse Grey Pleated  Dress pant"
     },
     {
       "product_id": "15448870650074",
-      "title": "Black Dress Pant",
+      "title": "Black Pleated Dress Pant",
       "url": "https://focusclothing.pk/products/new-black-dress-pant",
-      "kind": "New product",
-      "detail": "Price: PKR 5,246.25; available sizes/options: BLACK / 32, BLACK / 33, BLACK / 34, BLACK / 36, BLACK / 38, BLACK / 40"
+      "kind": "Product updated",
+      "detail": "title: Black Dress Pant → Black Pleated Dress Pant",
+      "field": "title",
+      "before": "Black Dress Pant",
+      "after": "Black Pleated Dress Pant"
+    },
+    {
+      "product_id": "15448870650074",
+      "title": "Black Pleated Dress Pant",
+      "url": "https://focusclothing.pk/products/new-black-dress-pant",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_687d13ad-a306-4e78-b06e-eb9de4cfb75b.jpg?v=1797085327",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_ce8ff1bc-92a6-4383-9604-0a6494ae09f5.jpg?v=1797085329",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_8d52acd3-a924-4468-98bf-46d082fc2a38.jpg?v=1797085328"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_687d13ad-a306-4e78-b06e-eb9de4cfb75b.jpg?v=1797085327",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_ce8ff1bc-92a6-4383-9604-0a6494ae09f5.jpg?v=1797085329",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_jpg_dcd2597f-9b40-4767-a479-5698fd370e2a.jpg?v=1797229891"
+      ]
     },
     {
       "product_id": "15448919802074",
-      "title": "Brown Dress Pant",
+      "title": "Brown Pleated  Dress Pant",
       "url": "https://focusclothing.pk/products/men-dress-pant-4",
-      "kind": "New product",
-      "detail": "Price: PKR 5,246.25; available sizes/options: Brown / 32, Brown / 33, Brown / 34, Brown / 36, Brown / 38, Brown / 40"
+      "kind": "Product updated",
+      "detail": "title: Brown Dress Pant → Brown Pleated  Dress Pant",
+      "field": "title",
+      "before": "Brown Dress Pant",
+      "after": "Brown Pleated  Dress Pant"
+    },
+    {
+      "product_id": "9175686054106",
+      "title": "Men’s Blue Micro Floral Casual Shirt",
+      "url": "https://focusclothing.pk/products/1-2",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9182829609178",
+      "title": "Gray Dress Pant",
+      "url": "https://focusclothing.pk/products/gray-colour-dress-pant?variant=47640879431898",
+      "kind": "Back in stock",
+      "detail": "Light gray / 36"
+    },
+    {
+      "product_id": "9182829609178",
+      "title": "Gray Dress Pant",
+      "url": "https://focusclothing.pk/products/gray-colour-dress-pant?variant=47640879464666",
+      "kind": "Back in stock",
+      "detail": "Light gray / 38"
     }
   ]
 }
