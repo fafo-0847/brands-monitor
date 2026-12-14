@@ -3,7 +3,7 @@
   "source": "https://www.shopmanto.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-13T08:31:48.261303+00:00",
+  "checked_at": "2026-12-14T07:43:19.349705+00:00",
   "products": {
     "7867896496190": {
       "id": "7867896496190",
@@ -737,7 +737,7 @@
             "XXL"
           ],
           "sku": "1013495",
-          "available": true,
+          "available": false,
           "price": 1180000,
           "compare_at_price": 0
         }
@@ -826,7 +826,7 @@
             "L"
           ],
           "sku": "1010935",
-          "available": false,
+          "available": true,
           "price": 920000,
           "compare_at_price": null
         },
@@ -848,7 +848,7 @@
             "XXL"
           ],
           "sku": "1010940",
-          "available": false,
+          "available": true,
           "price": 920000,
           "compare_at_price": null
         }
@@ -899,7 +899,7 @@
             "XS"
           ],
           "sku": "1010254",
-          "available": false,
+          "available": true,
           "price": 780000,
           "compare_at_price": 0
         },
@@ -910,7 +910,7 @@
             "S"
           ],
           "sku": "1010252",
-          "available": false,
+          "available": true,
           "price": 780000,
           "compare_at_price": 0
         },
@@ -932,7 +932,7 @@
             "L"
           ],
           "sku": "1010250",
-          "available": false,
+          "available": true,
           "price": 780000,
           "compare_at_price": 0
         },
@@ -954,12 +954,12 @@
             "XXL"
           ],
           "sku": "1010255",
-          "available": false,
+          "available": true,
           "price": 780000,
           "compare_at_price": 0
         }
       },
-      "available": false
+      "available": true
     },
     "7939003023422": {
       "id": "7939003023422",
@@ -2383,7 +2383,8 @@
       "tags": [
         "Co-Ord",
         "New In",
-        "Solid Co-ord"
+        "Solid Co-ord",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_57_8ac7814a-c658-4f91-a3b6-ead4ac679dbb.jpg?v=1795157788",
@@ -4241,7 +4242,8 @@
       "description": "<div style=\"text-align: left;\">\n<div style=\"text-align: left;\">\n<div class=\"qMYqUG_convSearchResultHighlightRoot\">\n<div class=\"relative w-full overflow-visible\">\n<section class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto [content-visibility:auto] supports-[content-visibility:auto]:[contain-intrinsic-size:auto_100lvh] R6Vx5W_threadScrollVars scroll-mb-[calc(var(--scroll-root-safe-area-inset-bottom,0px)+var(--thread-response-height))] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" dir=\"auto\" data-turn-id=\"request-6a031a7c-b778-8321-adbd-a25a40d2a191-3\" data-turn-id-container=\"request-6a031a7c-b778-8321-adbd-a25a40d2a191-3\" data-testid=\"conversation-turn-10\" data-scroll-anchor=\"false\" data-turn=\"assistant\">\n<div class=\"text-base my-auto mx-auto pb-10 [--thread-content-margin:var(--thread-content-margin-xs,calc(var(--spacing)*4))] @w-sm/main:[--thread-content-margin:var(--thread-content-margin-sm,calc(var(--spacing)*6))] @w-lg/main:[--thread-content-margin:var(--thread-content-margin-lg,calc(var(--spacing)*16))] px-(--thread-content-margin)\">\n<div class=\"[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn\">\n<div class=\"flex max-w-full flex-col gap-4 grow\">\n<div data-message-author-role=\"assistant\" data-message-id=\"26068002-40ed-44f5-b1dc-b552bb1e7447\" dir=\"auto\" data-message-model-slug=\"gpt-5-5\" class=\"min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal outline-none keyboard-focused:focus-ring [.text-message+&amp;]:mt-1\" data-turn-start-message=\"true\" tabindex=\"0\">\n<div class=\"flex w-full flex-col gap-1 empty:hidden\">\n<div class=\"markdown prose dark:prose-invert wrap-break-word w-full light markdown-new-styling\">\n<p data-start=\"0\" data-end=\"136\" data-is-last-node=\"\" data-is-only-node=\"\">Barkha is a 2-piece set, made with Charmeuse Silk, featuring an A-line Kaftaan paired with straight trousers, and the words of Nida Fazli calligraphed throughout.</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"mt-3 w-full empty:hidden\"><br></div>\n</div>\n</div>\n</section>\n</div>\n</div>\n</div>\n</div>",
       "tags": [
         "Kaftaan set",
-        "New In"
+        "New In",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_86668e2f-b30f-4f71-9bb0-4b1119674d1c.jpg?v=1796300296",
@@ -4285,7 +4287,7 @@
             "S"
           ],
           "sku": "1013899",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4318,7 +4320,7 @@
             "XL"
           ],
           "sku": "1013900",
-          "available": true,
+          "available": false,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -7133,7 +7135,7 @@
             "XL"
           ],
           "sku": "6659a329cc403",
-          "available": true,
+          "available": false,
           "price": 295000,
           "compare_at_price": 0
         },
@@ -8663,7 +8665,7 @@
             "L"
           ],
           "sku": "1007712",
-          "available": false,
+          "available": true,
           "price": 3250000,
           "compare_at_price": 0
         },
@@ -8690,7 +8692,7 @@
           "compare_at_price": 0
         }
       },
-      "available": false
+      "available": true
     },
     "7988401242174": {
       "id": "7988401242174",
@@ -10340,7 +10342,7 @@
             "S"
           ],
           "sku": "1009746",
-          "available": false,
+          "available": true,
           "price": 1180000,
           "compare_at_price": 0
         },
@@ -10389,7 +10391,7 @@
           "compare_at_price": 0
         }
       },
-      "available": false
+      "available": true
     },
     "15409376264254": {
       "id": "15409376264254",
@@ -11186,7 +11188,8 @@
       "description": "<div style=\"text-align: left;\">\n<meta charset=\"utf-8\">\n<div style=\"text-align: left;\">\n<meta charset=\"utf-8\">\n<div style=\"text-align: left;\">\n<p data-pm-slice=\"1 1 []\">Gulaabo Co-Ord is a 2 piece herringbone set with a short shirt and shalwar, embroidered with Urdu words like kainaat and phool.</p>\n</div>\n<div style=\"text-align: left;\">\n<h5 style=\"text-align: left;\" class=\"p-rich_text_section\">Material &amp; Fit</h5>\n<div>\n<p>Material: Herringbone </p>\n<p>About the Fit:</p>\n<ul>\n<li>Short shirt</li>\n<li>Round neckline with a slit</li>\n<li>Resham embroidery with zari work</li>\n<li>Full sleeves</li>\n<li>Paired with a shalwar</li>\n</ul>\n<p>*Model is wearing a Size 'Small'<span></span></p>\n</div>\n<p>Disclaimer:</p>\n<ul>\n<li>\n<meta charset=\"utf-8\">Shawl shown is for styling purposes only and can be purchased separately.</li>\n<li>The actual product color may vary from the pictures due to lighting differences. While we aim for accuracy, variations may occur.</li>\n</ul>\n<h5 style=\"text-align: left;\" class=\"p-rich_text_section\">Design Philosophy</h5>\n<div>\n<p>When you’re little, life hands you a box of crayons and a quiet set of rules.</p>\n<p>Don’t mix too much. Don’t press too hard. Stay inside the lines.<br>And somewhere along the way, we start believing that’s how life should be lived too.<br>But it isn’t.</p>\n<p>Life gets fuller when you stop reaching for the same few colours every day.</p>\n<p>When you let yourself use the loud ones on days you feel brave, and the softer ones when you need comfort. </p>\n<p>Not every page will look perfect. Some will be messy, unfinished, and some coloured in ways you never planned. But that’s the whole point.</p>\n<p>Gulaabo Co-Ord is a reminder that a life well lived doesn’t look tidy. It looks layered, messy, colourful. You weren’t given a whole box of crayons to play it safe, you were given it to use them all.</p>\n</div>\n<h5 style=\"text-align: left;\" class=\"p-rich_text_section\">Words Mentioned</h5>\n<table style=\"margin-left: 0px; margin-right: auto;\">\n<tbody>\n<tr>\n<td>\n<div>\n<span style=\"font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;\">کائنات (Kainat) - Universe</span><br><span></span>\n</div>\nپھول (Phool) - Flower</td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: left;\"> </p>\n<h5 style=\"text-align: left;\"><span>Care Instructions</span></h5>\n<div style=\"text-align: left;\">\n<p>Great Products Need Great Care!</p>\n<ul>\n<li>Machine Washing Max. 30 C</li>\n<li>Do Not Bleach</li>\n<li>Ironing Max 110 C</li>\n<li>Dry Cleaning Perchloroethylene</li>\n<li>Do Not Tumble Dry</li>\n</ul>\n</div>\n</div>\n</div>\n</div>",
       "tags": [
         "Co-Ord",
-        "printed-coord"
+        "printed-coord",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/119_78e305a7-f9c6-49fb-8ab8-2d917f82e9a0.webp?v=1768397676",
@@ -11941,7 +11944,7 @@
             "L"
           ],
           "sku": "1009487",
-          "available": true,
+          "available": false,
           "price": 3500000,
           "compare_at_price": null
         },
@@ -12035,10 +12038,12 @@
       "type": "Winter Stole",
       "description": "<div style=\"text-align: left;\">\n<p>Premium Velvet Unisex Double-sided Stole featuring Urdu Calligraphy of words by Rahat Indori.</p>\n</div>",
       "tags": [
+        "Best Seller",
         "Further Reduction",
         "Scarves-odhnis-stoles",
         "maroon",
         "mehfil",
+        "scarves",
         "stole",
         "velvet",
         "winter",
@@ -12443,6 +12448,7 @@
         "New In",
         "Printed",
         "printed-coord",
+        "restock-coming",
         "velvet"
       ],
       "images": [
@@ -13306,7 +13312,7 @@
             "XL"
           ],
           "sku": "1010356",
-          "available": false,
+          "available": true,
           "price": 695000,
           "compare_at_price": 0
         },
@@ -17254,7 +17260,8 @@
       "tags": [
         "Co-Ord",
         "New In",
-        "Solid Co-ord"
+        "Solid Co-ord",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_57_dc4ae279-5e22-4dfe-a3f3-84902939eb34.jpg?v=1796109775",
@@ -18295,7 +18302,7 @@
             "XXL"
           ],
           "sku": "1010042",
-          "available": true,
+          "available": false,
           "price": 940000,
           "compare_at_price": null
         }
@@ -19733,7 +19740,7 @@
             "M"
           ],
           "sku": "1013602",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": 0
         },
@@ -20275,7 +20282,7 @@
             "M"
           ],
           "sku": "1007596",
-          "available": false,
+          "available": true,
           "price": 980000,
           "compare_at_price": 0
         },
@@ -20286,7 +20293,7 @@
             "L"
           ],
           "sku": "1007595",
-          "available": false,
+          "available": true,
           "price": 980000,
           "compare_at_price": 0
         },
@@ -20297,7 +20304,7 @@
             "XL"
           ],
           "sku": "1007598",
-          "available": false,
+          "available": true,
           "price": 980000,
           "compare_at_price": 0
         },
@@ -20308,7 +20315,7 @@
             "XXL"
           ],
           "sku": "1007600",
-          "available": false,
+          "available": true,
           "price": 980000,
           "compare_at_price": 0
         }
@@ -20948,7 +20955,7 @@
             "XS"
           ],
           "sku": "1011023",
-          "available": false,
+          "available": true,
           "price": 1180000,
           "compare_at_price": null
         },
@@ -21008,7 +21015,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8218414874686": {
       "id": "8218414874686",
@@ -21218,6 +21225,7 @@
       "type": "Printed Co-Ord",
       "description": "<p>Lalarukh Set is a 2 piece set, features a velvet shirt with machine embroidery, paired with a raw silk straight pant. This Co-Ord Set features the words of Jaleel Manikpuri. </p>",
       "tags": [
+        "Best Seller",
         "Co-Ord",
         "Further Reduction",
         "Printed",
@@ -21324,10 +21332,12 @@
       "type": "Odhni-Shawls",
       "description": "<p>Double-sided shawl made from Premium Velvet, featuring the words of Jaleel Manikpuri.</p>",
       "tags": [
+        "Best Seller",
         "Further Reduction",
         "Scarves-odhnis-stoles",
         "Shawl",
         "mehfil",
+        "scarves",
         "velvet"
       ],
       "images": [
@@ -22815,7 +22825,7 @@
             "XL"
           ],
           "sku": "1011191",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": 0
         },
@@ -22831,7 +22841,7 @@
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7816258158654": {
       "id": "7816258158654",
@@ -23301,7 +23311,8 @@
         "Breathable",
         "Kaftaan set",
         "NEWLAUNCH",
-        "New In"
+        "New In",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_2_b0aab65b-9902-4242-9c47-456043cf757b.jpg?v=1791879330",
@@ -24421,12 +24432,12 @@
             "Default Title"
           ],
           "sku": "1013423",
-          "available": true,
+          "available": false,
           "price": 195000,
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7934008819774": {
       "id": "7934008819774",
@@ -24437,6 +24448,7 @@
       "type": "Kaftaan",
       "description": "<div style=\"text-align: center;\" data-mce-fragment=\"1\"></div>\n<div style=\"text-align: left;\" data-mce-fragment=\"1\">\n<div style=\"text-align: left;\" data-mce-fragment=\"1\"></div>\n</div>",
       "tags": [
+        "Best Seller",
         "Further Reduction",
         "kaftaan",
         "mehfil",
@@ -27175,6 +27187,7 @@
       "type": "Capes",
       "description": "",
       "tags": [
+        "Best Seller",
         "Cape",
         "Further Reduction",
         "Men",
@@ -27226,6 +27239,7 @@
       "type": "Printed Co-Ord",
       "description": "",
       "tags": [
+        "Best Seller",
         "Co-Ord",
         "Printed",
         "printed-coord",
@@ -27627,7 +27641,7 @@
             "XXL"
           ],
           "sku": "1009910",
-          "available": false,
+          "available": true,
           "price": 1080000,
           "compare_at_price": null
         }
@@ -28728,6 +28742,114 @@
       },
       "available": true
     },
+    "8182736551998": {
+      "id": "8182736551998",
+      "title": "Noori Shrug Set",
+      "handle": "noori-shrug-set",
+      "url": "https://www.shopmanto.com/products/noori-shrug-set",
+      "vendor": "Velvet",
+      "type": "Shrugs",
+      "description": "<p><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Noori, is a premium 2-Piece velvet shrug and silk kaftaan set. Featuring mirrorwork, thread and machine embroidery handwork detailing. </span></p>",
+      "tags": [
+        "New In",
+        "mehfil",
+        "outerwear",
+        "velvet",
+        "winter-collection"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/Dastan_e_ishq_Web_Pictures.jpg?v=1796038956",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_9896771a-ed8b-419c-b8d7-a64ec90cea52.jpg?v=1796038864",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_356a71c8-8795-45c6-8d65-2362accceda3.jpg?v=1796038864",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_3_f5445348-23d3-4ebf-b457-2653d2ff4d9d.jpg?v=1796038864",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_0a694f3a-7787-4428-85f4-e5d4d7c3b019.jpg?v=1796038864",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_5_073db1ce-2314-47b6-844c-d2f94a0f0f18.jpg?v=1796038864",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_6_f9410b42-610b-4fd2-ac77-93b6a0ba0030.jpg?v=1796038864"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "43115988877374": {
+          "id": "43115988877374",
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "sku": "1014308",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        },
+        "43115988910142": {
+          "id": "43115988910142",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "1014306",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        },
+        "43115988942910": {
+          "id": "43115988942910",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "1014305",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        },
+        "43115988975678": {
+          "id": "43115988975678",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "1014304",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        },
+        "43115989008446": {
+          "id": "43115989008446",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "1014307",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        },
+        "43115989041214": {
+          "id": "43115989041214",
+          "title": "XXL",
+          "options": [
+            "XXL"
+          ],
+          "sku": "1014309",
+          "available": true,
+          "price": 3000000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "8069149098046": {
       "id": "8069149098046",
       "title": "Olive Green - Lucknow (Women)",
@@ -29130,6 +29252,7 @@
         "kaftaan",
         "mehfil",
         "mehfil-e-eid",
+        "restock-coming",
         "tle-kaftaan",
         "tleqaleen"
       ],
@@ -29208,7 +29331,7 @@
             "XL"
           ],
           "sku": "1013352",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": 0
         },
@@ -30170,7 +30293,7 @@
             "S-M"
           ],
           "sku": "1014208",
-          "available": true,
+          "available": false,
           "price": 645000,
           "compare_at_price": null
         },
@@ -30203,7 +30326,7 @@
             "XL-2XL"
           ],
           "sku": "1014209",
-          "available": true,
+          "available": false,
           "price": 645000,
           "compare_at_price": null
         },
@@ -31605,7 +31728,7 @@
             "S-M"
           ],
           "sku": "1014282",
-          "available": true,
+          "available": false,
           "price": 595000,
           "compare_at_price": null
         },
@@ -31884,7 +32007,8 @@
       "tags": [
         "Co-Ord",
         "New In",
-        "Solid Co-ord"
+        "Solid Co-ord",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_2_20501de3-3394-45b8-835a-f7f743c40fa4.webp?v=1796111455",
@@ -32303,7 +32427,7 @@
             "S"
           ],
           "sku": "1010360",
-          "available": false,
+          "available": true,
           "price": 820000,
           "compare_at_price": 0
         },
@@ -32347,7 +32471,7 @@
             "XXL"
           ],
           "sku": "1010363",
-          "available": false,
+          "available": true,
           "price": 820000,
           "compare_at_price": 0
         }
@@ -32661,7 +32785,7 @@
             "S"
           ],
           "sku": "1012360",
-          "available": true,
+          "available": false,
           "price": 820000,
           "compare_at_price": null
         },
@@ -34503,7 +34627,7 @@
             "S-M-L"
           ],
           "sku": "1008534",
-          "available": true,
+          "available": false,
           "price": 2700000,
           "compare_at_price": 0
         },
@@ -34519,7 +34643,7 @@
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "8019090702398": {
       "id": "8019090702398",
@@ -34826,7 +34950,8 @@
         "New In",
         "kaftaan",
         "mehfil",
-        "mehfil-e-eid"
+        "mehfil-e-eid",
+        "restock-coming"
       ],
       "images": [
         "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_cc7b58e4-b0e3-4929-9cdd-acb413428bb8.jpg?v=1796111950",
@@ -39028,6 +39153,7 @@
         "mehfil",
         "mehfil-e-eid",
         "printed-coord",
+        "restock-coming",
         "winter-collection"
       ],
       "images": [
@@ -39179,6 +39305,7 @@
       "type": "Printed Co-Ord",
       "description": "",
       "tags": [
+        "Best Seller",
         "Co-Ord",
         "Printed",
         "printed-coord",
@@ -39987,7 +40114,7 @@
             "M"
           ],
           "sku": "1010452",
-          "available": false,
+          "available": true,
           "price": 695000,
           "compare_at_price": null
         },
@@ -40306,7 +40433,7 @@
             "XXL"
           ],
           "sku": "PANT-021-BLK-XXL",
-          "available": true,
+          "available": false,
           "price": 195000,
           "compare_at_price": null
         }
