@@ -3,7 +3,7 @@
   "source": "https://www.oxford.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-14T10:22:12.679862+00:00",
+  "checked_at": "2026-12-15T17:05:01.993364+00:00",
   "products": {
     "10652043772223": {
       "id": "10652043772223",
@@ -349,7 +349,7 @@
             "L"
           ],
           "sku": "OA Knitted CRD Black-L",
-          "available": false,
+          "available": true,
           "price": 710100,
           "compare_at_price": 789000
         },
@@ -360,7 +360,7 @@
             "XL"
           ],
           "sku": "OA Knitted CRD Black-XL",
-          "available": false,
+          "available": true,
           "price": 710100,
           "compare_at_price": 789000
         }
@@ -1875,7 +1875,7 @@
             "L"
           ],
           "sku": "OA Knitted CRD Cream-L",
-          "available": false,
+          "available": true,
           "price": 710100,
           "compare_at_price": 789000
         },
@@ -1886,7 +1886,7 @@
             "XL"
           ],
           "sku": "OA Knitted CRD Cream-XL",
-          "available": false,
+          "available": true,
           "price": 710100,
           "compare_at_price": 789000
         }
@@ -3146,7 +3146,7 @@
             "16"
           ],
           "sku": "FSH 19 Blue STR-16",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         },
@@ -3184,7 +3184,7 @@
           "compare_at_price": 395000
         }
       },
-      "available": true
+      "available": false
     },
     "10617566527807": {
       "id": "10617566527807",
@@ -5138,7 +5138,7 @@
             "XL"
           ],
           "sku": "OA Knitted CRD Maroon-XL",
-          "available": false,
+          "available": true,
           "price": 710100,
           "compare_at_price": 789000
         }
@@ -5323,7 +5323,7 @@
             "17.5"
           ],
           "sku": "PSH 34 Navy Blue-17.5",
-          "available": true,
+          "available": false,
           "price": 311250,
           "compare_at_price": 415000
         }
@@ -5479,116 +5479,6 @@
         }
       },
       "available": true
-    },
-    "15577550750015": {
-      "id": "15577550750015",
-      "title": "100% Cotton Off White Plain Formal Shirt",
-      "handle": "100-cotton-off-white-plain-formal-shirt-copy-3",
-      "url": "https://www.oxford.com.pk/products/100-cotton-off-white-plain-formal-shirt-copy-3",
-      "vendor": "Oxford Store",
-      "type": "Formal",
-      "description": "<p>The 100% Cotton Off White Plain Formal Shirt combines elegance and comfort, making it a timeless wardrobe essential for any formal occasion. Crafted from premium cotton, it exudes sophistication while ensuring breathability and a polished look throughout the day.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>\n<p><!----><br></p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/3300_1.webp?v=1770097505",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/3300_2.webp?v=1770097505",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/3300_3.webp?v=1770097505"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "14.5",
-            "15",
-            "15.5",
-            "16",
-            "16.5",
-            "17",
-            "17.5"
-          ]
-        }
-      ],
-      "variants": {
-        "68224019562815": {
-          "id": "68224019562815",
-          "title": "14.5",
-          "options": [
-            "14.5"
-          ],
-          "sku": "PSH 20 Off White-14.5",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019595583": {
-          "id": "68224019595583",
-          "title": "15",
-          "options": [
-            "15"
-          ],
-          "sku": "PSH 20 Off White-15",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019628351": {
-          "id": "68224019628351",
-          "title": "15.5",
-          "options": [
-            "15.5"
-          ],
-          "sku": "PSH 20 Off White-15.5",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019661119": {
-          "id": "68224019661119",
-          "title": "16",
-          "options": [
-            "16"
-          ],
-          "sku": "PSH 20 Off White-16",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019693887": {
-          "id": "68224019693887",
-          "title": "16.5",
-          "options": [
-            "16.5"
-          ],
-          "sku": "PSH 20 Off White-16.5",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019726655": {
-          "id": "68224019726655",
-          "title": "17",
-          "options": [
-            "17"
-          ],
-          "sku": "PSH 20 Off White-17",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        },
-        "68224019759423": {
-          "id": "68224019759423",
-          "title": "17.5",
-          "options": [
-            "17.5"
-          ],
-          "sku": "PSH 20 Off White-17.5",
-          "available": false,
-          "price": 311250,
-          "compare_at_price": 415000
-        }
-      },
-      "available": false
     },
     "15652512235839": {
       "id": "15652512235839",
@@ -6736,6 +6626,917 @@
           "available": true,
           "price": 157500,
           "compare_at_price": 210000
+        }
+      },
+      "available": true
+    },
+    "9437007315263": {
+      "id": "9437007315263",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-round-neck-t-shirt-31",
+      "url": "https://www.oxford.com.pk/products/100-cotton-round-neck-t-shirt-31",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/37.webp?v=1773208895",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Golden_1_ac62caa9-c9c6-4a01-b32a-13f762d5f5fe.jpg?v=1773208895",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Golden_3_96ff473f-8707-4259-af6e-af328f583351.jpg?v=1773208895",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Golden_4_bf0a8f08-d08d-40a4-9ddd-41598e531034.jpg?v=1773208895",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "48712803680575": {
+          "id": "48712803680575",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "354 R/N- Golden-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "48712803713343": {
+          "id": "48712803713343",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "354 R/N- Golden-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "51036643066175": {
+          "id": "51036643066175",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "354 R/N- Golden-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "51032527470911": {
+          "id": "51032527470911",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "354 R/N- Golden-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9437010231615": {
+      "id": "9437010231615",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-round-neck-t-shirt-32",
+      "url": "https://www.oxford.com.pk/products/100-cotton-round-neck-t-shirt-32",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/0_64460306-a1ec-4293-9f9e-d8983089a076.webp?v=1776852034",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_1_b037b0d8-fbcc-45cd-9c05-597e76cf9735.jpg?v=1773208891",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_2_41c8e864-cf1b-4924-a9b5-1d3323f09292.jpg?v=1773208891",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_3_e346deb5-f2ab-4419-af04-8c5d44d584b1.jpg?v=1773208891",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "48712809808191": {
+          "id": "48712809808191",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "354 R/N- Maroon-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "48712809840959": {
+          "id": "48712809840959",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "354 R/N- Maroon-M",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "48712809873727": {
+          "id": "48712809873727",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "354 R/N- Maroon-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "52822590980415": {
+          "id": "52822590980415",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "354 R/N- Maroon-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9555983958335": {
+      "id": "9555983958335",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-round-neck-t-shirt-34",
+      "url": "https://www.oxford.com.pk/products/100-cotton-round-neck-t-shirt-34",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>\n<!---->",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/44_508a31f2-e37b-43ea-8530-a06378349d69.webp?v=1777007784",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/IceGreen_1_8158123c-1da9-49f5-9e2d-6e0606ab6e36.jpg?v=1755500721",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/IceGreen_2_2685a7af-44ef-48c8-b7d6-81afcff15e0d.jpg?v=1755500721",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/IceGreen_3_233edc0a-f078-41db-ae75-ccbd4e658b10.jpg?v=1755500721",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "49191142392127": {
+          "id": "49191142392127",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "354 R/N- Ice Green-S",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "49191142424895": {
+          "id": "49191142424895",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "354 R/N- Ice Green-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "49191142457663": {
+          "id": "49191142457663",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "354 R/N- Ice Green-L",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "49191142490431": {
+          "id": "49191142490431",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "354 R/N- Ice Green-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9952300237119": {
+      "id": "9952300237119",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-round-neck-t-shirt-copy-10",
+      "url": "https://www.oxford.com.pk/products/100-cotton-round-neck-t-shirt-copy-10",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/27.webp?v=1773119529",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_06a15d44-8a58-44d3-b9b5-17680a2ad39a.jpg?v=1773119529",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_45ec5907-8582-46f9-8d3b-6081c2d627e8.jpg?v=1773119529",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_3_bd11493f-dea1-431b-a87a-9ff8e11c23c5.jpg?v=1773119529",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50745380569407": {
+          "id": "50745380569407",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N Black-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745380602175": {
+          "id": "50745380602175",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N Black-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745380634943": {
+          "id": "50745380634943",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N Black-L",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745380667711": {
+          "id": "50745380667711",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N Black-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9952303153471": {
+      "id": "9952303153471",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-plain-round-neck-t-shirt-copy",
+      "url": "https://www.oxford.com.pk/products/100-cotton-plain-round-neck-t-shirt-copy",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/24_10cd7594-2143-4e82-ac82-551c85e7bd75.jpg?v=1773119523",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_1_0eb14553-6cb0-44c7-80f4-08326ee14574.jpg?v=1773119523",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_2_1aaa4fe0-498b-4ef9-8549-50ca49f27d8e.jpg?v=1773119523",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_3_ceecefcf-abf4-4439-b508-500f3cbdb9d1.jpg?v=1773119523",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50745393348927": {
+          "id": "50745393348927",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N Brown(White EMB)-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745393381695": {
+          "id": "50745393381695",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N Brown(White EMB)-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745393414463": {
+          "id": "50745393414463",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N Brown(White EMB)-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745393447231": {
+          "id": "50745393447231",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N Brown(White EMB)-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9952304464191": {
+      "id": "9952304464191",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-plain-round-neck-t-shirt-copy-1",
+      "url": "https://www.oxford.com.pk/products/100-cotton-plain-round-neck-t-shirt-copy-1",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/22_7733adb2-9313-43be-9e16-0d325e8eed94.jpg?v=1755500364",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/23_515d31bf-7c83-4780-a076-b1308c1c12ce.jpg?v=1755500364",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/24_b538114e-5749-4b27-bd8c-731e738d244e.jpg?v=1755500364",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LGreen_2_ebc03a89-1686-4e17-b7d8-4abd51efd6f0.jpg?v=1755500364",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50745399214399": {
+          "id": "50745399214399",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N L Green-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745399247167": {
+          "id": "50745399247167",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N L Green-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745399279935": {
+          "id": "50745399279935",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N L Green-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745399312703": {
+          "id": "50745399312703",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N L Green-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9952305479999": {
+      "id": "9952305479999",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-plain-round-neck-t-shirt-copy-2",
+      "url": "https://www.oxford.com.pk/products/100-cotton-plain-round-neck-t-shirt-copy-2",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_1_103be919-6bac-478f-a792-725651569735.jpg?v=1768991704",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_2_d2137a1c-537a-48fa-8317-4b6da3f0961d.jpg?v=1768991704",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_3_1929a046-49da-420a-ae50-c0d203205fb3.webp?v=1768993166",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_3_d99a0c05-2be2-4622-a22a-23c5be6c2557.jpg?v=1768991704",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50745404522815": {
+          "id": "50745404522815",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N Navy (White EMB)-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745404555583": {
+          "id": "50745404555583",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N Navy (White EMB)-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745404588351": {
+          "id": "50745404588351",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N Navy (White EMB)-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745404621119": {
+          "id": "50745404621119",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N Navy (White EMB)-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9952306823487": {
+      "id": "9952306823487",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-plain-round-neck-t-shirt-copy-3",
+      "url": "https://www.oxford.com.pk/products/100-cotton-plain-round-neck-t-shirt-copy-3",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/16_b3218f10-f3c2-47e1-9055-181a249f3c68.jpg?v=1755500363",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/17_439ec436-37f2-4368-8557-248758eeeef1.jpg?v=1755500363",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/18_eaed744d-4100-4eb4-87c2-9fd3293c85b4.jpg?v=1755500362",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/White_3_aa1880ec-6c28-45a1-9edc-51cccd6aa6ff.jpg?v=1755500363",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50745412583743": {
+          "id": "50745412583743",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N White-S",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745412616511": {
+          "id": "50745412616511",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N White-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745412649279": {
+          "id": "50745412649279",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N White-L",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50745412682047": {
+          "id": "50745412682047",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N White-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9973015478591": {
+      "id": "9973015478591",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "cotton-round-neck-t-shirt-copy-2",
+      "url": "https://www.oxford.com.pk/products/cotton-round-neck-t-shirt-copy-2",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/26_244f0cde-c16b-48df-88e3-562017732655.webp?v=1773119782",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_1_02402e8d-b533-4a33-96ff-d23d58891fdc.jpg?v=1747717768",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_2_962ff6c2-e920-439d-aaa4-2413fae25ead.jpg?v=1747717768",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_3_18280aa1-ade7-423f-a8cc-4eb9e6979463.jpg?v=1747717768",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50879892160831": {
+          "id": "50879892160831",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "T/S 221 Beige-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879892422975": {
+          "id": "50879892422975",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "T/S 221 Beige-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879892685119": {
+          "id": "50879892685119",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "T/S 221 Beige-L",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879892947263": {
+          "id": "50879892947263",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "T/S 221 Beige-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9973016133951": {
+      "id": "9973016133951",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "cotton-round-neck-t-shirt-copy-copy-copy-copy",
+      "url": "https://www.oxford.com.pk/products/cotton-round-neck-t-shirt-copy-copy-copy-copy",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/51.webp?v=1777007760",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_1_5ec693ae-b2fd-488a-9370-e9e2c424cf05.jpg?v=1749535509",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_2_fcc07c07-8479-4c80-877a-bd5c511a5b37.jpg?v=1749535509",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_3_a5c0ebaf-c0fc-40fd-a341-28809190f180.jpg?v=1749535509",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50879898845503": {
+          "id": "50879898845503",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "T/S 221 Maroon(White EMB-S",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879899107647": {
+          "id": "50879899107647",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "T/S 221 Maroon(White EMB-M",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879899369791": {
+          "id": "50879899369791",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "T/S 221 Maroon(White EMB-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879899631935": {
+          "id": "50879899631935",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "T/S 221 Maroon(White EMB-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9973029962047": {
+      "id": "9973029962047",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "cotton-round-neck-t-shirt-copy-copy-3",
+      "url": "https://www.oxford.com.pk/products/cotton-round-neck-t-shirt-copy-copy-3",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/28.webp?v=1773119502",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/NBlue_1_12689abc-10d3-467e-bf37-973810e0f816.jpg?v=1773119502",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/NBlue_2_389c3d89-64e7-493a-8536-49d32ba2f982.jpg?v=1773119502",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/NBlue_3_7cc0450d-d048-4b35-abde-3371f3f9b2d1.jpg?v=1773119502",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50879957696831": {
+          "id": "50879957696831",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "T/S 221 N Blue (Red Emb)-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879957958975": {
+          "id": "50879957958975",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "T/S 221 N Blue (Red Emb)-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879958221119": {
+          "id": "50879958221119",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "T/S 221 N Blue (Red Emb)-L",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50879958483263": {
+          "id": "50879958483263",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "T/S 221 N Blue (Red Emb)-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
+        }
+      },
+      "available": true
+    },
+    "9973465940287": {
+      "id": "9973465940287",
+      "title": "100% Cotton Plain Round Neck T-Shirt",
+      "handle": "100-cotton-plain-round-neck-t-shirt-copy-4",
+      "url": "https://www.oxford.com.pk/products/100-cotton-plain-round-neck-t-shirt-copy-4",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Experience everyday comfort with our </span><strong><span>100% Cotton Plain T-Shirt</span></strong><span>, crafted from soft, breathable cotton fabric. Designed with a clean and timeless look, it offers a comfortable fit and a smooth feel against the skin. Perfect for casual wear, everyday styling, and effortless layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/19_a5a22e94-d40d-422f-ba74-8442d0153bd3.jpg?v=1755500346",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/20_2d39b2da-dbe5-4b50-b5e1-64f3f8b78061.jpg?v=1755500346",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/21_4fdb160d-faa5-41b8-ac0b-d763e23555b8.jpg?v=1755500346",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck.webp?v=1777288428"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "50883770286399": {
+          "id": "50883770286399",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "362 R/N Gray-S",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50883770319167": {
+          "id": "50883770319167",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "362 R/N Gray-M",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50883770351935": {
+          "id": "50883770351935",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "362 R/N Gray-L",
+          "available": true,
+          "price": 122500,
+          "compare_at_price": 245000
+        },
+        "50883770384703": {
+          "id": "50883770384703",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "362 R/N Gray-XL",
+          "available": false,
+          "price": 122500,
+          "compare_at_price": 245000
         }
       },
       "available": true
@@ -11840,7 +12641,7 @@
             "14.5"
           ],
           "sku": "PSH 26 Sky Blue-14.5",
-          "available": true,
+          "available": false,
           "price": 311550,
           "compare_at_price": 415000
         },
@@ -11906,7 +12707,7 @@
             "17.5"
           ],
           "sku": "PSH 26 Sky Blue-17.5",
-          "available": true,
+          "available": false,
           "price": 311550,
           "compare_at_price": 415000
         }
@@ -14620,7 +15421,7 @@
             "44"
           ],
           "sku": "203 Pullover Brown-44",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -14631,104 +15432,6 @@
             "46"
           ],
           "sku": "203 Pullover Brown-46",
-          "available": false,
-          "price": 975000,
-          "compare_at_price": 975000
-        }
-      },
-      "available": true
-    },
-    "15443239600447": {
-      "id": "15443239600447",
-      "title": "100% Lambswool Brown Pullover",
-      "handle": "100-lambswool-pullover-160",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-pullover-160",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p>100% pure lambswool delivers unmatched softness and breathability in a classic pullover silhouette. The natural fiber provides exceptional warmth without bulk, making it ideal for layering or standalone wear across seasons. Lightweight yet durable, this sweater maintains its shape and comfort through countless wears. Perfect for the discerning man seeking premium knitwear that combines timeless style with functional warmth.<br><br>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_1_70c1810d-2dbc-4384-ab53-db458cf691d3.webp?v=1792216930",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_2_eb7cbdf1-3c22-4dd0-a9d2-40b9c5b53979.webp?v=1792216930",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_3_d77e0131-5c5f-4c2c-a865-5dd13a60df13.webp?v=1792216930"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "36",
-            "38",
-            "40",
-            "42",
-            "44",
-            "46"
-          ]
-        }
-      ],
-      "variants": {
-        "67791617229119": {
-          "id": "67791617229119",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "205 Pullover Brown-36",
-          "available": false,
-          "price": 975000,
-          "compare_at_price": 975000
-        },
-        "67791617261887": {
-          "id": "67791617261887",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "205 Pullover Brown-38",
-          "available": false,
-          "price": 975000,
-          "compare_at_price": 975000
-        },
-        "67791617294655": {
-          "id": "67791617294655",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "205 Pullover Brown-40",
-          "available": true,
-          "price": 975000,
-          "compare_at_price": 975000
-        },
-        "67791617327423": {
-          "id": "67791617327423",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "205 Pullover Brown-42",
-          "available": false,
-          "price": 975000,
-          "compare_at_price": 975000
-        },
-        "67791617360191": {
-          "id": "67791617360191",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "205 Pullover Brown-44",
-          "available": false,
-          "price": 975000,
-          "compare_at_price": 975000
-        },
-        "67791617392959": {
-          "id": "67791617392959",
-          "title": "46",
-          "options": [
-            "46"
-          ],
-          "sku": "205 Pullover Brown-46",
           "available": false,
           "price": 975000,
           "compare_at_price": 975000
@@ -14970,7 +15673,7 @@
             "36"
           ],
           "sku": "243 LMB S/L Brown-36",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -15724,7 +16427,7 @@
             "36"
           ],
           "sku": "221 LMB S/L Camel Mix-36",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -15779,7 +16482,7 @@
             "46"
           ],
           "sku": "221 LMB S/L Camel Mix-46",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         }
@@ -15953,7 +16656,7 @@
             "42"
           ],
           "sku": "255 S/L ZIP Lt Camel Mix-42",
-          "available": true,
+          "available": false,
           "price": 1095000,
           "compare_at_price": 1095000
         },
@@ -16203,7 +16906,7 @@
             "36"
           ],
           "sku": "243 LMB S/L N Black-36",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -16247,7 +16950,7 @@
             "44"
           ],
           "sku": "243 LMB S/L N Black-44",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -16258,7 +16961,7 @@
             "46"
           ],
           "sku": "243 LMB S/L N Black-46",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         }
@@ -16410,7 +17113,7 @@
             "40"
           ],
           "sku": "Plain Pullover Charcoal-40",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -16914,7 +17617,7 @@
             "44"
           ],
           "sku": "203 LMB S/L Charcoal-44",
-          "available": true,
+          "available": false,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -18982,7 +19685,7 @@
             "46"
           ],
           "sku": "Plain S/L Gray Mix-46",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         }
@@ -22523,7 +23226,7 @@
             "40"
           ],
           "sku": "257 LMB S/L N Lt Beige-40",
-          "available": true,
+          "available": false,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -22829,7 +23532,7 @@
             "42"
           ],
           "sku": "213 Pullover Lt Beige-42",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -22926,7 +23629,7 @@
             "44"
           ],
           "sku": "255 F/S ZIP N Lt Beige-44",
-          "available": true,
+          "available": false,
           "price": 1195000,
           "compare_at_price": 1195000
         },
@@ -23074,7 +23777,7 @@
             "42"
           ],
           "sku": "F-55 LMB COAT L Brown-42",
-          "available": false,
+          "available": true,
           "price": 1395000,
           "compare_at_price": 1395000
         },
@@ -23369,7 +24072,7 @@
             "44"
           ],
           "sku": "226 Pullover L Brown-44",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -23457,7 +24160,7 @@
             "42"
           ],
           "sku": "231 LMB S/L Lt Brown Mix-42",
-          "available": true,
+          "available": false,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -24331,7 +25034,7 @@
             "42"
           ],
           "sku": "255 F/S ZIP Lt Green Mix-42",
-          "available": true,
+          "available": false,
           "price": 1195000,
           "compare_at_price": 1195000
         },
@@ -24353,7 +25056,7 @@
             "46"
           ],
           "sku": "255 F/S ZIP Lt Green Mix-46",
-          "available": true,
+          "available": false,
           "price": 1195000,
           "compare_at_price": 1195000
         }
@@ -27000,7 +27703,7 @@
             "36"
           ],
           "sku": "221 LMB S/L Maroon-36",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -27022,7 +27725,7 @@
             "40"
           ],
           "sku": "221 LMB S/L Maroon-40",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -27033,7 +27736,7 @@
             "42"
           ],
           "sku": "221 LMB S/L Maroon-42",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -27055,7 +27758,7 @@
             "46"
           ],
           "sku": "221 LMB S/L Maroon-46",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         }
@@ -27121,7 +27824,7 @@
             "40"
           ],
           "sku": "231 LMB S/L UK Maroon-40",
-          "available": true,
+          "available": false,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -28561,7 +29264,7 @@
             "42"
           ],
           "sku": "271 LMB S/L N Blue-42",
-          "available": true,
+          "available": false,
           "price": 920000,
           "compare_at_price": 920000
         },
@@ -29473,7 +30176,7 @@
             "40"
           ],
           "sku": "243 PULLOVER New Linen-40",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -30418,7 +31121,7 @@
             "40"
           ],
           "sku": "225 Pullover Petrol-40",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 975000
         },
@@ -31478,80 +32181,6 @@
         }
       },
       "available": true
-    },
-    "9851629437247": {
-      "id": "9851629437247",
-      "title": "100% Lambswool Plain Cap Black",
-      "handle": "100-lambswool-plain-cap-copy-5",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-plain-cap-copy-5",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p><span>Crafted from premium lambswool, this plain cap delivers exceptional warmth and breathability for cooler seasons. The natural fiber regulates temperature effectively, wicking moisture while maintaining insulation. Its timeless design suits various occasions, from casual outings to outdoor activities. The soft, durable lambswool construction ensures lasting comfort and shape retention, making it a reliable addition to any wardrobe. Perfect for those seeking quality headwear with natural fiber benefits.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/1_c0f085e9-d93e-45e6-9547-c8b5d648cfa4.jpg?v=1766057029",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/2_cb209d91-5734-4183-9868-8ba934e14b69.jpg?v=1766057030"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "ONE SIZE"
-          ]
-        }
-      ],
-      "variants": {
-        "50231683645759": {
-          "id": "50231683645759",
-          "title": "ONE SIZE",
-          "options": [
-            "ONE SIZE"
-          ],
-          "sku": "ZV-Pakhol- Black",
-          "available": false,
-          "price": 310000,
-          "compare_at_price": 310000
-        }
-      },
-      "available": false
-    },
-    "9815941415231": {
-      "id": "9815941415231",
-      "title": "100% Lambswool Plain Cap Dark Brown",
-      "handle": "100-lambswool-plain-cap-copy",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-plain-cap-copy",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p><span>Crafted from premium lambswool, this plain cap delivers exceptional warmth and breathability for cooler seasons. The natural fiber regulates temperature effectively, wicking moisture while maintaining insulation. Its timeless design suits various occasions, from casual outings to outdoor activities. The soft, durable lambswool construction ensures lasting comfort and shape retention, making it a reliable addition to any wardrobe. Perfect for those seeking quality headwear with natural fiber benefits.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/BrownDark_1.jpg?v=1763640597",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/BrownDark_2.jpg?v=1763640597"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "ONE SIZE"
-          ]
-        }
-      ],
-      "variants": {
-        "50105335972159": {
-          "id": "50105335972159",
-          "title": "ONE SIZE",
-          "options": [
-            "ONE SIZE"
-          ],
-          "sku": "ZV-Pakhol- Dark Brown",
-          "available": false,
-          "price": 310000,
-          "compare_at_price": 310000
-        }
-      },
-      "available": false
     },
     "9851643920703": {
       "id": "9851643920703",
@@ -33499,7 +34128,7 @@
             "42"
           ],
           "sku": "Plain S/L Savana-42",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         },
@@ -33521,7 +34150,7 @@
             "46"
           ],
           "sku": "Plain S/L Savana-46",
-          "available": false,
+          "available": true,
           "price": 895000,
           "compare_at_price": 895000
         }
@@ -34387,7 +35016,8 @@
             "38",
             "40",
             "42",
-            "44"
+            "44",
+            "46"
           ]
         }
       ],
@@ -34432,6 +35062,17 @@
             "44"
           ],
           "sku": "Plain S/L N Blue-44",
+          "available": true,
+          "price": 895000,
+          "compare_at_price": 895000
+        },
+        "68494390100287": {
+          "id": "68494390100287",
+          "title": "46",
+          "options": [
+            "46"
+          ],
+          "sku": "Plain S/L N Blue-46",
           "available": true,
           "price": 895000,
           "compare_at_price": 895000
@@ -38915,7 +39556,7 @@
             "42"
           ],
           "sku": "137 F/S ZIP Savana-42",
-          "available": true,
+          "available": false,
           "price": 1195000,
           "compare_at_price": 1195000
         },
@@ -39974,205 +40615,6 @@
       },
       "available": true
     },
-    "10222371897663": {
-      "id": "10222371897663",
-      "title": "100% Lambswool Sleeveless",
-      "handle": "100-lambswool-sleeveless-copy-23",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-sleeveless-copy-23",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "Pure lambswool construction delivers luxurious softness and natural breathability in a versatile sleeveless silhouette. The V-neck design offers elegant layering potential, while lambswool's inherent warmth and moisture-wicking properties ensure comfort from season to season. Lightweight yet insulating, this piece transitions effortlessly from casual to refined styling.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/16_59e6fbf8-3f53-4f04-a9b9-e8abd46c0755.webp?v=1777968200",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_1.webp?v=1769686344",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_2.webp?v=1769686344",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_3.webp?v=1769686344",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_4.webp?v=1769686344"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "36",
-            "38",
-            "40",
-            "42",
-            "44",
-            "46"
-          ]
-        }
-      ],
-      "variants": {
-        "51926519611711": {
-          "id": "51926519611711",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "801 LMB S/L Savana-36",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        },
-        "51926519644479": {
-          "id": "51926519644479",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "801 LMB S/L Savana-38",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        },
-        "51926519677247": {
-          "id": "51926519677247",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "801 LMB S/L Savana-40",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        },
-        "51926519710015": {
-          "id": "51926519710015",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "801 LMB S/L Savana-42",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        },
-        "51926519742783": {
-          "id": "51926519742783",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "801 LMB S/L Savana-44",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        },
-        "51926519775551": {
-          "id": "51926519775551",
-          "title": "46",
-          "options": [
-            "46"
-          ],
-          "sku": "801 LMB S/L Savana-46",
-          "available": false,
-          "price": 551850,
-          "compare_at_price": 849000
-        }
-      },
-      "available": false
-    },
-    "8948144341311": {
-      "id": "8948144341311",
-      "title": "100% Lambswool Sleeveless Zipper",
-      "handle": "100-lambswool-sleeveless-zipper-9",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-sleeveless-zipper-9",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>This sleeveless zipper looks particularly great worn over a sharp shirt or under a jacket in the winter. It may also be used in the summer to cover up against the cold.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_1_9cbf193d-4175-4fd8-b888-e54c97cfb94b.jpg?v=1743591569",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_2_9412dcaf-5a32-4c8e-bbfb-6d2ee381c71b.jpg?v=1743591569",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_3_562229b4-3588-41a3-a794-51f38465853a.jpg?v=1743591570",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_4_6ba54a0b-4bbe-4c24-a9aa-6d6491259cdf.jpg?v=1743591569"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "36",
-            "38",
-            "40",
-            "42",
-            "44",
-            "46"
-          ]
-        }
-      ],
-      "variants": {
-        "47582874534207": {
-          "id": "47582874534207",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "805 S/L Zip Natural-36",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        },
-        "47124441039167": {
-          "id": "47124441039167",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "805 S/L Zip Natural-38",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        },
-        "47124441465151": {
-          "id": "47124441465151",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "805 S/L Zip Natural-40",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        },
-        "47124441530687": {
-          "id": "47124441530687",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "805 S/L Zip Natural-42",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        },
-        "47124441563455": {
-          "id": "47124441563455",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "805 S/L Zip Natural-44",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        },
-        "47582874501439": {
-          "id": "47582874501439",
-          "title": "46",
-          "options": [
-            "46"
-          ],
-          "sku": "805 S/L Zip Natural-46",
-          "available": false,
-          "price": 603200,
-          "compare_at_price": 928000
-        }
-      },
-      "available": false
-    },
     "15420822552895": {
       "id": "15420822552895",
       "title": "100% Lambswool Steel Blue Sleeveless",
@@ -40420,104 +40862,6 @@
       },
       "available": true
     },
-    "15417534808383": {
-      "id": "15417534808383",
-      "title": "100% Lambswool Viso Pullover",
-      "handle": "100-lambswool-pullover-copy-16",
-      "url": "https://www.oxford.com.pk/products/100-lambswool-pullover-copy-16",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Pure lambswool construction delivers luxurious softness and natural breathability in a versatile sleeveless silhouette. The V-neck design offers elegant layering potential, while lambswool's inherent warmth and moisture-wicking properties ensure comfort from season to season. Lightweight yet insulating, this piece transitions effortlessly from casual to refined styling.<br><br>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Viso_1_29fc2ecb-68ac-4163-b78a-a075f031a31e.webp?v=1793249752",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Viso_2_2154a795-8947-4fc0-aea0-7e0fa6dcf553.webp?v=1793249752",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Viso_3_f5db9397-004e-4c56-b37c-7cba7c407367.webp?v=1793249752"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "36",
-            "38",
-            "40",
-            "42",
-            "44",
-            "46"
-          ]
-        }
-      ],
-      "variants": {
-        "67657356280127": {
-          "id": "67657356280127",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "207 Pullover Viso-36",
-          "available": false,
-          "price": 995000,
-          "compare_at_price": 995000
-        },
-        "67657356312895": {
-          "id": "67657356312895",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "207 Pullover Viso-38",
-          "available": true,
-          "price": 995000,
-          "compare_at_price": 995000
-        },
-        "67657356345663": {
-          "id": "67657356345663",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "207 Pullover Viso-40",
-          "available": false,
-          "price": 995000,
-          "compare_at_price": 995000
-        },
-        "67657356378431": {
-          "id": "67657356378431",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "207 Pullover Viso-42",
-          "available": false,
-          "price": 995000,
-          "compare_at_price": 995000
-        },
-        "67657356411199": {
-          "id": "67657356411199",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "207 Pullover Viso-44",
-          "available": false,
-          "price": 995000,
-          "compare_at_price": 995000
-        },
-        "67657360179519": {
-          "id": "67657360179519",
-          "title": "46",
-          "options": [
-            "46"
-          ],
-          "sku": "207 Pullover Viso-46",
-          "available": false,
-          "price": 995000,
-          "compare_at_price": 995000
-        }
-      },
-      "available": true
-    },
     "15437325599039": {
       "id": "15437325599039",
       "title": "100% Lambswool Viso Pullover",
@@ -40749,7 +41093,7 @@
             "40"
           ],
           "sku": "137 F/S ZIP Viso-40",
-          "available": true,
+          "available": false,
           "price": 1195000,
           "compare_at_price": 1195000
         },
@@ -41411,7 +41755,7 @@
             "44"
           ],
           "sku": "F-56 LMB COAT M Wine-44",
-          "available": true,
+          "available": false,
           "price": 1395000,
           "compare_at_price": 1395000
         }
@@ -41900,6 +42244,80 @@
           "available": false,
           "price": 1129000,
           "compare_at_price": 1129000
+        }
+      },
+      "available": true
+    },
+    "15676293251391": {
+      "id": "15676293251391",
+      "title": "100% Merino Wool Design Socks Gold",
+      "handle": "100-merino-wool-design-socks-blue-copy",
+      "url": "https://www.oxford.com.pk/products/100-merino-wool-design-socks-blue-copy",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-mce-fragment=\"1\">Wider, Stronger, More Comfortable, Soft, Bulky, Warm; Our Extra Fine Merino wool plain socks are the softest available and naturally comfortable as they regulate body temperature.<br><br></p>\n<p data-mce-fragment=\"1\"><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DN-Gold1.jpg?v=1797334852",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DN-Gold_8507767f-58f8-4ccc-9e3e-5b8a500fb51a.jpg?v=1797334852"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "FREE SIZE"
+          ]
+        }
+      ],
+      "variants": {
+        "68510885642559": {
+          "id": "68510885642559",
+          "title": "FREE SIZE",
+          "options": [
+            "FREE SIZE"
+          ],
+          "sku": "100% Merino-DN- Gold",
+          "available": true,
+          "price": 79125,
+          "compare_at_price": 105500
+        }
+      },
+      "available": true
+    },
+    "9923531800895": {
+      "id": "9923531800895",
+      "title": "100% Merino Wool Plain Socks Gold",
+      "handle": "100-merino-wool-socks-copy-2",
+      "url": "https://www.oxford.com.pk/products/100-merino-wool-socks-copy-2",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-mce-fragment=\"1\">Wider, Stronger, More Comfortable, Soft, Bulky, Warm; Our Extra Fine Merino wool plain socks are the softest available and naturally comfortable as they regulate body temperature.<br><br></p>\n<p data-mce-fragment=\"1\"><span>Disclaimer: Actual product color may vary slightly from the image.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/19-Gold.jpg?v=1755500395",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/19-Gold1_75505b6c-4f33-4b0b-8ad3-f4dc26460901.jpg?v=1755500395"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "FREE SIZE"
+          ]
+        }
+      ],
+      "variants": {
+        "50593574519103": {
+          "id": "50593574519103",
+          "title": "FREE SIZE",
+          "options": [
+            "FREE SIZE"
+          ],
+          "sku": "100% Merino-19- Gold",
+          "available": true,
+          "price": 79125,
+          "compare_at_price": 105500
         }
       },
       "available": true
@@ -43062,7 +43480,7 @@
             "XL"
           ],
           "sku": "J-733 F/S CRD Pink-XL",
-          "available": true,
+          "available": false,
           "price": 957000,
           "compare_at_price": 957000
         },
@@ -43073,7 +43491,7 @@
             "XXL"
           ],
           "sku": "J-733 F/S CRD Pink-XXL",
-          "available": true,
+          "available": false,
           "price": 957000,
           "compare_at_price": 957000
         }
@@ -43125,7 +43543,7 @@
             "L"
           ],
           "sku": "J-733 F/S CRD Natural-L",
-          "available": true,
+          "available": false,
           "price": 957000,
           "compare_at_price": 957000
         },
@@ -43150,79 +43568,6 @@
           "available": true,
           "price": 957000,
           "compare_at_price": 957000
-        }
-      },
-      "available": true
-    },
-    "15606950854975": {
-      "id": "15606950854975",
-      "title": "Acrylic Wool Cardigan",
-      "handle": "acrylic-wool-cardigan-copy-copy-8",
-      "url": "https://www.oxford.com.pk/products/acrylic-wool-cardigan-copy-copy-8",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-pm-slice=\"1 1 []\"><span>Stay warm and stylish with this elegant cardigan, crafted from a soft and comfortable acrylic wool blend. Featuring a classic V-neckline, full-length sleeves, a button-down front, and two functional front pockets. The textured knitted pattern adds a sophisticated touch, while ribbed cuffs and hem provide a neat finish. Perfect for everyday wear, office styling, and winter layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/grayMix_1_33283cf4-2c07-46df-a693-e39ffa1f3740.webp?v=1796193951",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/grayMix_2_c1f0267d-2920-4c32-98ed-871de88f5f01.webp?v=1796193951"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L",
-            "XL",
-            "XXL"
-          ]
-        }
-      ],
-      "variants": {
-        "68304912580927": {
-          "id": "68304912580927",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "J-735 F/S CRD Gray Mix-M",
-          "available": true,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68304912613695": {
-          "id": "68304912613695",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "J-735 F/S CRD Gray Mix-L",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68304912646463": {
-          "id": "68304912646463",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "J-735 F/S CRD Gray Mix-XL",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68304912679231": {
-          "id": "68304912679231",
-          "title": "XXL",
-          "options": [
-            "XXL"
-          ],
-          "sku": "J-735 F/S CRD Gray Mix-XXL",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
         }
       },
       "available": true
@@ -43335,7 +43680,7 @@
             "M"
           ],
           "sku": "J-736 F/S CRD Beige-M",
-          "available": true,
+          "available": false,
           "price": 928000,
           "compare_at_price": 928000
         },
@@ -43429,7 +43774,7 @@
             "XL"
           ],
           "sku": "J-745 F/S CRD Brown-XL",
-          "available": true,
+          "available": false,
           "price": 957000,
           "compare_at_price": 957000
         }
@@ -43737,7 +44082,7 @@
             "M"
           ],
           "sku": "J-737 F/S CRD OAK-M",
-          "available": true,
+          "available": false,
           "price": 957000,
           "compare_at_price": 957000
         },
@@ -44214,79 +44559,6 @@
         }
       },
       "available": true
-    },
-    "15626052796735": {
-      "id": "15626052796735",
-      "title": "Acrylic Wool Cardigan",
-      "handle": "acrylic-wool-cardigan-copy-copy-12",
-      "url": "https://www.oxford.com.pk/products/acrylic-wool-cardigan-copy-copy-12",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-pm-slice=\"1 1 []\"><span>Stay warm and stylish with this elegant cardigan, crafted from a soft and comfortable acrylic wool blend. Featuring a classic V-neckline, full-length sleeves, a button-down front, and two functional front pockets. The textured knitted pattern adds a sophisticated touch, while ribbed cuffs and hem provide a neat finish. Perfect for everyday wear, office styling, and winter layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_6e9b0da5-0cc5-4302-b727-3226a44c67f8.webp?v=1796454190",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_21391ef7-2f9f-4db2-878c-bf93bd7b276c.webp?v=1796454189"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L",
-            "XL",
-            "XXL"
-          ]
-        }
-      ],
-      "variants": {
-        "68358386745663": {
-          "id": "68358386745663",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "J-740 F/S CRD Black-M",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68358386778431": {
-          "id": "68358386778431",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "J-740 F/S CRD Black-L",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68358386811199": {
-          "id": "68358386811199",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "J-740 F/S CRD Black-XL",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        },
-        "68358386843967": {
-          "id": "68358386843967",
-          "title": "XXL",
-          "options": [
-            "XXL"
-          ],
-          "sku": "J-740 F/S CRD Black-XXL",
-          "available": false,
-          "price": 928000,
-          "compare_at_price": 928000
-        }
-      },
-      "available": false
     },
     "15626052862271": {
       "id": "15626052862271",
@@ -45300,7 +45572,7 @@
             "XXL"
           ],
           "sku": "J-737 S/L CRD Oak-XXL",
-          "available": true,
+          "available": false,
           "price": 928000,
           "compare_at_price": 928000
         }
@@ -45373,7 +45645,7 @@
             "XXL"
           ],
           "sku": "J-737 S/L CRD Petrol-XXL",
-          "available": true,
+          "available": false,
           "price": 928000,
           "compare_at_price": 928000
         }
@@ -45745,79 +46017,6 @@
       },
       "available": true
     },
-    "15626153230655": {
-      "id": "15626153230655",
-      "title": "Acrylic Wool Sleeveless Cardigan",
-      "handle": "acrylic-wool-sleeveless-cardigan-copy-copy-copy-copy-1",
-      "url": "https://www.oxford.com.pk/products/acrylic-wool-sleeveless-cardigan-copy-copy-copy-copy-1",
-      "vendor": "Oxford Store",
-      "type": "Formal",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool sleeveless cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_1_a9cbd652-3f36-416f-9d97-f8c708597657.webp?v=1796455493",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_2_504029b9-3582-4218-8371-d521e9ef77d2.webp?v=1796455493"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L",
-            "XL",
-            "XXL"
-          ]
-        }
-      ],
-      "variants": {
-        "68358937542975": {
-          "id": "68358937542975",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "J-746 S/L CRD Beige-M",
-          "available": false,
-          "price": 892000,
-          "compare_at_price": 892000
-        },
-        "68358937575743": {
-          "id": "68358937575743",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "J-746 S/L CRD Beige-L",
-          "available": false,
-          "price": 892000,
-          "compare_at_price": 892000
-        },
-        "68358937608511": {
-          "id": "68358937608511",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "J-746 S/L CRD Beige-XL",
-          "available": false,
-          "price": 892000,
-          "compare_at_price": 892000
-        },
-        "68358937641279": {
-          "id": "68358937641279",
-          "title": "XXL",
-          "options": [
-            "XXL"
-          ],
-          "sku": "J-746 S/L CRD Beige-XXL",
-          "available": false,
-          "price": 892000,
-          "compare_at_price": 892000
-        }
-      },
-      "available": false
-    },
     "15546345324863": {
       "id": "15546345324863",
       "title": "Acrylic Wool White Cardigan",
@@ -46168,7 +46367,7 @@
             "XL"
           ],
           "sku": "OCE 14 FJ HOOD Black-XL",
-          "available": true,
+          "available": false,
           "price": 221250,
           "compare_at_price": 295000
         }
@@ -46363,81 +46562,6 @@
         }
       },
       "available": true
-    },
-    "10195957776703": {
-      "id": "10195957776703",
-      "title": "Blend Wool Plain Maroon Sleeveless",
-      "handle": "blend-wool-plain-green-sleeveless-copy",
-      "url": "https://www.oxford.com.pk/products/blend-wool-plain-green-sleeveless-copy",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">With its incredibly soft texture and lightweight feel, our Wool Blend is a joy to wear. The natural insulation properties of provide exceptional warmth while allowing your skin to breathe, ensuring ultimate comfort all day long.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/55.webp?v=1767623687",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/56.webp?v=1767623687",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/57.webp?v=1767623687",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/58.webp?v=1767623687"
-      ],
-      "options": [
-        {
-          "name": "SIze",
-          "position": 1,
-          "values": [
-            "36",
-            "38",
-            "40",
-            "42"
-          ]
-        }
-      ],
-      "variants": {
-        "51694312849727": {
-          "id": "51694312849727",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "A S/L Maroon-36",
-          "available": false,
-          "price": 328050,
-          "compare_at_price": 656100
-        },
-        "51694312882495": {
-          "id": "51694312882495",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "A S/L Maroon-38",
-          "available": false,
-          "price": 328050,
-          "compare_at_price": 656100
-        },
-        "51694312915263": {
-          "id": "51694312915263",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "A S/L Maroon-40",
-          "available": false,
-          "price": 328050,
-          "compare_at_price": 656100
-        },
-        "51694312948031": {
-          "id": "51694312948031",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "A S/L Maroon-42",
-          "available": false,
-          "price": 328050,
-          "compare_at_price": 656100
-        }
-      },
-      "available": false
     },
     "10213930795327": {
       "id": "10213930795327",
@@ -49641,44 +49765,6 @@
       },
       "available": true
     },
-    "15608301912383": {
-      "id": "15608301912383",
-      "title": "Checkered Pattern Scarf Muffler",
-      "handle": "checkered-pattern-scarf-muffler-copy-3",
-      "url": "https://www.oxford.com.pk/products/checkered-pattern-scarf-muffler-copy-3",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p data-pm-slice=\"1 1 []\"><span>Add a touch of elegance to your winter wardrobe with this stylish grey checkered scarf. Featuring a sophisticated mix of solid and patterned sections, it offers a timeless look that complements both casual and formal outfits. Crafted from a soft blend of </span><strong><span>80% Viscose and 20% Polyester</span></strong><span>, it provides a comfortable feel, a smooth texture, and a stylish drape. Finished with classic fringed edges, this scarf is a perfect accessory for keeping warm while elevating your everyday style.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/46_58993b77-89fc-4e03-818d-e50fcad16ff8.webp?v=1796797043",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_1d01cd4b-730c-4ded-a6a2-5539b8e60006.webp?v=1796211989",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_3903ede1-27c0-4c45-91a4-8f9e708f1b55.webp?v=1796211989"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "Free Size"
-          ]
-        }
-      ],
-      "variants": {
-        "68307847512383": {
-          "id": "68307847512383",
-          "title": "Free Size",
-          "options": [
-            "Free Size"
-          ],
-          "sku": "M-14 MUFF BLACK",
-          "available": true,
-          "price": 332000,
-          "compare_at_price": 332000
-        }
-      },
-      "available": true
-    },
     "15608302403903": {
       "id": "15608302403903",
       "title": "Checkered Pattern Scarf Muffler",
@@ -50203,6 +50289,117 @@
             "ONE SIZE"
           ],
           "sku": "MS 586 J- M Gray",
+          "available": true,
+          "price": 41250,
+          "compare_at_price": 55000
+        }
+      },
+      "available": true
+    },
+    "10287053504831": {
+      "id": "10287053504831",
+      "title": "Cotton Design Socks",
+      "handle": "cotton-design-socks-copy-17",
+      "url": "https://www.oxford.com.pk/products/cotton-design-socks-copy-17",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p><span>Soft, breathable cotton socks crafted from premium long-fiber combed cotton. Seamless construction eliminates irritation and provides all-day comfort for everyday wear. Perfect for stocking up—bundle packs offer excellent value. Available in classic plain styles that pair effortlessly with any wardrobe. Durable and easy to care for. </span></p>\n<p><span>Actual product color may vary slightly from images shown.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/586Navy_1.webp?v=1773913460",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/586Navy_2.webp?v=1773913460"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "ONE SIZE"
+          ]
+        }
+      ],
+      "variants": {
+        "52477236478271": {
+          "id": "52477236478271",
+          "title": "ONE SIZE",
+          "options": [
+            "ONE SIZE"
+          ],
+          "sku": "MS 586 J- Navy",
+          "available": true,
+          "price": 41250,
+          "compare_at_price": 55000
+        }
+      },
+      "available": true
+    },
+    "10287095185727": {
+      "id": "10287095185727",
+      "title": "Cotton Design Socks",
+      "handle": "cotton-design-socks-copy-19",
+      "url": "https://www.oxford.com.pk/products/cotton-design-socks-copy-19",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p><span>Soft, breathable cotton socks crafted from premium long-fiber combed cotton. Seamless construction eliminates irritation and provides all-day comfort for everyday wear. Perfect for stocking up—bundle packs offer excellent value. Available in classic plain styles that pair effortlessly with any wardrobe. Durable and easy to care for. </span></p>\n<p><span>Actual product color may vary slightly from images shown.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/585MBlue_1.webp?v=1773914483",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/585MBlue_2.webp?v=1773914483"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "ONE SIZE"
+          ]
+        }
+      ],
+      "variants": {
+        "52477294674239": {
+          "id": "52477294674239",
+          "title": "ONE SIZE",
+          "options": [
+            "ONE SIZE"
+          ],
+          "sku": "MS 585 - M Blue",
+          "available": true,
+          "price": 41250,
+          "compare_at_price": 55000
+        }
+      },
+      "available": true
+    },
+    "10287111242047": {
+      "id": "10287111242047",
+      "title": "Cotton Design Socks",
+      "handle": "cotton-design-socks-copy-20",
+      "url": "https://www.oxford.com.pk/products/cotton-design-socks-copy-20",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p><span>Soft, breathable cotton socks crafted from premium long-fiber combed cotton. Seamless construction eliminates irritation and provides all-day comfort for everyday wear. Perfect for stocking up—bundle packs offer excellent value. Available in classic plain styles that pair effortlessly with any wardrobe. Durable and easy to care for. </span></p>\n<p><span>Actual product color may vary slightly from images shown.</span></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/585Navy_1.webp?v=1773914773",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/585Navy_2.webp?v=1773914773"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "ONE SIZE"
+          ]
+        }
+      ],
+      "variants": {
+        "52477312794943": {
+          "id": "52477312794943",
+          "title": "ONE SIZE",
+          "options": [
+            "ONE SIZE"
+          ],
+          "sku": "MS 585 - Navy",
           "available": true,
           "price": 41250,
           "compare_at_price": 55000
@@ -53375,7 +53572,7 @@
             "M"
           ],
           "sku": "CSH 001  Zinc-M",
-          "available": false,
+          "available": true,
           "price": 277500,
           "compare_at_price": 370000
         },
@@ -53386,7 +53583,7 @@
             "L"
           ],
           "sku": "CSH 001  Zinc-L",
-          "available": false,
+          "available": true,
           "price": 277500,
           "compare_at_price": 370000
         },
@@ -54186,116 +54383,6 @@
       },
       "available": true
     },
-    "10603556962623": {
-      "id": "10603556962623",
-      "title": "CVC Formal Shirt",
-      "handle": "cvc-formal-shirt-92",
-      "url": "https://www.oxford.com.pk/products/cvc-formal-shirt-92",
-      "vendor": "Oxford Store",
-      "type": "Formal",
-      "description": "<p>Crafted from high-quality CVC fabric, this formal shirt offers a refined blend of comfort and durability. Its smooth texture ensures a polished appearance suitable for professional settings, while the breathable material keeps you comfortable throughout the day. Designed with expert tailoring, the shirt provides a sharp fit that enhances your formal attire effortlessly. Perfect for office wear or important meetings, it combines style and functionality to meet the demands of your busy workday.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.<!----></p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH21_1.webp?v=1788256753",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH21_2.webp?v=1788256753",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH21_3.webp?v=1788256753"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "14.5",
-            "15",
-            "15.5",
-            "16",
-            "16.5",
-            "17",
-            "17.5"
-          ]
-        }
-      ],
-      "variants": {
-        "55256058429759": {
-          "id": "55256058429759",
-          "title": "14.5",
-          "options": [
-            "14.5"
-          ],
-          "sku": "FSH 21 H Gray-14.5",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058462527": {
-          "id": "55256058462527",
-          "title": "15",
-          "options": [
-            "15"
-          ],
-          "sku": "FSH 21 H Gray-15",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058495295": {
-          "id": "55256058495295",
-          "title": "15.5",
-          "options": [
-            "15.5"
-          ],
-          "sku": "FSH 21 H Gray-15.5",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058528063": {
-          "id": "55256058528063",
-          "title": "16",
-          "options": [
-            "16"
-          ],
-          "sku": "FSH 21 H Gray-16",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058560831": {
-          "id": "55256058560831",
-          "title": "16.5",
-          "options": [
-            "16.5"
-          ],
-          "sku": "FSH 21 H Gray-16.5",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058593599": {
-          "id": "55256058593599",
-          "title": "17",
-          "options": [
-            "17"
-          ],
-          "sku": "FSH 21 H Gray-17",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        },
-        "55256058626367": {
-          "id": "55256058626367",
-          "title": "17.5",
-          "options": [
-            "17.5"
-          ],
-          "sku": "FSH 21 H Gray-17.5",
-          "available": false,
-          "price": 288750,
-          "compare_at_price": 385000
-        }
-      },
-      "available": false
-    },
     "15433583427903": {
       "id": "15433583427903",
       "title": "CVC Formal Shirt",
@@ -55018,116 +55105,6 @@
       },
       "available": true
     },
-    "15497435873599": {
-      "id": "15497435873599",
-      "title": "CVC Formal Shirt",
-      "handle": "cvc-formal-shirt-103",
-      "url": "https://www.oxford.com.pk/products/cvc-formal-shirt-103",
-      "vendor": "Oxford Store",
-      "type": "Formal",
-      "description": "<p>Crafted from high-quality CVC fabric, this formal shirt offers a refined blend of comfort and durability. Its smooth texture ensures a polished appearance suitable for professional settings, while the breathable material keeps you comfortable throughout the day. Designed with expert tailoring, the shirt provides a sharp fit that enhances your formal attire effortlessly. Perfect for office wear or important meetings, it combines style and functionality to meet the demands of your busy workday.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.<!----></p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH34_1.webp?v=1793967206",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH34_2.webp?v=1793967206",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH34_3.webp?v=1793967206"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "14.5",
-            "15",
-            "15.5",
-            "16",
-            "16.5",
-            "17",
-            "17.5"
-          ]
-        }
-      ],
-      "variants": {
-        "67970106622271": {
-          "id": "67970106622271",
-          "title": "14.5",
-          "options": [
-            "14.5"
-          ],
-          "sku": "FSH 34 White STR-14.5",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106655039": {
-          "id": "67970106655039",
-          "title": "15",
-          "options": [
-            "15"
-          ],
-          "sku": "FSH 34 White STR-15",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106687807": {
-          "id": "67970106687807",
-          "title": "15.5",
-          "options": [
-            "15.5"
-          ],
-          "sku": "FSH 34 White STR-15.5",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106720575": {
-          "id": "67970106720575",
-          "title": "16",
-          "options": [
-            "16"
-          ],
-          "sku": "FSH 34 White STR-16",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106753343": {
-          "id": "67970106753343",
-          "title": "16.5",
-          "options": [
-            "16.5"
-          ],
-          "sku": "FSH 34 White STR-16.5",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106786111": {
-          "id": "67970106786111",
-          "title": "17",
-          "options": [
-            "17"
-          ],
-          "sku": "FSH 34 White STR-17",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        },
-        "67970106818879": {
-          "id": "67970106818879",
-          "title": "17.5",
-          "options": [
-            "17.5"
-          ],
-          "sku": "FSH 34 White STR-17.5",
-          "available": false,
-          "price": 296250,
-          "compare_at_price": 395000
-        }
-      },
-      "available": false
-    },
     "15497440559423": {
       "id": "15497440559423",
       "title": "CVC Formal Shirt",
@@ -55165,7 +55142,7 @@
             "14.5"
           ],
           "sku": "FSH 36 Sky STR-14.5",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         },
@@ -55671,6 +55648,226 @@
             "17.5"
           ],
           "sku": "FSH 48 Pink STR-17.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        }
+      },
+      "available": true
+    },
+    "15676287287615": {
+      "id": "15676287287615",
+      "title": "CVC Formal Shirt",
+      "handle": "cvc-formal-shirt-copy-35",
+      "url": "https://www.oxford.com.pk/products/cvc-formal-shirt-copy-35",
+      "vendor": "Oxford Store",
+      "type": "Formal",
+      "description": "<p>Crafted from high-quality CVC fabric, this formal shirt offers a refined blend of comfort and durability. Its smooth texture ensures a polished appearance suitable for professional settings, while the breathable material keeps you comfortable throughout the day. Designed with expert tailoring, the shirt provides a sharp fit that enhances your formal attire effortlessly. Perfect for office wear or important meetings, it combines style and functionality to meet the demands of your busy workday.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.<!----></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH51.webp?v=1797334388",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH51_1.webp?v=1797334388",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH51_2.webp?v=1797334387"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "14.5",
+            "15",
+            "15.5",
+            "16",
+            "16.5",
+            "17",
+            "17.5"
+          ]
+        }
+      ],
+      "variants": {
+        "68510864900415": {
+          "id": "68510864900415",
+          "title": "14.5",
+          "options": [
+            "14.5"
+          ],
+          "sku": "FSH 51 Blue SLF-14.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510864933183": {
+          "id": "68510864933183",
+          "title": "15",
+          "options": [
+            "15"
+          ],
+          "sku": "FSH 51 Blue SLF-15",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510864965951": {
+          "id": "68510864965951",
+          "title": "15.5",
+          "options": [
+            "15.5"
+          ],
+          "sku": "FSH 51 Blue SLF-15.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510864998719": {
+          "id": "68510864998719",
+          "title": "16",
+          "options": [
+            "16"
+          ],
+          "sku": "FSH 51 Blue SLF-16",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510865031487": {
+          "id": "68510865031487",
+          "title": "16.5",
+          "options": [
+            "16.5"
+          ],
+          "sku": "FSH 51 Blue SLF-16.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510865064255": {
+          "id": "68510865064255",
+          "title": "17",
+          "options": [
+            "17"
+          ],
+          "sku": "FSH 51 Blue SLF-17",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510865097023": {
+          "id": "68510865097023",
+          "title": "17.5",
+          "options": [
+            "17.5"
+          ],
+          "sku": "FSH 51 Blue SLF-17.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        }
+      },
+      "available": true
+    },
+    "15676287418687": {
+      "id": "15676287418687",
+      "title": "CVC Formal Shirt",
+      "handle": "cvc-formal-shirt-copy-copy-1",
+      "url": "https://www.oxford.com.pk/products/cvc-formal-shirt-copy-copy-1",
+      "vendor": "Oxford Store",
+      "type": "Formal",
+      "description": "<p>Crafted from high-quality CVC fabric, this formal shirt offers a refined blend of comfort and durability. Its smooth texture ensures a polished appearance suitable for professional settings, while the breathable material keeps you comfortable throughout the day. Designed with expert tailoring, the shirt provides a sharp fit that enhances your formal attire effortlessly. Perfect for office wear or important meetings, it combines style and functionality to meet the demands of your busy workday.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.<!----></p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH50_1.webp?v=1797334401",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH50_2.webp?v=1797334401",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/FSH50_3.webp?v=1797334401"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "14.5",
+            "15",
+            "15.5",
+            "16",
+            "16.5",
+            "17",
+            "17.5"
+          ]
+        }
+      ],
+      "variants": {
+        "68510867456319": {
+          "id": "68510867456319",
+          "title": "14.5",
+          "options": [
+            "14.5"
+          ],
+          "sku": "FSH 50  L Purple-14.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867489087": {
+          "id": "68510867489087",
+          "title": "15",
+          "options": [
+            "15"
+          ],
+          "sku": "FSH 50  L Purple-15",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867521855": {
+          "id": "68510867521855",
+          "title": "15.5",
+          "options": [
+            "15.5"
+          ],
+          "sku": "FSH 50  L Purple-15.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867554623": {
+          "id": "68510867554623",
+          "title": "16",
+          "options": [
+            "16"
+          ],
+          "sku": "FSH 50  L Purple-16",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867587391": {
+          "id": "68510867587391",
+          "title": "16.5",
+          "options": [
+            "16.5"
+          ],
+          "sku": "FSH 50  L Purple-16.5",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867620159": {
+          "id": "68510867620159",
+          "title": "17",
+          "options": [
+            "17"
+          ],
+          "sku": "FSH 50  L Purple-17",
+          "available": true,
+          "price": 296250,
+          "compare_at_price": 395000
+        },
+        "68510867652927": {
+          "id": "68510867652927",
+          "title": "17.5",
+          "options": [
+            "17.5"
+          ],
+          "sku": "FSH 50  L Purple-17.5",
           "available": true,
           "price": 296250,
           "compare_at_price": 395000
@@ -57833,7 +58030,7 @@
             "15.5"
           ],
           "sku": "PSH 33 White-15.5",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         },
@@ -57866,7 +58063,7 @@
             "17"
           ],
           "sku": "PSH 33 White-17",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         },
@@ -57877,7 +58074,7 @@
             "17.5"
           ],
           "sku": "PSH 33 White-17.5",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         }
@@ -59801,107 +59998,6 @@
         }
       },
       "available": true
-    },
-    "10049536655679": {
-      "id": "10049536655679",
-      "title": "Garment Dye Fabric Khaki Chino",
-      "handle": "garment-dye-fabric-khaki-chino-copy-2",
-      "url": "https://www.oxford.com.pk/products/garment-dye-fabric-khaki-chino-copy-2",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Regular Fit Straight-leg men's Garment Dye Fabric khaki chinos with pockets for both formal and informal occasions.</p>\n<p><br></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>\n<p><!----><br></p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_1_58a45d61-5270-49cf-8df7-d76642282dc5.jpg?v=1755500250",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_2_0ceeb3e8-5068-41cf-bcea-ee084093b725.jpg?v=1755500250",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_3_23386bfc-c6e5-4ef1-8bb1-46f94416a547.jpg?v=1755500250",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_4_fef17a23-8770-4a6d-afc9-c8975127fa72.jpg?v=1755500250",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_5.jpg?v=1755500250",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/khaki_chinos.jpg?v=1770387486"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "30",
-            "32",
-            "34",
-            "36",
-            "38",
-            "40"
-          ]
-        }
-      ],
-      "variants": {
-        "51188207812927": {
-          "id": "51188207812927",
-          "title": "30",
-          "options": [
-            "30"
-          ],
-          "sku": "Kh 277 Dye- Olive-30",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        },
-        "51188207845695": {
-          "id": "51188207845695",
-          "title": "32",
-          "options": [
-            "32"
-          ],
-          "sku": "Kh 277 Dye- Olive-32",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        },
-        "51188207878463": {
-          "id": "51188207878463",
-          "title": "34",
-          "options": [
-            "34"
-          ],
-          "sku": "Kh 277 Dye- Olive-34",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        },
-        "51188207911231": {
-          "id": "51188207911231",
-          "title": "36",
-          "options": [
-            "36"
-          ],
-          "sku": "Kh 277 Dye- Olive-36",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        },
-        "51188207943999": {
-          "id": "51188207943999",
-          "title": "38",
-          "options": [
-            "38"
-          ],
-          "sku": "Kh 277 Dye- Olive-38",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        },
-        "51188207976767": {
-          "id": "51188207976767",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "Kh 277 Dye- Olive-40",
-          "available": false,
-          "price": 341250,
-          "compare_at_price": 455000
-        }
-      },
-      "available": false
     },
     "10192984277311": {
       "id": "10192984277311",
@@ -62348,7 +62444,7 @@
             "XL"
           ],
           "sku": "OCE 14 FJ HOOD Maroon-XL",
-          "available": true,
+          "available": false,
           "price": 221250,
           "compare_at_price": 295000
         }
@@ -63019,7 +63115,7 @@
             "M"
           ],
           "sku": "FJ 324 HOOD Navy-M",
-          "available": true,
+          "available": false,
           "price": 420750,
           "compare_at_price": 495000
         },
@@ -63081,7 +63177,7 @@
             "S"
           ],
           "sku": "FJ 324 HOOD Black-S",
-          "available": true,
+          "available": false,
           "price": 420750,
           "compare_at_price": 495000
         },
@@ -63188,7 +63284,7 @@
             "XL"
           ],
           "sku": "OCE 21 HOOD Black-XL",
-          "available": true,
+          "available": false,
           "price": 258750,
           "compare_at_price": 345000
         }
@@ -63262,7 +63358,7 @@
             "XL"
           ],
           "sku": "OCE 21 HOOD Brown-XL",
-          "available": true,
+          "available": false,
           "price": 258750,
           "compare_at_price": 345000
         }
@@ -64221,82 +64317,6 @@
       },
       "available": true
     },
-    "15513173197119": {
-      "id": "15513173197119",
-      "title": "Plain Black Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket-copy-copy-copy-copy-copy",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket-copy-copy-copy-copy-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_92d2e4ca-2691-4730-a1db-6799f7340b99.webp?v=1794396837",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_8aae368d-a868-42fe-86ca-78b9357a9047.webp?v=1794396837",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_3_7f355bf1-116d-448f-9945-d9d466d21269.webp?v=1794396837",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_4_14305bba-6e6c-4023-b737-52b0b81811d3.webp?v=1794396837",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056543822143": {
-          "id": "68056543822143",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie Black-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056543854911": {
-          "id": "68056543854911",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie Black-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056543887679": {
-          "id": "68056543887679",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie Black-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056543920447": {
-          "id": "68056543920447",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie Black-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        }
-      },
-      "available": true
-    },
     "15512521670975": {
       "id": "15512521670975",
       "title": "Plain Black Sleeveless Puffer Jacket",
@@ -64368,158 +64388,6 @@
           "available": false,
           "price": 522750,
           "compare_at_price": 615000
-        }
-      },
-      "available": true
-    },
-    "15513164415295": {
-      "id": "15513164415295",
-      "title": "Plain Brown Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_1_304f2a1a-af13-4e71-b219-ce217abb3aa5.webp?v=1794639130",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_1af5bc31-e4a9-4c30-93eb-aacee7f1211f.webp?v=1794639370",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_2_b38f4643-4f25-4204-98ca-543921f69bcc.webp?v=1794639130",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_3_04f07a03-8217-4874-800a-dd08d418c748.webp?v=1794639130",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056525144383": {
-          "id": "68056525144383",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie Brown-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056525177151": {
-          "id": "68056525177151",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie Brown-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056525209919": {
-          "id": "68056525209919",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie Brown-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056525242687": {
-          "id": "68056525242687",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie Brown-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        }
-      },
-      "available": true
-    },
-    "15513170215231": {
-      "id": "15513170215231",
-      "title": "Plain Charcoal Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket-copy-copy-copy-copy",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket-copy-copy-copy-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_1_a09862ac-4f98-4571-9966-813ae6072903.webp?v=1794396759",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_2_75eec544-d721-49b9-97c6-3bdbe2dc1b89.webp?v=1794396759",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_3_6a8973b3-cba6-40a1-a85a-988d084de5d2.webp?v=1794396759",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_4_aaf18141-87f5-4836-a400-832d1256f81f.webp?v=1794396759",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056538513727": {
-          "id": "68056538513727",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie Charcoal-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056538546495": {
-          "id": "68056538546495",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie Charcoal-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056538579263": {
-          "id": "68056538579263",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie Charcoal-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056538612031": {
-          "id": "68056538612031",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie Charcoal-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
         }
       },
       "available": true
@@ -64596,308 +64464,6 @@
           "available": false,
           "price": 599625,
           "compare_at_price": 799500
-        }
-      },
-      "available": true
-    },
-    "15513168642367": {
-      "id": "15513168642367",
-      "title": "Plain Heather Grey Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket-copy-copy-copy",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket-copy-copy-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/HGrey_1.webp?v=1794396691",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/HGrey_2.webp?v=1794396691",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/HGrey_3.webp?v=1794396691",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/HGrey_4.webp?v=1794396691",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056535793983": {
-          "id": "68056535793983",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie H Grey-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056535826751": {
-          "id": "68056535826751",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie H Grey-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056535859519": {
-          "id": "68056535859519",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie H Grey-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056535892287": {
-          "id": "68056535892287",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie H Grey-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        }
-      },
-      "available": true
-    },
-    "15513166709055": {
-      "id": "15513166709055",
-      "title": "Plain INK Blue Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket-copy",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/inkBlue_1.webp?v=1794402565",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/inkBlue_2.webp?v=1794402565",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/inkBlue_3.webp?v=1794402565",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/inkBlue_4.webp?v=1794402565"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056531206463": {
-          "id": "68056531206463",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie Blue-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056531239231": {
-          "id": "68056531239231",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie Blue-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056531271999": {
-          "id": "68056531271999",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie Blue-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056531304767": {
-          "id": "68056531304767",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie Blue-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        }
-      },
-      "available": true
-    },
-    "15512523768127": {
-      "id": "15512523768127",
-      "title": "Plain Maroon Fleece Jacket",
-      "handle": "navy-blue-fleece-jacket-copy-copy",
-      "url": "https://www.oxford.com.pk/products/navy-blue-fleece-jacket-copy-copy",
-      "vendor": "The Oxford Store",
-      "type": "",
-      "description": "Designed for easy everyday wear, this navy blue fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_1_6857bbef-0b5d-46f5-8947-ec0ffb97d301.webp?v=1794376343",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_2_48068a53-f7dd-429b-b313-c9aa3970b310.webp?v=1794376343",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_3_01725609-2cde-4f3a-a2d7-634f9a532751.webp?v=1794376343"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68053986443583": {
-          "id": "68053986443583",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "JCT/10-T Maroon-S",
-          "available": false,
-          "price": 424575,
-          "compare_at_price": 499500
-        },
-        "68053986476351": {
-          "id": "68053986476351",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "JCT/10-T Maroon-M",
-          "available": false,
-          "price": 424575,
-          "compare_at_price": 499500
-        },
-        "68053986509119": {
-          "id": "68053986509119",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "JCT/10-T Maroon-L",
-          "available": false,
-          "price": 424575,
-          "compare_at_price": 499500
-        },
-        "68053986541887": {
-          "id": "68053986541887",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "JCT/10-T Maroon-XL",
-          "available": false,
-          "price": 424575,
-          "compare_at_price": 499500
-        }
-      },
-      "available": false
-    },
-    "15513167462719": {
-      "id": "15513167462719",
-      "title": "Plain Navy Blue Fleece Zip-Up Hoodie Jacket",
-      "handle": "plain-fleece-jacket-copy-copy",
-      "url": "https://www.oxford.com.pk/products/plain-fleece-jacket-copy-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Designed for easy everyday wear, this fleece jacket brings a relaxed, sporty touch to casual outings and outdoor activities. Its soft cotton fleece construction offers comfortable layering, while the classic color pairs effortlessly with your wardrobe.<br><br>Actual product color may vary slightly from the images shown.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_1_b7ddc778-a750-4e4a-be99-29fe38d4af57.webp?v=1794396635",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_2_082d9f8c-602b-400d-9f57-330b7a1350e7.webp?v=1794396635",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_3_16ab8542-0575-4af9-9b75-e73f0d0f3a5b.webp?v=1794396635",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_53704a89-6ade-4d56-a50f-a4067b86ae5a.webp?v=1794396635",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fleece_zipper_hoodie.webp?v=1795431936"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "68056532517183": {
-          "id": "68056532517183",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OA hoodie Navy-S",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056532549951": {
-          "id": "68056532549951",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OA hoodie Navy-M",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056532582719": {
-          "id": "68056532582719",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OA hoodie Navy-L",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
-        },
-        "68056532615487": {
-          "id": "68056532615487",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OA hoodie Navy-XL",
-          "available": true,
-          "price": 420750,
-          "compare_at_price": 495000
         }
       },
       "available": true
@@ -65050,347 +64616,6 @@
           "available": false,
           "price": 599625,
           "compare_at_price": 799500
-        }
-      },
-      "available": true
-    },
-    "10372370923839": {
-      "id": "10372370923839",
-      "title": "Plain Round Neck T-Shirts Bundle Pack",
-      "handle": "plain-round-neck-t-shirts-bundle-pack",
-      "url": "https://www.oxford.com.pk/products/plain-round-neck-t-shirts-bundle-pack",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>Made from Made from premium 100% cotton with a soft, breathable weave, these plain round neck tees deliver everyday comfort and versatility. The durable fabric holds its shape wash after wash, making them perfect for layering or wearing solo. Available in essential colors to match any wardrobe.\n\nDisclaimer: Actual product color may vary slightly from the image.fiber combed cotton, plain cotton socks are seamless for maximum comfort. </p>\n<p> </p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/0_dad46963-9a0d-42dd-8b1c-d64209ced1a3.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/10_b0c58d1d-b7df-4556-b6d3-62c5a6713709.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/11_4101ba41-4cbd-468d-8c9a-8b423ad11c0e.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/12_6cad00a1-9c52-4297-b036-a3405f13f054.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/13_7a22b3ca-b999-4e42-b79e-b5d3b3720f14.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/14_19bb5e83-ef94-4415-b522-97221915971f.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/1_ba17a832-2685-45a0-aef9-1bbe36902de2.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/2_410c6510-4c8c-4a15-9c10-64c03e1479fa.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_45a3332c-580f-43ab-b43d-9d55ced78fa9.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/6_3afa450b-4f32-43fd-83ea-dcc70ac52910.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/7_4504b3a2-1074-4a84-bb15-7a9576bba028.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/8_9294f0e7-2536-4f2d-8222-b1eaaa62659b.webp?v=1777983893",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9_1.webp?v=1778046761",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/cotton_R-Neck_2aa791bd-1346-45ab-988e-fe8f933b4626.webp?v=1785485129"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Navy",
-            "Black",
-            "Royal Blue",
-            "Bronze",
-            "Teal",
-            "Brown"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "52903041171775": {
-          "id": "52903041171775",
-          "title": "Navy / S",
-          "options": [
-            "Navy",
-            "S"
-          ],
-          "sku": "Plain R/N Navy-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058047295": {
-          "id": "52903058047295",
-          "title": "Navy / M",
-          "options": [
-            "Navy",
-            "M"
-          ],
-          "sku": "Plain R/N Navy-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058211135": {
-          "id": "52903058211135",
-          "title": "Navy / L",
-          "options": [
-            "Navy",
-            "L"
-          ],
-          "sku": "Plain R/N Navy-L",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058374975": {
-          "id": "52903058374975",
-          "title": "Navy / XL",
-          "options": [
-            "Navy",
-            "XL"
-          ],
-          "sku": "Plain R/N Navy-XL",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903041204543": {
-          "id": "52903041204543",
-          "title": "Black / S",
-          "options": [
-            "Black",
-            "S"
-          ],
-          "sku": "Plain R/N Black-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058080063": {
-          "id": "52903058080063",
-          "title": "Black / M",
-          "options": [
-            "Black",
-            "M"
-          ],
-          "sku": "Plain R/N Black-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058243903": {
-          "id": "52903058243903",
-          "title": "Black / L",
-          "options": [
-            "Black",
-            "L"
-          ],
-          "sku": "Plain R/N Black-L",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903058407743": {
-          "id": "52903058407743",
-          "title": "Black / XL",
-          "options": [
-            "Black",
-            "XL"
-          ],
-          "sku": "Plain R/N Black-XL",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076430143": {
-          "id": "52903076430143",
-          "title": "Royal Blue / S",
-          "options": [
-            "Royal Blue",
-            "S"
-          ],
-          "sku": "Plain R/N Royal Blue-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076561215": {
-          "id": "52903076561215",
-          "title": "Royal Blue / M",
-          "options": [
-            "Royal Blue",
-            "M"
-          ],
-          "sku": "Plain R/N Royal Blue-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076692287": {
-          "id": "52903076692287",
-          "title": "Royal Blue / L",
-          "options": [
-            "Royal Blue",
-            "L"
-          ],
-          "sku": "Plain R/N Royal Blue-L",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076823359": {
-          "id": "52903076823359",
-          "title": "Royal Blue / XL",
-          "options": [
-            "Royal Blue",
-            "XL"
-          ],
-          "sku": "Plain R/N Royal Blue-XL",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076462911": {
-          "id": "52903076462911",
-          "title": "Bronze / S",
-          "options": [
-            "Bronze",
-            "S"
-          ],
-          "sku": "Plain R/N Golden-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076593983": {
-          "id": "52903076593983",
-          "title": "Bronze / M",
-          "options": [
-            "Bronze",
-            "M"
-          ],
-          "sku": "Plain R/N Golden-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076725055": {
-          "id": "52903076725055",
-          "title": "Bronze / L",
-          "options": [
-            "Bronze",
-            "L"
-          ],
-          "sku": "Plain R/N Golden-L",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076856127": {
-          "id": "52903076856127",
-          "title": "Bronze / XL",
-          "options": [
-            "Bronze",
-            "XL"
-          ],
-          "sku": "Plain R/N Golden-XL",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076495679": {
-          "id": "52903076495679",
-          "title": "Teal / S",
-          "options": [
-            "Teal",
-            "S"
-          ],
-          "sku": "Plain R/N Teal-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076626751": {
-          "id": "52903076626751",
-          "title": "Teal / M",
-          "options": [
-            "Teal",
-            "M"
-          ],
-          "sku": "Plain R/N Teal-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076757823": {
-          "id": "52903076757823",
-          "title": "Teal / L",
-          "options": [
-            "Teal",
-            "L"
-          ],
-          "sku": "Plain R/N Teal-L",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076888895": {
-          "id": "52903076888895",
-          "title": "Teal / XL",
-          "options": [
-            "Teal",
-            "XL"
-          ],
-          "sku": "Plain R/N Teal-XL",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076528447": {
-          "id": "52903076528447",
-          "title": "Brown / S",
-          "options": [
-            "Brown",
-            "S"
-          ],
-          "sku": "Plain R/N Brown-S",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076659519": {
-          "id": "52903076659519",
-          "title": "Brown / M",
-          "options": [
-            "Brown",
-            "M"
-          ],
-          "sku": "Plain R/N Brown-M",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076790591": {
-          "id": "52903076790591",
-          "title": "Brown / L",
-          "options": [
-            "Brown",
-            "L"
-          ],
-          "sku": "Plain R/N Brown-L",
-          "available": true,
-          "price": 183750,
-          "compare_at_price": 245000
-        },
-        "52903076921663": {
-          "id": "52903076921663",
-          "title": "Brown / XL",
-          "options": [
-            "Brown",
-            "XL"
-          ],
-          "sku": "Plain R/N Brown-XL",
-          "available": false,
-          "price": 183750,
-          "compare_at_price": 245000
         }
       },
       "available": true
@@ -66162,7 +65387,7 @@
             "S"
           ],
           "sku": "OCE 20 FJ Black-S",
-          "available": false,
+          "available": true,
           "price": 352750,
           "compare_at_price": 415000
         },
@@ -66568,7 +65793,7 @@
             "XL"
           ],
           "sku": "SS 005 H-EMB Sky Blue-XL",
-          "available": true,
+          "available": false,
           "price": 233750,
           "compare_at_price": 275000
         }
@@ -66706,7 +65931,7 @@
             "L"
           ],
           "sku": "SS 005 H-EMB Orange-L",
-          "available": true,
+          "available": false,
           "price": 233750,
           "compare_at_price": 275000
         },
@@ -66769,7 +65994,7 @@
             "M"
           ],
           "sku": "SS 005 H-EMB Army-M",
-          "available": true,
+          "available": false,
           "price": 233750,
           "compare_at_price": 275000
         },
@@ -71039,6 +70264,193 @@
       },
       "available": true
     },
+    "9750447456575": {
+      "id": "9750447456575",
+      "title": "Soft Acrylic Wool Cardigan",
+      "handle": "soft-acrylic-wool-cardigan-25",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-cardigan-25",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_1_f928f32b-5e44-4d2f-8235-b0d5b44f514f.jpg?v=1755500656",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_2_9dd8a651-3cb1-405f-a21e-dc998695ab35.jpg?v=1755500655",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_3_959a2d83-de13-4e2e-ae2b-3624eefd51ea.jpg?v=1755500656"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "49871245508927": {
+          "id": "49871245508927",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "OXV 604 Beige-S",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871245541695": {
+          "id": "49871245541695",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV 604 Beige-M",
+          "available": false,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871245574463": {
+          "id": "49871245574463",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV 604 Beige-L",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        }
+      },
+      "available": true
+    },
+    "9750450110783": {
+      "id": "9750450110783",
+      "title": "Soft Acrylic Wool Cardigan",
+      "handle": "soft-acrylic-wool-cardigan-26",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-cardigan-26",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p>The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/604_1.jpg?v=1759493489",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/604_2.jpg?v=1759493489",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/604_3.jpg?v=1759493489",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/604_4.jpg?v=1759493489"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "49871254389055": {
+          "id": "49871254389055",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "OXV 604 Brown-S",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871254421823": {
+          "id": "49871254421823",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV 604 Brown-M",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871254454591": {
+          "id": "49871254454591",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV 604 Brown-L",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        }
+      },
+      "available": true
+    },
+    "9750451781951": {
+      "id": "9750451781951",
+      "title": "Soft Acrylic Wool Cardigan",
+      "handle": "soft-acrylic-wool-cardigan-27",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-cardigan-27",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p>The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Multi_1_60e70768-ca04-4489-8f44-fc378e40362e.jpg?v=1755500653",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Multi_2_916713f8-afed-44fc-ab51-f20c185c819a.jpg?v=1755500653",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Multi_4.jpg?v=1755500653"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "49871259500863": {
+          "id": "49871259500863",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "OXV 604 Multi-S",
+          "available": true,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871259533631": {
+          "id": "49871259533631",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV 604 Multi-M",
+          "available": false,
+          "price": 985000,
+          "compare_at_price": 985000
+        },
+        "49871259566399": {
+          "id": "49871259566399",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV 604 Multi-L",
+          "available": false,
+          "price": 985000,
+          "compare_at_price": 985000
+        }
+      },
+      "available": true
+    },
     "9788874817855": {
       "id": "9788874817855",
       "title": "Soft Acrylic Wool Cardigan",
@@ -72902,208 +72314,6 @@
       },
       "available": true
     },
-    "15451920040255": {
-      "id": "15451920040255",
-      "title": "Soft Acrylic Wool Cardigan",
-      "handle": "soft-acrylic-wool-fawn-cardigan-copy",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-fawn-cardigan-copy",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/camel_1_4273c55f-b312-4425-a397-bfb4c6f3c476.webp?v=1792496502",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/camel_2_899a6a4d-ca01-4f00-be42-186298360221.webp?v=1792496502"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67815299809599": {
-          "id": "67815299809599",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3501 F/S-A Camel-L",
-          "available": true,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        },
-        "67815299842367": {
-          "id": "67815299842367",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3501 F/S-A Camel-XL",
-          "available": false,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        }
-      },
-      "available": true
-    },
-    "15451920269631": {
-      "id": "15451920269631",
-      "title": "Soft Acrylic Wool Cardigan",
-      "handle": "soft-acrylic-wool-fawn-cardigan",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-fawn-cardigan",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DBrown_1_15421dd0-d7a6-4c18-9355-007b0ab531be.webp?v=1793360451",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DBrown_2_f592ba0e-b08d-41e5-bf29-464e88ac4780.webp?v=1793360452"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67815301087551": {
-          "id": "67815301087551",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3501 F/S-A D Brown-L",
-          "available": true,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        },
-        "67815301120319": {
-          "id": "67815301120319",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3501 F/S-A D Brown-XL",
-          "available": false,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        }
-      },
-      "available": true
-    },
-    "15451920367935": {
-      "id": "15451920367935",
-      "title": "Soft Acrylic Wool Cardigan",
-      "handle": "soft-acrylic-wool-fawn-cardigan-1",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-fawn-cardigan-1",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Skin_2_9b5b61b2-8998-4bac-b899-b3f6ea2a0c7b.webp?v=1792496518",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Skin_3_2530fbc8-01b4-401e-bac2-cfc789e9067d.webp?v=1792496518",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Skin_4_4f3083fe-a93e-4a18-9a64-56b089ec9d65.webp?v=1792496517"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67815301284159": {
-          "id": "67815301284159",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3501 F/S-A Skin-L",
-          "available": false,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        },
-        "67815301316927": {
-          "id": "67815301316927",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3501 F/S-A Skin-XL",
-          "available": true,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        }
-      },
-      "available": true
-    },
-    "15451920466239": {
-      "id": "15451920466239",
-      "title": "Soft Acrylic Wool Cardigan",
-      "handle": "soft-acrylic-wool-fawn-cardigan-2",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-fawn-cardigan-2",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Peach_1_b516c9ed-00d6-47ed-a05e-3f784de56aa9.webp?v=1792496581",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Peach_2_b1f7a054-4fba-4129-ace6-aa7a21186068.webp?v=1792496581",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Peach_3_353ae8db-7a46-45d3-abed-bf4ff8be9f82.webp?v=1792496581"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67815301579071": {
-          "id": "67815301579071",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3501 F/S-A Peach-L",
-          "available": true,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        },
-        "67815301611839": {
-          "id": "67815301611839",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3501 F/S-A Peach-XL",
-          "available": true,
-          "price": 1150000,
-          "compare_at_price": 1150000
-        }
-      },
-      "available": true
-    },
     "15451934622015": {
       "id": "15451934622015",
       "title": "Soft Acrylic Wool Cardigan",
@@ -74773,58 +73983,6 @@
       },
       "available": true
     },
-    "15612975022399": {
-      "id": "15612975022399",
-      "title": "Soft Acrylic Wool D Grey Zipper Jacket",
-      "handle": "soft-acrylic-wool-zipper-jacket",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-zipper-jacket",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "Soft Acrylic Wool Zipper Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey.webp?v=1796276384",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_1.webp?v=1796276384",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_2.webp?v=1796276384",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_3.webp?v=1796276384"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L"
-          ]
-        }
-      ],
-      "variants": {
-        "68318045143359": {
-          "id": "68318045143359",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OXV-3804 F/S-A D Grey-M",
-          "available": false,
-          "price": 1450000,
-          "compare_at_price": 1450000
-        },
-        "68318045176127": {
-          "id": "68318045176127",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3804 F/S-A D Grey-L",
-          "available": true,
-          "price": 1450000,
-          "compare_at_price": 1450000
-        }
-      },
-      "available": true
-    },
     "15451395293503": {
       "id": "15451395293503",
       "title": "Soft Acrylic Wool Fawn Cardigan",
@@ -75360,6 +74518,158 @@
       },
       "available": true
     },
+    "15675694350655": {
+      "id": "15675694350655",
+      "title": "Soft Acrylic Wool Half-Zip",
+      "handle": "soft-acrylic-wool-gray-zipper-copy",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-gray-zipper-copy",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p>Soft Acrylic Wool  <strong>Half-Zip</strong>Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_1_67110ac0-fa38-492f-8c68-2022858964d0.webp?v=1797316608",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_2_fd2d3070-1c88-416c-b108-4c70521ecd29.webp?v=1797316608",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_3_0d034ba6-f8d4-4d2c-b4d6-b60db4bd0fdd.webp?v=1797316608"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "68508066775359": {
+          "id": "68508066775359",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-505 H/ZIP-R Gray-M",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        },
+        "68508066808127": {
+          "id": "68508066808127",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-505 H/ZIP-R Gray-L",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        }
+      },
+      "available": true
+    },
+    "15675697725759": {
+      "id": "15675697725759",
+      "title": "Soft Acrylic Wool Half-Zip",
+      "handle": "soft-acrylic-wool-half-zip-copy",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-half-zip-copy",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p>Soft Acrylic Wool  <strong>Half-Zip</strong>Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_1_ca3b347a-05ef-4b7b-91f0-e2aaa8621d0a.webp?v=1797316619",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_2_b6814770-2add-43f9-8a40-396c6000b316.webp?v=1797316619",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Brown_3_483ca046-62c9-486b-8223-c11df54318a3.webp?v=1797316619"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "68508080963903": {
+          "id": "68508080963903",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-505 H/ZIP-R Brown-M",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        },
+        "68508080996671": {
+          "id": "68508080996671",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-505 H/ZIP-R Brown-L",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        }
+      },
+      "available": true
+    },
+    "15675698020671": {
+      "id": "15675698020671",
+      "title": "Soft Acrylic Wool Half-Zip",
+      "handle": "soft-acrylic-wool-half-zip-copy-copy",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-half-zip-copy-copy",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p>Soft Acrylic Wool  <strong>Half-Zip</strong>Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_1_e8506c9a-8549-47e4-85dc-1f01a977c054.webp?v=1797316623",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_2_c429f1e8-ab5a-4e15-bd4e-3854b1845553.webp?v=1797316623"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "68508081291583": {
+          "id": "68508081291583",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-505 H/ZIP-R Olive-M",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        },
+        "68508081324351": {
+          "id": "68508081324351",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-505 H/ZIP-R Olive-L",
+          "available": true,
+          "price": 1025000,
+          "compare_at_price": 1025000
+        }
+      },
+      "available": true
+    },
     "15451834548543": {
       "id": "15451834548543",
       "title": "Soft Acrylic Wool Khaki Coat",
@@ -75545,7 +74855,7 @@
             "L"
           ],
           "sku": "OXV-103-2 F/S-R L Brown-L",
-          "available": true,
+          "available": false,
           "price": 1025000,
           "compare_at_price": 1025000
         }
@@ -75648,7 +74958,7 @@
             "L"
           ],
           "sku": "OXV-3804 F/S-A L Grey-L",
-          "available": true,
+          "available": false,
           "price": 1450000,
           "compare_at_price": 1450000
         }
@@ -76729,70 +76039,6 @@
         }
       },
       "available": true
-    },
-    "10245209588031": {
-      "id": "10245209588031",
-      "title": "Soft Acrylic Wool Long Coat",
-      "handle": "soft-acrylic-wool-long-coat-copy-18",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-long-coat-copy-18",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool Coat you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a R-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this Coat are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_c411000a-c260-486e-b5ee-62c110cee9fe.webp?v=1770879374",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_44a738bc-3836-409f-b791-8fab4a4a7988.webp?v=1770879374",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_3_6a85e41a-558e-449c-b93d-91a3fc52090b.webp?v=1770879374",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_4_601f4328-9b95-4bf5-b852-683d28ffaa58.webp?v=1770879374",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Long.jpg?v=1770879374"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L"
-          ]
-        }
-      ],
-      "variants": {
-        "52240443441471": {
-          "id": "52240443441471",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "OXV-9117 Coat Black-S",
-          "available": false,
-          "price": 794450,
-          "compare_at_price": 1588900
-        },
-        "52240443474239": {
-          "id": "52240443474239",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OXV-9117 Coat Black-M",
-          "available": false,
-          "price": 794450,
-          "compare_at_price": 1588900
-        },
-        "52240443507007": {
-          "id": "52240443507007",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-9117 Coat Black-L",
-          "available": false,
-          "price": 794450,
-          "compare_at_price": 1588900
-        }
-      },
-      "available": false
     },
     "15451391492415": {
       "id": "15451391492415",
@@ -78126,108 +77372,6 @@
       },
       "available": true
     },
-    "15522326151487": {
-      "id": "15522326151487",
-      "title": "Soft Acrylic Wool Round Neck Cardigan",
-      "handle": "soft-acrylic-wool-open-coat-copy",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-open-coat-copy",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p>The acrylic wool Coat you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/MAroon_1_1af9f37c-4d38-46ac-a353-0eedb497dabf.webp?v=1795002019",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/MAroon_2_e4dbcab8-c5ea-4a96-bba5-fa8fb4fddc2d.webp?v=1795002019",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_468408c7-cbda-47c9-99cc-d6403ccdd149.webp?v=1795002785"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L"
-          ]
-        }
-      ],
-      "variants": {
-        "68083365937471": {
-          "id": "68083365937471",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OXV-3447 COAT-A Maroon-M",
-          "available": true,
-          "price": 1125000,
-          "compare_at_price": 1125000
-        },
-        "68083365970239": {
-          "id": "68083365970239",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3447 COAT-A Maroon-L",
-          "available": true,
-          "price": 1125000,
-          "compare_at_price": 1125000
-        }
-      },
-      "available": true
-    },
-    "15522327560511": {
-      "id": "15522327560511",
-      "title": "Soft Acrylic Wool Round Neck Cardigan",
-      "handle": "soft-acrylic-wool-copy-1",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-copy-1",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p>The acrylic wool Coat you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_1_0b5b8df9-5260-4466-a6b1-36d27041fbbf.webp?v=1794572199",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_2_514f3a8d-2a7b-49d3-b81f-1db993836425.webp?v=1794572199",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Gray_3_90acb24a-5eef-4009-9b98-40e37ae18f04.webp?v=1794572199"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L"
-          ]
-        }
-      ],
-      "variants": {
-        "68083368165695": {
-          "id": "68083368165695",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "OXV-3447 COAT-A Gray-M",
-          "available": true,
-          "price": 1125000,
-          "compare_at_price": 1125000
-        },
-        "68083368198463": {
-          "id": "68083368198463",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3447 COAT-A Gray-L",
-          "available": true,
-          "price": 1125000,
-          "compare_at_price": 1125000
-        }
-      },
-      "available": true
-    },
     "15522327953727": {
       "id": "15522327953727",
       "title": "Soft Acrylic Wool Round Neck Cardigan",
@@ -78519,207 +77663,6 @@
           "available": true,
           "price": 1120000,
           "compare_at_price": 1120000
-        }
-      },
-      "available": true
-    },
-    "15454888526143": {
-      "id": "15454888526143",
-      "title": "Soft Acrylic Wool Sleeveless Cardigan",
-      "handle": "soft-acrylic-wool-sleeveless-cardigan-14",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleeveless-cardigan-14",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Savana_1_c86d0228-2a18-4cd6-ae07-ee0599d31fa4.webp?v=1793164779",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Savana_2_b3e2787a-46b9-435a-9a1b-185a5a2346dd.webp?v=1793164779",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Savana_3_cd58b150-7070-49cb-a8cf-661d041f29f6.webp?v=1793164778"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67825210097983": {
-          "id": "67825210097983",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3526 S/L-A Savana-L",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        },
-        "67825210130751": {
-          "id": "67825210130751",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3526 S/L-A Savana-XL",
-          "available": false,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        }
-      },
-      "available": true
-    },
-    "15454888952127": {
-      "id": "15454888952127",
-      "title": "Soft Acrylic Wool Sleeveless Cardigan",
-      "handle": "soft-acrylic-wool-sleeveless-cardigan-15",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleeveless-cardigan-15",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/OffWhite_1_caf6049b-ca13-4225-beb5-d7d6bd1d5b26.webp?v=1792578509",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/OffWhite_2_62e6a6ef-8517-46b6-a1ee-5aeeec4e4146.webp?v=1792578509"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67825216192831": {
-          "id": "67825216192831",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3526 S/L-A Off White-L",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        },
-        "67825216225599": {
-          "id": "67825216225599",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3526 S/L-A Off White-XL",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        }
-      },
-      "available": true
-    },
-    "15454891704639": {
-      "id": "15454891704639",
-      "title": "Soft Acrylic Wool Sleeveless Cardigan",
-      "handle": "soft-acrylic-wool-sleeveless-cardigan-copy-13",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleeveless-cardigan-copy-13",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LBrown_1_7bf32303-ce0d-4bb5-84ed-c61feefaf256.webp?v=1792578514",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LBrown_2_03ec6464-a119-4a2f-bfa6-b952dd05a6a9.webp?v=1792578514"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67825272586559": {
-          "id": "67825272586559",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3526 S/L-A L Brown-L",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        },
-        "67825272619327": {
-          "id": "67825272619327",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3526 S/L-A L Brown-XL",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        }
-      },
-      "available": true
-    },
-    "15454891835711": {
-      "id": "15454891835711",
-      "title": "Soft Acrylic Wool Sleeveless Cardigan",
-      "handle": "soft-acrylic-wool-sleeveless-cardigan-copy-14",
-      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleeveless-cardigan-copy-14",
-      "vendor": "Oxford Store",
-      "type": "Casual",
-      "description": "<p data-mce-fragment=\"1\">The acrylic wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/9588_9585_FS.jpg?v=1765540368",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DBrown_1_4840463e-d6f7-4321-af57-345dbbff3a71.webp?v=1792578520",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DBrown_2_389b495b-df4d-4e37-b94b-2421b08aae11.webp?v=1792578520"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "67825274683711": {
-          "id": "67825274683711",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "OXV-3526 S/L-A D Brown-L",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
-        },
-        "67825274716479": {
-          "id": "67825274716479",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "OXV-3526 S/L-A D Brown-XL",
-          "available": true,
-          "price": 1110000,
-          "compare_at_price": 1110000
         }
       },
       "available": true
@@ -79435,6 +78378,110 @@
           "available": false,
           "price": 1025000,
           "compare_at_price": 1025000
+        }
+      },
+      "available": true
+    },
+    "10175062409535": {
+      "id": "10175062409535",
+      "title": "Soft Acrylic Wool Sleevless Zipper",
+      "handle": "soft-acrylic-wool-sleevless-zipper-copy-11",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleevless-zipper-copy-11",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p><span>Engineered from a premium blend of soft acrylic and wool, this sleeveless zipper garment delivers exceptional warmth without bulk. The acrylic component ensures durability and easy care, while the wool provides superior insulation and breathability. The front zipper closure allows for effortless layering and temperature adjustment throughout the day. Ideal for transitional seasons or as a versatile mid-layer, this piece combines technical performance with refined comfort for discerning wearers.</span></p>\n<p> </p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/4_45d7cb26-b9e3-4581-b760-c12ce8bf87f7.jpg?v=1764853282",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_1_60033a04-0eb7-4599-a93e-fa50031a7a86.jpg?v=1764853121",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_2_ff38c06a-e109-46c2-99b9-4de7a5b7f1d1.jpg?v=1764853121",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_3_e4620478-f129-4d8e-9bca-45c122eed478.jpg?v=1764853121",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Black_4_e1c14549-4cd3-4067-a37e-a68d483b5628.jpg?v=1764853121"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "51623405224255": {
+          "id": "51623405224255",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV 105 S/L Black-M",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": 900000
+        },
+        "51623405257023": {
+          "id": "51623405257023",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV 105 S/L Black-L",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": 900000
+        }
+      },
+      "available": true
+    },
+    "10175065293119": {
+      "id": "10175065293119",
+      "title": "Soft Acrylic Wool Sleevless Zipper",
+      "handle": "soft-acrylic-wool-sleevless-zipper-copy-12",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-sleevless-zipper-copy-12",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p><span>Engineered from a premium blend of soft acrylic and wool, this sleeveless zipper garment delivers exceptional warmth without bulk. The acrylic component ensures durability and easy care, while the wool provides superior insulation and breathability. The front zipper closure allows for effortless layering and temperature adjustment throughout the day. Ideal for transitional seasons or as a versatile mid-layer, this piece combines technical performance with refined comfort for discerning wearers.</span></p>\n<p> </p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/4_45d7cb26-b9e3-4581-b760-c12ce8bf87f7.jpg?v=1764853282",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_1_dd43b420-0c35-4206-b004-639a44836c2f.jpg?v=1764853373",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_2_e335704e-6e9c-4ab0-9826-c499ec6cf4c3.jpg?v=1764853373",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_3_44040355-6c35-412e-b222-55820a129339.jpg?v=1764853373",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Olive_4_c3d38a93-391d-428f-b372-ce2f276146d1.jpg?v=1764853373"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "51623414989119": {
+          "id": "51623414989119",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV 105 S/L Olive-M",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": 900000
+        },
+        "51623415021887": {
+          "id": "51623415021887",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV 105 S/L Olive-L",
+          "available": false,
+          "price": 900000,
+          "compare_at_price": 900000
         }
       },
       "available": true
@@ -80231,7 +79278,7 @@
             "L"
           ],
           "sku": "OXV-413 F/S ZIP-R Brown-L",
-          "available": true,
+          "available": false,
           "price": 1025000,
           "compare_at_price": 1025000
         },
@@ -81844,7 +80891,7 @@
             "L"
           ],
           "sku": "JCT 009 Brown-L",
-          "available": false,
+          "available": true,
           "price": 371250,
           "compare_at_price": 495000
         },
@@ -82751,44 +81798,6 @@
           "available": true,
           "price": 471325,
           "compare_at_price": 554500
-        }
-      },
-      "available": true
-    },
-    "10198052405567": {
-      "id": "10198052405567",
-      "title": "Wash & Wear Unstitched Navy Blue 4.25 Meter",
-      "handle": "wash-wear-unstiched-gray-4-25-meter-copy",
-      "url": "https://www.oxford.com.pk/products/wash-wear-unstiched-gray-4-25-meter-copy",
-      "vendor": "Oxford Store",
-      "type": "",
-      "description": "<p>A premium quality wash and wear, unstitched fabric for men with lovely colors and a silky, luxurious drape. Perfect for the Spring and Summer Season, this fabric is super soft, smooth, and wrinkle free.</p>\n<p> </p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/3_9defb7b6-3640-4608-9afa-fea34696e4b1.webp?v=1768221168",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/4_3798e708-144d-4147-a33e-fdfbf3e05f9b.webp?v=1768221168",
-        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/AIcpwDEr7GRON8jC6Xl0.jpg?v=1771997670"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "FREE SIZE"
-          ]
-        }
-      ],
-      "variants": {
-        "51701372485951": {
-          "id": "51701372485951",
-          "title": "FREE SIZE",
-          "options": [
-            "FREE SIZE"
-          ],
-          "sku": "WNW 16-N Blue",
-          "available": true,
-          "price": 468750,
-          "compare_at_price": 625000
         }
       },
       "available": true
@@ -83825,7 +82834,7 @@
             "42"
           ],
           "sku": "SW-433 S/L D Brown-42",
-          "available": true,
+          "available": false,
           "price": 839000,
           "compare_at_price": 839000
         },
