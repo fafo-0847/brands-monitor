@@ -3,7 +3,7 @@
   "source": "https://www.khushposh.co/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-14T04:20:14.444517+00:00",
+  "checked_at": "2026-12-15T10:43:37.089704+00:00",
   "products": {
     "16287744131238": {
       "id": "16287744131238",
@@ -1940,7 +1940,7 @@
             "XS"
           ],
           "sku": "5116XS",
-          "available": true,
+          "available": false,
           "price": 899900,
           "compare_at_price": null
         },
@@ -1951,7 +1951,7 @@
             "S"
           ],
           "sku": "5116S",
-          "available": true,
+          "available": false,
           "price": 899900,
           "compare_at_price": null
         },
@@ -4343,7 +4343,7 @@
             "XL"
           ],
           "sku": "8003XL",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         }
@@ -6219,7 +6219,7 @@
             "28"
           ],
           "sku": "3057W26L28",
-          "available": true,
+          "available": false,
           "price": 499900,
           "compare_at_price": null
         },
@@ -6903,7 +6903,7 @@
             "32"
           ],
           "sku": "2010W28L32",
-          "available": false,
+          "available": true,
           "price": 449900,
           "compare_at_price": null
         },
@@ -12354,7 +12354,7 @@
             "30"
           ],
           "sku": "3052W34L30",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": null
         },
@@ -13159,8 +13159,7 @@
           "values": [
             "28",
             "30",
-            "32",
-            "34"
+            "32"
           ]
         }
       ],
@@ -13202,18 +13201,6 @@
           "price": 449900,
           "compare_at_price": null
         },
-        "57121978319014": {
-          "id": "57121978319014",
-          "title": "24 / 34",
-          "options": [
-            "24",
-            "34"
-          ],
-          "sku": "3018W24L34",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
         "46372422320294": {
           "id": "46372422320294",
           "title": "26 / 28",
@@ -13246,18 +13233,6 @@
             "32"
           ],
           "sku": "3018W26L32",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57121978351782": {
-          "id": "57121978351782",
-          "title": "26 / 34",
-          "options": [
-            "26",
-            "34"
-          ],
-          "sku": "3018W26L34",
           "available": false,
           "price": 449900,
           "compare_at_price": null
@@ -13298,18 +13273,6 @@
           "price": 449900,
           "compare_at_price": null
         },
-        "57121978384550": {
-          "id": "57121978384550",
-          "title": "28 / 34",
-          "options": [
-            "28",
-            "34"
-          ],
-          "sku": "3018W28L34",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
         "46372422516902": {
           "id": "46372422516902",
           "title": "30 / 28",
@@ -13346,18 +13309,6 @@
           "price": 449900,
           "compare_at_price": null
         },
-        "57121978417318": {
-          "id": "57121978417318",
-          "title": "30 / 34",
-          "options": [
-            "30",
-            "34"
-          ],
-          "sku": "3018W30L34",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
         "46372422615206": {
           "id": "46372422615206",
           "title": "32 / 28",
@@ -13390,18 +13341,6 @@
             "32"
           ],
           "sku": "3018W32L32",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57121978450086": {
-          "id": "57121978450086",
-          "title": "32 / 34",
-          "options": [
-            "32",
-            "34"
-          ],
-          "sku": "3018W32L34",
           "available": false,
           "price": 449900,
           "compare_at_price": null
@@ -13442,18 +13381,6 @@
           "price": 449900,
           "compare_at_price": null
         },
-        "57121978482854": {
-          "id": "57121978482854",
-          "title": "34 / 34",
-          "options": [
-            "34",
-            "34"
-          ],
-          "sku": "3018W34L34",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
         "46372422811814": {
           "id": "46372422811814",
           "title": "36 / 28",
@@ -13486,18 +13413,6 @@
             "32"
           ],
           "sku": "3018W36L32",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57121978515622": {
-          "id": "57121978515622",
-          "title": "36 / 34",
-          "options": [
-            "36",
-            "34"
-          ],
-          "sku": "3018W36L34",
           "available": false,
           "price": 449900,
           "compare_at_price": null
@@ -13538,18 +13453,6 @@
           "price": 449900,
           "compare_at_price": null
         },
-        "57121978548390": {
-          "id": "57121978548390",
-          "title": "38 / 34",
-          "options": [
-            "38",
-            "34"
-          ],
-          "sku": "3018W38L34",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
         "46857768042662": {
           "id": "46857768042662",
           "title": "40 / 28",
@@ -13582,18 +13485,6 @@
             "32"
           ],
           "sku": "3018W40L32",
-          "available": false,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57121978581158": {
-          "id": "57121978581158",
-          "title": "40 / 34",
-          "options": [
-            "40",
-            "34"
-          ],
-          "sku": "3018W40L34",
           "available": false,
           "price": 449900,
           "compare_at_price": null
@@ -14262,7 +14153,7 @@
             "30"
           ],
           "sku": "2014W38L30",
-          "available": true,
+          "available": false,
           "price": 499900,
           "compare_at_price": null
         },
@@ -17088,7 +16979,7 @@
             "32"
           ],
           "sku": "6026W32L32",
-          "available": false,
+          "available": true,
           "price": 499900,
           "compare_at_price": null
         },
@@ -19726,7 +19617,7 @@
             "28"
           ],
           "sku": "3014W24L28",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": null
         },
@@ -21770,7 +21661,7 @@
             "30"
           ],
           "sku": "4998W32L30-B",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         },
@@ -23520,7 +23411,7 @@
             "34"
           ],
           "sku": "4014W38L34",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": null
         },
@@ -29471,7 +29362,7 @@
             "32"
           ],
           "sku": "2012W26L32-B",
-          "available": true,
+          "available": false,
           "price": 224900,
           "compare_at_price": null
         },
@@ -30511,7 +30402,7 @@
             "32"
           ],
           "sku": "4016W36L32-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         },
@@ -33478,7 +33369,7 @@
             "31"
           ],
           "sku": "2021W32L31-B",
-          "available": true,
+          "available": false,
           "price": 224900,
           "compare_at_price": null
         },
@@ -36043,7 +35934,7 @@
             "31"
           ],
           "sku": "2020W28L31-B",
-          "available": true,
+          "available": false,
           "price": 224900,
           "compare_at_price": null
         },
