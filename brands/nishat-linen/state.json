@@ -3,7 +3,7 @@
   "source": "https://nishatlinen.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-15T11:08:45.731838+00:00",
+  "checked_at": "2026-12-16T06:52:25.375371+00:00",
   "products": {
     "15448990974151": {
       "id": "15448990974151",
@@ -7170,12 +7170,12 @@
             "Default Title"
           ],
           "sku": "001625622118",
-          "available": true,
+          "available": false,
           "price": 399200,
           "compare_at_price": 499000
         }
       },
-      "available": true
+      "available": false
     },
     "8550186451143": {
       "id": "8550186451143",
@@ -7409,12 +7409,12 @@
             "Default Title"
           ],
           "sku": "001625672109",
-          "available": false,
+          "available": true,
           "price": 399200,
           "compare_at_price": 499000
         }
       },
-      "available": false
+      "available": true
     },
     "8550186647751": {
       "id": "8550186647751",
@@ -7632,7 +7632,7 @@
             "S"
           ],
           "sku": "001881720106",
-          "available": false,
+          "available": true,
           "price": 3999000,
           "compare_at_price": null
         },
@@ -11945,7 +11945,7 @@
             "L"
           ],
           "sku": "001874820311",
-          "available": true,
+          "available": false,
           "price": 486750,
           "compare_at_price": 649000
         },
@@ -12469,7 +12469,7 @@
             "M"
           ],
           "sku": "001487270210",
-          "available": false,
+          "available": true,
           "price": 599250,
           "compare_at_price": 799000
         },
@@ -15583,6 +15583,107 @@
       },
       "available": false
     },
+    "15561345073351": {
+      "id": "15561345073351",
+      "title": "2 Piece - Embroidered Suit - ST2SD-PRET26WV2-1",
+      "handle": "st2sd-pret26wv2-1",
+      "url": "https://nishatlinen.com/products/st2sd-pret26wv2-1",
+      "vendor": "Pret Vol-2 Winter 2026",
+      "type": "Ready to Wear",
+      "description": "<p><span style=\"text-decoration: underline;\"><strong>Product Detail</strong></span><br>Embroidered Shirt with Shawl</p>\n<p><strong>Shirt</strong><br>A Straight-Cut Shirt With A V-Slit Neckline, Delicate Tonal Embroidery Along The Front Placket, And Subtly Detailed Full-Length Sleeves.<br><strong>Product Fit: </strong>Regular Fit<span></span><br><strong>Fabric:</strong><span> Khaddar</span><br><strong>Color:</strong><span> Coral Pink</span></p>\n<p><strong>Shawl</strong><br>A Coordinating Shawl Drapes Softly For An Elegant, Understated Finish.<br><strong>Fabric:</strong><span> Twill</span><br><strong>Color:</strong><span> Coral Pink</span></p>\n<p><span style=\"text-decoration: underline;\"><strong>Note:</strong></span><br>Product color may vary slightly due to photographic lighting sources or monitor settings.</p>",
+      "tags": [
+        "18%",
+        "Women",
+        "all-pret-win-2026",
+        "all-win-2026",
+        "all-win-2026-vol-2",
+        "emb-pret",
+        "new-in-all",
+        "new-in-pret",
+        "pret-2pc",
+        "ready to wear",
+        "rtw-win-2026-vol-2",
+        "unplanned-articles"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/ST2SD-PRET26WV2-1-_1.jpg?v=1797394445",
+        "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/ST2SD-PRET26WV2-1-_2.jpg?v=1797394422",
+        "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/ST2SD-PRET26WV2-1-_3.jpg?v=1797394422",
+        "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/ST2SD-PRET26WV2-1-_4.jpg?v=1797394445",
+        "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/ST2SD-PRET26WV2-1-_5.jpg?v=1797394445"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68959504564423": {
+          "id": "68959504564423",
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "sku": "001939240414",
+          "available": true,
+          "price": 799000,
+          "compare_at_price": null
+        },
+        "68959504597191": {
+          "id": "68959504597191",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "001939240114",
+          "available": true,
+          "price": 799000,
+          "compare_at_price": null
+        },
+        "68959504629959": {
+          "id": "68959504629959",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "001939240214",
+          "available": true,
+          "price": 799000,
+          "compare_at_price": null
+        },
+        "68959504662727": {
+          "id": "68959504662727",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "001939240314",
+          "available": true,
+          "price": 799000,
+          "compare_at_price": null
+        },
+        "68959504695495": {
+          "id": "68959504695495",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "001939240514",
+          "available": true,
+          "price": 799000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "8882575868103": {
       "id": "8882575868103",
       "title": "2 Piece - Embroidered Suit - ST2SDE-PRET26WV1-4",
@@ -15954,7 +16055,7 @@
             "L"
           ],
           "sku": "001878850301",
-          "available": false,
+          "available": true,
           "price": 519350,
           "compare_at_price": 799000
         },
@@ -17884,7 +17985,7 @@
             "M"
           ],
           "sku": "001882510203",
-          "available": false,
+          "available": true,
           "price": 2099250,
           "compare_at_price": 2799000
         },
@@ -19855,7 +19956,7 @@
             "L"
           ],
           "sku": "001874580303",
-          "available": true,
+          "available": false,
           "price": 674250,
           "compare_at_price": 899000
         },
@@ -20956,7 +21057,7 @@
             "M"
           ],
           "sku": "001878930209",
-          "available": false,
+          "available": true,
           "price": 599250,
           "compare_at_price": 799000
         },
@@ -20983,7 +21084,7 @@
           "compare_at_price": 799000
         }
       },
-      "available": false
+      "available": true
     },
     "8882580029639": {
       "id": "8882580029639",
@@ -21739,7 +21840,7 @@
             "M"
           ],
           "sku": "001879030201",
-          "available": false,
+          "available": true,
           "price": 849000,
           "compare_at_price": null
         },
@@ -21750,7 +21851,7 @@
             "L"
           ],
           "sku": "001879030301",
-          "available": false,
+          "available": true,
           "price": 849000,
           "compare_at_price": null
         },
@@ -22120,7 +22221,7 @@
             "XS"
           ],
           "sku": "001879120409",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -22142,7 +22243,7 @@
             "M"
           ],
           "sku": "001879120209",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -22153,7 +22254,7 @@
             "L"
           ],
           "sku": "001879120309",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -22169,7 +22270,7 @@
           "compare_at_price": 749000
         }
       },
-      "available": false
+      "available": true
     },
     "15394614476999": {
       "id": "15394614476999",
@@ -22654,7 +22755,7 @@
             "M"
           ],
           "sku": "001879220207",
-          "available": false,
+          "available": true,
           "price": 674250,
           "compare_at_price": 899000
         },
@@ -24408,12 +24509,12 @@
             "Default Title"
           ],
           "sku": "001877632102",
-          "available": true,
+          "available": false,
           "price": 399200,
           "compare_at_price": 499000
         }
       },
-      "available": true
+      "available": false
     },
     "8870967279815": {
       "id": "8870967279815",
@@ -32840,12 +32941,12 @@
             "Default Title"
           ],
           "sku": "001803402112",
-          "available": true,
+          "available": false,
           "price": 469000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8711716044999": {
       "id": "8711716044999",
@@ -42339,7 +42440,7 @@
             "S"
           ],
           "sku": "001878970108",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -42350,7 +42451,7 @@
             "M"
           ],
           "sku": "001878970208",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -42361,7 +42462,7 @@
             "L"
           ],
           "sku": "001878970308",
-          "available": false,
+          "available": true,
           "price": 561750,
           "compare_at_price": 749000
         },
@@ -43273,7 +43374,7 @@
             "L"
           ],
           "sku": "001879070311",
-          "available": false,
+          "available": true,
           "price": 494250,
           "compare_at_price": 659000
         },
@@ -45172,12 +45273,12 @@
             "Default Title"
           ],
           "sku": "001890962109",
-          "available": true,
+          "available": false,
           "price": 367200,
           "compare_at_price": 459000
         }
       },
-      "available": true
+      "available": false
     },
     "10316948209863": {
       "id": "10316948209863",
@@ -48895,7 +48996,7 @@
             "L"
           ],
           "sku": "001890170304",
-          "available": false,
+          "available": true,
           "price": 486850,
           "compare_at_price": 749000
         },
@@ -52416,7 +52517,7 @@
             "XL"
           ],
           "sku": "001901800503",
-          "available": false,
+          "available": true,
           "price": 599250,
           "compare_at_price": 799000
         }
@@ -61133,7 +61234,7 @@
             "M"
           ],
           "sku": "001902250222",
-          "available": false,
+          "available": true,
           "price": 1199000,
           "compare_at_price": null
         },
@@ -63698,12 +63799,12 @@
             "Default Title"
           ],
           "sku": "001629362121",
-          "available": true,
+          "available": false,
           "price": 719200,
           "compare_at_price": 899000
         }
       },
-      "available": true
+      "available": false
     },
     "8550187696327": {
       "id": "8550187696327",
@@ -63841,12 +63942,12 @@
             "Default Title"
           ],
           "sku": "001629392101",
-          "available": false,
+          "available": true,
           "price": 719200,
           "compare_at_price": 899000
         }
       },
-      "available": false
+      "available": true
     },
     "8550187860167": {
       "id": "8550187860167",
@@ -65778,12 +65879,12 @@
             "Default Title"
           ],
           "sku": "001904522132",
-          "available": false,
+          "available": true,
           "price": 679200,
           "compare_at_price": 849000
         }
       },
-      "available": false
+      "available": true
     },
     "10316962070727": {
       "id": "10316962070727",
@@ -66195,12 +66296,12 @@
             "Default Title"
           ],
           "sku": "001908612113",
-          "available": false,
+          "available": true,
           "price": 679200,
           "compare_at_price": 849000
         }
       },
-      "available": false
+      "available": true
     },
     "10316963872967": {
       "id": "10316963872967",
@@ -74642,7 +74743,7 @@
             "3"
           ],
           "sku": "001773922223",
-          "available": true,
+          "available": false,
           "price": 850,
           "compare_at_price": null
         },
@@ -76497,7 +76598,7 @@
             "3"
           ],
           "sku": "001777972203",
-          "available": false,
+          "available": true,
           "price": 860,
           "compare_at_price": null
         },
@@ -87346,7 +87447,7 @@
             "XL"
           ],
           "sku": "001875010523",
-          "available": false,
+          "available": true,
           "price": 899250,
           "compare_at_price": 1199000
         }
@@ -87664,7 +87765,7 @@
             "M"
           ],
           "sku": "001630350209",
-          "available": true,
+          "available": false,
           "price": 1499000,
           "compare_at_price": null
         },
@@ -88416,7 +88517,7 @@
             "M"
           ],
           "sku": "001875060203",
-          "available": false,
+          "available": true,
           "price": 1799000,
           "compare_at_price": null
         },
@@ -91110,7 +91211,7 @@
             "XS"
           ],
           "sku": "001879400432",
-          "available": true,
+          "available": false,
           "price": 749250,
           "compare_at_price": 999000
         },
@@ -91121,7 +91222,7 @@
             "S"
           ],
           "sku": "001879400132",
-          "available": false,
+          "available": true,
           "price": 749250,
           "compare_at_price": 999000
         },
@@ -91901,7 +92002,7 @@
             "S"
           ],
           "sku": "001882170109",
-          "available": false,
+          "available": true,
           "price": 2999000,
           "compare_at_price": null
         },
@@ -95459,7 +95560,7 @@
             "M"
           ],
           "sku": "001882680221",
-          "available": true,
+          "available": false,
           "price": 2249250,
           "compare_at_price": 2999000
         },
@@ -98795,7 +98896,7 @@
             "M"
           ],
           "sku": "001874900203",
-          "available": true,
+          "available": false,
           "price": 1049250,
           "compare_at_price": 1399000
         },
@@ -99189,7 +99290,7 @@
             "L"
           ],
           "sku": "001874940309",
-          "available": false,
+          "available": true,
           "price": 1049250,
           "compare_at_price": 1399000
         },
@@ -99498,7 +99599,7 @@
             "L"
           ],
           "sku": "001879420313",
-          "available": false,
+          "available": true,
           "price": 1299000,
           "compare_at_price": null
         },
@@ -99509,7 +99610,7 @@
             "XL"
           ],
           "sku": "001879420513",
-          "available": false,
+          "available": true,
           "price": 1299000,
           "compare_at_price": null
         }
@@ -99794,7 +99895,7 @@
             "L"
           ],
           "sku": "001879450309",
-          "available": false,
+          "available": true,
           "price": 1299000,
           "compare_at_price": null
         },
@@ -100494,7 +100595,7 @@
             "M"
           ],
           "sku": "001879510203",
-          "available": false,
+          "available": true,
           "price": 974250,
           "compare_at_price": 1299000
         },
@@ -101735,7 +101836,7 @@
             "S"
           ],
           "sku": "001902280104",
-          "available": false,
+          "available": true,
           "price": 1399000,
           "compare_at_price": null
         },
@@ -101746,7 +101847,7 @@
             "M"
           ],
           "sku": "001902280204",
-          "available": false,
+          "available": true,
           "price": 1399000,
           "compare_at_price": null
         },
@@ -102687,12 +102788,12 @@
             "Default Title"
           ],
           "sku": "001885902106",
-          "available": false,
+          "available": true,
           "price": 599200,
           "compare_at_price": 749000
         }
       },
-      "available": false
+      "available": true
     },
     "8870975078599": {
       "id": "8870975078599",
@@ -103074,12 +103175,12 @@
             "Default Title"
           ],
           "sku": "001885982108",
-          "available": true,
+          "available": false,
           "price": 599200,
           "compare_at_price": 749000
         }
       },
-      "available": true
+      "available": false
     },
     "8870975570119": {
       "id": "8870975570119",
@@ -103662,12 +103763,12 @@
             "Default Title"
           ],
           "sku": "001942182103",
-          "available": false,
+          "available": true,
           "price": 799000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15498970169543": {
       "id": "15498970169543",
@@ -106393,7 +106494,7 @@
             "M"
           ],
           "sku": "001630250223",
-          "available": true,
+          "available": false,
           "price": 1364350,
           "compare_at_price": 2099000
         },
@@ -106404,7 +106505,7 @@
             "L"
           ],
           "sku": "001630250323",
-          "available": true,
+          "available": false,
           "price": 1364350,
           "compare_at_price": 2099000
         },
@@ -108550,7 +108651,7 @@
             "XL"
           ],
           "sku": "001879340503",
-          "available": false,
+          "available": true,
           "price": 1199000,
           "compare_at_price": null
         }
@@ -110347,7 +110448,7 @@
             "L"
           ],
           "sku": "001902220309",
-          "available": true,
+          "available": false,
           "price": 1399000,
           "compare_at_price": null
         },
@@ -113543,12 +113644,12 @@
             "Default Title"
           ],
           "sku": "001917872118",
-          "available": false,
+          "available": true,
           "price": 1039200,
           "compare_at_price": 1299000
         }
       },
-      "available": false
+      "available": true
     },
     "8870971965639": {
       "id": "8870971965639",
@@ -114477,12 +114578,12 @@
             "Default Title"
           ],
           "sku": "001910782102",
-          "available": false,
+          "available": true,
           "price": 1439200,
           "compare_at_price": 1799000
         }
       },
-      "available": false
+      "available": true
     },
     "8870972260551": {
       "id": "8870972260551",
@@ -119336,12 +119437,12 @@
             "Default Title"
           ],
           "sku": "001933262122",
-          "available": true,
+          "available": false,
           "price": 799000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "15498969546951": {
       "id": "15498969546951",
@@ -126677,7 +126778,7 @@
             "S"
           ],
           "sku": "001867200103",
-          "available": false,
+          "available": true,
           "price": 2849000,
           "compare_at_price": null
         },
@@ -136258,12 +136359,12 @@
             "Default Title"
           ],
           "sku": "001914482123",
-          "available": false,
+          "available": true,
           "price": 529000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8600457871559": {
       "id": "8600457871559",
@@ -138380,7 +138481,7 @@
             "38"
           ],
           "sku": "000449343118",
-          "available": false,
+          "available": true,
           "price": 799000,
           "compare_at_price": null
         },
@@ -155041,7 +155142,7 @@
             "41"
           ],
           "sku": "001718254103",
-          "available": true,
+          "available": false,
           "price": 449000,
           "compare_at_price": null
         }
@@ -156253,7 +156354,7 @@
             "L"
           ],
           "sku": "001719090303",
-          "available": false,
+          "available": true,
           "price": 1099000,
           "compare_at_price": null
         }
@@ -178103,7 +178204,7 @@
             "L"
           ],
           "sku": "001719070317",
-          "available": false,
+          "available": true,
           "price": 1099000,
           "compare_at_price": null
         }
@@ -180358,7 +180459,7 @@
             "XL"
           ],
           "sku": "000447280508",
-          "available": false,
+          "available": true,
           "price": 279000,
           "compare_at_price": null
         }
@@ -183370,7 +183471,7 @@
             "S"
           ],
           "sku": "000432720103",
-          "available": false,
+          "available": true,
           "price": 480000,
           "compare_at_price": null
         },
@@ -183559,7 +183660,7 @@
             "S"
           ],
           "sku": "000432740103",
-          "available": false,
+          "available": true,
           "price": 499000,
           "compare_at_price": null
         },
@@ -183570,7 +183671,7 @@
             "M"
           ],
           "sku": "000432740203",
-          "available": false,
+          "available": true,
           "price": 499000,
           "compare_at_price": null
         },
@@ -183581,7 +183682,7 @@
             "L"
           ],
           "sku": "000432740303",
-          "available": false,
+          "available": true,
           "price": 499000,
           "compare_at_price": null
         },
@@ -183597,7 +183698,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8257601994951": {
       "id": "8257601994951",
@@ -185168,7 +185269,7 @@
             "L"
           ],
           "sku": "000432730312",
-          "available": false,
+          "available": true,
           "price": 580000,
           "compare_at_price": null
         },
@@ -185853,7 +185954,7 @@
             "L"
           ],
           "sku": "001878700307",
-          "available": false,
+          "available": true,
           "price": 499000,
           "compare_at_price": null
         },
@@ -186159,7 +186260,7 @@
             "XL"
           ],
           "sku": "001479290511",
-          "available": true,
+          "available": false,
           "price": 1494350,
           "compare_at_price": 2299000
         }
@@ -186254,7 +186355,7 @@
             "XL"
           ],
           "sku": "001878370503",
-          "available": false,
+          "available": true,
           "price": 674250,
           "compare_at_price": 899000
         }
@@ -187060,7 +187161,7 @@
             "L"
           ],
           "sku": "001878090304",
-          "available": false,
+          "available": true,
           "price": 674250,
           "compare_at_price": 899000
         },
@@ -189316,7 +189417,7 @@
             "M"
           ],
           "sku": "001874500223",
-          "available": true,
+          "available": false,
           "price": 1169350,
           "compare_at_price": 1799000
         },
@@ -194093,7 +194194,7 @@
             "L"
           ],
           "sku": "001870440304",
-          "available": false,
+          "available": true,
           "price": 389350,
           "compare_at_price": 599000
         },
@@ -194517,7 +194618,7 @@
             "S"
           ],
           "sku": "001875150104",
-          "available": false,
+          "available": true,
           "price": 434250,
           "compare_at_price": 579000
         },
@@ -210655,7 +210756,7 @@
             "M"
           ],
           "sku": "001719040230",
-          "available": false,
+          "available": true,
           "price": 1099000,
           "compare_at_price": null
         },
@@ -228951,12 +229052,12 @@
             "Default Title"
           ],
           "sku": "001720202105",
-          "available": true,
+          "available": false,
           "price": 329000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8596433961159": {
       "id": "8596433961159",
@@ -229865,12 +229966,12 @@
             "Default Title"
           ],
           "sku": "000448432105",
-          "available": true,
+          "available": false,
           "price": 169000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8688763502791": {
       "id": "8688763502791",
@@ -230706,8 +230807,8 @@
     "8757115650247": {
       "id": "8757115650247",
       "title": "Pink Women Scarf-447402109",
-      "handle": "ys-mc-bx-9-s26-purple",
-      "url": "https://nishatlinen.com/products/ys-mc-bx-9-s26-purple",
+      "handle": "ys-mc-bx-9-s26-pink",
+      "url": "https://nishatlinen.com/products/ys-mc-bx-9-s26-pink",
       "vendor": "Women Scarf Summer 2026 Vol-3",
       "type": "Fashion",
       "description": "<p><strong>Color: </strong>Pink<br><strong>Fabric:</strong> Blended<br><strong>Size:</strong> Standard<br>Soft Touch Fabric<br>Pairs Beautifully with Every Outfit<br>Perfect for Casual Festive Looks</p>\n<p><span style=\"text-decoration: underline;\"><strong>Note:</strong></span><br>Product color may vary slightly due to photographic lighting sources or monitor settings.</p>",
@@ -242561,12 +242662,12 @@
             "Default Title"
           ],
           "sku": "000448442109",
-          "available": true,
+          "available": false,
           "price": 169000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8448367722695": {
       "id": "8448367722695",
@@ -250817,7 +250918,6 @@
         "l",
         "m",
         "revert-9-oct",
-        "rtw-sale-2026",
         "s",
         "slips",
         "slips-size-guide",
@@ -250847,7 +250947,7 @@
             "XS"
           ],
           "sku": "001414720403",
-          "available": false,
+          "available": true,
           "price": 129000,
           "compare_at_price": null
         },
@@ -250858,7 +250958,7 @@
             "S"
           ],
           "sku": "001414720103",
-          "available": false,
+          "available": true,
           "price": 129000,
           "compare_at_price": null
         },
@@ -250896,7 +250996,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8403027820743": {
       "id": "8403027820743",
