@@ -3,7 +3,7 @@
   "source": "https://baroque.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-17T08:20:40.501467+00:00",
+  "checked_at": "2026-12-17T19:38:02.690042+00:00",
   "products": {
     "6541553238083": {
       "id": "6541553238083",
@@ -127,7 +127,7 @@
             "XS"
           ],
           "sku": "BT000241-101-333",
-          "available": true,
+          "available": false,
           "price": 397500,
           "compare_at_price": 795000
         },
@@ -3252,7 +3252,7 @@
             "XS"
           ],
           "sku": "EWSF4571-XSM",
-          "available": true,
+          "available": false,
           "price": 1795000,
           "compare_at_price": 1795000
         },
@@ -3264,7 +3264,7 @@
             "S"
           ],
           "sku": "EWSF4571-SML",
-          "available": true,
+          "available": false,
           "price": 1795000,
           "compare_at_price": 1795000
         },
@@ -3276,7 +3276,7 @@
             "M"
           ],
           "sku": "EWSF4571-MDM",
-          "available": true,
+          "available": false,
           "price": 1795000,
           "compare_at_price": 1795000
         },
@@ -3288,7 +3288,7 @@
             "L"
           ],
           "sku": "EWSF4571-LRG",
-          "available": true,
+          "available": false,
           "price": 1795000,
           "compare_at_price": 1795000
         },
@@ -3305,7 +3305,7 @@
           "compare_at_price": 1795000
         }
       },
-      "available": true
+      "available": false
     },
     "7843677077571": {
       "id": "7843677077571",
@@ -4301,12 +4301,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4345",
-          "available": true,
+          "available": false,
           "price": 556000,
           "compare_at_price": 695000
         }
       },
-      "available": true
+      "available": false
     },
     "7826692636739": {
       "id": "7826692636739",
@@ -9573,7 +9573,7 @@
             "XS"
           ],
           "sku": "CSV10D06-XSM-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9586,7 +9586,7 @@
             "S"
           ],
           "sku": "CSV10D06-SML-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9599,7 +9599,7 @@
             "M"
           ],
           "sku": "CSV10D06-MDM-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9612,7 +9612,7 @@
             "L"
           ],
           "sku": "CSV10D06-LRG-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9625,7 +9625,7 @@
             "XL"
           ],
           "sku": "CSV10D06-XLG-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9638,7 +9638,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D06-CUS-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -9651,7 +9651,7 @@
             "XS"
           ],
           "sku": "CSV10D06-XSM-LNG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9664,7 +9664,7 @@
             "S"
           ],
           "sku": "CSV10D06-SML-LNG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9677,7 +9677,7 @@
             "M"
           ],
           "sku": "CSV10D06-MDM-LNG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9690,7 +9690,7 @@
             "L"
           ],
           "sku": "CSV10D06-LRG-LNG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9703,7 +9703,7 @@
             "XL"
           ],
           "sku": "CSV10D06-XLG-LNG",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9716,12 +9716,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D06-CUS-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": false
+      "available": true
     },
     "6761404989507": {
       "id": "6761404989507",
@@ -9893,7 +9893,7 @@
             "S"
           ],
           "sku": "CSV11D01-SML-GWN",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9906,7 +9906,7 @@
             "M"
           ],
           "sku": "CSV11D01-MDM-GWN",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9919,7 +9919,7 @@
             "L"
           ],
           "sku": "CSV11D01-LRG-GWN",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9932,7 +9932,7 @@
             "XL"
           ],
           "sku": "CSV11D01-XLG-GWN",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9945,7 +9945,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV11D01-CUS-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -9958,7 +9958,7 @@
             "XS"
           ],
           "sku": "CSV11D01-XSM-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9971,7 +9971,7 @@
             "S"
           ],
           "sku": "CSV11D01-SML-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9984,7 +9984,7 @@
             "M"
           ],
           "sku": "CSV11D01-MDM-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -9997,7 +9997,7 @@
             "L"
           ],
           "sku": "CSV11D01-LRG-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -10010,7 +10010,7 @@
             "XL"
           ],
           "sku": "CSV11D01-XLG-SRT",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -10023,12 +10023,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV11D01-CUS-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": false
+      "available": true
     },
     "6786049310787": {
       "id": "6786049310787",
@@ -11228,7 +11228,7 @@
             "XS"
           ],
           "sku": "CSV12D03-XSM-LEH",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11241,7 +11241,7 @@
             "S"
           ],
           "sku": "CSV12D03-SML-LEH",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11254,7 +11254,7 @@
             "M"
           ],
           "sku": "CSV12D03-MDM-LEH",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11267,7 +11267,7 @@
             "L"
           ],
           "sku": "CSV12D03-LRG-LEH",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11280,7 +11280,7 @@
             "XL"
           ],
           "sku": "CSV12D03-XLG-LEH",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11293,7 +11293,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV12D03-CUS-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -11306,7 +11306,7 @@
             "XS"
           ],
           "sku": "CSV12D03-XSM-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11319,7 +11319,7 @@
             "S"
           ],
           "sku": "CSV12D03-SML-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11332,7 +11332,7 @@
             "M"
           ],
           "sku": "CSV12D03-MDM-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11345,7 +11345,7 @@
             "L"
           ],
           "sku": "CSV12D03-LRG-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11358,7 +11358,7 @@
             "XL"
           ],
           "sku": "CSV12D03-XLG-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11371,12 +11371,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV12D03-CUS-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         }
       },
-      "available": false
+      "available": true
     },
     "6957391544387": {
       "id": "6957391544387",
@@ -11572,7 +11572,7 @@
             "XS"
           ],
           "sku": "CSV12D08-XSM-SRT",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11585,7 +11585,7 @@
             "S"
           ],
           "sku": "CSV12D08-SML-SRT",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11598,7 +11598,7 @@
             "M"
           ],
           "sku": "CSV12D08-MDM-SRT",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11611,7 +11611,7 @@
             "L"
           ],
           "sku": "CSV12D08-LRG-SRT",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11624,7 +11624,7 @@
             "XL"
           ],
           "sku": "CSV12D08-XLG-SRT",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11637,7 +11637,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV12D08-CUS-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -11650,7 +11650,7 @@
             "XS"
           ],
           "sku": "CSV12D08-XSM-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11663,7 +11663,7 @@
             "S"
           ],
           "sku": "CSV12D08-SML-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11676,7 +11676,7 @@
             "M"
           ],
           "sku": "CSV12D08-MDM-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11689,7 +11689,7 @@
             "L"
           ],
           "sku": "CSV12D08-LRG-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11702,7 +11702,7 @@
             "XL"
           ],
           "sku": "CSV12D08-XLG-FRK",
-          "available": false,
+          "available": true,
           "price": 4495000,
           "compare_at_price": 4495000
         },
@@ -11715,12 +11715,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV12D08-CUS-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         }
       },
-      "available": false
+      "available": true
     },
     "6957397934147": {
       "id": "6957397934147",
@@ -12334,7 +12334,7 @@
             "M"
           ],
           "sku": "CSV13D03-MDM-GWN",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -14885,7 +14885,7 @@
             "L"
           ],
           "sku": "EFEN1294-LRG-333",
-          "available": true,
+          "available": false,
           "price": 1247500,
           "compare_at_price": 2495000
         },
@@ -14901,7 +14901,7 @@
           "compare_at_price": 2495000
         }
       },
-      "available": true
+      "available": false
     },
     "7641808044099": {
       "id": "7641808044099",
@@ -16533,7 +16533,7 @@
             "S"
           ],
           "sku": "EFPR1098-SML-333",
-          "available": true,
+          "available": false,
           "price": 2495000,
           "compare_at_price": 2495000
         },
@@ -16560,7 +16560,7 @@
           "compare_at_price": 2495000
         }
       },
-      "available": true
+      "available": false
     },
     "7401759670339": {
       "id": "7401759670339",
@@ -19928,7 +19928,7 @@
             "L"
           ],
           "sku": "ECSF0295-104-333",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -19940,7 +19940,7 @@
             "XL"
           ],
           "sku": "ECSF0295-105-333",
-          "available": false,
+          "available": true,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28001,7 +28001,7 @@
             "XS"
           ],
           "sku": "EFSF4440-XSM-333",
-          "available": true,
+          "available": false,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28013,7 +28013,7 @@
             "S"
           ],
           "sku": "EFSF4440-SML-333",
-          "available": true,
+          "available": false,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28025,7 +28025,7 @@
             "M"
           ],
           "sku": "EFSF4440-MDM-333",
-          "available": true,
+          "available": false,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28037,7 +28037,7 @@
             "L"
           ],
           "sku": "EFSF4440-LRG-333",
-          "available": true,
+          "available": false,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28049,7 +28049,7 @@
             "XL"
           ],
           "sku": "EFSF4440-XLG-333",
-          "available": true,
+          "available": false,
           "price": 2195000,
           "compare_at_price": 2195000
         },
@@ -28061,12 +28061,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "EFSF4440-CUS-333",
-          "available": true,
+          "available": false,
           "price": 2695000,
           "compare_at_price": 2695000
         }
       },
-      "available": true
+      "available": false
     },
     "7787159715907": {
       "id": "7787159715907",
@@ -28573,12 +28573,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4440",
-          "available": true,
+          "available": false,
           "price": 995000,
           "compare_at_price": 995000
         }
       },
-      "available": true
+      "available": false
     },
     "7643710685251": {
       "id": "7643710685251",
@@ -35441,12 +35441,12 @@
             "DEFAULT"
           ],
           "sku": "EWUF4670",
-          "available": true,
+          "available": false,
           "price": 596000,
           "compare_at_price": 745000
         }
       },
-      "available": true
+      "available": false
     },
     "15458655502403": {
       "id": "15458655502403",
@@ -35982,12 +35982,12 @@
             "DEFAULT"
           ],
           "sku": "ELU26D04",
-          "available": true,
+          "available": false,
           "price": 1271250,
           "compare_at_price": 1695000
         }
       },
-      "available": true
+      "available": false
     },
     "7584094158915": {
       "id": "7584094158915",
@@ -37354,7 +37354,7 @@
             "XS"
           ],
           "sku": "ESSF4412-XSM-333",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         },
@@ -37366,7 +37366,7 @@
             "S"
           ],
           "sku": "ESSF4412-SML-333",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         },
@@ -37378,7 +37378,7 @@
             "M"
           ],
           "sku": "ESSF4412-MDM-333",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         },
@@ -37390,7 +37390,7 @@
             "L"
           ],
           "sku": "ESSF4412-LRG-333",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         },
@@ -37402,12 +37402,12 @@
             "XL"
           ],
           "sku": "ESSF4412-XLG-333",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         }
       },
-      "available": false
+      "available": true
     },
     "7443413499971": {
       "id": "7443413499971",
@@ -38278,12 +38278,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4394",
-          "available": false,
+          "available": true,
           "price": 626500,
           "compare_at_price": 895000
         }
       },
-      "available": false
+      "available": true
     },
     "7575159373891": {
       "id": "7575159373891",
@@ -38809,12 +38809,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4411",
-          "available": true,
+          "available": false,
           "price": 497500,
           "compare_at_price": 995000
         }
       },
-      "available": true
+      "available": false
     },
     "7575170678851": {
       "id": "7575170678851",
@@ -40347,12 +40347,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4513",
-          "available": true,
+          "available": false,
           "price": 537000,
           "compare_at_price": 895000
         }
       },
-      "available": true
+      "available": false
     },
     "7672839733315": {
       "id": "7672839733315",
@@ -40664,12 +40664,12 @@
             "DEFAULT"
           ],
           "sku": "ESUF4526",
-          "available": true,
+          "available": false,
           "price": 447000,
           "compare_at_price": 745000
         }
       },
-      "available": true
+      "available": false
     },
     "7672847892547": {
       "id": "7672847892547",
@@ -42719,7 +42719,7 @@
             "M"
           ],
           "sku": "CSV09D05-MDM-ANG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43486,7 +43486,7 @@
             "XS"
           ],
           "sku": "CSV10D02-XSM-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43499,7 +43499,7 @@
             "S"
           ],
           "sku": "CSV10D02-SML-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43512,7 +43512,7 @@
             "M"
           ],
           "sku": "CSV10D02-MDM-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43525,7 +43525,7 @@
             "L"
           ],
           "sku": "CSV10D02-LRG-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43538,7 +43538,7 @@
             "XL"
           ],
           "sku": "CSV10D02-XLG-GWN",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43551,7 +43551,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D02-CUS-GWN",
-          "available": false,
+          "available": true,
           "price": 3995000,
           "compare_at_price": 3995000
         },
@@ -43564,7 +43564,7 @@
             "XS"
           ],
           "sku": "CSV10D02-XSM-PWS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43577,7 +43577,7 @@
             "S"
           ],
           "sku": "CSV10D02-SML-PWS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43590,7 +43590,7 @@
             "M"
           ],
           "sku": "CSV10D02-MDM-PWS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43603,7 +43603,7 @@
             "L"
           ],
           "sku": "CSV10D02-LRG-PWS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43616,7 +43616,7 @@
             "XL"
           ],
           "sku": "CSV10D02-XLG-PWS",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -43629,12 +43629,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D02-CUS-PWS",
-          "available": false,
+          "available": true,
           "price": 3995000,
           "compare_at_price": 3995000
         }
       },
-      "available": false
+      "available": true
     },
     "6761401385027": {
       "id": "6761401385027",
@@ -44083,7 +44083,7 @@
             "XS"
           ],
           "sku": "CSV10D07-XSM-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44096,7 +44096,7 @@
             "S"
           ],
           "sku": "CSV10D07-SML-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44109,7 +44109,7 @@
             "M"
           ],
           "sku": "CSV10D07-MDM-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44122,7 +44122,7 @@
             "L"
           ],
           "sku": "CSV10D07-LRG-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44135,7 +44135,7 @@
             "XL"
           ],
           "sku": "CSV10D07-XLG-SRT",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44148,7 +44148,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D07-CUS-SRT",
-          "available": false,
+          "available": true,
           "price": 3995000,
           "compare_at_price": 3995000
         },
@@ -44161,7 +44161,7 @@
             "XS"
           ],
           "sku": "CSV10D07-XSM-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44174,7 +44174,7 @@
             "S"
           ],
           "sku": "CSV10D07-SML-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44187,7 +44187,7 @@
             "M"
           ],
           "sku": "CSV10D07-MDM-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44200,7 +44200,7 @@
             "L"
           ],
           "sku": "CSV10D07-LRG-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44213,7 +44213,7 @@
             "XL"
           ],
           "sku": "CSV10D07-XLG-LNG",
-          "available": false,
+          "available": true,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -44226,12 +44226,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV10D07-CUS-LNG",
-          "available": false,
+          "available": true,
           "price": 3995000,
           "compare_at_price": 3995000
         }
       },
-      "available": false
+      "available": true
     },
     "6761405579331": {
       "id": "6761405579331",
@@ -45349,7 +45349,7 @@
             "XS"
           ],
           "sku": "CSV13D01-XSM-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45362,7 +45362,7 @@
             "S"
           ],
           "sku": "CSV13D01-SML-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45375,7 +45375,7 @@
             "M"
           ],
           "sku": "CSV13D01-MDM-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45388,7 +45388,7 @@
             "L"
           ],
           "sku": "CSV13D01-LRG-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45401,7 +45401,7 @@
             "XL"
           ],
           "sku": "CSV13D01-XLG-SRT",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45414,7 +45414,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV13D01-CUS-SRT",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -45427,7 +45427,7 @@
             "XS"
           ],
           "sku": "CSV13D01-XSM-LNG",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45440,7 +45440,7 @@
             "S"
           ],
           "sku": "CSV13D01-SML-LNG",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45453,7 +45453,7 @@
             "M"
           ],
           "sku": "CSV13D01-MDM-LNG",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45466,7 +45466,7 @@
             "L"
           ],
           "sku": "CSV13D01-LRG-LNG",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45479,7 +45479,7 @@
             "XL"
           ],
           "sku": "CSV13D01-XLG-LNG",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45492,12 +45492,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV13D01-CUS-LNG",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         }
       },
-      "available": false
+      "available": true
     },
     "7329014513731": {
       "id": "7329014513731",
@@ -45715,7 +45715,7 @@
             "XS"
           ],
           "sku": "CSV13D05-XSM-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45728,7 +45728,7 @@
             "S"
           ],
           "sku": "CSV13D05-SML-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45741,7 +45741,7 @@
             "M"
           ],
           "sku": "CSV13D05-MDM-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45754,7 +45754,7 @@
             "L"
           ],
           "sku": "CSV13D05-LRG-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45767,7 +45767,7 @@
             "XL"
           ],
           "sku": "CSV13D05-XLG-LEH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45780,7 +45780,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV13D05-CUS-LEH",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         },
@@ -45793,7 +45793,7 @@
             "XS"
           ],
           "sku": "CSV13D05-XSM-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45806,7 +45806,7 @@
             "S"
           ],
           "sku": "CSV13D05-SML-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45819,7 +45819,7 @@
             "M"
           ],
           "sku": "CSV13D05-MDM-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45832,7 +45832,7 @@
             "L"
           ],
           "sku": "CSV13D05-LRG-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45845,7 +45845,7 @@
             "XL"
           ],
           "sku": "CSV13D05-XLG-FRK",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -45858,12 +45858,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV13D05-CUS-FRK",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         }
       },
-      "available": false
+      "available": true
     },
     "7329016348739": {
       "id": "7329016348739",
@@ -46722,7 +46722,7 @@
             "M"
           ],
           "sku": "CSV14D02-MDM-SGH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -46909,12 +46909,12 @@
             "DEFAULT"
           ],
           "sku": "CHV14D02",
-          "available": false,
+          "available": true,
           "price": 2995000,
           "compare_at_price": 2995000
         }
       },
-      "available": false
+      "available": true
     },
     "7506808111171": {
       "id": "7506808111171",
@@ -47277,7 +47277,7 @@
             "XS"
           ],
           "sku": "CSV14D06-XSM-SSH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47290,7 +47290,7 @@
             "S"
           ],
           "sku": "CSV14D06-SML-SSH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47303,7 +47303,7 @@
             "M"
           ],
           "sku": "CSV14D06-MDM-SSH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47316,7 +47316,7 @@
             "L"
           ],
           "sku": "CSV14D06-LRG-SSH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47329,7 +47329,7 @@
             "XL"
           ],
           "sku": "CSV14D06-XLG-SSH",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47342,7 +47342,7 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV14D06-CUS-SSH",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5490000
         },
@@ -47355,7 +47355,7 @@
             "XS"
           ],
           "sku": "CSV14D06-XSM-GTR",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47368,7 +47368,7 @@
             "S"
           ],
           "sku": "CSV14D06-SML-GTR",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47381,7 +47381,7 @@
             "M"
           ],
           "sku": "CSV14D06-MDM-GTR",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47394,7 +47394,7 @@
             "L"
           ],
           "sku": "CSV14D06-LRG-GTR",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47407,7 +47407,7 @@
             "XL"
           ],
           "sku": "CSV14D06-XLG-GTR",
-          "available": false,
+          "available": true,
           "price": 4995000,
           "compare_at_price": 4995000
         },
@@ -47420,12 +47420,12 @@
             "CUSTOM SIZE"
           ],
           "sku": "CSV14D06-CUS-GTR",
-          "available": false,
+          "available": true,
           "price": 5495000,
           "compare_at_price": 5495000
         }
       },
-      "available": false
+      "available": true
     },
     "7506026397763": {
       "id": "7506026397763",
@@ -52391,12 +52391,12 @@
             "DEFAULT"
           ],
           "sku": "EOUF0526",
-          "available": true,
+          "available": false,
           "price": 995000,
           "compare_at_price": 995000
         }
       },
-      "available": true
+      "available": false
     },
     "7373230243907": {
       "id": "7373230243907",
@@ -55510,12 +55510,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4381",
-          "available": true,
+          "available": false,
           "price": 1695000,
           "compare_at_price": 1695000
         }
       },
-      "available": true
+      "available": false
     },
     "7551182995523": {
       "id": "7551182995523",
@@ -55878,7 +55878,7 @@
             "XS"
           ],
           "sku": "EFPR1282-XSM-333",
-          "available": true,
+          "available": false,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -55916,7 +55916,7 @@
           "compare_at_price": 2995000
         }
       },
-      "available": true
+      "available": false
     },
     "7657340371011": {
       "id": "7657340371011",
@@ -56130,7 +56130,7 @@
             "S"
           ],
           "sku": "EFPR1290-SML-333",
-          "available": true,
+          "available": false,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -56157,7 +56157,7 @@
           "compare_at_price": 2995000
         }
       },
-      "available": true
+      "available": false
     },
     "7780930977859": {
       "id": "7780930977859",
@@ -57744,7 +57744,7 @@
             "M"
           ],
           "sku": "EVEN1386-MDM",
-          "available": true,
+          "available": false,
           "price": 1695000,
           "compare_at_price": 1695000
         },
@@ -58467,7 +58467,7 @@
             "S"
           ],
           "sku": "EVPR1397-SML",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -58494,7 +58494,7 @@
           "compare_at_price": 3495000
         }
       },
-      "available": true
+      "available": false
     },
     "15430250135619": {
       "id": "15430250135619",
@@ -58561,7 +58561,7 @@
             "M"
           ],
           "sku": "EVPR1407-MDM",
-          "available": true,
+          "available": false,
           "price": 2995000,
           "compare_at_price": 2995000
         },
@@ -58577,7 +58577,7 @@
           "compare_at_price": 2995000
         }
       },
-      "available": true
+      "available": false
     },
     "15430273237059": {
       "id": "15430273237059",
@@ -58728,7 +58728,7 @@
             "M"
           ],
           "sku": "EVPR1410-MDM",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -58883,7 +58883,7 @@
             "S"
           ],
           "sku": "EVPR1412-SML",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         },
@@ -63401,12 +63401,12 @@
             "Default Title"
           ],
           "sku": "EVS00060",
-          "available": false,
+          "available": true,
           "price": 1995000,
           "compare_at_price": 1995000
         }
       },
-      "available": false
+      "available": true
     },
     "7485616947267": {
       "id": "7485616947267",
@@ -63748,12 +63748,12 @@
             "Default Title"
           ],
           "sku": "EVS00070",
-          "available": false,
+          "available": true,
           "price": 2295000,
           "compare_at_price": 2295000
         }
       },
-      "available": false
+      "available": true
     },
     "7780965974083": {
       "id": "7780965974083",
@@ -64613,12 +64613,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4545",
-          "available": true,
+          "available": false,
           "price": 1356000,
           "compare_at_price": 1695000
         }
       },
-      "available": true
+      "available": false
     },
     "7817633693763": {
       "id": "7817633693763",
@@ -64670,12 +64670,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4546",
-          "available": true,
+          "available": false,
           "price": 1356000,
           "compare_at_price": 1695000
         }
       },
-      "available": true
+      "available": false
     },
     "7817634054211": {
       "id": "7817634054211",
@@ -64779,12 +64779,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4548",
-          "available": false,
+          "available": true,
           "price": 1996000,
           "compare_at_price": 2495000
         }
       },
-      "available": false
+      "available": true
     },
     "7817636839491": {
       "id": "7817636839491",
@@ -65149,12 +65149,12 @@
             "DEFAULT"
           ],
           "sku": "EFUF4555",
-          "available": false,
+          "available": true,
           "price": 1596000,
           "compare_at_price": 1995000
         }
       },
-      "available": false
+      "available": true
     },
     "15400014807107": {
       "id": "15400014807107",
@@ -65409,12 +65409,12 @@
             "DEFAULT"
           ],
           "sku": "EVUF4664",
-          "available": true,
+          "available": false,
           "price": 1756000,
           "compare_at_price": 2195000
         }
       },
-      "available": true
+      "available": false
     },
     "15595109154883": {
       "id": "15595109154883",
@@ -65684,7 +65684,7 @@
             "S"
           ],
           "sku": "EWPR1451-SML",
-          "available": true,
+          "available": false,
           "price": 1495000,
           "compare_at_price": 1495000
         },
@@ -65788,7 +65788,7 @@
             "L"
           ],
           "sku": "EWPR1452-LRG",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         }
@@ -71531,12 +71531,12 @@
             "DEFAULT"
           ],
           "sku": "CHV15D03",
-          "available": true,
+          "available": false,
           "price": 3495000,
           "compare_at_price": 3495000
         }
       },
-      "available": true
+      "available": false
     },
     "7664950476867": {
       "id": "7664950476867",
@@ -74788,7 +74788,7 @@
             "L"
           ],
           "sku": "EWPR1461-LRG",
-          "available": false,
+          "available": true,
           "price": 1495000,
           "compare_at_price": 1495000
         }
