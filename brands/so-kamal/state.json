@@ -3,7 +3,7 @@
   "source": "https://www.sokamal.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-17T08:23:34.567607+00:00",
+  "checked_at": "2026-12-17T19:41:11.164891+00:00",
   "products": {
     "7729198727324": {
       "id": "7729198727324",
@@ -12070,12 +12070,12 @@
             "UNSTITCHED"
           ],
           "sku": "LA03312-Std-PCH",
-          "available": true,
+          "available": false,
           "price": 630000,
           "compare_at_price": 1050000
         }
       },
-      "available": true
+      "available": false
     },
     "8795699675292": {
       "id": "8795699675292",
@@ -15600,7 +15600,7 @@
             "L"
           ],
           "sku": "MK11102-LRG-BLK",
-          "available": false,
+          "available": true,
           "price": 1540000,
           "compare_at_price": 2200000
         },
@@ -15613,7 +15613,7 @@
             "M"
           ],
           "sku": "MK11102-MED-BLK",
-          "available": true,
+          "available": false,
           "price": 1540000,
           "compare_at_price": 2200000
         },
@@ -57117,12 +57117,12 @@
             "UNSTITCHED"
           ],
           "sku": "LA03027-Std-MON",
-          "available": true,
+          "available": false,
           "price": 242500,
           "compare_at_price": 485000
         }
       },
-      "available": true
+      "available": false
     },
     "8344686231708": {
       "id": "8344686231708",
@@ -60668,12 +60668,12 @@
             "UNSTITCHED"
           ],
           "sku": "LA03475-Std-MLT",
-          "available": true,
+          "available": false,
           "price": 267500,
           "compare_at_price": 535000
         }
       },
-      "available": true
+      "available": false
     },
     "9022772052124": {
       "id": "9022772052124",
@@ -62807,12 +62807,12 @@
             "UNSTITCHED"
           ],
           "sku": "LA03660-Std-BEG",
-          "available": true,
+          "available": false,
           "price": 265000,
           "compare_at_price": 530000
         }
       },
-      "available": true
+      "available": false
     },
     "9212864430236": {
       "id": "9212864430236",
@@ -67747,6 +67747,66 @@
       },
       "available": true
     },
+    "9419691983004": {
+      "id": "9419691983004",
+      "title": "Embroidered - 3 PC Karandi Suit",
+      "handle": "dpw-5915-suit",
+      "url": "https://www.sokamal.com/products/dpw-5915-suit",
+      "vendor": "karandi-vol-2-26",
+      "type": "2026-WS-VOL1",
+      "description": "<p class=\"MsoNormal\"><b><span class=\"15\">Product Description:<br></span></b><b><span><br></span></b><span>Discover effortless elegance with our three-piece digital printed karandi ensemble. Featuring a stylish karandi shirt &amp; trousers, and a coordinating dupatta, this timeless outfit is perfect for adding sophistication and seasonal charm to your Fall/Winter wardrobe.</span><b><span><br></span></b><b><span><br></span></b><b><span class=\"15\">Product Details: </span></b><b><span><br></span></b><b><span><br></span></b><span>DIGITAL PRINTED KARANDI SHIRT |3m</span><span><br></span><span>DIGITAL PRINTED KARANDI TROUSER |2.5m</span><span><br></span><span>DIGITAL PRINTED KARANDI DUPATTA | 2.5m</span><span><br></span><span>EMBROIDERED NECKLINE |1Pc<br>EMBROIDERED BORDER |1m</span><span><br style=\"mso-special-character: line-break;\"></span><span></span></p>",
+      "tags": [
+        "2026-WS-VOL1",
+        "3 Pc",
+        "Holiday Edit",
+        "new-arrival-summer-26"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5915_1.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5915_2.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5915_3.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5915_4.jpg?v=1797507627"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "UNSTITCHED"
+          ]
+        },
+        {
+          "name": "Fabric & Color",
+          "position": 2,
+          "values": [
+            "KARANDI | BLUE"
+          ]
+        },
+        {
+          "name": "No. Of Pieces",
+          "position": 3,
+          "values": [
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ]
+        }
+      ],
+      "variants": {
+        "48484855513244": {
+          "id": "48484855513244",
+          "title": "UNSTITCHED / KARANDI | BLUE / 3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB",
+          "options": [
+            "UNSTITCHED",
+            "KARANDI | BLUE",
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ],
+          "sku": "EF03086-STD-BLU",
+          "available": true,
+          "price": 710000,
+          "compare_at_price": 710000
+        }
+      },
+      "available": true
+    },
     "9419692015772": {
       "id": "9419692015772",
       "title": "Embroidered - 3 PC Karandi Suit",
@@ -67800,6 +67860,66 @@
             "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
           ],
           "sku": "EF03087-STD-PNK",
+          "available": true,
+          "price": 710000,
+          "compare_at_price": 710000
+        }
+      },
+      "available": true
+    },
+    "9419692048540": {
+      "id": "9419692048540",
+      "title": "Embroidered - 3 PC Karandi Suit",
+      "handle": "dpw-5918-suit",
+      "url": "https://www.sokamal.com/products/dpw-5918-suit",
+      "vendor": "karandi-vol-2-26",
+      "type": "2026-WS-VOL1",
+      "description": "<p class=\"MsoNormal\"><b><span class=\"15\">Product Description:<br></span></b><b><span><br></span></b><span>Discover effortless elegance with our three-piece digital printed karandi ensemble. Featuring a stylish karandi shirt &amp; trousers, and a coordinating dupatta, this timeless outfit is perfect for adding sophistication and seasonal charm to your Fall/Winter wardrobe.</span><b><span><br></span></b><b><span><br></span></b><b><span class=\"15\">Product Details: </span></b><b><span><br></span></b><b><span><br></span></b><span>DIGITAL PRINTED KARANDI SHIRT |3m</span><span><br></span><span>DIGITAL PRINTED KARANDI TROUSER |2.5m</span><span><br></span><span>DIGITAL PRINTED KARANDI DUPATTA | 2.5m</span><span><br></span><span>EMBROIDERED NECKLINE |1Pc<br>EMBROIDERED BORDER |1m</span><span></span><span></span><span></span><span></span></p>",
+      "tags": [
+        "2026-WS-VOL1",
+        "3 Pc",
+        "Holiday Edit",
+        "new-arrival-summer-26"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5918_1.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5918_2.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5918_3.jpg?v=1797507627",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5918_4.jpg?v=1797507627"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "UNSTITCHED"
+          ]
+        },
+        {
+          "name": "Fabric & Color",
+          "position": 2,
+          "values": [
+            "KARANDI | MULTI"
+          ]
+        },
+        {
+          "name": "No. Of Pieces",
+          "position": 3,
+          "values": [
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ]
+        }
+      ],
+      "variants": {
+        "48484855578780": {
+          "id": "48484855578780",
+          "title": "UNSTITCHED / KARANDI | MULTI / 3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB",
+          "options": [
+            "UNSTITCHED",
+            "KARANDI | MULTI",
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ],
+          "sku": "EF03088-STD-MLT",
           "available": true,
           "price": 710000,
           "compare_at_price": 710000
@@ -68040,6 +68160,66 @@
             "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
           ],
           "sku": "EF03092-STD-GRN",
+          "available": true,
+          "price": 710000,
+          "compare_at_price": 710000
+        }
+      },
+      "available": true
+    },
+    "9419692212380": {
+      "id": "9419692212380",
+      "title": "Embroidered - 3 PC Karandi Suit",
+      "handle": "dpw-5930-suit",
+      "url": "https://www.sokamal.com/products/dpw-5930-suit",
+      "vendor": "karandi-vol-2-26",
+      "type": "2026-WS-VOL1",
+      "description": "<p class=\"MsoNormal\"><b><span class=\"15\">Product Description:<br></span></b><b><span><br></span></b><span>Discover effortless elegance with our three-piece digital printed karandi ensemble. Featuring a stylish karandi shirt &amp; trousers, and a coordinating dupatta, this timeless outfit is perfect for adding sophistication and seasonal charm to your Fall/Winter wardrobe.</span><b><span><br></span></b><b><span><br></span></b><b><span class=\"15\">Product Details: </span></b><b><span><br></span></b><b><span><br></span></b><span>DIGITAL PRINTED KARANDI SHIRT |3m</span><span><br></span><span>DIGITAL PRINTED KARANDI TROUSER |2.5m</span><span><br></span><span>DIGITAL PRINTED KARANDI DUPATTA | 2.5m</span><span><br></span><span>EMBROIDERED NECKLINE |1Pc<br>EMBROIDERED BORDER |1m</span><span></span><span></span><span></span><span></span><span></span><span></span></p>",
+      "tags": [
+        "2026-WS-VOL1",
+        "3 Pc",
+        "Holiday Edit",
+        "new-arrival-summer-26"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5930_1.jpg?v=1797507657",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5930_2.jpg?v=1797507657",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5930_3.jpg?v=1797507657",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/5930_4.jpg?v=1797507657"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "UNSTITCHED"
+          ]
+        },
+        {
+          "name": "Fabric & Color",
+          "position": 2,
+          "values": [
+            "KARANDI | PINK"
+          ]
+        },
+        {
+          "name": "No. Of Pieces",
+          "position": 3,
+          "values": [
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ]
+        }
+      ],
+      "variants": {
+        "48484855742620": {
+          "id": "48484855742620",
+          "title": "UNSTITCHED / KARANDI | PINK / 3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB",
+          "options": [
+            "UNSTITCHED",
+            "KARANDI | PINK",
+            "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
+          ],
+          "sku": "EF03093-STD-PNK",
           "available": true,
           "price": 710000,
           "compare_at_price": 710000
@@ -69087,11 +69267,10 @@
         "new-arrival-summer-26"
       ],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_1_d90b72a0-7f51-4980-8ad7-f8cc8d994f2f.jpg?v=1796813546",
-        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_2_4dbc6893-eeda-4e12-9d3e-0d4ebc9019c2.jpg?v=1796813546",
-        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_3_36a082e1-65d1-4b15-872b-6be7a6bde51f.jpg?v=1796813546",
-        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_4_bb746630-5656-468b-954d-5399bff73ee8.jpg?v=1796813546",
-        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_5.jpg?v=1796813546"
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_1_fda05dfd-d2aa-4b5d-be7b-713c93d22de1.jpg?v=1797503370",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_2_755a7d2b-f832-4dad-a849-01ffdc71ecd0.jpg?v=1797503370",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_3_c7413a9c-5bb0-416d-ba70-df8f1150fa3b.jpg?v=1797503370",
+        "https://cdn.shopify.com/s/files/1/0477/5614/8892/files/6038_4_8383105f-7858-4d37-8750-722e620b1810.jpg?v=1797503370"
       ],
       "options": [
         {
@@ -76422,12 +76601,12 @@
             "UNSTITCHED"
           ],
           "sku": "LA03488-Std-BLU",
-          "available": true,
+          "available": false,
           "price": 367500,
           "compare_at_price": 735000
         }
       },
-      "available": true
+      "available": false
     },
     "9022772478108": {
       "id": "9022772478108",
@@ -84996,12 +85175,12 @@
             "3PC DP SHIRT + DP TROUSER + PRINTED DUPATTA W/EMB"
           ],
           "sku": "EF02994-STD-MRN",
-          "available": true,
+          "available": false,
           "price": 409500,
           "compare_at_price": 585000
         }
       },
-      "available": true
+      "available": false
     },
     "9354477011100": {
       "id": "9354477011100",
@@ -174080,12 +174259,12 @@
             "3PC PREMIUM COLLECTION"
           ],
           "sku": "EF02986-STD-LPN",
-          "available": true,
+          "available": false,
           "price": 696500,
           "compare_at_price": 995000
         }
       },
-      "available": true
+      "available": false
     },
     "9349324800156": {
       "id": "9349324800156",
@@ -200151,12 +200330,12 @@
             "2PC DP SHIRT + PRINTED TROUSER WO/EMB"
           ],
           "sku": "LA03262-Std-PNK",
-          "available": true,
+          "available": false,
           "price": 205000,
           "compare_at_price": 410000
         }
       },
-      "available": true
+      "available": false
     },
     "8479797051548": {
       "id": "8479797051548",
@@ -271446,12 +271625,12 @@
             "Pink"
           ],
           "sku": "HT00996-SKG-PNK",
-          "available": true,
+          "available": false,
           "price": 248500,
           "compare_at_price": 355000
         }
       },
-      "available": true
+      "available": false
     },
     "9440482984092": {
       "id": "9440482984092",
@@ -271504,12 +271683,12 @@
             "Multi"
           ],
           "sku": "HT00997-SKG-MLT",
-          "available": false,
+          "available": true,
           "price": 248500,
           "compare_at_price": 355000
         }
       },
-      "available": false
+      "available": true
     },
     "9440483082396": {
       "id": "9440483082396",
@@ -514788,7 +514967,7 @@
             "L"
           ],
           "sku": "MK11033-LRG-LIC",
-          "available": true,
+          "available": false,
           "price": 1170000,
           "compare_at_price": 2340000
         },
