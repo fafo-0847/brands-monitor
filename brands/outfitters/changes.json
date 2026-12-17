@@ -1,229 +1,879 @@
 {
-  "checked_at": "2026-12-17T08:32:26.525712+00:00",
+  "checked_at": "2026-12-17T19:50:51.043093+00:00",
   "baseline_created": false,
-  "product_count": 1146,
-  "change_count": 15,
+  "product_count": 1145,
+  "change_count": 35,
   "changes": [
     {
-      "product_id": "15459265806527",
-      "title": "Straight fit Jeans",
-      "url": "https://outfitters.com.pk/products/f0921-109",
+      "product_id": "15382911156415",
+      "title": "Faux Leather Bomber Jacket",
+      "url": "https://outfitters.com.pk/products/f0362-101",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Dark Brown",
+            "Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black",
+            "Dark Brown"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15423174312127",
+      "title": "Corduroy Jacket",
+      "url": "https://outfitters.com.pk/products/f0377-101",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Burgundy",
+            "Dark Brown"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Dark Brown",
+            "Burgundy"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15423181783231",
+      "title": "Relaxed Fit Pleated Pants",
+      "url": "https://outfitters.com.pk/products/f0814-108",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Yellow Beige",
+            "Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "30",
+            "32",
+            "34",
+            "36",
+            "38"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black",
+            "Yellow Beige"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "30",
+            "32",
+            "34",
+            "36",
+            "38"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15447748509887",
+      "title": "Textured Henley T-Shirt",
+      "url": "https://outfitters.com.pk/products/f2247-106",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Coffee",
+            "White",
+            "Jet Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "White",
+            "Coffee",
+            "Jet Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15500667551935",
+      "title": "Baggy Fit Cargo Trousers",
+      "url": "https://outfitters.com.pk/products/f0833-108",
+      "kind": "New product",
+      "detail": "Price: PKR 7,990.00; available sizes/options: None"
+    },
+    {
+      "product_id": "15522283716799",
+      "title": "Faux Leather Gloves",
+      "url": "https://outfitters.com.pk/products/f0061-116",
       "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER0.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER1.jpg?v=1796276267",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER2.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER3.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER4.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_2.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_3.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_4.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_5.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_2.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_3.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_4.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_5.jpg?v=1797222758"
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_2.jpg?v=1796377958",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_3.jpg?v=1796377959",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_5.jpg?v=1796377959"
       ],
       "after": [
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER0.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER1.jpg?v=1796276267",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER2.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER3.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618LOWER4.jpg?v=1796276268",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_2.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_3.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_4.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109618_5.jpg?v=1794547395",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_2.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_3.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_4.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109625_5.jpg?v=1797222758",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109630LOWER0.jpg?v=1797486894",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109630LOWER1.jpg?v=1797486894",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109630LOWER2.jpg?v=1797486894",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0921109630LOWER3.jpg?v=1797486894"
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_2_3c82e308-c1e3-4fb8-ae25-c1fb5866e197.jpg?v=1797509603",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_3_5182004c-3eae-4706-aa33-6b9d71c29782.jpg?v=1797509603",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0061116901_5_8f1505ea-fef0-45ef-ae8a-de825f283a44.jpg?v=1797509603"
       ]
     },
     {
-      "product_id": "15537269080255",
-      "title": "Knitted Gloves",
-      "url": "https://outfitters.com.pk/products/f0059-116",
-      "kind": "New product",
-      "detail": "Price: PKR 1,490.00; available sizes/options: Grey / FREE / WS-26"
-    },
-    {
-      "product_id": "8278683189439",
-      "title": "Striped Knit Polo Shirt",
-      "url": "https://outfitters.com.pk/products/f1511-106",
+      "product_id": "8169799385279",
+      "title": "Studio Blanc",
+      "url": "https://outfitters.com.pk/products/f0114-124",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8171276140735",
+      "title": "Pleated Straight Fit Chinos",
+      "url": "https://outfitters.com.pk/products/f0538-108-b",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8192835879103",
+      "title": "Slogan Print Sweatshirt",
+      "url": "https://outfitters.com.pk/products/slogan-print-sweatshirt-10",
+      "kind": "New product",
+      "detail": "Price: PKR 2,190.00; available sizes/options: Sand / XL / WS-25"
+    },
+    {
+      "product_id": "8270571962559",
+      "title": "Multi-Piece Mesh Sneakers",
+      "url": "https://outfitters.com.pk/products/f0333-112?variant=44858575814847",
+      "kind": "Sold out",
+      "detail": "Black / 43 / SS-26"
     },
     {
       "product_id": "8283618115775",
       "title": "Pack Of 3-Ankle Socks",
       "url": "https://outfitters.com.pk/products/f0163-119",
-      "kind": "New product",
-      "detail": "Price: PKR 390.00; available sizes/options: Multi Color / 39-42 / SS-26"
-    },
-    {
-      "product_id": "8283629322431",
-      "title": "Baggy Fit Pants",
-      "url": "https://outfitters.com.pk/products/f0698-108?variant=44929437106367",
-      "kind": "Back in stock",
-      "detail": "Brown / 38 / SS-26"
-    },
-    {
-      "product_id": "8314857193663",
-      "title": "Washed Out T-Shirt",
-      "url": "https://outfitters.com.pk/products/f1744-106",
       "kind": "Product removed",
       "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "8327994966207",
-      "title": "Knitted Polo Shirt",
-      "url": "https://outfitters.com.pk/products/f1779-106?variant=45263319204031",
-      "kind": "Sold out",
-      "detail": "Indigo Blue / S / SS-26"
+      "product_id": "8298426335423",
+      "title": "Cropped Graphic T-Shirt",
+      "url": "https://outfitters.com.pk/products/f1670-106",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "8411043627199",
-      "title": "Textured T-Shirt",
-      "url": "https://outfitters.com.pk/products/f2102-106?variant=45527530176703",
+      "product_id": "8302637285567",
+      "title": "Quarter Zip-Up Polo Shirt",
+      "url": "https://outfitters.com.pk/products/f1891-106?variant=45154622374079",
       "kind": "Sold out",
-      "detail": "Anthracite Grey / S / HS-26"
+      "detail": "Shadow Grey / XL / SS-26"
+    },
+    {
+      "product_id": "8302637285567",
+      "title": "Quarter Zip-Up Polo Shirt",
+      "url": "https://outfitters.com.pk/products/f1891-106?variant=45154622406847",
+      "kind": "Sold out",
+      "detail": "Black / L / SS-26"
+    },
+    {
+      "product_id": "8310606004415",
+      "title": "Multi-Piece Sneakers",
+      "url": "https://outfitters.com.pk/products/f0399-112",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8321254523071",
+      "title": "Bi-Fold Wallet",
+      "url": "https://outfitters.com.pk/products/f0246-113",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "8321254949055",
+      "title": "Textured Button Up Shirt",
+      "url": "https://outfitters.com.pk/products/f1075-103",
+      "kind": "New product",
+      "detail": "Price: PKR 2,690.00; available sizes/options: Apple Green / S / SS-26"
+    },
+    {
+      "product_id": "8327975239871",
+      "title": "Aviator Sunglasses",
+      "url": "https://outfitters.com.pk/products/f0108-120",
+      "kind": "New product",
+      "detail": "Price: PKR 2,790.00; available sizes/options: Black / FREE / SS-26"
+    },
+    {
+      "product_id": "8327994933439",
+      "title": "Quarter Zip-Up Polo Shirt",
+      "url": "https://outfitters.com.pk/products/f1778-106?variant=45263318810815",
+      "kind": "Sold out",
+      "detail": "Vanilla Ice / S / SS-26"
+    },
+    {
+      "product_id": "8350292508863",
+      "title": "Textured Rubber Clogs",
+      "url": "https://outfitters.com.pk/products/f0368-112?variant=45288392130751",
+      "kind": "Back in stock",
+      "detail": "Grey / 42/43 / SS-26"
+    },
+    {
+      "product_id": "8378178568383",
+      "title": "Multi-Piece Sneakers",
+      "url": "https://outfitters.com.pk/products/f0373-112?variant=45403805614271",
+      "kind": "Sold out",
+      "detail": "Silver / 44 / SS-26"
+    },
+    {
+      "product_id": "8411043332287",
+      "title": "Crew Neck T-Shirt",
+      "url": "https://outfitters.com.pk/products/f2097-106?variant=45527528800447",
+      "kind": "Sold out",
+      "detail": "White / L / HS-26"
     },
     {
       "product_id": "8417885257919",
       "title": "Slogan Print T-Shirt",
       "url": "https://outfitters.com.pk/products/f2007-106?variant=45555432030399",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "Stone / M / HS-26"
     },
     {
-      "product_id": "8431516254399",
-      "title": "Straight Fit Jeans",
-      "url": "https://outfitters.com.pk/products/f0854-109?variant=45633162346687",
-      "kind": "Back in stock",
-      "detail": "Dark Brown / 30 / SS-26"
+      "product_id": "8426158063807",
+      "title": "Graphic T-Shirt",
+      "url": "https://outfitters.com.pk/products/f2074-106",
+      "kind": "New product",
+      "detail": "Price: PKR 1,390.00; available sizes/options: Dark Blue / M / HS-26"
     },
     {
       "product_id": "8431516254399",
       "title": "Straight Fit Jeans",
       "url": "https://outfitters.com.pk/products/f0854-109?variant=45681668849855",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "Black / 30 / SS-26"
     },
     {
-      "product_id": "8431520055487",
-      "title": "Graphic T-Shirt",
-      "url": "https://outfitters.com.pk/products/f2022-106?variant=45633180893375",
+      "product_id": "8463051980991",
+      "title": "Textured Striped Polo Shirt",
+      "url": "https://outfitters.com.pk/products/f1967-106?variant=45728517980351",
       "kind": "Sold out",
-      "detail": "Off White / M / HS-26"
+      "detail": "Twilight / XL / HS-26"
     },
     {
-      "product_id": "8539460468927",
-      "title": "Embroidered Denim Jacket",
-      "url": "https://outfitters.com.pk/products/f0387-101",
-      "kind": "New product",
-      "detail": "Price: PKR 10,490.00; available sizes/options: Denim Blue / S / WS-26, Denim Blue / M / WS-26, Denim Blue / L / WS-26, Denim Blue / XL / WS-26"
-    },
-    {
-      "product_id": "9599545147583",
-      "title": "Embroidered Slogan Polo Sweatshirt",
-      "url": "https://outfitters.com.pk/products/f0638-107",
+      "product_id": "8526751662271",
+      "title": "Faux Leather Loafers",
+      "url": "https://outfitters.com.pk/products/f0422-112",
       "kind": "Product updated",
-      "detail": "tags: ['10/7/26', '11/17/26', '2026-2027', '2027', 'B08-WS26', 'Embroided', 'Embroidered', 'Men', 'Men-Essentials-25', 'MenSweatshirts-SS-24', 'Model', 'Navy Blue', 'PKR 6090 - PKR 6990', 'Polos', 'Regular', 'Rida', 'S-Men-Essentials-25', 'Sweatshirts', 'Top', 'WS-26', 'Winter', 'Winter-26', 'aleena', 'draftbyemail', 'f0638-107-SimplifiedSizechart', 'men-model', 'men-new-again', 'saleweeknov26'] → ['10/7/26', '11/17/26', '2026-2027', '2027', 'B08-WS26', 'Embroided', 'Embroidered', 'Men', 'Men-Essentials-25', 'MenSweatshirts-SS-24', 'Model', 'Navy Blue', 'PKR 6090 - PKR 6990', 'Polos', 'Regular', 'Rida', 'S-Men-Essentials-25', 'Sweatshirts', 'Top', 'WS-26', 'Winter', 'Winter-26', 'aleena', 'f0638-107-SimplifiedSizechart', 'men-model', 'men-new-again', 'saleweeknov26']",
+      "detail": "tags: ['2026', '2026-2027', 'B01-WS26', 'Black', 'Footwear', 'Loafer', 'Loafers', 'M-Shoes-SS-24', 'M001-002-SimplifiedSizechart', 'Men', 'N/A', 'PKR 9090 - PKR 9990', 'Shoes', 'WS-26', 'Winter', 'Winter-26', 'aleena', 'men-new-again', 'saleweeknov26', 'show-coming-soon'] → ['2026', '2026-2027', 'B01-WS26', 'Black', 'Footwear', 'Loafer', 'Loafers', 'M-Shoes-SS-24', 'M001-002-SimplifiedSizechart', 'Men', 'N/A', 'PKR 9090 - PKR 9990', 'Shoes', 'WS-26', 'Winter', 'Winter-26', 'aleena', 'men-new-again', 'saleweeknov26']",
       "field": "tags",
       "before": [
-        "10/7/26",
-        "11/17/26",
+        "2026",
         "2026-2027",
-        "2027",
-        "B08-WS26",
-        "Embroided",
-        "Embroidered",
+        "B01-WS26",
+        "Black",
+        "Footwear",
+        "Loafer",
+        "Loafers",
+        "M-Shoes-SS-24",
+        "M001-002-SimplifiedSizechart",
         "Men",
-        "Men-Essentials-25",
-        "MenSweatshirts-SS-24",
-        "Model",
-        "Navy Blue",
-        "PKR 6090 - PKR 6990",
-        "Polos",
-        "Regular",
-        "Rida",
-        "S-Men-Essentials-25",
-        "Sweatshirts",
-        "Top",
+        "N/A",
+        "PKR 9090 - PKR 9990",
+        "Shoes",
         "WS-26",
         "Winter",
         "Winter-26",
         "aleena",
-        "draftbyemail",
-        "f0638-107-SimplifiedSizechart",
-        "men-model",
         "men-new-again",
-        "saleweeknov26"
+        "saleweeknov26",
+        "show-coming-soon"
       ],
       "after": [
-        "10/7/26",
-        "11/17/26",
+        "2026",
         "2026-2027",
-        "2027",
-        "B08-WS26",
-        "Embroided",
-        "Embroidered",
+        "B01-WS26",
+        "Black",
+        "Footwear",
+        "Loafer",
+        "Loafers",
+        "M-Shoes-SS-24",
+        "M001-002-SimplifiedSizechart",
         "Men",
-        "Men-Essentials-25",
-        "MenSweatshirts-SS-24",
-        "Model",
-        "Navy Blue",
-        "PKR 6090 - PKR 6990",
-        "Polos",
-        "Regular",
-        "Rida",
-        "S-Men-Essentials-25",
-        "Sweatshirts",
-        "Top",
+        "N/A",
+        "PKR 9090 - PKR 9990",
+        "Shoes",
         "WS-26",
         "Winter",
         "Winter-26",
         "aleena",
-        "f0638-107-SimplifiedSizechart",
-        "men-model",
         "men-new-again",
         "saleweeknov26"
       ]
     },
     {
-      "product_id": "9599545147583",
-      "title": "Embroidered Slogan Polo Sweatshirt",
-      "url": "https://outfitters.com.pk/products/f0638-107",
+      "product_id": "8526761984191",
+      "title": "Baggy Fit Jeans",
+      "url": "https://outfitters.com.pk/products/f0874-109",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Skyway",
+            "Dark Blue"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "30",
+            "32",
+            "34",
+            "36",
+            "38"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Dark Blue",
+            "Skyway"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "30",
+            "32",
+            "34",
+            "36",
+            "38"
+          ]
+        },
+        {
+          "name": "Season",
+          "position": 3,
+          "values": [
+            "WS-26"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "8526761984191",
+      "title": "Baggy Fit Jeans",
+      "url": "https://outfitters.com.pk/products/f0874-109?variant=45929846735039",
+      "kind": "Back in stock",
+      "detail": "Skyway / 38 / WS-26"
+    },
+    {
+      "product_id": "8526772994239",
+      "title": "Crew Neck T-Shirt",
+      "url": "https://outfitters.com.pk/products/f2240-106",
       "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-0.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-1.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-2.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-3.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_2_74116bcc-be49-4c53-82f5-66dc7a51187a.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_3_b53f00a6-63fd-4ced-8b1b-82a9b29c773e.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_4_5fa7cab5-dd4d-495b-98a9-83be56318b55.jpg?v=1794900569"
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001..jpg?v=1787219860",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001._625409b2-135a-49bc-9ecb-1726f06b6e0c.jpg?v=1787219861",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001._e80d1133-ae7b-4ab5-b360-2bfce4429ba8.jpg?v=1787219860",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001.jpg?v=1787219861",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_2.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_3.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_4.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117..jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117._1b9e4e26-18ef-42bb-b416-3393481e7a50.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117._cded3e44-533d-49e0-bece-0a35ae34f4d1.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_1.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_2.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_3.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808..jpg?v=1787219426",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808._c5c8590f-5f6a-468d-80ac-3d5e07566c6d.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808._ece187e8-145c-49e3-b74b-edab11d97220.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808.jpg?v=1787219426",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_3.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_4.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_5.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902..jpg?v=1787219676",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902._3f153cc2-2547-495d-b438-7fe1203b558c.jpg?v=1787219675",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902._6eff7eb5-1ea7-449d-ba69-286ade95cf99.jpg?v=1787219675",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_1.jpg?v=1787219694",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_2.jpg?v=1787219694",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_3.jpg?v=1787219694"
       ],
       "after": [
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-0.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-1.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-2.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619-3.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_2_74116bcc-be49-4c53-82f5-66dc7a51187a.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_3_b53f00a6-63fd-4ced-8b1b-82a9b29c773e.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107619_4_5fa7cab5-dd4d-495b-98a9-83be56318b55.jpg?v=1794900569",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107703_2_copy2.jpg?v=1797491243",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107703_2_copy3.jpg?v=1797491243",
-        "//cdn.shopify.com/s/files/1/2290/7887/files/F0638107703_2_copy_ae6a0ba1-1882-4325-9900-be941c6943ae.jpg?v=1797491243"
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001..jpg?v=1787219860",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001._625409b2-135a-49bc-9ecb-1726f06b6e0c.jpg?v=1787219861",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001._e80d1133-ae7b-4ab5-b360-2bfce4429ba8.jpg?v=1787219860",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001.jpg?v=1787219861",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_2.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_3.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106001_4.jpg?v=1787219863",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117..jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117._1b9e4e26-18ef-42bb-b416-3393481e7a50.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117._cded3e44-533d-49e0-bece-0a35ae34f4d1.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117.jpg?v=1789541864",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_1.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_2.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106117_3.jpg?v=1787219976",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808..jpg?v=1787219426",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808._c5c8590f-5f6a-468d-80ac-3d5e07566c6d.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808._ece187e8-145c-49e3-b74b-edab11d97220.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808.jpg?v=1787219426",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_3.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_4.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106808_5.jpg?v=1787219427",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902..jpg?v=1787219676",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902._3f153cc2-2547-495d-b438-7fe1203b558c.jpg?v=1787219675",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902._6eff7eb5-1ea7-449d-ba69-286ade95cf99.jpg?v=1787219675",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902.jpg?v=1797507581",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_1.jpg?v=1787219694",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_2.jpg?v=1787219694",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2240106902_3.jpg?v=1787219694"
+      ]
+    },
+    {
+      "product_id": "8526774239423",
+      "title": "Striped T-Shirt",
+      "url": "https://outfitters.com.pk/products/f2273-106",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622..jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._069dc6c9-7204-4b74-8fc9-dd65d0121a30.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._af8e4297-3b60-48b1-98a5-4bfb577a2a8d.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._d8f011fc-d58b-47d5-83d9-4ab8176a3020.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_4.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_5.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_6.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._38c75a8c-75e4-4890-a40c-61845ec7ed9a.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._3d8d4375-e05b-43dd-9456-96c5471b2d5f.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._b54ec288-8726-441c-9bd1-d6bd08781ed7.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_1.jpg?v=1787289669",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_2.jpg?v=1787289669",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_3.jpg?v=1787289669"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622..jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._069dc6c9-7204-4b74-8fc9-dd65d0121a30.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._af8e4297-3b60-48b1-98a5-4bfb577a2a8d.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622._d8f011fc-d58b-47d5-83d9-4ab8176a3020.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622.jpg?v=1797507689",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_4.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_5.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106622_6.jpg?v=1787289910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._38c75a8c-75e4-4890-a40c-61845ec7ed9a.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._3d8d4375-e05b-43dd-9456-96c5471b2d5f.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707._b54ec288-8726-441c-9bd1-d6bd08781ed7.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707.jpg?v=1787289668",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_1.jpg?v=1787289669",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_2.jpg?v=1787289669",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F2273106707_3.jpg?v=1787289669"
+      ]
+    },
+    {
+      "product_id": "8539464302783",
+      "title": "Relaxed Fit Trousers",
+      "url": "https://outfitters.com.pk/products/f0782-108",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER1.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER2.jpg?v=1791442521",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER3.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER4.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_10_copy2.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_2_copy.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_3_copy.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER1.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER2.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER3.jpg?v=1791442446",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER4.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER5.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_2_c71b501c-dfeb-4c01-9a1e-6ab747847387.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_9_copy2.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_9_copy_0ea5306e-0985-45e9-8bb7-7df835afd060.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_6_copy.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_8_copy.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_9_copy2.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER1.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER2.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER3.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER4.jpg?v=1794462565"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER1.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER2.jpg?v=1791442521",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER3.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113LOWER4.jpg?v=1791442522",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_10_copy2.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_2_copy.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108113_3_copy.jpg?v=1788514411",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER1.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER2.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER3.jpg?v=1791442446",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER4.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816LOWER5.jpg?v=1791442445",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_2_c71b501c-dfeb-4c01-9a1e-6ab747847387.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_9_copy2.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108816_9_copy_0ea5306e-0985-45e9-8bb7-7df835afd060.jpg?v=1788515295",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_6_copy.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_8_copy.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108901_9_copy2.jpg?v=1788515066",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER0.jpg?v=1797507097",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER1.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER2.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER3.jpg?v=1794462565",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0782108902LOWER4.jpg?v=1794462565"
+      ]
+    },
+    {
+      "product_id": "8539465908415",
+      "title": "Straight Fit Jeans",
+      "url": "https://outfitters.com.pk/products/f0902-109",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER0_4c3acb63-c879-468b-822d-fdf86b9b4aa8.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER1_049aa0b6-d2ee-4bc1-a294-df252fcc6db5.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER2_e264de2e-c0a5-4f26-8ebd-a71d6b92c602.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER3_dd0bf379-4a41-4607-b356-4392eed29b60.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_2_e1469006-204c-474c-8706-49cf781f57f3.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_3_61fba777-563a-4a12-b5b4-0599b2c388f7.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_4_32c40b9f-1702-46b7-bf7d-714743967272.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_5_2854cb91-ce62-4802-9f93-fc49af077d08.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._2fac20b6-823c-440c-a697-f71ae4a4e0ea.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._378e87e4-ce6d-4093-b6bc-baa3b6b8c083.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._c14dc6cd-4c49-4e03-b4c5-442d63ef458a.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER_a07c9d87-097d-451c-a89a-e322ec007558.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER_b29e5d7f-8220-4106-a452-93e6840c22d8.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_4_copy_cb0bd687-3a96-42dc-9953-ef6a0d2b0936.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_5_copy_11ee1ce1-f631-4de1-8d7a-6fa9d231f60f.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_7_copy_edbbcd99-c6df-427c-9849-0982f0316074.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_9_copy2_8d83bfd6-4be2-4c2c-8e3c-8273ccc6eb1b.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER._274990f8-3181-4df5-9632-07f3c11c6664.jpg?v=1793850858",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER_4d7d78f2-3cb7-497b-bfb5-2ea496dcb665.jpg?v=1793850858",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_4_copy_cbd71300-11db-4f37-887a-857ef8c123ff.jpg?v=1791870202",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_5_copy_a2a87439-12d8-420c-a93b-42a6bd40571a.jpg?v=1791870202",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_6_copy_595a9d3e-ba46-4e49-9715-3c9dadd2a169.jpg?v=1791870201",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_9_copy2.jpg?v=1791870202"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER0_4c3acb63-c879-468b-822d-fdf86b9b4aa8.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER1_049aa0b6-d2ee-4bc1-a294-df252fcc6db5.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER2_e264de2e-c0a5-4f26-8ebd-a71d6b92c602.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618LOWER3_dd0bf379-4a41-4607-b356-4392eed29b60.jpg?v=1793850785",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_2_e1469006-204c-474c-8706-49cf781f57f3.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_3_61fba777-563a-4a12-b5b4-0599b2c388f7.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_4_32c40b9f-1702-46b7-bf7d-714743967272.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109618_5_2854cb91-ce62-4802-9f93-fc49af077d08.jpg?v=1790679538",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._2fac20b6-823c-440c-a697-f71ae4a4e0ea.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._378e87e4-ce6d-4093-b6bc-baa3b6b8c083.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER._c14dc6cd-4c49-4e03-b4c5-442d63ef458a.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER_a07c9d87-097d-451c-a89a-e322ec007558.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622LOWER_b29e5d7f-8220-4106-a452-93e6840c22d8.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_4_copy_cb0bd687-3a96-42dc-9953-ef6a0d2b0936.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_5_copy_11ee1ce1-f631-4de1-8d7a-6fa9d231f60f.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_7_copy_edbbcd99-c6df-427c-9849-0982f0316074.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109622_9_copy2_8d83bfd6-4be2-4c2c-8e3c-8273ccc6eb1b.jpg?v=1796019488",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER._274990f8-3181-4df5-9632-07f3c11c6664.jpg?v=1793850858",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER._cb1a4063-5ce6-4af1-9a27-d9cec527e61e.jpg?v=1797507378",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER_4d7d78f2-3cb7-497b-bfb5-2ea496dcb665.jpg?v=1793850858",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630LOWER_dc461941-414d-4267-b188-7a57bf0334a9.jpg?v=1797507378",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_4_copy_cbd71300-11db-4f37-887a-857ef8c123ff.jpg?v=1791870202",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_5_copy_a2a87439-12d8-420c-a93b-42a6bd40571a.jpg?v=1791870202",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_6_copy_595a9d3e-ba46-4e49-9715-3c9dadd2a169.jpg?v=1791870201",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0902109630_9_copy2.jpg?v=1791870202"
+      ]
+    },
+    {
+      "product_id": "8539466367167",
+      "title": "Regular Fit Jeans",
+      "url": "https://outfitters.com.pk/products/f0908-109",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER..jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER._2524652f-11e3-4f9d-9c9c-a072608a8ad4.jpg?v=1793016735",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER._80106b44-fa64-49ab-ad82-77c38aee74ac.jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER.jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_4_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_4_copy9.jpg?v=1790828909",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_5_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_7_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER1.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER2.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER4.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER5.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_2_copy.jpg?v=1789105087",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_4_copy.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_5_copy.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_9_copy2.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_2_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_3_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_5_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_9_copy2.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER..jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER._19207bc8-fd68-4801-8b9d-7a460a349200.jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER._f98c91a7-3239-40cc-962f-d9654606bf2b.jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_2_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_3_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_5_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_9_copy2.jpg?v=1790828817"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER..jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER._2524652f-11e3-4f9d-9c9c-a072608a8ad4.jpg?v=1793016735",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER._80106b44-fa64-49ab-ad82-77c38aee74ac.jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618LOWER.jpg?v=1793016734",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_4_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_4_copy9.jpg?v=1790828909",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_5_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109618_7_copy.jpg?v=1790828910",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER1.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER2.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER4.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619LOWER5.jpg?v=1791444724",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_2_copy.jpg?v=1789105087",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_4_copy.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_5_copy.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109619_9_copy2.jpg?v=1789105086",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_2_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_3_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_5_copy.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109622_9_copy2.jpg?v=1792558684",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER..jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER._19207bc8-fd68-4801-8b9d-7a460a349200.jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER._f98c91a7-3239-40cc-962f-d9654606bf2b.jpg?v=1793016651",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630LOWER.jpg?v=1797506947",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_2_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_3_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_5_copy.jpg?v=1790828817",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0908109630_9_copy2.jpg?v=1790828817"
+      ]
+    },
+    {
+      "product_id": "8611810967743",
+      "title": "Relaxed Fit Jeans",
+      "url": "https://outfitters.com.pk/products/f0885-109",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER0.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER1.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER2.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_2_copy.jpg?v=1792393832",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_4_copy.jpg?v=1792393831",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_5_copy.jpg?v=1792393832",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_9_copy2.jpg?v=1792393831",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER0.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER1.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER5.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_2_copy.jpg?v=1793255245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_4_copy.jpg?v=1793255244",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_5_copy.jpg?v=1793255245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_9_copy2.jpg?v=1793255245"
+      ],
+      "after": [
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER0.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER1.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901LOWER2.jpg?v=1795061749",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_2_copy.jpg?v=1792393832",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_4_copy.jpg?v=1792393831",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_5_copy.jpg?v=1792393832",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109901_9_copy2.jpg?v=1792393831",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER0.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER1.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER2.jpg?v=1797507254",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904LOWER5.jpg?v=1794390245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_2_copy.jpg?v=1793255245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_4_copy.jpg?v=1793255244",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_5_copy.jpg?v=1793255245",
+        "//cdn.shopify.com/s/files/1/2290/7887/files/F0885109904_9_copy2.jpg?v=1793255245"
       ]
     }
   ]
