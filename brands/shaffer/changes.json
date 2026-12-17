@@ -1,36 +1,285 @@
 {
-  "checked_at": "2026-12-17T02:46:47.301186+00:00",
+  "checked_at": "2026-12-17T12:10:33.804249+00:00",
   "baseline_created": false,
-  "product_count": 718,
-  "change_count": 4,
+  "product_count": 724,
+  "change_count": 32,
   "changes": [
     {
-      "product_id": "10146504933696",
-      "title": "Crown Jewel",
-      "url": "https://shaffer.store/products/crown-jewel?variant=52082120032576",
-      "kind": "Back in stock",
-      "detail": "Off White"
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ]
     },
     {
-      "product_id": "10213161206080",
-      "title": "Grandeur",
-      "url": "https://shaffer.store/products/grandeur-1?variant=52865055424832",
-      "kind": "Back in stock",
-      "detail": "Navy Blue"
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103591981376",
+      "kind": "Size/option updated",
+      "detail": "Small title: S → Small"
     },
     {
-      "product_id": "15474408948032",
-      "title": "Burnt Grey Detailing Kameez Shalwar",
-      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477225280",
-      "kind": "Sold out",
-      "detail": "Extra Large"
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103591981376",
+      "kind": "Size/option updated",
+      "detail": "Small options: ['S'] → ['Small']"
     },
     {
-      "product_id": "15474412290368",
-      "title": "Jet Black Detailing Kameez Shalwar",
-      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485155136",
-      "kind": "Sold out",
-      "detail": "Small"
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103591981376",
+      "kind": "Size/option updated",
+      "detail": "Small sku: None → CGPS-000002"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592014144",
+      "kind": "Size/option updated",
+      "detail": "Medium title: M → Medium"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592014144",
+      "kind": "Size/option updated",
+      "detail": "Medium options: ['M'] → ['Medium']"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592014144",
+      "kind": "Size/option updated",
+      "detail": "Medium sku: None → CGPS-000002"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592046912",
+      "kind": "Size/option updated",
+      "detail": "Large title: L → Large"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592046912",
+      "kind": "Size/option updated",
+      "detail": "Large options: ['L'] → ['Large']"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592046912",
+      "kind": "Size/option updated",
+      "detail": "Large sku: None → CGPS-000002"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592079680",
+      "kind": "Size/option updated",
+      "detail": "Extra Large title: XL → Extra Large"
+    },
+    {
+      "product_id": "15663753167168",
+      "title": "Jet Black Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/jet-black-kurta-pajama-with-waistcoat?variant=69103592079680",
+      "kind": "Size/option updated",
+      "detail": "Extra Large options: ['XL'] → ['Extra Large']"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat",
+      "kind": "Product updated",
+      "detail": "type:  → Kurta Pajama",
+      "field": "type",
+      "before": "",
+      "after": "Kurta Pajama"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152150336",
+      "kind": "Size/option updated",
+      "detail": "Small title: S → Small"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152150336",
+      "kind": "Size/option updated",
+      "detail": "Small options: ['S'] → ['Small']"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152150336",
+      "kind": "Size/option updated",
+      "detail": "Small sku: CPGS-000002 → CGPS-000002"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152183104",
+      "kind": "Size/option updated",
+      "detail": "Medium title: M → Medium"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152183104",
+      "kind": "Size/option updated",
+      "detail": "Medium options: ['M'] → ['Medium']"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152183104",
+      "kind": "Size/option updated",
+      "detail": "Medium sku: CPGS-000003 → CGPS-000002"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152215872",
+      "kind": "Size/option updated",
+      "detail": "Large title: L → Large"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152215872",
+      "kind": "Size/option updated",
+      "detail": "Large options: ['L'] → ['Large']"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152215872",
+      "kind": "Size/option updated",
+      "detail": "Large sku: CPGS-000004 → CGPS-000002"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152248640",
+      "kind": "Size/option updated",
+      "detail": "Extra Large title: XL → Extra Large"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152248640",
+      "kind": "Size/option updated",
+      "detail": "Extra Large options: ['XL'] → ['Extra Large']"
+    },
+    {
+      "product_id": "15663791800640",
+      "title": "Navy Blue Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/navy-blue-kurta-pajama-with-waistcoat?variant=69104152248640",
+      "kind": "Size/option updated",
+      "detail": "Extra Large sku: CPGS-000005 → CGPS-000002"
+    },
+    {
+      "product_id": "15663809823040",
+      "title": "Alpine Green Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/alpine-green-kurta-pajama-with-waistcoat",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
+    },
+    {
+      "product_id": "15677604921664",
+      "title": "Burnt Grey Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/burnt-grey-kurta-pajama-with-waistcoat",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
+    },
+    {
+      "product_id": "15677652664640",
+      "title": "Chocolate Brown Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/chocolate-brown-kurta-pajama-with-waistcoat",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
+    },
+    {
+      "product_id": "15678219354432",
+      "title": "Space Grey Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/space-grey-kurta-pajama-with-waistcoat",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
+    },
+    {
+      "product_id": "15678272340288",
+      "title": "Off White Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/off-white-kurta-pajama-with-waistcoat-1",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
+    },
+    {
+      "product_id": "15678328111424",
+      "title": "Butter Cream  Kurta Pajama With Waistcoat",
+      "url": "https://shaffer.store/products/butter-cream-kurta-pajama-with-waistcoat",
+      "kind": "New product",
+      "detail": "Price: PKR 21,000.00; available sizes/options: Small, Medium, Large, Extra Large"
     }
   ]
 }
