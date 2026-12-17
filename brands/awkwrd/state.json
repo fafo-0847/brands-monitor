@@ -3,7 +3,7 @@
   "source": "https://www.awkwardxstore.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-17T01:18:27.357599+00:00",
+  "checked_at": "2026-12-17T10:33:48.284519+00:00",
   "products": {
     "7965883072706": {
       "id": "7965883072706",
@@ -424,7 +424,7 @@
             "XL"
           ],
           "sku": "Aizen-Fleece-XL-White",
-          "available": false,
+          "available": true,
           "price": 220000,
           "compare_at_price": 380000
         },
@@ -3553,7 +3553,7 @@
           ],
           "sku": "Cargo-Trouser-Terry-S-Beige",
           "available": true,
-          "price": 150000,
+          "price": 130000,
           "compare_at_price": 220000
         },
         "44995779526850": {
@@ -3565,7 +3565,7 @@
           ],
           "sku": "Cargo-Trouser-Terry-M-Beige",
           "available": false,
-          "price": 150000,
+          "price": 130000,
           "compare_at_price": 220000
         },
         "44995779559618": {
@@ -3576,8 +3576,8 @@
             "L"
           ],
           "sku": "Cargo-Trouser-Terry-L-Beige",
-          "available": false,
-          "price": 150000,
+          "available": true,
+          "price": 130000,
           "compare_at_price": 220000
         },
         "45373489316034": {
@@ -3589,7 +3589,7 @@
           ],
           "sku": null,
           "available": true,
-          "price": 150000,
+          "price": 130000,
           "compare_at_price": 220000
         }
       },
@@ -5708,7 +5708,7 @@
             "L"
           ],
           "sku": "Cargo-Pant-Twill-L-Gravel Stone",
-          "available": false,
+          "available": true,
           "price": 265000,
           "compare_at_price": 300000
         },
@@ -7099,7 +7099,7 @@
           ],
           "sku": "Cuff-Trouser-Terry-S-Navy Blue",
           "available": true,
-          "price": 150000,
+          "price": 130000,
           "compare_at_price": 180000
         },
         "44624716333250": {
@@ -7110,8 +7110,8 @@
             "M"
           ],
           "sku": "Cuff-Trouser-Terry-M-Navy Blue",
-          "available": false,
-          "price": 150000,
+          "available": true,
+          "price": 130000,
           "compare_at_price": 180000
         },
         "44624716366018": {
@@ -7122,8 +7122,8 @@
             "L"
           ],
           "sku": "Cuff-Trouser-Terry-L-Navy Blue",
-          "available": false,
-          "price": 150000,
+          "available": true,
+          "price": 130000,
           "compare_at_price": 180000
         },
         "45373488398530": {
@@ -7135,7 +7135,7 @@
           ],
           "sku": "Cuff-Trouser-Terry-XL-Navy Blue",
           "available": false,
-          "price": 150000,
+          "price": 130000,
           "compare_at_price": 180000
         }
       },
@@ -9180,7 +9180,7 @@
             "XL"
           ],
           "sku": "Espada-Fleece-XL-White",
-          "available": false,
+          "available": true,
           "price": 280000,
           "compare_at_price": 380000
         }
@@ -11760,7 +11760,7 @@
             "S"
           ],
           "sku": "Lounge-Trouser-Terry-S-Dune",
-          "available": false,
+          "available": true,
           "price": 180000,
           "compare_at_price": 300000
         },
@@ -11772,7 +11772,7 @@
             "M"
           ],
           "sku": "Lounge-Trouser-Terry-M-Dune",
-          "available": false,
+          "available": true,
           "price": 180000,
           "compare_at_price": 300000
         },
@@ -11801,7 +11801,7 @@
           "compare_at_price": 300000
         }
       },
-      "available": false
+      "available": true
     },
     "7965906632898": {
       "id": "7965906632898",
@@ -12450,6 +12450,92 @@
           "available": true,
           "price": 165000,
           "compare_at_price": 220000
+        }
+      },
+      "available": true
+    },
+    "8006927679682": {
+      "id": "8006927679682",
+      "title": "Mum's Calling",
+      "handle": "mums-calling-1",
+      "url": "https://www.awkwardxstore.com/products/mums-calling-1",
+      "vendor": "AWKWRDx",
+      "type": "Sweatshirt",
+      "description": "<p>For the Rule Breakers.<br><br>Oversize fit Sweatshirt.<br><br><span>Fleece/Jersey. 300+ GSM<br></span></p>\n<p>AWKWRD™ label included.</p>\n<p>Disclaimer: Colours may vary slightly depending on your screen settings.<br>Actual product specifications may vary by ±20%.</p>",
+      "tags": [
+        "Sweatshirt"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0551/9586/1186/files/Back.png?v=1732881199",
+        "https://cdn.shopify.com/s/files/1/0551/9586/1186/files/Front.png?v=1732881199"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Cyber Pink"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "44820479246530": {
+          "id": "44820479246530",
+          "title": "Cyber Pink / S",
+          "options": [
+            "Cyber Pink",
+            "S"
+          ],
+          "sku": "Mum's Calling-Sweatshirt-Fleece-S-Cyber Pink",
+          "available": false,
+          "price": 190000,
+          "compare_at_price": null
+        },
+        "44820479279298": {
+          "id": "44820479279298",
+          "title": "Cyber Pink / M",
+          "options": [
+            "Cyber Pink",
+            "M"
+          ],
+          "sku": "Mum's Calling-Sweatshirt-Fleece-M-Cyber Pink",
+          "available": true,
+          "price": 190000,
+          "compare_at_price": null
+        },
+        "44820479312066": {
+          "id": "44820479312066",
+          "title": "Cyber Pink / L",
+          "options": [
+            "Cyber Pink",
+            "L"
+          ],
+          "sku": "Mum's Calling-Sweatshirt-Fleece-L-Cyber Pink",
+          "available": false,
+          "price": 190000,
+          "compare_at_price": null
+        },
+        "45994463396034": {
+          "id": "45994463396034",
+          "title": "Cyber Pink / XL",
+          "options": [
+            "Cyber Pink",
+            "XL"
+          ],
+          "sku": "Mum's Calling-Sweatshirt-Fleece-XL-Cyber Pink",
+          "available": false,
+          "price": 190000,
+          "compare_at_price": null
         }
       },
       "available": true
@@ -15587,7 +15673,7 @@
             "L"
           ],
           "sku": "AXS Society-Sweatshirt-Fleece-L-Black",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 380000
         },
@@ -15599,7 +15685,7 @@
             "XL"
           ],
           "sku": "AXS Society-Sweatshirt-Fleece-XL-Black",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 380000
         }
@@ -18010,7 +18096,7 @@
             "S"
           ],
           "sku": "Piping-Trouser-Terry-S-Black",
-          "available": false,
+          "available": true,
           "price": 250000,
           "compare_at_price": 350000
         },
@@ -18051,7 +18137,7 @@
           "compare_at_price": 350000
         }
       },
-      "available": false
+      "available": true
     },
     "8713121857730": {
       "id": "8713121857730",
@@ -20287,8 +20373,8 @@
             "S"
           ],
           "sku": "Sp5der-Fleece-S-Wave Blue",
-          "available": false,
-          "price": 240000,
+          "available": true,
+          "price": 210000,
           "compare_at_price": 300000
         },
         "44830069489858": {
@@ -20300,7 +20386,7 @@
           ],
           "sku": "Sp5der-Fleece-M-Wave Blue",
           "available": true,
-          "price": 240000,
+          "price": 210000,
           "compare_at_price": 300000
         },
         "44830069522626": {
@@ -20312,7 +20398,7 @@
           ],
           "sku": "Sp5der-Fleece-L-Wave Blue",
           "available": true,
-          "price": 240000,
+          "price": 210000,
           "compare_at_price": 300000
         },
         "44830069555394": {
@@ -20324,7 +20410,7 @@
           ],
           "sku": "Sp5der-Fleece-XL-Wave Blue",
           "available": false,
-          "price": 240000,
+          "price": 210000,
           "compare_at_price": 300000
         }
       },
@@ -21713,7 +21799,7 @@
             "L"
           ],
           "sku": "Stripes-Trouser-Fleece-L-C/Grey",
-          "available": true,
+          "available": false,
           "price": 300000,
           "compare_at_price": 400000
         },
@@ -21730,7 +21816,7 @@
           "compare_at_price": 400000
         }
       },
-      "available": true
+      "available": false
     },
     "15495442497730": {
       "id": "15495442497730",
@@ -25498,7 +25584,7 @@
             "XL"
           ],
           "sku": "WYWH-Fleece-XL-White",
-          "available": false,
+          "available": true,
           "price": 240000,
           "compare_at_price": 380000
         },
@@ -25551,7 +25637,7 @@
           "compare_at_price": 380000
         }
       },
-      "available": false
+      "available": true
     },
     "8004221108418": {
       "id": "8004221108418",
