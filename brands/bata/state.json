@@ -3,7 +3,7 @@
   "source": "https://www.bata.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-16T10:07:01.272189+00:00",
+  "checked_at": "2026-12-17T01:25:00.046572+00:00",
   "products": {
     "10443238277235": {
       "id": "10443238277235",
@@ -3396,7 +3396,7 @@
             "Brown"
           ],
           "sku": "8244355-41",
-          "available": true,
+          "available": false,
           "price": 559900,
           "compare_at_price": 799900
         },
@@ -5273,7 +5273,7 @@
             "Brown"
           ],
           "sku": "8544576-41",
-          "available": true,
+          "available": false,
           "price": 424900,
           "compare_at_price": 849900
         },
@@ -9050,7 +9050,7 @@
             "Black"
           ],
           "sku": "3516095-31",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -14286,7 +14286,7 @@
             "White"
           ],
           "sku": "3511091-30",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 279900
         },
@@ -25515,7 +25515,7 @@
             "Black"
           ],
           "sku": "4616593-38",
-          "available": true,
+          "available": false,
           "price": 195900,
           "compare_at_price": 279900
         }
@@ -34730,6 +34730,133 @@
       },
       "available": false
     },
+    "7802666909811": {
+      "id": "7802666909811",
+      "title": "Bata - Men",
+      "handle": "851-6098",
+      "url": "https://www.bata.com.pk/products/851-6098",
+      "vendor": "Men",
+      "type": "Bata",
+      "description": "<p>851-6098</p>",
+      "tags": [
+        "15%Tax",
+        "Bata",
+        "Bata - Men",
+        "Color_Black",
+        "FullPrice",
+        "Label | ONLINE EXCLUSIVE DISCOUNT",
+        "Men",
+        "Men Casual",
+        "Men new",
+        "New Arrivals",
+        "Slow",
+        "SlowMen",
+        "Supersale",
+        "SupersaleMen"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6098-_1.jpg?v=1790059482",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6098-_2.jpg?v=1790059505",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6098-_3.jpg?v=1755753468",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6098-_4.jpg?v=1755753468"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40/6",
+            "41/7",
+            "42/8",
+            "43/9",
+            "44/10",
+            "45/11"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "variants": {
+        "42435357638771": {
+          "id": "42435357638771",
+          "title": "40/6 / Black",
+          "options": [
+            "40/6",
+            "Black"
+          ],
+          "sku": "8516098-40",
+          "available": true,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "42435357671539": {
+          "id": "42435357671539",
+          "title": "41/7 / Black",
+          "options": [
+            "41/7",
+            "Black"
+          ],
+          "sku": "8516098-41",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "42435357704307": {
+          "id": "42435357704307",
+          "title": "42/8 / Black",
+          "options": [
+            "42/8",
+            "Black"
+          ],
+          "sku": "8516098-42",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "42435357737075": {
+          "id": "42435357737075",
+          "title": "43/9 / Black",
+          "options": [
+            "43/9",
+            "Black"
+          ],
+          "sku": "8516098-43",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "42435357769843": {
+          "id": "42435357769843",
+          "title": "44/10 / Black",
+          "options": [
+            "44/10",
+            "Black"
+          ],
+          "sku": "8516098-44",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "42435357802611": {
+          "id": "42435357802611",
+          "title": "45/11 / Black",
+          "options": [
+            "45/11",
+            "Black"
+          ],
+          "sku": "8516098-45",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        }
+      },
+      "available": true
+    },
     "7805610492019": {
       "id": "7805610492019",
       "title": "Bata - Men",
@@ -35555,7 +35682,7 @@
             "Black"
           ],
           "sku": "8516222-41",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -40270,7 +40397,7 @@
             "Black"
           ],
           "sku": "8776078-43",
-          "available": false,
+          "available": true,
           "price": 69900,
           "compare_at_price": 99900
         },
@@ -41943,131 +42070,6 @@
         }
       },
       "available": false
-    },
-    "8098234794099": {
-      "id": "8098234794099",
-      "title": "Bata - Men",
-      "handle": "851-6570",
-      "url": "https://www.bata.com.pk/products/851-6570",
-      "vendor": "Men",
-      "type": "Bata",
-      "description": "<p>851-6570</p>",
-      "tags": [
-        "15%Tax",
-        "Bata",
-        "Bata - Men",
-        "Color_Black",
-        "FullPrice",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "Men",
-        "Men Formal",
-        "Men new",
-        "New Arrivals",
-        "Supersale",
-        "SupersaleMen"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6570_1_1.webp?v=1771226855",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6570_1_2.webp?v=1771226889",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6570_1_3.webp?v=1759150399",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6570_1_4.webp?v=1759150399"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "40/6",
-            "41/7",
-            "42/8",
-            "43/9",
-            "44/10",
-            "45/11"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "Black"
-          ]
-        }
-      ],
-      "variants": {
-        "43943679393907": {
-          "id": "43943679393907",
-          "title": "40/6 / Black",
-          "options": [
-            "40/6",
-            "Black"
-          ],
-          "sku": "8516570-40",
-          "available": false,
-          "price": 324900,
-          "compare_at_price": 649900
-        },
-        "43943679426675": {
-          "id": "43943679426675",
-          "title": "41/7 / Black",
-          "options": [
-            "41/7",
-            "Black"
-          ],
-          "sku": "8516570-41",
-          "available": false,
-          "price": 324900,
-          "compare_at_price": 649900
-        },
-        "43943679459443": {
-          "id": "43943679459443",
-          "title": "42/8 / Black",
-          "options": [
-            "42/8",
-            "Black"
-          ],
-          "sku": "8516570-42",
-          "available": true,
-          "price": 324900,
-          "compare_at_price": 649900
-        },
-        "43943679492211": {
-          "id": "43943679492211",
-          "title": "43/9 / Black",
-          "options": [
-            "43/9",
-            "Black"
-          ],
-          "sku": "8516570-43",
-          "available": true,
-          "price": 324900,
-          "compare_at_price": 649900
-        },
-        "43943679524979": {
-          "id": "43943679524979",
-          "title": "44/10 / Black",
-          "options": [
-            "44/10",
-            "Black"
-          ],
-          "sku": "8516570-44",
-          "available": false,
-          "price": 324900,
-          "compare_at_price": 649900
-        },
-        "43943679557747": {
-          "id": "43943679557747",
-          "title": "45/11 / Black",
-          "options": [
-            "45/11",
-            "Black"
-          ],
-          "sku": "8516570-45",
-          "available": false,
-          "price": 324900,
-          "compare_at_price": 649900
-        }
-      },
-      "available": true
     },
     "8098234892403": {
       "id": "8098234892403",
@@ -49388,7 +49390,7 @@
             "Black"
           ],
           "sku": "8216150-44",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -50379,7 +50381,7 @@
             "Black"
           ],
           "sku": "8896003-43",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -50391,7 +50393,7 @@
             "Black"
           ],
           "sku": "8896003-44",
-          "available": false,
+          "available": true,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -53734,7 +53736,7 @@
             "Brown"
           ],
           "sku": "8214565-41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -54272,7 +54274,7 @@
             "Brown"
           ],
           "sku": "8514045-44",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -55398,7 +55400,7 @@
             "Black"
           ],
           "sku": "8516045-44",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -59108,7 +59110,7 @@
             "Red"
           ],
           "sku": "5715341-38",
-          "available": false,
+          "available": true,
           "price": 104900,
           "compare_at_price": 149900
         },
@@ -59357,7 +59359,7 @@
             "Black"
           ],
           "sku": "6616116-37",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -62346,7 +62348,7 @@
             "Blue"
           ],
           "sku": "6719171-40",
-          "available": true,
+          "available": false,
           "price": 125900,
           "compare_at_price": 179900
         },
@@ -64066,7 +64068,7 @@
             "Beige"
           ],
           "sku": "6718059-36",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -64126,7 +64128,7 @@
             "Beige"
           ],
           "sku": "6718059-41",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         }
@@ -66911,7 +66913,7 @@
             "Sky-Blue"
           ],
           "sku": "6719059-41",
-          "available": false,
+          "available": true,
           "price": 114900,
           "compare_at_price": 229900
         }
@@ -67748,7 +67750,7 @@
             "Black"
           ],
           "sku": "5516137-37",
-          "available": false,
+          "available": true,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -69292,7 +69294,7 @@
             "Pink"
           ],
           "sku": "5515320-40",
-          "available": true,
+          "available": false,
           "price": 230800,
           "compare_at_price": 329900
         },
@@ -72028,7 +72030,7 @@
             "Black"
           ],
           "sku": "6618013-37",
-          "available": false,
+          "available": true,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -72919,7 +72921,7 @@
             "Black"
           ],
           "sku": "5716236-38",
-          "available": false,
+          "available": true,
           "price": 139900,
           "compare_at_price": 279900
         },
@@ -82772,7 +82774,7 @@
             "Pink"
           ],
           "sku": "5895019-39",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -83177,6 +83179,132 @@
           "available": false,
           "price": 279900,
           "compare_at_price": 399900
+        }
+      },
+      "available": true
+    },
+    "8115042746483": {
+      "id": "8115042746483",
+      "title": "Bata - Women",
+      "handle": "589-5004",
+      "url": "https://www.bata.com.pk/products/589-5004",
+      "vendor": "Women",
+      "type": "Bata",
+      "description": "<p>589-5004</p>",
+      "tags": [
+        "15%Tax",
+        "Bata",
+        "Bata - Women",
+        "Color_Pink",
+        "FullPrice",
+        "Label | ONLINE EXCLUSIVE DISCOUNT",
+        "Ladies Sports",
+        "New Arrivals",
+        "Sneakers",
+        "Supersale",
+        "SupersaleWomen",
+        "Women",
+        "Women new"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/589-5004-_1.webp?v=1767085684",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/589-5004-_2.webp?v=1767085715",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/589-5004-_3.webp?v=1761283315",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/589-5004-_4.webp?v=1761283315"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "36/3",
+            "37/4",
+            "38/5",
+            "39/6",
+            "40/7",
+            "41/8"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Pink"
+          ]
+        }
+      ],
+      "variants": {
+        "44024009719923": {
+          "id": "44024009719923",
+          "title": "36/3 / Pink",
+          "options": [
+            "36/3",
+            "Pink"
+          ],
+          "sku": "5895004-36",
+          "available": false,
+          "price": 164900,
+          "compare_at_price": 329900
+        },
+        "44024009752691": {
+          "id": "44024009752691",
+          "title": "37/4 / Pink",
+          "options": [
+            "37/4",
+            "Pink"
+          ],
+          "sku": "5895004-37",
+          "available": false,
+          "price": 164900,
+          "compare_at_price": 329900
+        },
+        "44024009785459": {
+          "id": "44024009785459",
+          "title": "38/5 / Pink",
+          "options": [
+            "38/5",
+            "Pink"
+          ],
+          "sku": "5895004-38",
+          "available": false,
+          "price": 164900,
+          "compare_at_price": 329900
+        },
+        "44024009818227": {
+          "id": "44024009818227",
+          "title": "39/6 / Pink",
+          "options": [
+            "39/6",
+            "Pink"
+          ],
+          "sku": "5895004-39",
+          "available": true,
+          "price": 164900,
+          "compare_at_price": 329900
+        },
+        "44024009850995": {
+          "id": "44024009850995",
+          "title": "40/7 / Pink",
+          "options": [
+            "40/7",
+            "Pink"
+          ],
+          "sku": "5895004-40",
+          "available": true,
+          "price": 164900,
+          "compare_at_price": 329900
+        },
+        "44024009883763": {
+          "id": "44024009883763",
+          "title": "41/8 / Pink",
+          "options": [
+            "41/8",
+            "Pink"
+          ],
+          "sku": "5895004-41",
+          "available": false,
+          "price": 164900,
+          "compare_at_price": 329900
         }
       },
       "available": true
@@ -83918,7 +84046,7 @@
             "Off-White"
           ],
           "sku": "5511918-40",
-          "available": true,
+          "available": false,
           "price": 189900,
           "compare_at_price": 379900
         },
@@ -85003,7 +85131,7 @@
             "Beige"
           ],
           "sku": "7511921-36",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -86405,7 +86533,7 @@
             "Beige"
           ],
           "sku": "6711049-38",
-          "available": false,
+          "available": true,
           "price": 125800,
           "compare_at_price": 179900
         },
@@ -87823,7 +87951,7 @@
             "Golden"
           ],
           "sku": "5618406-41",
-          "available": true,
+          "available": false,
           "price": 125900,
           "compare_at_price": 179900
         }
@@ -89566,7 +89694,7 @@
             "Maroon"
           ],
           "sku": "5715419-40",
-          "available": false,
+          "available": true,
           "price": 139900,
           "compare_at_price": 279900
         },
@@ -96217,7 +96345,7 @@
             "Beige"
           ],
           "sku": "6711421-41",
-          "available": false,
+          "available": true,
           "price": 279900,
           "compare_at_price": 399900
         }
@@ -99352,131 +99480,6 @@
           "available": false,
           "price": 89900,
           "compare_at_price": 179900
-        }
-      },
-      "available": true
-    },
-    "8249615417459": {
-      "id": "8249615417459",
-      "title": "Bata - Women",
-      "handle": "671-1454",
-      "url": "https://www.bata.com.pk/products/671-1454",
-      "vendor": "Women",
-      "type": "Bata",
-      "description": "<p>671-1454</p>",
-      "tags": [
-        "15%Tax",
-        "Bata",
-        "Bata - Women",
-        "Color_Beige",
-        "FullPrice",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "Ladies Casual",
-        "New Arrivals",
-        "Supersale",
-        "SupersaleWomen",
-        "Women",
-        "Women new"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1454_1_1.webp?v=1777009343",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1454_1_2.webp?v=1777009343",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1454_1_3.webp?v=1777009343",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/671-1454_1_4.webp?v=1777009343"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "36/3",
-            "37/4",
-            "38/5",
-            "39/6",
-            "40/7",
-            "41/8"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "Beige"
-          ]
-        }
-      ],
-      "variants": {
-        "44894088364147": {
-          "id": "44894088364147",
-          "title": "36/3 / Beige",
-          "options": [
-            "36/3",
-            "Beige"
-          ],
-          "sku": "6711454-36",
-          "available": false,
-          "price": 79900,
-          "compare_at_price": 159900
-        },
-        "44894088396915": {
-          "id": "44894088396915",
-          "title": "37/4 / Beige",
-          "options": [
-            "37/4",
-            "Beige"
-          ],
-          "sku": "6711454-37",
-          "available": false,
-          "price": 79900,
-          "compare_at_price": 159900
-        },
-        "44894088429683": {
-          "id": "44894088429683",
-          "title": "38/5 / Beige",
-          "options": [
-            "38/5",
-            "Beige"
-          ],
-          "sku": "6711454-38",
-          "available": false,
-          "price": 79900,
-          "compare_at_price": 159900
-        },
-        "44894088462451": {
-          "id": "44894088462451",
-          "title": "39/6 / Beige",
-          "options": [
-            "39/6",
-            "Beige"
-          ],
-          "sku": "6711454-39",
-          "available": false,
-          "price": 79900,
-          "compare_at_price": 159900
-        },
-        "44894088495219": {
-          "id": "44894088495219",
-          "title": "40/7 / Beige",
-          "options": [
-            "40/7",
-            "Beige"
-          ],
-          "sku": "6711454-40",
-          "available": true,
-          "price": 79900,
-          "compare_at_price": 159900
-        },
-        "44894088527987": {
-          "id": "44894088527987",
-          "title": "41/8 / Beige",
-          "options": [
-            "41/8",
-            "Beige"
-          ],
-          "sku": "6711454-41",
-          "available": false,
-          "price": 79900,
-          "compare_at_price": 159900
         }
       },
       "available": true
@@ -105936,7 +105939,7 @@
             "Pink"
           ],
           "sku": "5517954-36",
-          "available": false,
+          "available": true,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -114640,7 +114643,7 @@
             "Brown"
           ],
           "sku": "8064017-40",
-          "available": false,
+          "available": true,
           "price": 559900,
           "compare_at_price": 799900
         },
@@ -130695,7 +130698,7 @@
             "Black"
           ],
           "sku": "6036546-38",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -134077,7 +134080,7 @@
             "Grey"
           ],
           "sku": "6012232-38",
-          "available": true,
+          "available": false,
           "price": 524900,
           "compare_at_price": 1049900
         },
@@ -136604,7 +136607,7 @@
             "Pink"
           ],
           "sku": "6611470-40",
-          "available": false,
+          "available": true,
           "price": 189900,
           "compare_at_price": 379900
         },
@@ -139117,7 +139120,7 @@
             "Beige"
           ],
           "sku": "6611462-41",
-          "available": true,
+          "available": false,
           "price": 314800,
           "compare_at_price": 449900
         }
@@ -140807,7 +140810,7 @@
             "Brown"
           ],
           "sku": "8244725-41",
-          "available": false,
+          "available": true,
           "price": 699900,
           "compare_at_price": 999900
         },
@@ -141985,61 +141988,6 @@
           "available": false,
           "price": 629900,
           "compare_at_price": 899900
-        }
-      },
-      "available": true
-    },
-    "6535238975603": {
-      "id": "6535238975603",
-      "title": "Bata Sneaker Shampoo",
-      "handle": "990-0008",
-      "url": "https://www.bata.com.pk/products/990-0008",
-      "vendor": "Shoe Care",
-      "type": "Bata",
-      "description": "<p>990-0008</p>\n<ul>\n<li>Eco-friendly cleaner with durable bristle brushes.</li>\n<li>Suitable for most types of sneakers &amp; casual shoes.</li>\n<li>Great for cleaning outsoles; easy, all-in-one application</li>\n</ul>\n<p> </p>\n<p><span style=\"text-decoration: underline;\"><strong>DIRECTIONS:</strong></span> Apply evenly and scrub entire surface gently. Test on a small area first.</p>",
-      "tags": [
-        "18%Tax",
-        "Accessories",
-        "Bata",
-        "Bata Sneaker Shampoo",
-        "Bata Sneaker Shampoo - All colorspro",
-        "Flashsale",
-        "FullPrice",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "OUT OF STOCK ITEMS",
-        "Shoe Care"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/990-0008.jpg?v=1761242045"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "10"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "All-colors"
-          ]
-        }
-      ],
-      "variants": {
-        "42848532594803": {
-          "id": "42848532594803",
-          "title": "10 / All-colors",
-          "options": [
-            "10",
-            "All-colors"
-          ],
-          "sku": "9900008-10",
-          "available": true,
-          "price": 55900,
-          "compare_at_price": 79900
         }
       },
       "available": true
@@ -144071,157 +144019,6 @@
       },
       "available": false
     },
-    "8139977162867": {
-      "id": "8139977162867",
-      "title": "Bubble Gummers - Boys (5 Years - 10 Years)",
-      "handle": "351-9026",
-      "url": "https://www.bata.com.pk/products/351-9026",
-      "vendor": "Boys",
-      "type": "Bubble Gummers",
-      "description": "<p>351-9026</p>",
-      "tags": [
-        "(5 Years - 10 Years)",
-        "15%Tax",
-        "Boys",
-        "Bubble Gummers",
-        "Bubble Gummers - Boys (5 Years - 10 Years)",
-        "Color_BlueKids",
-        "Kids",
-        "Kids Sneaker",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "Supersale",
-        "SupersaleKids",
-        "kids New"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-9026-_1.webp?v=1764307455",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-9026-_2.webp?v=1764307455",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-9026-_3.webp?v=1764307455",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/351-9026-_4.webp?v=1764307455"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "27/9",
-            "28/10",
-            "30/11",
-            "31/12",
-            "33/13",
-            "34/1",
-            "35/2",
-            "36/3"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "Blue"
-          ]
-        }
-      ],
-      "variants": {
-        "44116672217203": {
-          "id": "44116672217203",
-          "title": "27/9 / Blue",
-          "options": [
-            "27/9",
-            "Blue"
-          ],
-          "sku": "3519026-27",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672249971": {
-          "id": "44116672249971",
-          "title": "28/10 / Blue",
-          "options": [
-            "28/10",
-            "Blue"
-          ],
-          "sku": "3519026-28",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672282739": {
-          "id": "44116672282739",
-          "title": "30/11 / Blue",
-          "options": [
-            "30/11",
-            "Blue"
-          ],
-          "sku": "3519026-30",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672315507": {
-          "id": "44116672315507",
-          "title": "31/12 / Blue",
-          "options": [
-            "31/12",
-            "Blue"
-          ],
-          "sku": "3519026-31",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672348275": {
-          "id": "44116672348275",
-          "title": "33/13 / Blue",
-          "options": [
-            "33/13",
-            "Blue"
-          ],
-          "sku": "3519026-33",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672381043": {
-          "id": "44116672381043",
-          "title": "34/1 / Blue",
-          "options": [
-            "34/1",
-            "Blue"
-          ],
-          "sku": "3519026-34",
-          "available": true,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672413811": {
-          "id": "44116672413811",
-          "title": "35/2 / Blue",
-          "options": [
-            "35/2",
-            "Blue"
-          ],
-          "sku": "3519026-35",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        },
-        "44116672446579": {
-          "id": "44116672446579",
-          "title": "36/3 / Blue",
-          "options": [
-            "36/3",
-            "Blue"
-          ],
-          "sku": "3519026-36",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": 549900
-        }
-      },
-      "available": true
-    },
     "8142615150707": {
       "id": "8142615150707",
       "title": "Bubble Gummers - Boys (5 Years - 10 Years)",
@@ -145720,7 +145517,7 @@
             "Blue"
           ],
           "sku": "3729519-35",
-          "available": false,
+          "available": true,
           "price": 160800,
           "compare_at_price": 229900
         },
@@ -149056,7 +148853,7 @@
             "Blue"
           ],
           "sku": "3519616-36",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         }
@@ -152355,7 +152152,7 @@
             "Cream"
           ],
           "sku": "3518051-34",
-          "available": false,
+          "available": true,
           "price": 139900,
           "compare_at_price": 279900
         },
@@ -163766,7 +163563,7 @@
             "Black"
           ],
           "sku": "3516075-27",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -164229,7 +164026,7 @@
             "Black"
           ],
           "sku": "3519075-28",
-          "available": false,
+          "available": true,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -171076,7 +170873,7 @@
             "Blue"
           ],
           "sku": "4519041-37",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         },
@@ -175080,7 +174877,7 @@
             "Blue"
           ],
           "sku": "3729046-34",
-          "available": true,
+          "available": false,
           "price": 89900,
           "compare_at_price": 179900
         },
@@ -182805,118 +182602,6 @@
           "available": true,
           "price": 230900,
           "compare_at_price": 329900
-        }
-      },
-      "available": true
-    },
-    "8086683222131": {
-      "id": "8086683222131",
-      "title": "Bubble Gummers - Toddler (2 Years - 5 Years)",
-      "handle": "151-9003",
-      "url": "https://www.bata.com.pk/products/151-9003",
-      "vendor": "Kids",
-      "type": "Bubble Gummers",
-      "description": "<p>151-9003</p>",
-      "tags": [
-        "(2 Years - 5 Years)",
-        "15%Tax",
-        "Bubble Gummers",
-        "Bubble Gummers - Kids",
-        "Color_BlackKids",
-        "Kids",
-        "Kids Sneaker",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "Supersale",
-        "SupersaleKids",
-        "Toddler",
-        "kids New"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/151-9003_1.webp?v=1757588439",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/151-9003_2.webp?v=1757588430",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/151-9003_3.webp?v=1757588429",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/151-9003_4.webp?v=1757588429"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "23/6",
-            "24/7",
-            "25/8",
-            "27/9",
-            "28/10"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "Blue"
-          ]
-        }
-      ],
-      "variants": {
-        "43945056010355": {
-          "id": "43945056010355",
-          "title": "23/6 / Blue",
-          "options": [
-            "23/6",
-            "Blue"
-          ],
-          "sku": "1519003-23",
-          "available": false,
-          "price": 184900,
-          "compare_at_price": 369900
-        },
-        "43945056043123": {
-          "id": "43945056043123",
-          "title": "24/7 / Blue",
-          "options": [
-            "24/7",
-            "Blue"
-          ],
-          "sku": "1519003-24",
-          "available": true,
-          "price": 184900,
-          "compare_at_price": 369900
-        },
-        "43945056075891": {
-          "id": "43945056075891",
-          "title": "25/8 / Blue",
-          "options": [
-            "25/8",
-            "Blue"
-          ],
-          "sku": "1519003-25",
-          "available": false,
-          "price": 184900,
-          "compare_at_price": 369900
-        },
-        "43945056108659": {
-          "id": "43945056108659",
-          "title": "27/9 / Blue",
-          "options": [
-            "27/9",
-            "Blue"
-          ],
-          "sku": "1519003-27",
-          "available": false,
-          "price": 184900,
-          "compare_at_price": 369900
-        },
-        "43945056141427": {
-          "id": "43945056141427",
-          "title": "28/10 / Blue",
-          "options": [
-            "28/10",
-            "Blue"
-          ],
-          "sku": "1519003-28",
-          "available": false,
-          "price": 184900,
-          "compare_at_price": 369900
         }
       },
       "available": true
@@ -195255,7 +194940,7 @@
             "Black"
           ],
           "sku": "8486622-42",
-          "available": true,
+          "available": false,
           "price": 2729900,
           "compare_at_price": 3899900
         },
@@ -201306,7 +200991,7 @@
             "Black"
           ],
           "sku": "5716036-39",
-          "available": true,
+          "available": false,
           "price": 104900,
           "compare_at_price": 149900
         },
@@ -207935,7 +207620,7 @@
             "Brown"
           ],
           "sku": "8514588-43",
-          "available": true,
+          "available": false,
           "price": 314800,
           "compare_at_price": 449900
         },
@@ -210927,7 +210612,7 @@
             "Brown"
           ],
           "sku": "8514597-40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -211175,7 +210860,7 @@
             "Brown"
           ],
           "sku": "8516572-40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -211348,7 +211033,7 @@
             "Brown"
           ],
           "sku": "8514572-44",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -214126,7 +213811,7 @@
             "Grey"
           ],
           "sku": "8206145-43",
-          "available": true,
+          "available": false,
           "price": 559900,
           "compare_at_price": 799900
         },
@@ -215006,7 +214691,7 @@
             "Olive-green"
           ],
           "sku": "8517183-43",
-          "available": false,
+          "available": true,
           "price": 274900,
           "compare_at_price": 549900
         },
@@ -230160,7 +229845,7 @@
             "Black"
           ],
           "sku": "8546211-43",
-          "available": true,
+          "available": false,
           "price": 370900,
           "compare_at_price": 529900
         },
@@ -230172,7 +229857,7 @@
             "Black"
           ],
           "sku": "8546211-44",
-          "available": true,
+          "available": false,
           "price": 370900,
           "compare_at_price": 529900
         }
@@ -232113,7 +231798,7 @@
             "Grey"
           ],
           "sku": "8512276-44",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -233955,7 +233640,7 @@
             "Grey"
           ],
           "sku": "8512614-40",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -239133,7 +238818,7 @@
             "Blue"
           ],
           "sku": "8289207-43",
-          "available": true,
+          "available": false,
           "price": 909800,
           "compare_at_price": 1299900
         },
@@ -239391,7 +239076,7 @@
             "Black"
           ],
           "sku": "8286198-44",
-          "available": false,
+          "available": true,
           "price": 699900,
           "compare_at_price": 999900
         },
@@ -240145,7 +239830,7 @@
             "Black"
           ],
           "sku": "8906002-43",
-          "available": true,
+          "available": false,
           "price": 839900,
           "compare_at_price": 1199900
         },
@@ -244079,6 +243764,132 @@
       },
       "available": true
     },
+    "8089224970355": {
+      "id": "8089224970355",
+      "title": "Power - Women",
+      "handle": "551-1097",
+      "url": "https://www.bata.com.pk/products/551-1097",
+      "vendor": "Women",
+      "type": "Power",
+      "description": "<p>551-1097</p>",
+      "tags": [
+        "15%Tax",
+        "Color_White",
+        "FullPrice",
+        "Label | ONLINE EXCLUSIVE DISCOUNT",
+        "Ladies Sports",
+        "New Arrivals",
+        "Power",
+        "Power - Women",
+        "Sneakers",
+        "Supersale",
+        "SupersaleWomen",
+        "Women",
+        "Women new"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-1097_1_1.webp?v=1758020249",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-1097_1_2.webp?v=1758020250",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-1097_1_3.webp?v=1758020249",
+        "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-1097_1_4.webp?v=1758020249"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "36/3",
+            "37/4",
+            "38/5",
+            "39/6",
+            "40/7",
+            "41/8"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "White"
+          ]
+        }
+      ],
+      "variants": {
+        "45212865134707": {
+          "id": "45212865134707",
+          "title": "36/3 / White",
+          "options": [
+            "36/3",
+            "White"
+          ],
+          "sku": "5511097-36",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "43790835515507": {
+          "id": "43790835515507",
+          "title": "37/4 / White",
+          "options": [
+            "37/4",
+            "White"
+          ],
+          "sku": "5511097-37",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "43790835548275": {
+          "id": "43790835548275",
+          "title": "38/5 / White",
+          "options": [
+            "38/5",
+            "White"
+          ],
+          "sku": "5511097-38",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "43790835581043": {
+          "id": "43790835581043",
+          "title": "39/6 / White",
+          "options": [
+            "39/6",
+            "White"
+          ],
+          "sku": "5511097-39",
+          "available": true,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "43790835613811": {
+          "id": "43790835613811",
+          "title": "40/7 / White",
+          "options": [
+            "40/7",
+            "White"
+          ],
+          "sku": "5511097-40",
+          "available": true,
+          "price": 224900,
+          "compare_at_price": 449900
+        },
+        "43790835646579": {
+          "id": "43790835646579",
+          "title": "41/8 / White",
+          "options": [
+            "41/8",
+            "White"
+          ],
+          "sku": "5511097-41",
+          "available": false,
+          "price": 224900,
+          "compare_at_price": 449900
+        }
+      },
+      "available": true
+    },
     "8103565459571": {
       "id": "8103565459571",
       "title": "Power - Women",
@@ -244678,7 +244489,7 @@
             "Off-White"
           ],
           "sku": "5281876-39",
-          "available": true,
+          "available": false,
           "price": 649900,
           "compare_at_price": 1299900
         },
@@ -245937,7 +245748,7 @@
             "Black"
           ],
           "sku": "5906002-38",
-          "available": false,
+          "available": true,
           "price": 699900,
           "compare_at_price": 999900
         },
@@ -246679,7 +246490,7 @@
             "Black"
           ],
           "sku": "5516005-36",
-          "available": false,
+          "available": true,
           "price": 454900,
           "compare_at_price": 649900
         },
@@ -246739,7 +246550,7 @@
             "Black"
           ],
           "sku": "5516005-41",
-          "available": true,
+          "available": false,
           "price": 454900,
           "compare_at_price": 649900
         }
@@ -252992,133 +252803,6 @@
       },
       "available": true
     },
-    "7115725799539": {
-      "id": "7115725799539",
-      "title": "Sandak - Men",
-      "handle": "872-9128",
-      "url": "https://www.bata.com.pk/products/872-9128",
-      "vendor": "Men",
-      "type": "Sandak",
-      "description": "<p>872-9128</p>",
-      "tags": [
-        "18%Tax",
-        "Color_Blue",
-        "Flip Flops",
-        "Flip FlopsMen",
-        "FullPrice",
-        "Label | ONLINE EXCLUSIVE DISCOUNT",
-        "Loungewear & Slipper Men",
-        "Men",
-        "Men new",
-        "New Arrivals",
-        "Sandak",
-        "Sandak - Men",
-        "Supersale",
-        "SupersaleMen"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/872-9128-_1.jpg?v=1757100554",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/872-9128-_2.jpg?v=1757100554",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/872-9128-_3.jpg?v=1757100554",
-        "https://cdn.shopify.com/s/files/1/0143/1552/0054/products/872-9128-_4.jpg?v=1757100554"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "40/6",
-            "41/7",
-            "42/8",
-            "43/9",
-            "44/10",
-            "45/11"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "Blue"
-          ]
-        }
-      ],
-      "variants": {
-        "40764160737395": {
-          "id": "40764160737395",
-          "title": "40/6 / Blue",
-          "options": [
-            "40/6",
-            "Blue"
-          ],
-          "sku": "8729128-40",
-          "available": false,
-          "price": 74900,
-          "compare_at_price": 149900
-        },
-        "40764160770163": {
-          "id": "40764160770163",
-          "title": "41/7 / Blue",
-          "options": [
-            "41/7",
-            "Blue"
-          ],
-          "sku": "8729128-41",
-          "available": true,
-          "price": 74900,
-          "compare_at_price": 149900
-        },
-        "40764160802931": {
-          "id": "40764160802931",
-          "title": "42/8 / Blue",
-          "options": [
-            "42/8",
-            "Blue"
-          ],
-          "sku": "8729128-42",
-          "available": false,
-          "price": 74900,
-          "compare_at_price": 149900
-        },
-        "40764160835699": {
-          "id": "40764160835699",
-          "title": "43/9 / Blue",
-          "options": [
-            "43/9",
-            "Blue"
-          ],
-          "sku": "8729128-43",
-          "available": false,
-          "price": 74900,
-          "compare_at_price": 149900
-        },
-        "40764160868467": {
-          "id": "40764160868467",
-          "title": "44/10 / Blue",
-          "options": [
-            "44/10",
-            "Blue"
-          ],
-          "sku": "8729128-44",
-          "available": false,
-          "price": 74900,
-          "compare_at_price": 149900
-        },
-        "40764160901235": {
-          "id": "40764160901235",
-          "title": "45/11 / Blue",
-          "options": [
-            "45/11",
-            "Blue"
-          ],
-          "sku": "8729128-45",
-          "available": false,
-          "price": 74900,
-          "compare_at_price": 149900
-        }
-      },
-      "available": true
-    },
     "6603855986803": {
       "id": "6603855986803",
       "title": "Sandak - Women",
@@ -253189,7 +252873,7 @@
             "Red"
           ],
           "sku": "6725142-37",
-          "available": true,
+          "available": false,
           "price": 90900,
           "compare_at_price": 129900
         },
@@ -262362,7 +262046,7 @@
             "Black"
           ],
           "sku": "8481657-45",
-          "available": false,
+          "available": true,
           "price": 3079900,
           "compare_at_price": 4399900
         }
@@ -265324,7 +265008,7 @@
             "Blue"
           ],
           "sku": "8770033-44",
-          "available": true,
+          "available": false,
           "price": 104900,
           "compare_at_price": 149900
         },
