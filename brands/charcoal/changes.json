@@ -1,844 +1,556 @@
 {
-  "checked_at": "2026-12-17T20:40:34.644781+00:00",
+  "checked_at": "2026-12-18T08:51:27.897988+00:00",
   "baseline_created": false,
   "product_count": 11541,
-  "change_count": 113,
+  "change_count": 72,
   "changes": [
     {
-      "product_id": "15400299167970",
-      "title": "SMART FIT REGULAR COLLAR LONG SLEEVE CABLE KNIT SWEATER GREEN",
-      "url": "https://charcoal.com.pk/products/smart-fit-regular-collar-long-sleeve-cable-knit-sweater-green?variant=67614162780386",
+      "product_id": "10308825809122",
+      "title": "SMART FIT REGULAR COLLAR LONG SLEEVE KNITTED SWEATER NAVY",
+      "url": "https://charcoal.com.pk/products/smart-fit-regular-collar-long-sleeve-knitted-sweater-navy?variant=50505618620642",
+      "kind": "Sold out",
+      "detail": "Medium / SAND"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "SAND"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Navy"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248710882",
+      "kind": "Size/option updated",
+      "detail": "Small / Navy title: Small / SAND → Small / Navy"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248710882",
+      "kind": "Size/option updated",
+      "detail": "Small / Navy options: ['Small', 'SAND'] → ['Small', 'Navy']"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248743650",
+      "kind": "Size/option updated",
+      "detail": "Medium / Navy title: Medium / SAND → Medium / Navy"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248743650",
+      "kind": "Size/option updated",
+      "detail": "Medium / Navy options: ['Medium', 'SAND'] → ['Medium', 'Navy']"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248776418",
+      "kind": "Size/option updated",
+      "detail": "Large / Navy title: Large / SAND → Large / Navy"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248776418",
+      "kind": "Size/option updated",
+      "detail": "Large / Navy options: ['Large', 'SAND'] → ['Large', 'Navy']"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248809186",
+      "kind": "Size/option updated",
+      "detail": "XL / Navy title: XL / SAND → XL / Navy"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248809186",
+      "kind": "Size/option updated",
+      "detail": "XL / Navy options: ['XL', 'SAND'] → ['XL', 'Navy']"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248841954",
+      "kind": "Size/option updated",
+      "detail": "XXL / Navy title: XXL / SAND → XXL / Navy"
+    },
+    {
+      "product_id": "15600674898146",
+      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/sleeveless-reversible-jacket-navy-khaki?variant=68345248841954",
+      "kind": "Size/option updated",
+      "detail": "XXL / Navy options: ['XXL', 'SAND'] → ['XXL', 'Navy']"
+    },
+    {
+      "product_id": "15632987226338",
+      "title": "FULL SLEEVE PARKA JACKET BEIGE",
+      "url": "https://charcoal.com.pk/products/full-sleeve-parka-jacket-beige",
+      "kind": "Product updated",
+      "detail": "title: FULL SLEEVE PARKA JACKET STONE → FULL SLEEVE PARKA JACKET BEIGE",
+      "field": "title",
+      "before": "FULL SLEEVE PARKA JACKET STONE",
+      "after": "FULL SLEEVE PARKA JACKET BEIGE"
+    },
+    {
+      "product_id": "15633074323682",
+      "title": "FULL SLEEVE QUILTED JACKET BLACK",
+      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-black-1?variant=68499952763106",
       "kind": "Back in stock",
-      "detail": "Large / Green"
-    },
-    {
-      "product_id": "15411093045474",
-      "title": "SMART FIT FULL SLEEVE ZIPPER POLO SHIRT GREEN",
-      "url": "https://charcoal.com.pk/products/zipper-polo-shirt-green-1?variant=67665933959394",
-      "kind": "Sold out",
-      "detail": "Medium / Green"
-    },
-    {
-      "product_id": "15524368482530",
-      "title": "SUEDE COLLAR JACKET BEIGE",
-      "url": "https://charcoal.com.pk/products/suede-collar-jacket-beige?variant=68114615304418",
-      "kind": "Sold out",
-      "detail": "XL / Beige"
-    },
-    {
-      "product_id": "15609954074850",
-      "title": "FULL SLEEVE ZIPPER SUEDE JACKET NAVY",
-      "url": "https://charcoal.com.pk/products/full-sleeve-zipper-suede-jacket-navy?variant=68391242694882",
-      "kind": "Sold out",
-      "detail": "XL / SAND"
-    },
-    {
-      "product_id": "15616476872930",
-      "title": "SMART FIT SLEEVELESS REVERSIBLE ASTONMARTIN JACKET BLACK WITH GREY",
-      "url": "https://charcoal.com.pk/products/smart-fit-sleeveless-reversible-astonmartin-jacket-black-with-grey?variant=68431337685218",
-      "kind": "Sold out",
       "detail": "XL / Black"
     },
     {
-      "product_id": "15622675136738",
-      "title": "FULL SLEEVE QUILTED JACKET BEIGE",
-      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-beige?variant=68455394869474",
+      "product_id": "15633094738146",
+      "title": "FULL SLEEVE QUILTED JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-nvy?variant=68499992608994",
       "kind": "Back in stock",
-      "detail": "Small / Beige"
+      "detail": "Small / SAND"
     },
     {
-      "product_id": "15622675136738",
-      "title": "FULL SLEEVE QUILTED JACKET BEIGE",
-      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-beige?variant=68455394902242",
-      "kind": "Back in stock",
-      "detail": "Medium / Beige"
-    },
-    {
-      "product_id": "15622675136738",
-      "title": "FULL SLEEVE QUILTED JACKET BEIGE",
-      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-beige?variant=68455394935010",
-      "kind": "Back in stock",
-      "detail": "Large / Beige"
-    },
-    {
-      "product_id": "15622675136738",
-      "title": "FULL SLEEVE QUILTED JACKET BEIGE",
-      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-beige?variant=68455395000546",
-      "kind": "Back in stock",
-      "detail": "XXL / Beige"
-    },
-    {
-      "product_id": "15622681886946",
-      "title": "FULL SLEEVE QUILTED JACKET OLIVE",
-      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-olive?variant=68455405322466",
-      "kind": "Size/option updated",
-      "detail": "XL / OLIVE sku: 26JKT18-0LR-OLV → 26JKT18-0XL-OLV"
-    },
-    {
-      "product_id": "15649205911778",
-      "title": "DOUBLE-BREASTED BLAZER BLACK",
-      "url": "https://charcoal.com.pk/products/double-breasted-blazer-black?variant=68587709923554",
+      "product_id": "15633094738146",
+      "title": "FULL SLEEVE QUILTED JACKET NAVY",
+      "url": "https://charcoal.com.pk/products/full-sleeve-quilted-jacket-nvy?variant=68499992740066",
       "kind": "Sold out",
-      "detail": "48 / Black"
+      "detail": "XXL / SAND"
     },
     {
-      "product_id": "15649205911778",
-      "title": "DOUBLE-BREASTED BLAZER BLACK",
-      "url": "https://charcoal.com.pk/products/double-breasted-blazer-black?variant=68587709956322",
-      "kind": "Back in stock",
-      "detail": "50 / Black"
-    },
-    {
-      "product_id": "15649630159074",
-      "title": "FULL SLEEVE PUFFER JACKET MAROON",
-      "url": "https://charcoal.com.pk/products/full-sleeve-puffer-jacket-maroon?variant=68590685323490",
-      "kind": "Back in stock",
-      "detail": "Large / MAROON"
-    },
-    {
-      "product_id": "15666795118818",
-      "title": "RELAXED FIT SHIRT BEIGE",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-shirt-beige",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05221.webp?v=1797403065",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052211.webp?v=1797405313",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05223_dd2b4ff6-f6ae-44bb-9cec-bc2e76c2811a.webp?v=1797403065"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04124.webp?v=1797501506",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04130_29ad28b3-d9f2-4704-b636-6733066b6171.webp?v=1797501506",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04136_c7def959-8c6e-49d1-bf04-7fc67816c304.webp?v=1797501506",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04140.webp?v=1797501506",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05221.webp?v=1797403065",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052211.webp?v=1797405313",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05223_dd2b4ff6-f6ae-44bb-9cec-bc2e76c2811a.webp?v=1797403065"
-      ]
-    },
-    {
-      "product_id": "15666809340130",
-      "title": "RELAXED FIT SHIRT BLACK",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-shirt-black-1",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05235.webp?v=1797402273",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052355.webp?v=1797405390",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05236.webp?v=1797402273"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04828_9928dd4f-ad57-4ba4-8b3a-60416e0eb197.webp?v=1797501463",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04837.webp?v=1797501463",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04840_67a1be36-0d8e-4335-afe2-e60d6a7fb047.webp?v=1797501463",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04851_5c8be018-1196-4440-aa58-a02a82228353.webp?v=1797501463",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05235.webp?v=1797402273",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052355.webp?v=1797405390",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05236.webp?v=1797402273"
-      ]
-    },
-    {
-      "product_id": "15666818318562",
-      "title": "RELAXED FIT SHIRT KHAKI",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-shirt-khaki",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052244.webp?v=1797405357",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05224_2d195f2c-d1ef-4480-9475-94e5c34904c5.webp?v=1797402850",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05232_88d01380-5d9d-4b31-823a-37f193291f56.webp?v=1797402850"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04199_1865705d-848e-4b59-ad97-23d85e569053.webp?v=1797501408",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04203.webp?v=1797501408",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04211.webp?v=1797501408",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC04221.webp?v=1797501408",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC052244.webp?v=1797405357",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05224_2d195f2c-d1ef-4480-9475-94e5c34904c5.webp?v=1797402850",
-        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC05232_88d01380-5d9d-4b31-823a-37f193291f56.webp?v=1797402850"
-      ]
-    },
-    {
-      "product_id": "15671620665570",
-      "title": "WOOL JACKET REGULAR FIT GREY OLIVE",
-      "url": "https://charcoal.com.pk/products/wool-jacket-regular-fit-grey-olive",
-      "kind": "New product",
-      "detail": "Price: PKR 11,995.00; available sizes/options: Small / OLIVE GREY, Medium / OLIVE GREY, Large / OLIVE GREY, XL / OLIVE GREY, XXL / OLIVE GREY"
-    },
-    {
-      "product_id": "15671911940322",
-      "title": "SMART SHIRT BEIGE",
-      "url": "https://charcoal.com.pk/products/smart-shirt-beige-10",
-      "kind": "New product",
-      "detail": "Price: PKR 6,995.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671918166242",
-      "title": "SMART SHIRT BROWN",
-      "url": "https://charcoal.com.pk/products/smart-shirt-brown-10",
-      "kind": "New product",
-      "detail": "Price: PKR 6,995.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671928029410",
-      "title": "SMART SHIRT BLACK",
-      "url": "https://charcoal.com.pk/products/smart-shirt-black-16",
-      "kind": "New product",
-      "detail": "Price: PKR 6,995.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671935271138",
-      "title": "SMART SHIRT NAVY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-navy-23",
-      "kind": "New product",
-      "detail": "Price: PKR 6,995.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671957029090",
-      "title": "SMART SHIRT NAVY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-navycopy",
-      "kind": "New product",
-      "detail": "Price: PKR 5,995.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671964598498",
-      "title": "SMART SHIRT GREY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-grey-12",
-      "kind": "New product",
-      "detail": "Price: PKR 5,495.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15671980163298",
-      "title": "SMART SHIRT NAVY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-navy-24",
-      "kind": "New product",
-      "detail": "Price: PKR 5,495.00; available sizes/options: None"
-    },
-    {
-      "product_id": "15672036786402",
-      "title": "SMART SHIRT GREY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-grey-13",
-      "kind": "New product",
-      "detail": "Price: PKR 6,295.00; available sizes/options: Small / Grey, Medium / Grey, Large / Grey, XL / Grey, XXL / Grey"
-    },
-    {
-      "product_id": "15672269537506",
-      "title": "WOOL JACKET REGULAR FIT KHAKI MAROON",
-      "url": "https://charcoal.com.pk/products/wool-jacket-regular-fit-khaki-maroon",
-      "kind": "New product",
-      "detail": "Price: PKR 11,995.00; available sizes/options: Small / KHAKI MAROON, Medium / KHAKI MAROON, Large / KHAKI MAROON, XL / KHAKI MAROON, XXL / KHAKI MAROON"
-    },
-    {
-      "product_id": "15672304763106",
-      "title": "WOOL JACKET REGULAR FIT OLIVE GREEN",
-      "url": "https://charcoal.com.pk/products/wool-jacket-regular-fit-olive-green",
-      "kind": "New product",
-      "detail": "Price: PKR 11,995.00; available sizes/options: Small / Green Olive, Medium / Green Olive, Large / Green Olive, XL / Green Olive"
-    },
-    {
-      "product_id": "15672319181026",
-      "title": "WOOL JACKET REGULAR FIT KHAKI CHECK",
-      "url": "https://charcoal.com.pk/products/wool-jacket-regular-fit-khaki-check",
-      "kind": "New product",
-      "detail": "Price: PKR 11,995.00; available sizes/options: Small / khaki, Medium / khaki, Large / khaki, XL / khaki, XXL / khaki"
-    },
-    {
-      "product_id": "8132147478754",
-      "title": "SKINNY LEG DENIM JEANS MID BLUE",
-      "url": "https://charcoal.com.pk/products/skinny-leg-denim-jeans-mid-blue-5?variant=44220664381666",
+      "product_id": "15649126383842",
+      "title": "Men's  Scarf",
+      "url": "https://charcoal.com.pk/products/mens-scarf-72?variant=68587443290338",
       "kind": "Sold out",
-      "detail": "38"
+      "detail": "Default Title"
     },
     {
-      "product_id": "8237617545442",
-      "title": "DRESS PANT BLUE GREY",
-      "url": "https://charcoal.com.pk/products/dress-pant-blue-grey?variant=44588936069346",
+      "product_id": "15649561706722",
+      "title": "CO-ORD SET JACKET CHARCOAL GREY",
+      "url": "https://charcoal.com.pk/products/co-ord-set-jacket-charcoal-grey?variant=68589865205986",
+      "kind": "Back in stock",
+      "detail": "Small / Charcoal Grey"
+    },
+    {
+      "product_id": "15652092739810",
+      "title": "OVERSIZE SCUBA KNITE HOODIE STONE",
+      "url": "https://charcoal.com.pk/products/oversize-scuba-knite-hoodie-stone?variant=68601728303330",
+      "kind": "Back in stock",
+      "detail": "Small / STONE"
+    },
+    {
+      "product_id": "15661501546722",
+      "title": "SINGLE BREASTED COAT DARK BLUE",
+      "url": "https://charcoal.com.pk/products/single-breasted-coat-dark-blue?variant=68663498113250",
+      "kind": "Back in stock",
+      "detail": "44 / DARK BLUE"
+    },
+    {
+      "product_id": "8291672785122",
+      "title": "SMART SHIRT CORAL",
+      "url": "https://charcoal.com.pk/products/smart-shirt-coral?variant=46424118198498",
       "kind": "Sold out",
-      "detail": "32"
+      "detail": "Large"
     },
     {
-      "product_id": "8292512956642",
-      "title": "CASUAL SHIRT NAVY MAROON CHECK",
-      "url": "https://charcoal.com.pk/products/casual-shirt-navy-maroon?variant=44796922167522",
+      "product_id": "8292512202978",
+      "title": "CASUAL SHIRT NAVY RUST CHECK",
+      "url": "https://charcoal.com.pk/products/casual-shirt-navy-rust-check-1?variant=44796920791266",
       "kind": "Sold out",
       "detail": "XL"
     },
     {
-      "product_id": "8326868730082",
-      "title": "JEAN SLIM FIT MID BLUE",
-      "url": "https://charcoal.com.pk/products/jean-slim-fit-mid-blue-3?variant=44904206893282",
-      "kind": "Sold out",
-      "detail": "32"
-    },
-    {
-      "product_id": "8329009955042",
-      "title": "CASUAL SHIRT BLUE PRINTED",
-      "url": "https://charcoal.com.pk/products/casual-shirt-blue-printed?variant=44910166737122",
+      "product_id": "8302700626146",
+      "title": "CASUAL SHIRT MAROON CHECK",
+      "url": "https://charcoal.com.pk/products/casual-shirt-maroon-check-6?variant=44834684469474",
       "kind": "Sold out",
       "detail": "XL"
+    },
+    {
+      "product_id": "8356973609186",
+      "title": "JEAN STRAIGHT FIT INDIGO TINT",
+      "url": "https://charcoal.com.pk/products/jean-straight-fit-indigo-tint-1?variant=45007627616482",
+      "kind": "Sold out",
+      "detail": "30"
+    },
+    {
+      "product_id": "8553116369122",
+      "title": "DRESS  PANT BROWN",
+      "url": "https://charcoal.com.pk/products/dress-pant-brown?variant=45453430259938",
+      "kind": "Sold out",
+      "detail": "34"
+    },
+    {
+      "product_id": "8568192762082",
+      "title": "SLIM LEG JEANS DARK BLUE TINT",
+      "url": "https://charcoal.com.pk/products/jean-slim-fit-dark-blue-tint?variant=45490658967778",
+      "kind": "Sold out",
+      "detail": "32"
     },
     {
       "product_id": "8568207147234",
       "title": "SLIM LEG JEANS MID BLUE",
       "url": "https://charcoal.com.pk/products/jean-slim-fit-mid-blue-4?variant=45490720506082",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "32"
     },
     {
-      "product_id": "8568293359842",
-      "title": "JEAN SKINNY FIT DARK BLUE",
-      "url": "https://charcoal.com.pk/products/jean-skinny-fit-dark-blue?variant=45491016138978",
+      "product_id": "8568224219362",
+      "title": "SLIM LEG JEANS DARK BLUE",
+      "url": "https://charcoal.com.pk/products/jean-slim-fit-dark-blue-10?variant=45490788925666",
       "kind": "Sold out",
-      "detail": "30"
+      "detail": "38"
     },
     {
-      "product_id": "8568293359842",
-      "title": "JEAN SKINNY FIT DARK BLUE",
-      "url": "https://charcoal.com.pk/products/jean-skinny-fit-dark-blue?variant=45491016171746",
-      "kind": "Back in stock",
+      "product_id": "8568270422242",
+      "title": "SKINNY LEG JEANS MID BLUE",
+      "url": "https://charcoal.com.pk/products/jean-skinny-fit-mid-blue?variant=45490956697826",
+      "kind": "Sold out",
       "detail": "32"
     },
     {
-      "product_id": "8588162892002",
-      "title": "BLENDED WAISTCOAT - SIGNATURE COLLECTION  INDIGO BLUE",
-      "url": "https://charcoal.com.pk/products/blended-waistcoat-signature-collection-dark-blue?variant=46419397574882",
+      "product_id": "8568270422242",
+      "title": "SKINNY LEG JEANS MID BLUE",
+      "url": "https://charcoal.com.pk/products/jean-skinny-fit-mid-blue?variant=45490956796130",
       "kind": "Sold out",
-      "detail": "Large"
-    },
-    {
-      "product_id": "8603531772130",
-      "title": "EMBROIDERED WASH & WEAR - PREMIUM COLLECTION TEAL BLUE",
-      "url": "https://charcoal.com.pk/products/shalwar-kameez-teal-blue?variant=46419451805922",
-      "kind": "Sold out",
-      "detail": "Small"
-    },
-    {
-      "product_id": "8622637220066",
-      "title": "CASUAL SHIRT WHITE PRINTED",
-      "url": "https://charcoal.com.pk/products/casual-shirt-white-printed-4?variant=46421294842082",
-      "kind": "Sold out",
-      "detail": "Small"
-    },
-    {
-      "product_id": "8622637220066",
-      "title": "CASUAL SHIRT WHITE PRINTED",
-      "url": "https://charcoal.com.pk/products/casual-shirt-white-printed-4?variant=46421294907618",
-      "kind": "Back in stock",
-      "detail": "Large"
-    },
-    {
-      "product_id": "8631923343586",
-      "title": "CASUAL PANT CROSS POCKET OLIVE",
-      "url": "https://charcoal.com.pk/products/casual-pant-cross-pocket-olive-12?variant=45669376491746",
-      "kind": "Sold out",
-      "detail": "30"
-    },
-    {
-      "product_id": "8664119247074",
-      "title": "SMART SHIRT PINK",
-      "url": "https://charcoal.com.pk/products/smart-shirt-pink-3?variant=46424100176098",
-      "kind": "Back in stock",
-      "detail": "Large"
-    },
-    {
-      "product_id": "8668943614178",
-      "title": "DRESS PANT SLIM FIT BROWN",
-      "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-brown?variant=45783538565346",
-      "kind": "Back in stock",
-      "detail": "32"
+      "detail": "38"
     },
     {
       "product_id": "8671635308770",
       "title": "SEMI FORMAL SHIRT BLACK WHTE CHECK",
-      "url": "https://charcoal.com.pk/products/semi-formal-shirt-black-whte-check?variant=46423737041122",
+      "url": "https://charcoal.com.pk/products/semi-formal-shirt-black-whte-check?variant=45793302216930",
       "kind": "Back in stock",
-      "detail": "Large"
+      "detail": "XXL"
+    },
+    {
+      "product_id": "8671636259042",
+      "title": "SEMI FORMAL SHIRT MAROON WHTE CHECK",
+      "url": "https://charcoal.com.pk/products/semi-formal-shirt-maroon-whte-check?variant=45793306050786",
+      "kind": "Back in stock",
+      "detail": "XXL"
     },
     {
       "product_id": "8671642550498",
       "title": "SMART SHIRT BLUE",
       "url": "https://charcoal.com.pk/products/smart-shirt-blue-12?variant=45793335181538",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "XL"
     },
     {
-      "product_id": "8672203407586",
-      "title": "CASUAL  PANT CROSS POCKET NAVY",
-      "url": "https://charcoal.com.pk/products/casula-pant-cross-pocket-navy-1?variant=45796035231970",
-      "kind": "Back in stock",
-      "detail": "36"
-    },
-    {
-      "product_id": "8729173098722",
-      "title": "DRESS PANT DARK GREY",
-      "url": "https://charcoal.com.pk/products/dress-pant-dark-grey-3?variant=46024812888290",
-      "kind": "Back in stock",
-      "detail": "30"
-    },
-    {
-      "product_id": "8729174081762",
-      "title": "DRESS PANT NAVY",
-      "url": "https://charcoal.com.pk/products/dress-pant-navy-1?variant=46024817279202",
-      "kind": "Back in stock",
-      "detail": "36"
-    },
-    {
-      "product_id": "8729185059042",
-      "title": "DRESS PANT DARK GREY",
-      "url": "https://charcoal.com.pk/products/dress-pant-dark-grey-4?variant=46024872853730",
-      "kind": "Back in stock",
-      "detail": "38"
-    },
-    {
-      "product_id": "8730972225762",
-      "title": "SEMI FORMAL SHIRT NAVY WHITE",
-      "url": "https://charcoal.com.pk/products/semi-formal-shirt-navy-whte-check?variant=46423737237730",
-      "kind": "Back in stock",
-      "detail": "Large"
-    },
-    {
-      "product_id": "8732234973410",
-      "title": "TEXTURED WOOL BLENDED WAISTCOAT - SIGNATURE COLLECTION  MAROON",
-      "url": "https://charcoal.com.pk/products/textured-wool-blended-waistcoat-signature-collection-maroon?variant=46419398426850",
+      "product_id": "8680086536418",
+      "title": "CASUAL SHIRT SKY BLUE",
+      "url": "https://charcoal.com.pk/products/casual-shirt-sky-blue-17?variant=45828730683618",
       "kind": "Sold out",
-      "detail": "Medium"
+      "detail": "MEDIUM"
     },
     {
-      "product_id": "8744504066274",
-      "title": "CREW NECK SWEAT SHIRT MAROON",
-      "url": "https://charcoal.com.pk/products/sweat-shirt-maroon?variant=46088715567330",
-      "kind": "Back in stock",
+      "product_id": "8729173590242",
+      "title": "DRESS PANT DARK OLIVE",
+      "url": "https://charcoal.com.pk/products/dress-pant-dark-olive?variant=46024815673570",
+      "kind": "Sold out",
+      "detail": "34"
+    },
+    {
+      "product_id": "8742163841250",
+      "title": "TEXTURED BLENDED WASH & WEAR - SIGNATURE COLLECTION DARK MAROON",
+      "url": "https://charcoal.com.pk/products/textured-blended-wash-wear-signature-collection-dark-maroon?variant=46419453214946",
+      "kind": "Sold out",
+      "detail": "Small"
+    },
+    {
+      "product_id": "8749761134818",
+      "title": "SWEATER V NECK LIGHT BROWN",
+      "url": "https://charcoal.com.pk/products/sweater-v-neck-light-brown?variant=46113755726050",
+      "kind": "Sold out",
+      "detail": "XL"
+    },
+    {
+      "product_id": "8749772013794",
+      "title": "SWEATER WITH COLLAR NAVY",
+      "url": "https://charcoal.com.pk/products/sweater-with-collar-navy?variant=46113835253986",
+      "kind": "Sold out",
+      "detail": "XL"
+    },
+    {
+      "product_id": "8756135985378",
+      "title": "CASUAL SHIRT SKY BLUE",
+      "url": "https://charcoal.com.pk/products/casual-shirt-sky-blue-18?variant=46141763649762",
+      "kind": "Sold out",
       "detail": "XXL"
     },
     {
-      "product_id": "8749771194594",
-      "title": "SWEATER WITH COLLAR DARK NAVY",
-      "url": "https://charcoal.com.pk/products/sweater-with-collar-dark-navy?variant=46113832861922",
+      "product_id": "8756910686434",
+      "title": "DOBBY LOOSE FIT CASUAL PANT STONE",
+      "url": "https://charcoal.com.pk/products/casual-pant-cross-pocket-stone-2?variant=46145003127010",
       "kind": "Sold out",
-      "detail": "XL"
-    },
-    {
-      "product_id": "8752871244002",
-      "title": "SLEEVELESS BUTTON FRONT SWEATER GREY",
-      "url": "https://charcoal.com.pk/products/sleeveless-button-front-sweater-grey?variant=46427369504994",
-      "kind": "Back in stock",
-      "detail": "Small"
-    },
-    {
-      "product_id": "8752873603298",
-      "title": "SWEATER CREW NECKLINE BROWN",
-      "url": "https://charcoal.com.pk/products/sweater-crew-neckline-brown?variant=46427369734370",
-      "kind": "Back in stock",
-      "detail": "Small"
-    },
-    {
-      "product_id": "8756822966498",
-      "title": "CASUAL SHIRT WHITE BLUE",
-      "url": "https://charcoal.com.pk/products/casual-shirt-white-blue-1?variant=46421279047906",
-      "kind": "Sold out",
-      "detail": "Small"
+      "detail": "34"
     },
     {
       "product_id": "8758594535650",
       "title": "SWEATER V NECK SLEEVELESS DULL MAROON",
       "url": "https://charcoal.com.pk/products/sweater-v-neck-sleeveless-dull-maroon?variant=46427371962594",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "Large"
     },
     {
-      "product_id": "8762507165922",
-      "title": "CASUAL SHIRT BROWN CHECK",
-      "url": "https://charcoal.com.pk/products/casual-shirt-brown-check-5?variant=46167008248034",
+      "product_id": "8772722917602",
+      "title": "STRAIGHT FIT JEAN DARK  BLUE",
+      "url": "https://charcoal.com.pk/products/jeans-straight-fit-dark-blue-2?variant=46199044341986",
       "kind": "Sold out",
-      "detail": "XL"
-    },
-    {
-      "product_id": "8773286559970",
-      "title": "MEN'S HOODED DUFFLE COAT BROWN",
-      "url": "https://charcoal.com.pk/products/mens-hooded-duffle-coat-brown?variant=46427166834914",
-      "kind": "Back in stock",
-      "detail": "Small"
-    },
-    {
-      "product_id": "8779372953826",
-      "title": "CASUAL COAT BLUE",
-      "url": "https://charcoal.com.pk/products/casual-coat-blue-1?variant=46215583826146",
-      "kind": "Back in stock",
-      "detail": "46"
-    },
-    {
-      "product_id": "8784204890338",
-      "title": "SMART FIT JOGGER TROUSER OLIVE",
-      "url": "https://charcoal.com.pk/products/smart-fit-jogger-trouser-olive?variant=46236748316898",
-      "kind": "Back in stock",
       "detail": "30"
+    },
+    {
+      "product_id": "8774313279714",
+      "title": "SLIM FIT WAFFLE JOGGER TROUSER OLIVE",
+      "url": "https://charcoal.com.pk/products/casual-trouser-black-olive?variant=46421317353698",
+      "kind": "Sold out",
+      "detail": "Medium"
+    },
+    {
+      "product_id": "8785170661602",
+      "title": "SMART SHIRT MUSTARD",
+      "url": "https://charcoal.com.pk/products/smart-shirt-mustard-2?variant=46238614618338",
+      "kind": "Back in stock",
+      "detail": "XL"
     },
     {
       "product_id": "8796402090210",
       "title": "SMART SHIRT GREY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-grey-9?variant=46269267017954",
+      "url": "https://charcoal.com.pk/products/smart-shirt-grey-9?variant=46269266985186",
       "kind": "Back in stock",
-      "detail": "XXL"
+      "detail": "XL"
     },
     {
       "product_id": "8801112555746",
       "title": "Premium Warmer  Trouser Black",
-      "url": "https://charcoal.com.pk/products/heattech-warmer-lower-black?variant=46281661448418",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-lower-black?variant=46281661481186",
       "kind": "Sold out",
-      "detail": "Small"
+      "detail": "Medium"
+    },
+    {
+      "product_id": "8801140998370",
+      "title": "Premium Warmer  Trouser Heather Grey",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-lower-heather-grey?variant=46281691529442",
+      "kind": "Sold out",
+      "detail": "Medium"
+    },
+    {
+      "product_id": "8801140998370",
+      "title": "Premium Warmer  Trouser Heather Grey",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-lower-heather-grey?variant=46281691627746",
+      "kind": "Sold out",
+      "detail": "XXL"
     },
     {
       "product_id": "8801151189218",
       "title": "Premium Warmer Shirt Black",
-      "url": "https://charcoal.com.pk/products/heattech-warmer-upper-black?variant=46281710567650",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-upper-black?variant=46281710600418",
       "kind": "Sold out",
-      "detail": "Small"
+      "detail": "Medium"
     },
     {
-      "product_id": "8808546828514",
-      "title": "DRESS  PANT OFF WHITE",
-      "url": "https://charcoal.com.pk/products/dress-pant-off-white?variant=46301559718114",
-      "kind": "Back in stock",
-      "detail": "32"
-    },
-    {
-      "product_id": "8812453626082",
-      "title": "2 PIECE SUIT SLIM FIT DARK GREY",
-      "url": "https://charcoal.com.pk/products/2-piece-suit-dark-grey-3?variant=46313026126050",
-      "kind": "Back in stock",
-      "detail": "46"
-    },
-    {
-      "product_id": "8825138413794",
-      "title": "STRAIGHT FIT JEAN MID BLUE",
-      "url": "https://charcoal.com.pk/products/straight-fit-jean-mid-blue-1?variant=46349880066274",
+      "product_id": "8801157644514",
+      "title": "Premium Warmer Shirt Heather Grey",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-upper-heather-grey?variant=46281714401506",
       "kind": "Sold out",
-      "detail": "30"
+      "detail": "Medium"
     },
     {
-      "product_id": "8828257927394",
-      "title": "DRESS PANT SLIM FIT DARK GREY",
-      "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-dark-grey?variant=46359331569890",
-      "kind": "Back in stock",
-      "detail": "30"
+      "product_id": "8801157644514",
+      "title": "Premium Warmer Shirt Heather Grey",
+      "url": "https://charcoal.com.pk/products/heattech-warmer-upper-heather-grey?variant=46281714467042",
+      "kind": "Sold out",
+      "detail": "XL"
     },
     {
       "product_id": "8828263661794",
       "title": "DRESS PANT SLIM FIT BLACK SELF",
       "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-black-self-2?variant=46359350903010",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "38"
     },
     {
-      "product_id": "8828263661794",
-      "title": "DRESS PANT SLIM FIT BLACK SELF",
-      "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-black-self-2?variant=46359350935778",
-      "kind": "Back in stock",
-      "detail": "40"
-    },
-    {
-      "product_id": "8828275294434",
-      "title": "DRESS PANT SLIM FIT CHARCOAL",
-      "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-charcoal?variant=46359366533346",
-      "kind": "Back in stock",
-      "detail": "40"
-    },
-    {
-      "product_id": "8828277817570",
-      "title": "DRESS PANT SLIM FIT GREY",
-      "url": "https://charcoal.com.pk/products/dress-pant-slim-fit-grey?variant=46359369810146",
-      "kind": "Back in stock",
-      "detail": "40"
-    },
-    {
-      "product_id": "8867166683362",
-      "title": "REGULAR COLLAR SHIRT BEIGE",
-      "url": "https://charcoal.com.pk/products/casual-shirt-beige-2?variant=46488194646242",
+      "product_id": "8847428124898",
+      "title": "BLENDED COTTON W/C - PREMIUM COLLECTION LIGHT GREEN",
+      "url": "https://charcoal.com.pk/products/blended-cotton-w-c-premium-collection-light-green?variant=46421358215394",
       "kind": "Sold out",
-      "detail": "XL"
-    },
-    {
-      "product_id": "8869375738082",
-      "title": "TWILL SMART FIT PANT KHAKI",
-      "url": "https://charcoal.com.pk/products/twill-smart-fit-pant-khaki?variant=46495755927778",
-      "kind": "Back in stock",
-      "detail": "36"
-    },
-    {
-      "product_id": "8883389399266",
-      "title": "SEMI FORMAL SHIRT GREY",
-      "url": "https://charcoal.com.pk/products/semi-formal-shirt-grey-5?variant=46545299243234",
-      "kind": "Back in stock",
       "detail": "Small"
     },
     {
-      "product_id": "8891601027298",
-      "title": "TWILL REGULAR TAPERED FIT PANT NAVY",
-      "url": "https://charcoal.com.pk/products/casual-pant-regular-fit-navy?variant=46568861794530",
-      "kind": "Back in stock",
-      "detail": "38"
-    },
-    {
-      "product_id": "8933677596898",
-      "title": "FORMAL SOCKS",
-      "url": "https://charcoal.com.pk/products/formal-socks-31?variant=46720280920290",
+      "product_id": "8859141865698",
+      "title": "CASUAL TROUSER REGULAR FIT CHARCOAL",
+      "url": "https://charcoal.com.pk/products/casual-trouser-regular-fit-charcoal?variant=46457472680162",
       "kind": "Sold out",
-      "detail": "Default Title"
+      "detail": "34"
     },
     {
-      "product_id": "8959341428962",
-      "title": "EXECUTIVE STRIPED POLO LIGHT AQUA BLUE",
-      "url": "https://charcoal.com.pk/products/executive-striped-polo-light-aqua-blue?variant=46813305831650",
+      "product_id": "8876213436642",
+      "title": "STRAIGHT FIT JEAN LIGHT BLUE",
+      "url": "https://charcoal.com.pk/products/straight-fit-jean-light-blue-2?variant=46516162396386",
       "kind": "Back in stock",
-      "detail": "Large / Aqua blue"
+      "detail": "30"
     },
     {
       "product_id": "8962688745698",
       "title": "REGULAR FIT FULLSLEEVE LONG JACKET BLACK",
       "url": "https://charcoal.com.pk/products/long-jacket-black?variant=46823559364834",
-      "kind": "Back in stock",
-      "detail": "XL / Black"
-    },
-    {
-      "product_id": "8971318460642",
-      "title": "SLIM FIT SLEEVELESS REVERSIBLE QUILTED JACKET KHAKI",
-      "url": "https://charcoal.com.pk/products/slim-fit-sleeveless-reversible-quilted-jacket-khaki?variant=46850881323234",
-      "kind": "Sold out",
-      "detail": "Large / khaki"
-    },
-    {
-      "product_id": "8993220985058",
-      "title": "Textured Casual Coat Black",
-      "url": "https://charcoal.com.pk/products/textured-casual-coat-black?variant=46921641951458",
-      "kind": "Back in stock",
-      "detail": "44 / Black"
-    },
-    {
-      "product_id": "9011169296610",
-      "title": "Men's Wool Scarf",
-      "url": "https://charcoal.com.pk/products/mens-wool-scarf-8?variant=46962215321826",
-      "kind": "Sold out",
-      "detail": "Default Title"
-    },
-    {
-      "product_id": "9018954023138",
-      "title": "FLEECE EMBROIDERED  COLLARED BLACK",
-      "url": "https://charcoal.com.pk/products/fleece-embroidered-collared-black?variant=46983154073826",
-      "kind": "Sold out",
-      "detail": "XXL / Black"
-    },
-    {
-      "product_id": "9020382380258",
-      "title": "KNITTED CASUAL SHIRT BEIGE",
-      "url": "https://charcoal.com.pk/products/knitted-casual-shirt-beige?variant=46988571508962",
-      "kind": "Back in stock",
-      "detail": "Medium / Beige"
-    },
-    {
-      "product_id": "9020401123554",
-      "title": "KNITTED CASUAL SHIRT OLIVE",
-      "url": "https://charcoal.com.pk/products/knitted-casual-shirt-olive?variant=46988624822498",
-      "kind": "Back in stock",
-      "detail": "XXL / OLIVE"
-    },
-    {
-      "product_id": "9020603662562",
-      "title": "WAFFLE STRIPED CASUAL SHIRT BLACK WHITE STRIPE",
-      "url": "https://charcoal.com.pk/products/waffle-striped-casual-shirt-black-white-stripe?variant=46988855509218",
       "kind": "Sold out",
       "detail": "XL / Black"
     },
     {
-      "product_id": "9027008135394",
-      "title": "Ribbed Knit Henley Sweater Black",
-      "url": "https://charcoal.com.pk/products/ribbed-knit-henley-sweater-black?variant=47011610788066",
+      "product_id": "8971319705826",
+      "title": "SLIM FIT SLEEVELESS REVERSIBLE QUILTED JACKET OLIVE",
+      "url": "https://charcoal.com.pk/products/slim-fit-sleeveless-reversible-quilted-jacket-olive?variant=46850883518690",
       "kind": "Sold out",
-      "detail": "Small / Black"
+      "detail": "Large / OLIVE"
     },
     {
-      "product_id": "9034881827042",
-      "title": "SLIM FIT CARGO TROUSER BLACK",
-      "url": "https://charcoal.com.pk/products/slim-fit-cargo-trouser-black-1?variant=47038614569186",
+      "product_id": "9026996469986",
+      "title": "Textured Knit Sleeveless Sweater Grey Melange",
+      "url": "https://charcoal.com.pk/products/textured-knit-sleeveless-sweater-grey-melange?variant=47011563340002",
       "kind": "Sold out",
-      "detail": "34 / Black"
-    },
-    {
-      "product_id": "9037504184546",
-      "title": "SMART FIT SLEEVELESS REVERSIBLE JACKET BEIGE GREY",
-      "url": "https://charcoal.com.pk/products/smart-fit-sleeveless-reversible-jacket-beige-grey?variant=47050001547490",
-      "kind": "Sold out",
-      "detail": "Large / Gray"
-    },
-    {
-      "product_id": "9037624606946",
-      "title": "WAFFLE KNIT CREW NECK SWEATSHIRT BLUE",
-      "url": "https://charcoal.com.pk/products/waffle-knit-crew-neck-sweatshirt-blue?variant=47050546807010",
-      "kind": "Sold out",
-      "detail": "XXL / Blue"
-    },
-    {
-      "product_id": "9041233510626",
-      "title": "CASUAL PANT SLIM FIT BLACK",
-      "url": "https://charcoal.com.pk/products/casual-pant-slim-fit-black-1?variant=47140525637858",
-      "kind": "Back in stock",
-      "detail": "36"
+      "detail": "Medium / light grey"
     },
     {
       "product_id": "9041234755810",
       "title": "CASUAL PANT SLIM FIT WHITE",
       "url": "https://charcoal.com.pk/products/casual-pant-slim-fit-white?variant=47140530979042",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "34 / White"
     },
     {
-      "product_id": "9049755812066",
-      "title": "REGULAR FIT FULLSLEEVE PUFFER JACKET BLACK",
-      "url": "https://charcoal.com.pk/products/regular-fit-fullsleeve-puffer-jacket-black?variant=47182121959650",
-      "kind": "Back in stock",
-      "detail": "Small / Black"
-    },
-    {
-      "product_id": "9055522980066",
-      "title": "PULLOVER GRAPHIC HOODIE BLACK",
-      "url": "https://charcoal.com.pk/products/pullover-graphic-hoodie-black?variant=47205883609314",
+      "product_id": "9041234755810",
+      "title": "CASUAL PANT SLIM FIT WHITE",
+      "url": "https://charcoal.com.pk/products/casual-pant-slim-fit-white?variant=47140531011810",
       "kind": "Sold out",
-      "detail": "Large"
+      "detail": "36 / White"
     },
     {
-      "product_id": "9055530451170",
-      "title": "PULLOVER CLASSIC HOODIE KHAKI",
-      "url": "https://charcoal.com.pk/products/hoodie-khaki?variant=47205944131810",
+      "product_id": "9043327025378",
+      "title": "DOUBLE BREASTED PEACOAT OLIVE",
+      "url": "https://charcoal.com.pk/products/double-breasted-peacoat-olive?variant=47152280928482",
       "kind": "Sold out",
-      "detail": "Large / khaki"
+      "detail": "Small"
     },
     {
-      "product_id": "9062065078498",
-      "title": "SEERSUCKER STRIPED CASUAL SHIRT BLACK WHITE",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-casual-shirt-off-white-check-copy?variant=47240579317986",
+      "product_id": "9070493892834",
+      "title": "SMART FIT CASUAL PANT BLACK",
+      "url": "https://charcoal.com.pk/products/smart-fit-casual-pant-black?variant=47279013396706",
       "kind": "Sold out",
-      "detail": "XL / Black"
+      "detail": "38 / Black"
     },
     {
-      "product_id": "9062488441058",
-      "title": "Men’s Stand-Collar Long Coat Charcoal",
-      "url": "https://charcoal.com.pk/products/men-s-stand-collar-long-coat-charcoal?variant=47243962253538",
+      "product_id": "9073028268258",
+      "title": "YARN-DYED SWEATSHIRT HEATHER GREY NAVY STRIPED",
+      "url": "https://charcoal.com.pk/products/yarn-dyed-sweatshirt-heather-grey-navy-striped?variant=47291723677922",
       "kind": "Sold out",
-      "detail": "Small / charcoal"
-    },
-    {
-      "product_id": "9067908956386",
-      "title": "TERRY TWILL SMART FIT  CASUAL PANT BEIGE",
-      "url": "https://charcoal.com.pk/products/terry-twill-smart-fit-casual-pant-beige?variant=47268664049890",
-      "kind": "Sold out",
-      "detail": "32 / Beige"
-    },
-    {
-      "product_id": "9070492549346",
-      "title": "DOBBY SMART FIT  CASUAL PANT NAVY",
-      "url": "https://charcoal.com.pk/products/dobby-smart-fit-casual-pant-navy-1?variant=47279004057826",
-      "kind": "Sold out",
-      "detail": "30 / Navy"
-    },
-    {
-      "product_id": "9070492549346",
-      "title": "DOBBY SMART FIT  CASUAL PANT NAVY",
-      "url": "https://charcoal.com.pk/products/dobby-smart-fit-casual-pant-navy-1?variant=47279006580962",
-      "kind": "Back in stock",
-      "detail": "34 / Navy"
-    },
-    {
-      "product_id": "9084585214178",
-      "title": "Sweater full zip Grey",
-      "url": "https://charcoal.com.pk/products/sweater-full-zip-grey?variant=47345684316386",
-      "kind": "Sold out",
-      "detail": "Medium / Grey"
-    },
-    {
-      "product_id": "9156287037666",
-      "title": "CASUAL TROUSER LOOSE FIT BLACK",
-      "url": "https://charcoal.com.pk/products/casual-trouser-loose-fit-black?variant=47639448092898",
-      "kind": "Sold out",
-      "detail": "30 / Black"
+      "detail": "Large / OFF White"
     },
     {
       "product_id": "9164828082402",
       "title": "CASUAL COAT BLACK",
       "url": "https://charcoal.com.pk/products/casual-coat-black-17?variant=47673051775202",
-      "kind": "Back in stock",
+      "kind": "Sold out",
       "detail": "46 / Black"
     },
     {
       "product_id": "9164842991842",
       "title": "CASUAL COAT NAVY",
+      "url": "https://charcoal.com.pk/products/casual-coat-navy-20?variant=47673083953378",
+      "kind": "Back in stock",
+      "detail": "46 / Navy"
+    },
+    {
+      "product_id": "9164842991842",
+      "title": "CASUAL COAT NAVY",
+      "url": "https://charcoal.com.pk/products/casual-coat-navy-20?variant=47673093652706",
+      "kind": "Back in stock",
+      "detail": "48 / Navy"
+    },
+    {
+      "product_id": "9164842991842",
+      "title": "CASUAL COAT NAVY",
+      "url": "https://charcoal.com.pk/products/casual-coat-navy-20?variant=47673093685474",
+      "kind": "Back in stock",
+      "detail": "50 / Navy"
+    },
+    {
+      "product_id": "9164842991842",
+      "title": "CASUAL COAT NAVY",
       "url": "https://charcoal.com.pk/products/casual-coat-navy-20?variant=47673093718242",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "52 / Navy"
     },
     {
-      "product_id": "9191059063010",
-      "title": "RELAXED FIT BUTTON DOWN  CASUAL SHIRT WHITE",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-button-down-casual-shirt-white?variant=47776575095010",
-      "kind": "Sold out",
-      "detail": "XL / White"
+      "product_id": "9164842991842",
+      "title": "CASUAL COAT NAVY",
+      "url": "https://charcoal.com.pk/products/casual-coat-navy-20?variant=47673093751010",
+      "kind": "Back in stock",
+      "detail": "54 / Navy"
     },
     {
-      "product_id": "9191082197218",
-      "title": "SMART FIT CASUAL SHIRT NAVY CHECK",
-      "url": "https://charcoal.com.pk/products/smart-fit-casual-shirt-navy-check-1?variant=47776690798818",
+      "product_id": "9197293175010",
+      "title": "SMART FIT CASUAL PANT NAVY",
+      "url": "https://charcoal.com.pk/products/smart-fit-casual-pant-charcoal-melang?variant=47798852157666",
       "kind": "Sold out",
-      "detail": "XL / Navy"
-    },
-    {
-      "product_id": "9191089340642",
-      "title": "RELAXED FIT CASUAL SHIRT NAVY",
-      "url": "https://charcoal.com.pk/products/relaxed-fit-casual-shirt-navy?variant=47776729891042",
-      "kind": "Sold out",
-      "detail": "XXL / Navy"
-    },
-    {
-      "product_id": "9191148159202",
-      "title": "CASUAL TROUSER CROSS POCKET OATMEAL",
-      "url": "https://charcoal.com.pk/products/casual-trouser-cross-pocket-oatmeal?variant=47777017102562",
-      "kind": "Sold out",
-      "detail": "32 / OATMEAL"
+      "detail": "38 / SAND"
     },
     {
       "product_id": "9202494734562",
       "title": "CLASSIC REGULAR COLLAR SMART SHIRT OFF WHITE",
-      "url": "https://charcoal.com.pk/products/smart-shirt-white-32?variant=47821978861794",
-      "kind": "Back in stock",
-      "detail": "XXL / White"
-    },
-    {
-      "product_id": "9202495553762",
-      "title": "CLASSIC REGULAR COLLAR SMART SHIRT SKY",
-      "url": "https://charcoal.com.pk/products/smart-shirt-sky-blue-14?variant=47821982007522",
-      "kind": "Back in stock",
-      "detail": "XXL / SKY BLUE"
-    },
-    {
-      "product_id": "9204038729954",
-      "title": "SMART FIT CLASSIC PREMIUM STRIPED POLO SHIRT LIGHT OLIVE",
-      "url": "https://charcoal.com.pk/products/polo-shirt-smart-fit-light-olive-1?variant=47827198738658",
-      "kind": "Back in stock",
-      "detail": "Large / LIGHT OLIVE"
-    },
-    {
-      "product_id": "9228983075042",
-      "title": "FORMAL SOCKS",
-      "url": "https://charcoal.com.pk/products/formal-socks-101?variant=47907174056162",
+      "url": "https://charcoal.com.pk/products/smart-shirt-white-32?variant=47821978796258",
       "kind": "Sold out",
-      "detail": "Default Title"
+      "detail": "Large / White"
     },
     {
-      "product_id": "9272931418338",
-      "title": "SMART FIT CLASSIC PREMIUM  POLO SHIRT GREEN",
-      "url": "https://charcoal.com.pk/products/smart-fit-classic-premium-polo-shirt-green?variant=48066857205986",
-      "kind": "Back in stock",
-      "detail": "Large / Green"
+      "product_id": "9278361927906",
+      "title": "REGULAR FIT SHORTS WITH ELASTICATED WAISTBAND RUST",
+      "url": "https://charcoal.com.pk/products/regular-fit-shorts-with-elasticated-waistband-rest?variant=48085718401250",
+      "kind": "Sold out",
+      "detail": "XXL / RUST"
     }
   ]
 }
