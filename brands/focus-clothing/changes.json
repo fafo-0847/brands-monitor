@@ -1,106 +1,115 @@
 {
-  "checked_at": "2026-12-18T11:48:30.497762+00:00",
+  "checked_at": "2026-12-19T00:39:50.685124+00:00",
   "baseline_created": false,
-  "product_count": 487,
-  "change_count": 16,
+  "product_count": 493,
+  "change_count": 37,
   "changes": [
     {
+      "product_id": "15267639099610",
+      "title": "Sage Green Tailored Track Pants",
+      "url": "https://focusclothing.pk/products/mens-skin-center-seam-track-pants?variant=67525125210330",
+      "kind": "Sold out",
+      "detail": "skin / XL"
+    },
+    {
       "product_id": "15281069850842",
-      "title": "Heather Grey Hoodie",
+      "title": "Essential Heather Grey Hoodie",
       "url": "https://focusclothing.pk/products/men-s-heather-grey-pullover-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_0ef937e1-c8f2-4163-be43-ead17f21341e.jpg?v=1792653067",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_d260199a-8a93-4c32-9eb8-cd4c63175527.jpg?v=1792653067",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/03_4c8cf1f8-0863-4d3b-bdf9-d7a413f53456.jpg?v=1792653067"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_ac4f4cc8-61d7-4bbe-821a-a0ed968ad782.jpg?v=1797589786",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0002_13c4aa6f-18e5-41ca-91e8-8ff6fdbc6f79.jpg?v=1797589785",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0003_1bf379b5-ff61-4c27-820b-30a6d04bd7ee.jpg?v=1797589785",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_e78de682-d159-454d-9d2c-4b3c18ed5576.jpg?v=1797589785"
-      ]
+      "detail": "title: Heather Grey Hoodie → Essential Heather Grey Hoodie",
+      "field": "title",
+      "before": "Heather Grey Hoodie",
+      "after": "Essential Heather Grey Hoodie"
+    },
+    {
+      "product_id": "15284627800282",
+      "title": "Grey Essential Quarter Zip Upper",
+      "url": "https://focusclothing.pk/products/mens-quarter-zip-mock-neck-sweatshirt",
+      "kind": "Product updated",
+      "detail": "title: Grey Essential Quarter Zip → Grey Essential Quarter Zip Upper",
+      "field": "title",
+      "before": "Grey Essential Quarter Zip",
+      "after": "Grey Essential Quarter Zip Upper"
+    },
+    {
+      "product_id": "15284629176538",
+      "title": "Espresso Mock Neck Upper",
+      "url": "https://focusclothing.pk/products/mens-classic-quarter-zip-mock-neck-sweatshirt",
+      "kind": "Product updated",
+      "detail": "title: Espresso Mock Neck Sweater → Espresso Mock Neck Upper",
+      "field": "title",
+      "before": "Espresso Mock Neck Sweater",
+      "after": "Espresso Mock Neck Upper"
+    },
+    {
+      "product_id": "15284630225114",
+      "title": "Beige Mock Neck Upper",
+      "url": "https://focusclothing.pk/products/mens-classic-beige-half-zip-mock-neck-sweater",
+      "kind": "Product updated",
+      "detail": "title: Beige Mock Neck Sweater → Beige Mock Neck Upper",
+      "field": "title",
+      "before": "Beige Mock Neck Sweater",
+      "after": "Beige Mock Neck Upper"
+    },
+    {
+      "product_id": "15284630225114",
+      "title": "Beige Mock Neck Upper",
+      "url": "https://focusclothing.pk/products/mens-classic-beige-half-zip-mock-neck-sweater",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p>Elevate your casual wardrobe with this timeless beige half-zip mock neck sweater. Crafted for modern sophistication, it pairs effortlessly with dress trousers for polished office wear or jeans for relaxed weekend style. The classic half-zip design offers versatile layering options, while the mock neck provides subtle structure and warmth. Perfect for transitional seasons or layering year-round, this essential piece delivers premium comfort without compromise.</p>",
+      "after": "<p>Elevate your casual wardrobe with this timeless beige half-zip mock neck Upper</p>\n<p>. Crafted for modern sophistication, it pairs effortlessly with dress trousers for polished office wear or jeans for relaxed weekend style. The classic half-zip design offers versatile layering options, while the mock neck provides subtle structure and warmth. Perfect for transitional seasons or layering year-round, this essential piece delivers premium comfort without compromise.</p>"
+    },
+    {
+      "product_id": "15284916945114",
+      "title": "Black Mock Neck Upper",
+      "url": "https://focusclothing.pk/products/mens-classic-black-half-zip-mock-neck-sweater",
+      "kind": "Product updated",
+      "detail": "title: Black Mock Neck Sweater → Black Mock Neck Upper",
+      "field": "title",
+      "before": "Black Mock Neck Sweater",
+      "after": "Black Mock Neck Upper"
     },
     {
       "product_id": "15304572862682",
-      "title": "Unisex Navy Quater Zip Hoodie",
+      "title": "Navy Quater Zip Hoodie",
       "url": "https://focusclothing.pk/products/focus-unisex-navy-half-zip-pullover-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_9ec40612-a6d1-4366-bceb-f1fafe32ea70.jpg?v=1793965229",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_c0133b1b-c9bd-4b48-a75e-312f8fc69dd3.jpg?v=1793965231",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_87824e4c-03ac-4798-b1ef-65fa4e778688.jpg?v=1793965229",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/00_14aaf586-a91a-4583-9534-e25ae9c598d8.jpg?v=1793965230"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/00002_6b534927-9a9f-429d-b45f-aa3843bfc642.jpg?v=1797591468",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/00003_e4acb780-7c3e-4fde-9a4f-6ffa5dfcb17a.jpg?v=1797591468",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_ed4016d7-9fec-45e3-a82b-a1ec87be187f.jpg?v=1797591469",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_2f8eebf7-92ec-46de-a1be-6b9f918a5dbb.jpg?v=1797591468"
-      ]
+      "detail": "title: Unisex Navy Quater Zip Hoodie → Navy Quater Zip Hoodie",
+      "field": "title",
+      "before": "Unisex Navy Quater Zip Hoodie",
+      "after": "Navy Quater Zip Hoodie"
     },
     {
       "product_id": "15304582463706",
-      "title": "Unisex Stone Grey Quarter Zip Hoodie",
+      "title": "Stone Grey Quarter Zip Hoodie",
       "url": "https://focusclothing.pk/products/focus-unisex-stone-grey-half-zip-pullover-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_80dac6cb-c859-4e9d-b7f9-5fc67c085672.jpg?v=1794027999",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_8f51b67d-3d33-42e5-8b4e-a1333fea6d1b.jpg?v=1794027998",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_b3b304d7-56bf-47f3-9761-8d4913fe310e.jpg?v=1794027999",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_3b5a871a-d629-4f3f-b70b-a96c221c0458.jpg?v=1794027999"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0000.jpg?v=1797590614",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_2ae2a366-0b49-4a74-8246-8ba1aeaa92d8.jpg?v=1797590613",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_1d1eac29-eb19-4f64-9ef4-09a9f46de87c.jpg?v=1797590611",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_02543f92-131c-4997-ad37-48cc262af75e.jpg?v=1797590612"
-      ]
-    },
-    {
-      "product_id": "15304708358362",
-      "title": "Essential Black Hoodie",
-      "url": "https://focusclothing.pk/products/classic-fit-black-pullover-hoodie",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_6fe2acf0-c1a5-41c4-bc80-1553d2f95275.jpg?v=1793602854",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_e90c7861-2d55-4461-9536-4c969b7cd105.jpg?v=1793602854",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/03_d1a26294-9fef-4a3d-b310-bb0fbe04cfd5.jpg?v=1793602854"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0003_18385757-08b0-477a-a304-5ee5a09cffd4.jpg?v=1797588901",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_3f95550e-2160-4935-b49d-d98b9111fe36.jpg?v=1797588901",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_d6c83f77-546c-4b0d-9fe8-da6fdcf57893.jpg?v=1797588902",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_6b089f76-f3e9-442e-b340-413a64862d7f.jpg?v=1797588901"
-      ]
+      "detail": "title: Unisex Stone Grey Quarter Zip Hoodie → Stone Grey Quarter Zip Hoodie",
+      "field": "title",
+      "before": "Unisex Stone Grey Quarter Zip Hoodie",
+      "after": "Stone Grey Quarter Zip Hoodie"
     },
     {
       "product_id": "15314581389530",
-      "title": "Unisex Teal Hoodie",
+      "title": "Essential Teal Hoodie",
       "url": "https://focusclothing.pk/products/classic-blue-pullover-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_4b326747-41e8-4808-a76a-f1b4ed788392.jpg?v=1794056424",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_9072ce1c-fd0a-4b10-af47-ee723424e550.jpg?v=1794056423",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_bc03cf55-6550-4fec-a167-759adb5dd823.jpg?v=1794056424",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_21c78051-55f0-4dbe-a131-3f6e647ad25f.jpg?v=1794056423"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_6ef5396d-e1f2-440c-af9f-b3c3e73c0144.jpg?v=1797590869",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0003_c76c7ee6-bc34-4ca4-a8c4-13297c6be33b.jpg?v=1797590868",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_933e372f-9ba2-44a9-9051-140489cb29ff.jpg?v=1797590868",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_117b61a6-acdc-4e70-8893-273947934cc9.jpg?v=1797590867"
-      ]
+      "detail": "title: Unisex Teal Hoodie → Essential Teal Hoodie",
+      "field": "title",
+      "before": "Unisex Teal Hoodie",
+      "after": "Essential Teal Hoodie"
+    },
+    {
+      "product_id": "15328877805786",
+      "title": "Tan Fleece Hoodie",
+      "url": "https://focusclothing.pk/products/mens-tan-fleece-hoodie-with-chest-print",
+      "kind": "Product updated",
+      "detail": "title: Men's Tan Fleece Hoodie with Chest Print → Tan Fleece Hoodie",
+      "field": "title",
+      "before": "Men's Tan Fleece Hoodie with Chest Print",
+      "after": "Tan Fleece Hoodie"
     },
     {
       "product_id": "15328896975066",
@@ -110,196 +119,318 @@
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_dff920aa-e2a8-4978-a3ca-2697b7377d19.jpg?v=1794478136",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_948c2e4e-8165-431d-83a8-55564bc0d41c.jpg?v=1794639742",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_72b882c6-d1fd-49af-8a43-a1f2e8ae5d75.jpg?v=1794639743",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/005_acac5b57-937c-4b2d-a723-873cea97dba4.jpg?v=1794639742"
-      ],
-      "after": [
         "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0005_8d2cd031-b252-42a8-a992-630ce88c62d5.jpg?v=1797587725",
         "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0006_cc4febc2-6baa-4e92-b6aa-59201c0a2ca9.jpg?v=1797587724",
         "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_923fc08c-981b-49b8-b801-2dd8151bcaa0.jpg?v=1797587726",
         "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_337d410e-c20d-4b76-91d5-f330c58cae1b.jpg?v=1797587725"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_4145d715-cad2-4c5b-97fe-0db27328fee3.jpg?v=1797596827",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0005_8d2cd031-b252-42a8-a992-630ce88c62d5.jpg?v=1797587725",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0006_cc4febc2-6baa-4e92-b6aa-59201c0a2ca9.jpg?v=1797587724",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_337d410e-c20d-4b76-91d5-f330c58cae1b.jpg?v=1797587725"
       ]
+    },
+    {
+      "product_id": "15328916668634",
+      "title": "Unisex Waffle Knit Henley Hoodie",
+      "url": "https://focusclothing.pk/products/unisex-waffle-knit-henley-hoodie-in-taupe",
+      "kind": "Product updated",
+      "detail": "title: Unisex Waffle Knit Henley Hoodie in Taupe → Unisex Waffle Knit Henley Hoodie",
+      "field": "title",
+      "before": "Unisex Waffle Knit Henley Hoodie in Taupe",
+      "after": "Unisex Waffle Knit Henley Hoodie"
     },
     {
       "product_id": "15329180483802",
-      "title": "Men's Waffle Knit Henley Hoodie",
+      "title": "Waffle Knit Henley Hoodie",
       "url": "https://focusclothing.pk/products/mens-waffle-knit-henley-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_983d84db-2f31-45e3-a622-7f8c7d8f9566.jpg?v=1794466653",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_b49eb525-51b5-411f-b712-7b9d8188e540.jpg?v=1794466653",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_7b8723b1-31fc-4692-941a-2f1bb06b9814.jpg?v=1794466653"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_c3842baf-859b-419f-829e-8763a3d994d5.jpg?v=1797588332",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0002_64246503-318b-4166-9c93-c6789383418f.jpg?v=1797588331",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_8d7ac203-ca22-48d9-8686-a206295564e4.jpg?v=1797588331",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_edcd46ca-eebb-4777-8ecc-daa483881f5c.jpg?v=1797588331"
-      ]
+      "detail": "title: Men's Waffle Knit Henley Hoodie → Waffle Knit Henley Hoodie",
+      "field": "title",
+      "before": "Men's Waffle Knit Henley Hoodie",
+      "after": "Waffle Knit Henley Hoodie"
     },
     {
       "product_id": "15329218494682",
-      "title": "Men's Brown Fleece Zip-Up Hoodie",
+      "title": "Brown Fleece Zip-Up Hoodie",
       "url": "https://focusclothing.pk/products/mens-brown-fleece-zip-up-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_f4f5c73e-8e6d-4865-bd23-bb4913f9068f.jpg?v=1794466810",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_6af710a8-7ab2-4cbc-92d1-281dabc8357a.jpg?v=1794466810",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_3dde2cec-18c1-4234-8f48-608a082c78f6.jpg?v=1794466810"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_c7f9381c-db5b-4b0f-84e8-0652fc582d78.jpg?v=1797590388",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_5dd9acce-d88d-4869-bd37-88f3dc5b4cc5.jpg?v=1797590387",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_b5d046ca-d3d0-4140-802f-e9476ac32bf5.jpg?v=1797590387",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/005_708f770a-59e7-4f0b-b53b-9f6a6ff9529c.jpg?v=1797590387"
-      ]
+      "detail": "title: Men's Brown Fleece Zip-Up Hoodie → Brown Fleece Zip-Up Hoodie",
+      "field": "title",
+      "before": "Men's Brown Fleece Zip-Up Hoodie",
+      "after": "Brown Fleece Zip-Up Hoodie"
     },
     {
       "product_id": "15334113575130",
-      "title": "Navy Full-Zip Hoodie for Women",
+      "title": "Navy Zip-Up Hoodie",
       "url": "https://focusclothing.pk/products/navy-full-zip-hoodie-for-women",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
+      "detail": "title: Navy Full-Zip Hoodie for Women → Navy Zip-Up Hoodie",
+      "field": "title",
+      "before": "Navy Full-Zip Hoodie for Women",
+      "after": "Navy Zip-Up Hoodie"
+    },
+    {
+      "product_id": "15346864128218",
+      "title": "Taupe Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/taupe-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "title: Taupe Quarter-Snap Upper → Taupe Quarter-Snap Sweatshirt",
+      "field": "title",
+      "before": "Taupe Quarter-Snap Upper",
+      "after": "Taupe Quarter-Snap Sweatshirt"
+    },
+    {
+      "product_id": "15346864128218",
+      "title": "Taupe Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/taupe-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p>Elevate your everyday layering with this taupe-grey quarter-snap upper. Crafted from soft fleece with a structured high collar and clean ribbed trim.</p>",
+      "after": "<p>Elevate your everyday layering with this taupe-grey quarter-snap Sweatshirt. Crafted from soft fleece with a structured high collar and clean ribbed trim.</p>"
+    },
+    {
+      "product_id": "15346864128218",
+      "title": "Taupe Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/taupe-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "tags: ['30%', 'ALL', 'DR', 'HOODIES', 'Hoodies winter20-24', 'MB', 'MENS', 'Men', 'NEW WINTER MEN', 'NIMS', 'New', 'New Arrivals', 'New In', 'New In Men', 'Sale', 'Sho30% All New In Men', 'Sho30% All Winter M', 'WINTER24', 'mws_fee_generated', 'winter20-24'] → ['Essential', 'MEN SUMMER 23', 'MSS', 'Men', 'Men C Grade', 'New', 'New In', 'New In Men', 'New Products', 'New Summer Men', 'New T-Shirt']",
+      "field": "tags",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_65325323-7d9b-4f94-9cb5-f5f4d877e22c.jpg?v=1794634427",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_9c708fa8-831b-4cfe-8c33-109ca6e913a4.jpg?v=1794634427",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_1875c2f0-6045-432d-bece-c6ba71b6e6b3.jpg?v=1794634427",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_45835fdf-24f8-4fc8-875e-c1cf95510062.jpg?v=1794634425"
+        "30%",
+        "ALL",
+        "DR",
+        "HOODIES",
+        "Hoodies winter20-24",
+        "MB",
+        "MENS",
+        "Men",
+        "NEW WINTER MEN",
+        "NIMS",
+        "New",
+        "New Arrivals",
+        "New In",
+        "New In Men",
+        "Sale",
+        "Sho30% All New In Men",
+        "Sho30% All Winter M",
+        "WINTER24",
+        "mws_fee_generated",
+        "winter20-24"
       ],
       "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_a88aa0e2-f977-4304-9230-59964cad56e1.jpg?v=1797591425",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0002_f1c575f7-56ec-41ad-bcdb-68401a5bf8fe.jpg?v=1797591425",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0003_fff36217-cde9-4117-8526-526975c435c6.jpg?v=1797591424",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_6d50e644-e62e-46e5-a0ca-90812cf5722f.jpg?v=1797591424"
+        "Essential",
+        "MEN SUMMER 23",
+        "MSS",
+        "Men",
+        "Men C Grade",
+        "New",
+        "New In",
+        "New In Men",
+        "New Products",
+        "New Summer Men",
+        "New T-Shirt"
+      ]
+    },
+    {
+      "product_id": "15350486368474",
+      "title": "Black Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-black-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "title: Men's Black Quarter-Snap Fleece Upper → Black Quarter-Snap Sweatshirt",
+      "field": "title",
+      "before": "Men's Black Quarter-Snap Fleece Upper",
+      "after": "Black Quarter-Snap Sweatshirt"
+    },
+    {
+      "product_id": "15350486368474",
+      "title": "Black Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-black-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p>Elevate your everyday layering with this black quarter-snap upper. Crafted from soft fleece with a structured high collar and clean ribbed trim</p>",
+      "after": "<p>Elevate your everyday layering with this black quarter-snap Sweatshirt. Crafted from soft fleece with a structured high collar and clean ribbed trim</p>"
+    },
+    {
+      "product_id": "15350486368474",
+      "title": "Black Quarter-Snap Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-black-quarter-snap-fleece-upper",
+      "kind": "Product updated",
+      "detail": "tags: ['30%', 'ALL', 'DR', 'HOODIES', 'Hoodies winter20-24', 'MB', 'MENS', 'Men', 'NEW WINTER MEN', 'NIMS', 'New', 'New Arrivals', 'New In', 'New In Men', 'Sale', 'Sho30% All New In Men', 'Sho30% All Winter M', 'WINTER24', 'mws_fee_generated', 'winter20-24'] → ['Essential', 'MEN SUMMER 23', 'MSS', 'Men', 'Men C Grade', 'New', 'New In', 'New In Men', 'New Products', 'New Summer Men', 'New T-Shirt']",
+      "field": "tags",
+      "before": [
+        "30%",
+        "ALL",
+        "DR",
+        "HOODIES",
+        "Hoodies winter20-24",
+        "MB",
+        "MENS",
+        "Men",
+        "NEW WINTER MEN",
+        "NIMS",
+        "New",
+        "New Arrivals",
+        "New In",
+        "New In Men",
+        "Sale",
+        "Sho30% All New In Men",
+        "Sho30% All Winter M",
+        "WINTER24",
+        "mws_fee_generated",
+        "winter20-24"
+      ],
+      "after": [
+        "Essential",
+        "MEN SUMMER 23",
+        "MSS",
+        "Men",
+        "Men C Grade",
+        "New",
+        "New In",
+        "New In Men",
+        "New Products",
+        "New Summer Men",
+        "New T-Shirt"
       ]
     },
     {
       "product_id": "15355336523994",
-      "title": "Forest Green Full-Zip Hoodie for Men",
+      "title": "Forest Green Zip-Up Hoodie",
       "url": "https://focusclothing.pk/products/forest-green-full-zip-hoodie-for-men",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_bd71c1a1-7752-484f-9d14-50de5481f1d0.jpg?v=1795411666",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_7f88733b-3138-46da-a740-417e17181730.jpg?v=1795411666",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_b2585dbd-b802-47e7-8a45-2ea18f5aaa15.jpg?v=1795411666"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_0a0fcf25-6306-4304-ae39-81b785a9a593.jpg?v=1797589513",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0005_22d47b3b-04de-4494-bbe0-7ecd8f541c52.jpg?v=1797589514",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_5f3b4c63-475b-421a-b5bd-63ab0c0be8cf.jpg?v=1797589515",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_d211a511-0331-4cf6-b14f-553cb141e00a.jpg?v=1797589514"
-      ]
-    },
-    {
-      "product_id": "15378061230298",
-      "title": "Mocha Brown Zip-Up Hoodie",
-      "url": "https://focusclothing.pk/products/mocha-brown-zip-up-hoodie",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_baa7c5ba-4e9d-4962-a037-b200118c0d46.jpg?v=1795757917",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_f12c8a7d-6875-4619-99f5-6ef3af4645b4.jpg?v=1795757917",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_fc826e6a-7597-4dfc-942c-662326368e9d.jpg?v=1795757917"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0005_3a556ef5-de84-4ca7-b6dc-bdcb00098889.jpg?v=1797590704",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_dfbdcc2e-112d-4f0d-86d6-3bc94e993a10.jpg?v=1797590705",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_04e6c598-d9f5-4ed1-a208-d35cbf49892b.jpg?v=1797590704",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_2632ada4-0eab-49c7-abe9-6b104c8df957.jpg?v=1797590704"
-      ]
+      "detail": "title: Forest Green Full-Zip Hoodie for Men → Forest Green Zip-Up Hoodie",
+      "field": "title",
+      "before": "Forest Green Full-Zip Hoodie for Men",
+      "after": "Forest Green Zip-Up Hoodie"
     },
     {
       "product_id": "15379335774426",
-      "title": "Light Grey Paneled Hoodie for Men",
+      "title": "Dual-Tone Paneled Hoodie",
       "url": "https://focusclothing.pk/products/light-grey-paneled-hoodie-for-men",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_6768e841-f3b6-4d00-877f-7b2ac85bfebb.jpg?v=1795757951",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_8c60c3f2-434e-4899-bebd-647a563c4a5e.jpg?v=1795757951",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_cd699e08-24e5-4dc1-9a12-95a4883e217f.jpg?v=1795757951"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_51e9d4c3-24a2-4d96-8728-09cb7084223d.jpg?v=1797590937",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_1394a39a-3257-445a-875a-9a8eb7a986a4.jpg?v=1797590938",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_c562bde0-78d4-4935-9fac-50803bbc0b39.jpg?v=1797590938",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_473e806a-4976-447a-a2b3-92a389bdf157.jpg?v=1797590936"
-      ]
+      "detail": "title: Light Grey Paneled Hoodie for Men → Dual-Tone Paneled Hoodie",
+      "field": "title",
+      "before": "Light Grey Paneled Hoodie for Men",
+      "after": "Dual-Tone Paneled Hoodie"
     },
     {
-      "product_id": "15396077338842",
-      "title": "Cream Zip-Up Hoodie",
-      "url": "https://focusclothing.pk/products/cream-zip-up-hoodie",
+      "product_id": "15387416002778",
+      "title": "Navy Tailored Track Pants",
+      "url": "https://focusclothing.pk/products/navy-tailored-track-pants?variant=69098218356954",
+      "kind": "Sold out",
+      "detail": "Navy / XL"
+    },
+    {
+      "product_id": "15391339905242",
+      "title": "Ice Blue Zip-Pocket Hoodie",
+      "url": "https://focusclothing.pk/products/mens-ice-blue-zip-pocket-hoodie",
+      "kind": "Product updated",
+      "detail": "title: Men's Ice Blue Zip-Pocket Hoodie → Ice Blue Zip-Pocket Hoodie",
+      "field": "title",
+      "before": "Men's Ice Blue Zip-Pocket Hoodie",
+      "after": "Ice Blue Zip-Pocket Hoodie"
+    },
+    {
+      "product_id": "15391339905242",
+      "title": "Ice Blue Zip-Pocket Hoodie",
+      "url": "https://focusclothing.pk/products/mens-ice-blue-zip-pocket-hoodie",
       "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_11ce6a3e-44f3-4de9-851d-dec958597714.jpg?v=1796103721",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_657c6aaa-4d39-4be8-a93c-53188885793a.jpg?v=1796103721",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_068a10c3-acfc-402f-b8ab-d74d0377c508.jpg?v=1796103721"
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_79409195-7032-4610-a9c8-713f2640b6f8.jpg?v=1795871576",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_842c2cfc-d304-40b7-bc46-60b9c5be2248.jpg?v=1795871576",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_8c059d43-d79c-401d-b53c-2088f10d2fe2.jpg?v=1795871575"
       ],
       "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0002_107d076a-5f22-4b1c-adba-6ab121de4712.jpg?v=1797590500",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0003_f94096f7-07c0-4f84-a25e-9106ed7ce393.jpg?v=1797590500",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_bbffa03d-4b0d-4288-b534-db9a2a26214a.jpg?v=1797590500",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_fc98e5cf-2893-4cd4-a56d-6c6f837a8408.jpg?v=1797590501"
-      ]
-    },
-    {
-      "product_id": "15396084482266",
-      "title": "Olive Green Zip-Pocket Hoodie",
-      "url": "https://focusclothing.pk/products/olive-green-zip-pocket-hoodie",
-      "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_fc1b09c4-a49a-498d-bba4-45cedcb045d2.jpg?v=1796104357",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_0a005b4d-0f46-4298-9d98-aab0616d2f98.jpg?v=1796104357",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_5a8f81ba-f1fd-4097-ab9f-4098ae361d64.jpg?v=1796104357"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_50625bd6-18ea-4b07-a4d9-d87b20f5793c.jpg?v=1797587651",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_bcf26e4b-3fd6-494e-a6f6-67776bc0ce88.jpg?v=1797587650",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_a9af0fa7-871e-4c38-a8b2-097169e9d0d7.jpg?v=1797587649",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_93f8caa9-6f89-4fe9-8319-6ad50ad6228e.jpg?v=1797587649"
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0001_418834c4-2ff9-47a9-af82-f05e69c9f5a0.jpg?v=1797598756",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0002_424bbc8f-80a4-40a8-bf9b-38b7b13eecfa.jpg?v=1797598755",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0004_af51d82d-0933-4920-b0f2-bc93705f6068.jpg?v=1797598755",
+        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/005_2e79af4d-e07c-42f6-9d60-33887c63ed9a.jpg?v=1797598755"
       ]
     },
     {
       "product_id": "15460095033562",
-      "title": "Men's Padel Club Graphic Hoodie",
+      "title": "Padel Club Graphic Hoodie",
       "url": "https://focusclothing.pk/products/mens-padel-club-graphic-hoodie",
       "kind": "Product updated",
-      "detail": "Images changed (see changes.json for full before/after)",
-      "field": "images",
-      "before": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_47551643-e8e5-491b-bdcf-200546ed5d68.jpg?v=1797250653",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/002_6364f2aa-7f9f-40b2-b44b-94b1f12e3355.jpg?v=1797250653",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_e6fa5a89-f9c9-4c21-a9a2-fe95b591dd81.jpg?v=1797250653"
-      ],
-      "after": [
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/0005_b10fec02-c06d-4570-b991-a352a070647f.jpg?v=1797587557",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/001_d24cbbaa-4fc7-4ff9-a9e4-1defd2c47b1a.jpg?v=1797587558",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/003_a720ba78-6034-48a3-966d-4c09925c5dab.jpg?v=1797587557",
-        "https://cdn.shopify.com/s/files/1/0475/7179/6123/files/004_774d433f-4e4b-42e5-8bcc-720503230a0b.jpg?v=1797587557"
-      ]
+      "detail": "title: Men's Padel Club Graphic Hoodie → Padel Club Graphic Hoodie",
+      "field": "title",
+      "before": "Men's Padel Club Graphic Hoodie",
+      "after": "Padel Club Graphic Hoodie"
+    },
+    {
+      "product_id": "15477332574426",
+      "title": "Brown & Off-White Polo Sweatshirt",
+      "url": "https://focusclothing.pk/products/mens-brown-off-white-polo-sweatshirt",
+      "kind": "Product updated",
+      "detail": "title: Men's Brown & Off-White Polo Sweatshirt → Brown & Off-White Polo Sweatshirt",
+      "field": "title",
+      "before": "Men's Brown & Off-White Polo Sweatshirt",
+      "after": "Brown & Off-White Polo Sweatshirt"
     },
     {
       "product_id": "15480866013402",
-      "title": "Black \"Flawless\" Script Graphic Hoodie",
+      "title": "Black \"Flawless\" Graphic Hoodie",
       "url": "https://focusclothing.pk/products/black-flawless-script-graphic-hoodie",
+      "kind": "Product updated",
+      "detail": "title: Black \"Flawless\" Script Graphic Hoodie → Black \"Flawless\" Graphic Hoodie",
+      "field": "title",
+      "before": "Black \"Flawless\" Script Graphic Hoodie",
+      "after": "Black \"Flawless\" Graphic Hoodie"
+    },
+    {
+      "product_id": "15481043058906",
+      "title": "Solid Navy Blue Pullover Hoodie",
+      "url": "https://focusclothing.pk/products/solid-navy-blue-pullover-hoodie-with-kangaroo-pocket",
       "kind": "New product",
-      "detail": "Price: PKR 4,196.50; available sizes/options: BLACK / S, BLACK / M, BLACK / L, BLACK / XL"
+      "detail": "Price: PKR 2,997.50; available sizes/options: Blue / S, Blue / M, Blue / L, Blue / XL"
+    },
+    {
+      "product_id": "15481232621786",
+      "title": "White & Pine Tennis Club Hoodie",
+      "url": "https://focusclothing.pk/products/white-tennis-club-colorblock-hoodie",
+      "kind": "New product",
+      "detail": "Price: PKR 4,196.50; available sizes/options: White / S, White / M, White / L, White / XL, White / 2XL"
+    },
+    {
+      "product_id": "15481283707098",
+      "title": "Taupe Grey Ribbed Quarter-Zip Hoodie",
+      "url": "https://focusclothing.pk/products/taupe-grey-ribbed-quarter-zip-hoodie",
+      "kind": "New product",
+      "detail": "Price: PKR 4,196.50; available sizes/options: Mouse / S, Mouse / M, Mouse / L, Mouse / XL"
+    },
+    {
+      "product_id": "15481350160602",
+      "title": "Sage Green Graphic Hoodie",
+      "url": "https://focusclothing.pk/products/sage-green-graphic-hoodie",
+      "kind": "New product",
+      "detail": "Price: PKR 2,997.50; available sizes/options: Green / S, Green / M, Green / L, Green / XL, Green / 2XL"
+    },
+    {
+      "product_id": "15481408094426",
+      "title": "Maroon Graphic Back Print Hoodie",
+      "url": "https://focusclothing.pk/products/maroon-graphic-back-print-hoodie",
+      "kind": "New product",
+      "detail": "Price: PKR 4,196.50; available sizes/options: Maroon / S, Maroon / M, Maroon / L, Maroon / XL, Maroon / 2XL"
+    },
+    {
+      "product_id": "15481692782810",
+      "title": "Slate Blue Textured Quarter-Zip Upper",
+      "url": "https://focusclothing.pk/products/slate-blue-waffle-knit-quarter-zip-sweatshirt",
+      "kind": "New product",
+      "detail": "Price: PKR 5,596.50; available sizes/options: blue / S, blue / M, blue / L, blue / XL, blue / 2XL"
+    },
+    {
+      "product_id": "9470964990170",
+      "title": "Black Pleated Pant",
+      "url": "https://focusclothing.pk/products/black-pleated-pant?variant=48550033752282",
+      "kind": "Back in stock",
+      "detail": "Black / 33"
     }
   ]
 }
