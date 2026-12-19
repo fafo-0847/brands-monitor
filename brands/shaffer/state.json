@@ -3,7 +3,7 @@
   "source": "https://shaffer.store/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-19T11:08:00.772697+00:00",
+  "checked_at": "2026-12-19T22:46:23.421034+00:00",
   "products": {
     "8686943633728": {
       "id": "8686943633728",
@@ -6866,10 +6866,10 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         },
         {
@@ -6884,9 +6884,9 @@
       "variants": {
         "68037487558976": {
           "id": "68037487558976",
-          "title": "Small / Slim Fit",
+          "title": "S / Slim Fit",
           "options": [
-            "Small",
+            "S",
             "Slim Fit"
           ],
           "sku": "GSS-000701",
@@ -6896,9 +6896,9 @@
         },
         "68037487591744": {
           "id": "68037487591744",
-          "title": "Small / Classic Fit",
+          "title": "S / Classic Fit",
           "options": [
-            "Small",
+            "S",
             "Classic Fit"
           ],
           "sku": "GSS-000702",
@@ -6908,9 +6908,9 @@
         },
         "68037487624512": {
           "id": "68037487624512",
-          "title": "Medium / Slim Fit",
+          "title": "M / Slim Fit",
           "options": [
-            "Medium",
+            "M",
             "Slim Fit"
           ],
           "sku": "GSS-000701",
@@ -6920,9 +6920,9 @@
         },
         "68037487657280": {
           "id": "68037487657280",
-          "title": "Medium / Classic Fit",
+          "title": "M / Classic Fit",
           "options": [
-            "Medium",
+            "M",
             "Classic Fit"
           ],
           "sku": "GSS-000702",
@@ -6932,9 +6932,9 @@
         },
         "68037487690048": {
           "id": "68037487690048",
-          "title": "Large / Slim Fit",
+          "title": "L / Slim Fit",
           "options": [
-            "Large",
+            "L",
             "Slim Fit"
           ],
           "sku": "GSS-000701",
@@ -6944,9 +6944,9 @@
         },
         "68037487722816": {
           "id": "68037487722816",
-          "title": "Large / Classic Fit",
+          "title": "L / Classic Fit",
           "options": [
-            "Large",
+            "L",
             "Classic Fit"
           ],
           "sku": "GSS-000702",
@@ -6956,9 +6956,9 @@
         },
         "68037487755584": {
           "id": "68037487755584",
-          "title": "Extra Large / Slim Fit",
+          "title": "XL / Slim Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Slim Fit"
           ],
           "sku": "GSS-000701",
@@ -6968,9 +6968,9 @@
         },
         "68037487788352": {
           "id": "68037487788352",
-          "title": "Extra Large / Classic Fit",
+          "title": "XL / Classic Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Classic Fit"
           ],
           "sku": "GSS-000702",
@@ -32068,7 +32068,7 @@
             "Extra Large"
           ],
           "sku": "GSS-000645",
-          "available": true,
+          "available": false,
           "price": 1000000,
           "compare_at_price": 1000000
         }
@@ -38407,7 +38407,7 @@
             "Slim Fit"
           ],
           "sku": "GSS-000515 0075726",
-          "available": true,
+          "available": false,
           "price": 645000,
           "compare_at_price": 1290000
         }
