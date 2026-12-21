@@ -3,7 +3,7 @@
   "source": "https://generation.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-20T18:18:47.997464+00:00",
+  "checked_at": "2026-12-21T07:39:46.330603+00:00",
   "products": {
     "8103720255713": {
       "id": "8103720255713",
@@ -75553,7 +75553,7 @@
             "8"
           ],
           "sku": "W26K3538-Teal-8",
-          "available": true,
+          "available": false,
           "price": 429800,
           "compare_at_price": 429800
         },
@@ -102853,8 +102853,6 @@
         "both-09-12-26"
       ],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2010-Manjeet_1.jpg?v=1797627050",
-        "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2010-Manjeet_Cover.jpg?v=1797627051",
         "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2010_Manjeet_1.jpg?v=1796825457",
         "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2010_Manjeet_2.jpg?v=1796825457",
         "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26T2010_Manjeet_Cover.jpg?v=1796825457"
@@ -139260,7 +139258,7 @@
             "12"
           ],
           "sku": "W26K3541-Maroon-12",
-          "available": true,
+          "available": false,
           "price": 799800,
           "compare_at_price": 799800
         },
@@ -139428,8 +139426,8 @@
           "name": "Color",
           "position": 1,
           "values": [
-            "Bronze",
-            "Teal"
+            "Teal",
+            "Bronze"
           ]
         },
         {
@@ -139445,66 +139443,6 @@
         }
       ],
       "variants": {
-        "52187840872673": {
-          "id": "52187840872673",
-          "title": "Bronze / 8",
-          "options": [
-            "Bronze",
-            "8"
-          ],
-          "sku": "W26K3550-Bronze-8",
-          "available": true,
-          "price": 1999800,
-          "compare_at_price": 1999800
-        },
-        "52187840905441": {
-          "id": "52187840905441",
-          "title": "Bronze / 10",
-          "options": [
-            "Bronze",
-            "10"
-          ],
-          "sku": "W26K3550-Bronze-10",
-          "available": true,
-          "price": 1999800,
-          "compare_at_price": 1999800
-        },
-        "52187840938209": {
-          "id": "52187840938209",
-          "title": "Bronze / 12",
-          "options": [
-            "Bronze",
-            "12"
-          ],
-          "sku": "W26K3550-Bronze-12",
-          "available": true,
-          "price": 1999800,
-          "compare_at_price": 1999800
-        },
-        "52187840970977": {
-          "id": "52187840970977",
-          "title": "Bronze / 14",
-          "options": [
-            "Bronze",
-            "14"
-          ],
-          "sku": "W26K3550-Bronze-14",
-          "available": true,
-          "price": 1999800,
-          "compare_at_price": 1999800
-        },
-        "52187841003745": {
-          "id": "52187841003745",
-          "title": "Bronze / 16",
-          "options": [
-            "Bronze",
-            "16"
-          ],
-          "sku": "W26K3550-Bronze-16",
-          "available": true,
-          "price": 1999800,
-          "compare_at_price": 1999800
-        },
         "52292358701281": {
           "id": "52292358701281",
           "title": "Teal / 8",
@@ -139562,6 +139500,66 @@
           ],
           "sku": "W26K3550-Teal-16",
           "available": false,
+          "price": 1999800,
+          "compare_at_price": 1999800
+        },
+        "52187840872673": {
+          "id": "52187840872673",
+          "title": "Bronze / 8",
+          "options": [
+            "Bronze",
+            "8"
+          ],
+          "sku": "W26K3550-Bronze-8",
+          "available": true,
+          "price": 1999800,
+          "compare_at_price": 1999800
+        },
+        "52187840905441": {
+          "id": "52187840905441",
+          "title": "Bronze / 10",
+          "options": [
+            "Bronze",
+            "10"
+          ],
+          "sku": "W26K3550-Bronze-10",
+          "available": true,
+          "price": 1999800,
+          "compare_at_price": 1999800
+        },
+        "52187840938209": {
+          "id": "52187840938209",
+          "title": "Bronze / 12",
+          "options": [
+            "Bronze",
+            "12"
+          ],
+          "sku": "W26K3550-Bronze-12",
+          "available": true,
+          "price": 1999800,
+          "compare_at_price": 1999800
+        },
+        "52187840970977": {
+          "id": "52187840970977",
+          "title": "Bronze / 14",
+          "options": [
+            "Bronze",
+            "14"
+          ],
+          "sku": "W26K3550-Bronze-14",
+          "available": true,
+          "price": 1999800,
+          "compare_at_price": 1999800
+        },
+        "52187841003745": {
+          "id": "52187841003745",
+          "title": "Bronze / 16",
+          "options": [
+            "Bronze",
+            "16"
+          ],
+          "sku": "W26K3550-Bronze-16",
+          "available": true,
           "price": 1999800,
           "compare_at_price": 1999800
         }
@@ -302568,7 +302566,7 @@
             "14"
           ],
           "sku": "W26B1217-Jet Black-14",
-          "available": true,
+          "available": false,
           "price": 699800,
           "compare_at_price": 699800
         },
@@ -518494,7 +518492,7 @@
             "14"
           ],
           "sku": "W26T2124-Bronze-14",
-          "available": true,
+          "available": false,
           "price": 1149800,
           "compare_at_price": 1149800
         },
@@ -573554,7 +573552,7 @@
             "10"
           ],
           "sku": "W26B1213-Falsa-10",
-          "available": true,
+          "available": false,
           "price": 599800,
           "compare_at_price": 599800
         },
@@ -583759,7 +583757,7 @@
             "12"
           ],
           "sku": "W26T2126-Mehndi-12",
-          "available": true,
+          "available": false,
           "price": 1099800,
           "compare_at_price": 1099800
         },
@@ -617676,7 +617674,7 @@
             "10"
           ],
           "sku": "W26B1187-Cherry Red-10",
-          "available": true,
+          "available": false,
           "price": 549800,
           "compare_at_price": 549800
         },
@@ -634486,7 +634484,7 @@
             "10"
           ],
           "sku": "W26B1323-Khaki Olive-10",
-          "available": true,
+          "available": false,
           "price": 549800,
           "compare_at_price": 549800
         },
@@ -636613,7 +636611,7 @@
             "12"
           ],
           "sku": "W26B1316-Khaki Olive-12",
-          "available": true,
+          "available": false,
           "price": 649800,
           "compare_at_price": 649800
         },
@@ -637832,7 +637830,7 @@
             "10"
           ],
           "sku": "W26W3226-Azure Blue-10",
-          "available": true,
+          "available": false,
           "price": 699800,
           "compare_at_price": 699800
         },
@@ -778017,7 +778015,7 @@
             "10"
           ],
           "sku": "W26B1050-Teal-10",
-          "available": true,
+          "available": false,
           "price": 549800,
           "compare_at_price": 549800
         },
@@ -794722,7 +794720,7 @@
             "10"
           ],
           "sku": "W26W3111-Falsa-10",
-          "available": true,
+          "available": false,
           "price": 669800,
           "compare_at_price": 669800
         },
@@ -962673,7 +962671,7 @@
             "10"
           ],
           "sku": "W26W3051-Plum Purple-10",
-          "available": true,
+          "available": false,
           "price": 1199800,
           "compare_at_price": 1199800
         },
@@ -1076361,7 +1076359,7 @@
             "12"
           ],
           "sku": "W26W3059-Jet Black-12",
-          "available": true,
+          "available": false,
           "price": 1099800,
           "compare_at_price": 1099800
         },
@@ -1118688,7 +1118686,7 @@
             "14"
           ],
           "sku": "W26F2664-Ferozi-14",
-          "available": true,
+          "available": false,
           "price": 1799800,
           "compare_at_price": 1799800
         },
@@ -1360082,7 +1360080,7 @@
             "14"
           ],
           "sku": "W26W3188-Mocha Mouse-14",
-          "available": true,
+          "available": false,
           "price": 599800,
           "compare_at_price": 599800
         },
@@ -1383990,7 +1383988,7 @@
             "14"
           ],
           "sku": "W26F2578-Amber-14",
-          "available": true,
+          "available": false,
           "price": 2450000,
           "compare_at_price": 2450000
         },
