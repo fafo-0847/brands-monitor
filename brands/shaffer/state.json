@@ -3,7 +3,7 @@
   "source": "https://shaffer.store/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-22T03:02:59.758884+00:00",
+  "checked_at": "2026-12-22T12:52:58.033575+00:00",
   "products": {
     "8686943633728": {
       "id": "8686943633728",
@@ -6914,7 +6914,7 @@
             "Slim Fit"
           ],
           "sku": "GSS-000701",
-          "available": true,
+          "available": false,
           "price": 1600000,
           "compare_at_price": 1600000
         },
@@ -7899,7 +7899,7 @@
             "Extra Large"
           ],
           "sku": "GSS-000686",
-          "available": true,
+          "available": false,
           "price": 1300000,
           "compare_at_price": 1300000
         }
@@ -25061,7 +25061,7 @@
           "options": [
             "Butter Milk Cream"
           ],
-          "sku": "BS-002499",
+          "sku": "BS-002498",
           "available": true,
           "price": 920000,
           "compare_at_price": null
@@ -33721,7 +33721,7 @@
             "Extra Large"
           ],
           "sku": "CGPS-000002",
-          "available": true,
+          "available": false,
           "price": 2100000,
           "compare_at_price": null
         }
@@ -35103,7 +35103,7 @@
             "Medium"
           ],
           "sku": "V/C-00301",
-          "available": false,
+          "available": true,
           "price": 1500000,
           "compare_at_price": 1500000
         },
@@ -35114,7 +35114,7 @@
             "Large"
           ],
           "sku": "V/C-00301",
-          "available": true,
+          "available": false,
           "price": 1500000,
           "compare_at_price": 1500000
         },
@@ -41671,7 +41671,7 @@
             "Small"
           ],
           "sku": "GSS-000670",
-          "available": true,
+          "available": false,
           "price": 1100000,
           "compare_at_price": 1100000
         },
@@ -42964,7 +42964,7 @@
             "Extra Large"
           ],
           "sku": "GSS-000688",
-          "available": true,
+          "available": false,
           "price": 1350000,
           "compare_at_price": 1350000
         }
@@ -47993,10 +47993,10 @@
           "options": [
             "Default Title"
           ],
-          "sku": "SWL-000084",
+          "sku": "SWL-000081",
           "available": true,
-          "price": 3200000,
-          "compare_at_price": 3200000
+          "price": 2900000,
+          "compare_at_price": 2900000
         }
       },
       "available": true
@@ -66214,6 +66214,57 @@
           "available": true,
           "price": 820000,
           "compare_at_price": 820000
+        }
+      },
+      "available": true
+    },
+    "15710464180544": {
+      "id": "15710464180544",
+      "title": "Zodac Bosky",
+      "handle": "zodac-bosky",
+      "url": "https://shaffer.store/products/zodac-bosky",
+      "vendor": "Shaffer",
+      "type": "Blended Fabric",
+      "description": "<p>Discover the ultimate comfort with Zodac Bosky, made of Bosky Fabric. This soft and durable material provides a luxurious feel and long-lasting wear. Experience the perfect blend of style and functionality with Zodac Bosky.</p>\n<ul>\n<li><span>Fabric Based Blended</span></li>\n<li><span>Weave Type Plain</span></li>\n<li><span>Length 4.5 Meter</span></li>\n<li><span>Width 56 Inch</span></li>\n</ul>\n<p><strong>Composition &amp; Care:</strong></p>\n<ul>\n<li><span>Blended Fabric</span></li>\n<li><span>Machine Wash</span></li>\n<li><span>Wash in Cold Water</span></li>\n<li><span>No Bleach</span></li>\n<li><span>Dry in the Shade</span></li>\n</ul>",
+      "tags": [
+        "Textured"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0721/7482/9888/files/butter_cream_2f72e6bd-83e0-459f-b759-0baa651aa7b6.jpg?v=1783769820",
+        "https://cdn.shopify.com/s/files/1/0721/7482/9888/files/off_white_fd353204-9128-4b31-8e61-b8d06ef8580e.jpg?v=1783769804"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Off White",
+            "Butter Milk Cream"
+          ]
+        }
+      ],
+      "variants": {
+        "69392605020480": {
+          "id": "69392605020480",
+          "title": "Off White",
+          "options": [
+            "Off White"
+          ],
+          "sku": "BS-002499",
+          "available": true,
+          "price": 980000,
+          "compare_at_price": 980000
+        },
+        "69392605053248": {
+          "id": "69392605053248",
+          "title": "Butter Milk Cream",
+          "options": [
+            "Butter Milk Cream"
+          ],
+          "sku": "BS-002499",
+          "available": true,
+          "price": 980000,
+          "compare_at_price": 980000
         }
       },
       "available": true
