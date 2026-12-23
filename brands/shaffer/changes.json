@@ -1,15 +1,3885 @@
 {
-  "checked_at": "2026-12-23T01:36:38.043155+00:00",
+  "checked_at": "2026-12-23T12:36:39.975137+00:00",
   "baseline_created": false,
   "product_count": 730,
-  "change_count": 1,
+  "change_count": 398,
   "changes": [
     {
-      "product_id": "8637628940608",
-      "title": "Black Semi Formal Shirt (CSH-000042)",
-      "url": "https://shaffer.store/products/black-semi-formal-shirt?variant=46557327163712",
-      "kind": "Sold out",
-      "detail": "Small / Slim Fit"
+      "product_id": "10187268030784",
+      "title": "Creamy White Linen Shirt",
+      "url": "https://shaffer.store/products/creamy-white-linen-shirt?variant=52774146965824",
+      "kind": "Back in stock",
+      "detail": "Small"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839138112",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839138112",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839170880",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839170880",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839203648",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839203648",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839236416",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10265804013888",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-1?variant=53159839236416",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870431552",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870431552",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870464320",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870464320",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870497088",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870497088",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870529856",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10265815253312",
+      "title": "Olive Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-brown-detailing-kameez-shalwar?variant=53159870529856",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292282688",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292282688",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292315456",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292315456",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292348224",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292348224",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292380992",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280197620032",
+      "title": "Bone White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/bone-white-detailing-kameez-shalwar-1?variant=53200292380992",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346743104",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346743104",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346775872",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346775872",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346808640",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346808640",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346841408",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280210792768",
+      "title": "Off White Detailing  Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-5?variant=53200346841408",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399401280",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399401280",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399434048",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399434048",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399466816",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399466816",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399499584",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280219738432",
+      "title": "Blueish Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/blueish-grey-detailing-kameez-shalwar?variant=53200399499584",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803004736",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803004736",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803037504",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803037504",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803070272",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803070272",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803103040",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280376009024",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar?variant=53200803103040",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859103552",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859103552",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859136320",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859136320",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859169088",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859169088",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859201856",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280383480128",
+      "title": "Anchor Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/anchor-grey-detailing-kameez-shalwar?variant=53200859201856",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954818880",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954818880",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954851648",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954851648",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954884416",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954884416",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954917184",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "10280395899200",
+      "title": "Charcoal Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/charcoal-grey-detailing-kameez-shalwar-1?variant=53200954917184",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299753280",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299753280",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299786048",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299786048",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299818816",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299818816",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299851584",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394786640192",
+      "title": "Carbon Black Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-blended-kameez-shalwar-4?variant=67581299851584",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301195072",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301195072",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301227840",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301227840",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301260608",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301260608",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301293376",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394787295552",
+      "title": "Chocolate Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-blended-kameez-shalwar?variant=67581301293376",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304111424",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304111424",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304144192",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304144192",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304176960",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304176960",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304209728",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394788213056",
+      "title": "Fern Green Blended kameez Shalwar",
+      "url": "https://shaffer.store/products/fern-green-blended-kameez-shalwar?variant=67581304209728",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305258304",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305258304",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305291072",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305291072",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305323840",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305323840",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305356608",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394788442432",
+      "title": "Ginger Bread Brown Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/ginger-bread-brown-blended-kameez-shalwar?variant=67581305356608",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345562944",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345562944",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345595712",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345595712",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345628480",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345628480",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345661248",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394801910080",
+      "title": "Navy Blue Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-blended-kameez-shalwar-5?variant=67581345661248",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353230656",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353230656",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353263424",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353263424",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353296192",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353296192",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353328960",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15394802991424",
+      "title": "Space Grey Blended Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-grey-blended-kameez-shalwar-1?variant=67581353328960",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916840256",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916840256",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916873024",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916873024",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916905792",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916905792",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916938560",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456336216384",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar?variant=67901916938560",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091788608",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091788608",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091821376",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091821376",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091854144",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091854144",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091886912",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456358039872",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar?variant=67902091886912",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277058880",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277058880",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277091648",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277091648",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277124416",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277124416",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277157184",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456379732288",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-9?variant=67902277157184",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442733888",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442733888",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442766656",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442766656",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442799424",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442799424",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442832192",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456400015680",
+      "title": "Dark Navy Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-navy-blue-detailing-kameez-shalwar-2?variant=67902442832192",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465507648",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465507648",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465540416",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465540416",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465573184",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465573184",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465605952",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456402604352",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-6?variant=67902465605952",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520557888",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520557888",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520590656",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520590656",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520623424",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520623424",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520656192",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15456414564672",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-2?variant=67902520656192",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038239552",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038239552",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038272320",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038272320",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038305088",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038305088",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038337856",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15467972821312",
+      "title": "Olive Green Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/olive-green-detailing-kameez-shalwar-2?variant=67994038337856",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866057536",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866057536",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866090304",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866090304",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866123072",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866123072",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866155840",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15467984388416",
+      "title": "Space Blue Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-detailing-kameez-shalwar-1?variant=67994866155840",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995649966400",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995649966400",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995649999168",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995649999168",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995650031936",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995650031936",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995650064704",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15467993628992",
+      "title": "Tan Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/tan-brown-detailing-kameez-shalwar?variant=67995650064704",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996543975744",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996543975744",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544008512",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544008512",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544041280",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544041280",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544074048",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15468007260480",
+      "title": "Dark Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-detailing-kameez-shalwar?variant=67996544074048",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268345152",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268345152",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268377920",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268377920",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268410688",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268410688",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268443456",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15468021317952",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-7?variant=67997268443456",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607907136",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607907136",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607939904",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607939904",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607972672",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034607972672",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034608005440",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15470915027264",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-8?variant=68034608005440",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652307776",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652307776",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652340544",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652340544",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652373312",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652373312",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652406080",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15470927708480",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-9?variant=68034652406080",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850455872",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850455872",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850488640",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850488640",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850521408",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850521408",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850554176",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15471028830528",
+      "title": "Carbon Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-detailing-kameez-shalwar-2?variant=68034850554176",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932506944",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932506944",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932539712",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932539712",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932572480",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932572480",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932605248",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15471118418240",
+      "title": "Burnt Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-brown-detailing-kameez-shalwar?variant=68034932605248",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951676224",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951676224",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951708992",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951708992",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951741760",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951741760",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951774528",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15471136899392",
+      "title": "Leather Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/leather-brown-detailing-kameez-shalwar-1?variant=68034951774528",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416616256",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416616256",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416649024",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416649024",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416681792",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416681792",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416714560",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15472490250560",
+      "title": "Egg White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/egg-white-detailing-kameez-shalwar-2?variant=68037416714560",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        },
+        {
+          "name": "Fit Type",
+          "position": 2,
+          "values": [
+            "Slim Fit",
+            "Classic Fit"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        },
+        {
+          "name": "Fit Type",
+          "position": 2,
+          "values": [
+            "Slim Fit",
+            "Classic Fit"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435195712",
+      "kind": "Size/option updated",
+      "detail": "S / Slim Fit title: Small / Slim Fit → S / Slim Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435195712",
+      "kind": "Size/option updated",
+      "detail": "S / Slim Fit options: ['Small', 'Slim Fit'] → ['S', 'Slim Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435228480",
+      "kind": "Size/option updated",
+      "detail": "S / Classic Fit title: Small / Classic Fit → S / Classic Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435228480",
+      "kind": "Size/option updated",
+      "detail": "S / Classic Fit options: ['Small', 'Classic Fit'] → ['S', 'Classic Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435261248",
+      "kind": "Size/option updated",
+      "detail": "M / Slim Fit title: Medium / Slim Fit → M / Slim Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435261248",
+      "kind": "Size/option updated",
+      "detail": "M / Slim Fit options: ['Medium', 'Slim Fit'] → ['M', 'Slim Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435294016",
+      "kind": "Size/option updated",
+      "detail": "M / Classic Fit title: Medium / Classic Fit → M / Classic Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435294016",
+      "kind": "Size/option updated",
+      "detail": "M / Classic Fit options: ['Medium', 'Classic Fit'] → ['M', 'Classic Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435326784",
+      "kind": "Size/option updated",
+      "detail": "L / Slim Fit title: Large / Slim Fit → L / Slim Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435326784",
+      "kind": "Size/option updated",
+      "detail": "L / Slim Fit options: ['Large', 'Slim Fit'] → ['L', 'Slim Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435359552",
+      "kind": "Size/option updated",
+      "detail": "L / Classic Fit title: Large / Classic Fit → L / Classic Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435359552",
+      "kind": "Size/option updated",
+      "detail": "L / Classic Fit options: ['Large', 'Classic Fit'] → ['L', 'Classic Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435392320",
+      "kind": "Size/option updated",
+      "detail": "XL / Slim Fit title: Extra Large / Slim Fit → XL / Slim Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435392320",
+      "kind": "Size/option updated",
+      "detail": "XL / Slim Fit options: ['Extra Large', 'Slim Fit'] → ['XL', 'Slim Fit']"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435425088",
+      "kind": "Size/option updated",
+      "detail": "XL / Classic Fit title: Extra Large / Classic Fit → XL / Classic Fit"
+    },
+    {
+      "product_id": "15472495067456",
+      "title": "Off White Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/off-white-detailing-kameez-shalwar-9?variant=68037435425088",
+      "kind": "Size/option updated",
+      "detail": "XL / Classic Fit options: ['Extra Large', 'Classic Fit'] → ['XL', 'Classic Fit']"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421754176",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421754176",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421786944",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421786944",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421819712",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421819712",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421852480",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474136711488",
+      "title": "Dark Brown Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/dark-brown-plain-kameez-shalwar?variant=68046421852480",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729576768",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729576768",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729609536",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729609536",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729642304",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729642304",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729675072",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474179866944",
+      "title": "Jet Black Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-plain-kameez-shalwar?variant=68046729675072",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671820608",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671820608",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671853376",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671853376",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671886144",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671886144",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671918912",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474189173056",
+      "title": "Navy Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-plain-kameez-shalwar?variant=68047671918912",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685419328",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685419328",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685452096",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685452096",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685484864",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685484864",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685517632",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474191237440",
+      "title": "Khaki Brown Plain kameez Shalwar",
+      "url": "https://shaffer.store/products/khaki-brown-plain-kameez-shalwar?variant=68047685517632",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087449920",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087449920",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087482688",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087482688",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087515456",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087515456",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087548224",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474262311232",
+      "title": "Space Blue Plain Kameez Shalwar",
+      "url": "https://shaffer.store/products/space-blue-plain-kameez-shalwar?variant=68048087548224",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457400640",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457400640",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457433408",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457433408",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457466176",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457466176",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457498944",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474407014720",
+      "title": "Camel Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/camel-brown-detailing-kameez-shalwar-1?variant=68048457498944",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462283072",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462283072",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462315840",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462315840",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462348608",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462348608",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462381376",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474407506240",
+      "title": "Burgundy Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burgundy-brown-detailing-kameez-shalwar?variant=68048462381376",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471523648",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471523648",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471556416",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471556416",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471589184",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471589184",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471621952",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474407768384",
+      "title": "Chocolate Brown Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/chocolate-brown-detailing-kameez-shalwar-3?variant=68048471621952",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477126976",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477126976",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477159744",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477159744",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477192512",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477192512",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477225280",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474408948032",
+      "title": "Burnt Grey Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/burnt-grey-detailing-kameez-shalwar-1?variant=68048477225280",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478634304",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478634304",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478667072",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478667072",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478699840",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478699840",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478732608",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474409275712",
+      "title": "Navy Blue Detailing kameez Shalwar",
+      "url": "https://shaffer.store/products/navy-blue-detailing-kameez-shalwar-10?variant=68048478732608",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Extra Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485155136",
+      "kind": "Size/option updated",
+      "detail": "S title: Small → S"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485155136",
+      "kind": "Size/option updated",
+      "detail": "S options: ['Small'] → ['S']"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485187904",
+      "kind": "Size/option updated",
+      "detail": "M title: Medium → M"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485187904",
+      "kind": "Size/option updated",
+      "detail": "M options: ['Medium'] → ['M']"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485220672",
+      "kind": "Size/option updated",
+      "detail": "L title: Large → L"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485220672",
+      "kind": "Size/option updated",
+      "detail": "L options: ['Large'] → ['L']"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485253440",
+      "kind": "Size/option updated",
+      "detail": "XL title: Extra Large → XL"
+    },
+    {
+      "product_id": "15474412290368",
+      "title": "Jet Black Detailing Kameez Shalwar",
+      "url": "https://shaffer.store/products/jet-black-detailing-kameez-shalwar-10?variant=68048485253440",
+      "kind": "Size/option updated",
+      "detail": "XL options: ['Extra Large'] → ['XL']"
+    },
+    {
+      "product_id": "9905779900736",
+      "title": "Carbon Black Cotton Kameez Shalwar",
+      "url": "https://shaffer.store/products/carbon-black-cotton-kameez-shalwar?variant=51043179004224",
+      "kind": "Back in stock",
+      "detail": "Medium / Slim Fit"
+    },
+    {
+      "product_id": "9920318767424",
+      "title": "Sterling - Merino Wool Blend Fabric",
+      "url": "https://shaffer.store/products/sterling-merino-wool-blend-fabric?variant=51080028651840",
+      "kind": "Back in stock",
+      "detail": "Charcoal Grey / 3.5 Meter For 2 Piece"
     }
   ]
 }
