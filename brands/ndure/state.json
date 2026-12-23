@@ -3,7 +3,7 @@
   "source": "https://www.ndure.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-23T00:33:56.601596+00:00",
+  "checked_at": "2026-12-23T11:32:43.073859+00:00",
   "products": {
     "7759116632232": {
       "id": "7759116632232",
@@ -4234,7 +4234,7 @@
             "CBT/BLU"
           ],
           "sku": "B-SD-OVL-0001:CBT/BLU:32",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -5759,7 +5759,7 @@
             "BLACK"
           ],
           "sku": "B-SN-QNT-0001:BLACK:26",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 349900
         },
@@ -10866,7 +10866,7 @@
             "NVY/RED"
           ],
           "sku": "B-SN-LEO-0016:NVY/RED:38",
-          "available": true,
+          "available": false,
           "price": 265900,
           "compare_at_price": 379900
         }
@@ -11571,7 +11571,7 @@
             "BLACK"
           ],
           "sku": "B-SL-JAK-0030:BLACK:9",
-          "available": false,
+          "available": true,
           "price": 125900,
           "compare_at_price": 179900
         },
@@ -98735,7 +98735,7 @@
             "BEG/BRN"
           ],
           "sku": "M-SN-BRA-0023:BEG/BRN:42",
-          "available": false,
+          "available": true,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -98759,7 +98759,7 @@
             "BEG/BRN"
           ],
           "sku": "M-SN-BRA-0023:BEG/BRN:44",
-          "available": false,
+          "available": true,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -98771,7 +98771,7 @@
             "BEG/BRN"
           ],
           "sku": "M-SN-BRA-0023:BEG/BRN:45",
-          "available": false,
+          "available": true,
           "price": 314900,
           "compare_at_price": 449900
         }
@@ -112368,7 +112368,7 @@
             "BROWN"
           ],
           "sku": "M-LF-AQV-0005:BROWN:40",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -124673,7 +124673,7 @@
             "BROWN"
           ],
           "sku": "M-PE-KAP-0002:BROWN:45",
-          "available": false,
+          "available": true,
           "price": 215900,
           "compare_at_price": 269900
         }
@@ -127939,7 +127939,7 @@
             "BLACK"
           ],
           "sku": "M-PR-ULT-0009:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 479900,
           "compare_at_price": 599900
         },
@@ -128069,7 +128069,7 @@
             "GREY"
           ],
           "sku": "M-PR-ULT-0009:GREY:42",
-          "available": true,
+          "available": false,
           "price": 479900,
           "compare_at_price": 599900
         },
@@ -138437,15 +138437,18 @@
       "type": "Mens Footwear",
       "description": "<p>Make an impact with these stylishly comfortable sneakers for men.</p>\n<p> </p>\n<p>These shoes have been made with good quality Mesh material that gives them durability.</p>\n<p> </p>\n<p>Designed for long-lasting comfort, these sneakers feature a slip-on style, relaxed fit, a cushioned and durable insole, and a rounded toe for enhanced support.</p>\n<p> </p>\n<p>The soft PU outsole provides grip and a good resistance to slip.</p>",
       "tags": [
+        "020",
         "1BS",
         "1CFS25",
         "1CFW25",
         "1MRK",
         "1SWT25",
+        "1Sale",
         "1Sneaker25",
         "1Summer24",
         "1men",
         "ALL SHOES",
+        "FLAT20",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -138534,7 +138537,7 @@
             "BLACK"
           ],
           "sku": "M-SN-TRN-0005:BLACK:43",
-          "available": false,
+          "available": true,
           "price": 439900,
           "compare_at_price": 549900
         },
@@ -138563,7 +138566,7 @@
           "compare_at_price": 549900
         }
       },
-      "available": false
+      "available": true
     },
     "9098760585384": {
       "id": "9098760585384",
@@ -152424,7 +152427,7 @@
             "BEIGE"
           ],
           "sku": "M-PR-LUC-0027:BEIGE:44",
-          "available": false,
+          "available": true,
           "price": 359900,
           "compare_at_price": 449900
         },
@@ -152900,7 +152903,7 @@
             "BROWN"
           ],
           "sku": "M-PR-LUC-0027:BROWN:40",
-          "available": false,
+          "available": true,
           "price": 359900,
           "compare_at_price": 449900
         },
@@ -185833,7 +185836,7 @@
             "NAVY"
           ],
           "sku": "M-PR-LEN-0009:NAVY:40",
-          "available": false,
+          "available": true,
           "price": 559900,
           "compare_at_price": 699900
         },
@@ -189398,7 +189401,7 @@
             "GREY"
           ],
           "sku": "M-PR-ALR-0008:GREY:43",
-          "available": true,
+          "available": false,
           "price": 899900,
           "compare_at_price": 899900
         },
@@ -194174,17 +194177,13 @@
       "type": "Mens Footwear",
       "description": "<p>Classic men’s loafers crafted in suede. Defined by a sleek shape and tonal stitching, designed to elevate both formal and everyday looks.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Suede</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Rubber</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Penny Loafers</li>\n</ul>",
       "tags": [
-        "020",
         "1AW25",
         "1BS",
         "1FSLU",
         "1MFL",
-        "1MFR&LF",
         "1SWT25",
-        "1Sale",
         "1men",
         "ALL SHOES",
-        "FLAT20",
         "M&W",
         "Men",
         "SS26 CF",
@@ -194265,7 +194264,7 @@
             "ESPRESSO"
           ],
           "sku": "M-BF-CRO-0012:ESPRESSO:43",
-          "available": true,
+          "available": false,
           "price": 759900,
           "compare_at_price": 949900
         },
@@ -194294,7 +194293,7 @@
           "compare_at_price": 949900
         }
       },
-      "available": true
+      "available": false
     },
     "9576099348648": {
       "id": "9576099348648",
@@ -195978,7 +195977,7 @@
             "CRM/BRN"
           ],
           "sku": "M-SN-RON-0001:CRM/BRN:43",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": 799900
         },
@@ -195990,7 +195989,7 @@
             "CRM/BRN"
           ],
           "sku": "M-SN-RON-0001:CRM/BRN:44",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": 799900
         },
@@ -196002,7 +196001,7 @@
             "CRM/BRN"
           ],
           "sku": "M-SN-RON-0001:CRM/BRN:45",
-          "available": false,
+          "available": true,
           "price": 799900,
           "compare_at_price": 799900
         }
@@ -200273,7 +200272,7 @@
             "BLACK"
           ],
           "sku": "W-LF-ARY-0015:BLACK:40",
-          "available": false,
+          "available": true,
           "price": 699900,
           "compare_at_price": 699900
         },
@@ -230883,7 +230882,7 @@
             "NAVY"
           ],
           "sku": "W-SN-GRN-0001:NAVY:40",
-          "available": false,
+          "available": true,
           "price": 454900,
           "compare_at_price": 649900
         },
@@ -253053,7 +253052,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-TFX-0062:BEIGE:41",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": 499900
         }
@@ -278905,7 +278904,7 @@
             "PINK"
           ],
           "sku": "W-PR-SPD-0030:PINK:40",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -298838,7 +298837,7 @@
             "TAN"
           ],
           "sku": "W-PL-ROS-0031:TAN:41",
-          "available": false,
+          "available": true,
           "price": 244900,
           "compare_at_price": 349900
         }
