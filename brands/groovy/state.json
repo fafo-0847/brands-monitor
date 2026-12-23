@@ -3,7 +3,7 @@
   "source": "https://groovypakistan.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-23T00:06:20.009569+00:00",
+  "checked_at": "2026-12-23T11:02:51.058819+00:00",
   "products": {
     "8989896114412": {
       "id": "8989896114412",
@@ -3303,7 +3303,7 @@
             "ACID WASHED"
           ],
           "sku": "GH061-L",
-          "available": false,
+          "available": true,
           "price": 380000,
           "compare_at_price": null
         },
@@ -3315,12 +3315,12 @@
             "ACID WASHED"
           ],
           "sku": "GH061-XL",
-          "available": false,
+          "available": true,
           "price": 380000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "7728774807788": {
       "id": "7728774807788",
@@ -4414,7 +4414,7 @@
             "M"
           ],
           "sku": "GBT003-M",
-          "available": false,
+          "available": true,
           "price": 149400,
           "compare_at_price": 249000
         },
@@ -7149,11 +7149,148 @@
       },
       "available": true
     },
+    "8059900297452": {
+      "id": "8059900297452",
+      "title": "Chicago Hoodie",
+      "handle": "chicago-hoodie",
+      "url": "https://groovypakistan.com/products/chicago-hoodie",
+      "vendor": "GROOVY",
+      "type": "",
+      "description": "<p class=\"p\"><b><span class=\"15\"><strong data-mce-fragment=\"1\">Composition:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\"><span data-mce-fragment=\"1\">100% Cotton Fleece</span></span><b><span class=\"15\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">GSM:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\"><span data-mce-fragment=\"1\">360</span></span><b><span class=\"15\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Country of production:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\">Pakistan</span></p>\n<p class=\"p\"> </p>\n<p class=\"p\"><span></span><b><span class=\"15\">Care Guide:</span></b><span> <em>Machine wash up to 30C, Gentle Cycle.  Only Non-chlorine bleach if needed. Wash with similar colors only. Dry in a dryer (recommended) &amp; do not Iron Directly on Print. Do not scrub, do not twist. </em></span></p>\n<p class=\"p\"><b><span class=\"15\">Please Note:</span></b><span> Colors may slightly vary depending on your screen brightness. Actual product specifications may vary +/-20%</span></p>",
+      "tags": [
+        "Graphic Hoodie",
+        "SYNC",
+        "WS22 Hoodies"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/Chicago_Black_V2.svg?v=1765547087",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/Chicago_White_Done.svg?v=1765547087"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "White",
+            "Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "45739825496300": {
+          "id": "45739825496300",
+          "title": "White / Small",
+          "options": [
+            "White",
+            "Small"
+          ],
+          "sku": "GH038-S",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "45739825529068": {
+          "id": "45739825529068",
+          "title": "White / Medium",
+          "options": [
+            "White",
+            "Medium"
+          ],
+          "sku": "GH038-M",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "45739825561836": {
+          "id": "45739825561836",
+          "title": "White / Large",
+          "options": [
+            "White",
+            "Large"
+          ],
+          "sku": "GH038-L",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "45739825594604": {
+          "id": "45739825594604",
+          "title": "White / XL",
+          "options": [
+            "White",
+            "XL"
+          ],
+          "sku": "GH038-XL",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "44064764035308": {
+          "id": "44064764035308",
+          "title": "Black / Small",
+          "options": [
+            "Black",
+            "Small"
+          ],
+          "sku": "GH025-S",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "44064764068076": {
+          "id": "44064764068076",
+          "title": "Black / Medium",
+          "options": [
+            "Black",
+            "Medium"
+          ],
+          "sku": "GH025-M",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "44064764100844": {
+          "id": "44064764100844",
+          "title": "Black / Large",
+          "options": [
+            "Black",
+            "Large"
+          ],
+          "sku": "GH025-L",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        },
+        "44064764133612": {
+          "id": "44064764133612",
+          "title": "Black / XL",
+          "options": [
+            "Black",
+            "XL"
+          ],
+          "sku": "GH025-XL",
+          "available": false,
+          "price": 280000,
+          "compare_at_price": 320000
+        }
+      },
+      "available": false
+    },
     "7073501282461": {
       "id": "7073501282461",
-      "title": "Chicago Bulls",
-      "handle": "chicago-bulls",
-      "url": "https://groovypakistan.com/products/chicago-bulls",
+      "title": "Chicago Varsity Tee",
+      "handle": "chicago-varsity-tee",
+      "url": "https://groovypakistan.com/products/chicago-varsity-tee",
       "vendor": "GROOVY",
       "type": "Graphic Tee",
       "description": "<ul>\n<li>\n<b><span>Anas Height: </span></b>5'11</li>\n<li>\n<b><span>Anas is wearing size:</span></b><span> M</span><span></span><span><br></span><span> </span><span></span>\n<p data-start=\"386\" data-end=\"594\">One of GROOVY’s boldest pieces to date, the <strong data-start=\"430\" data-end=\"449\">Chicago T-shirt</strong> isn’t just a graphic — it’s an anthem.<br data-start=\"488\" data-end=\"491\">Heavyweight cotton, drop-shoulder cut, and a front-and-back print that’s loud, proud, and street-ready.</p>\n<p data-start=\"596\" data-end=\"798\">From early drops to repeat restocks, this tee has been copped by thousands — and styled across the country.<br data-start=\"703\" data-end=\"706\">Whether you’re into bold visuals or just building your core fits, <strong data-start=\"772\" data-end=\"798\">this one’s a must-own.</strong></p>\n<p class=\"p\"><span></span><b><span class=\"15\">Care Guide:</span></b><span> <em>Machine wash up to 30C, Gentle Cycle.  Only Non-chlorine bleach if needed. Wash with similar colors only. Dry in a dryer (recommended) &amp; do not Iron Directly on Print. Do not scrub, do not twist. </em></span></p>\n<p class=\"p\"><b><span class=\"15\">Please Note:</span></b><span> Colors may slightly vary depending on your screen brightness. Actual product specifications may vary +/-20%</span></p>\n</li>\n</ul>",
@@ -7310,143 +7447,6 @@
       },
       "available": false
     },
-    "8059900297452": {
-      "id": "8059900297452",
-      "title": "Chicago Hoodie",
-      "handle": "chicago-hoodie",
-      "url": "https://groovypakistan.com/products/chicago-hoodie",
-      "vendor": "GROOVY",
-      "type": "",
-      "description": "<p class=\"p\"><b><span class=\"15\"><strong data-mce-fragment=\"1\">Composition:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\"><span data-mce-fragment=\"1\">100% Cotton Fleece</span></span><b><span class=\"15\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">GSM:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\"><span data-mce-fragment=\"1\">360</span></span><b><span class=\"15\"><br data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">Country of production:</strong><span data-mce-fragment=\"1\"> </span></span></b><span class=\"15\">Pakistan</span></p>\n<p class=\"p\"> </p>\n<p class=\"p\"><span></span><b><span class=\"15\">Care Guide:</span></b><span> <em>Machine wash up to 30C, Gentle Cycle.  Only Non-chlorine bleach if needed. Wash with similar colors only. Dry in a dryer (recommended) &amp; do not Iron Directly on Print. Do not scrub, do not twist. </em></span></p>\n<p class=\"p\"><b><span class=\"15\">Please Note:</span></b><span> Colors may slightly vary depending on your screen brightness. Actual product specifications may vary +/-20%</span></p>",
-      "tags": [
-        "Graphic Hoodie",
-        "SYNC",
-        "WS22 Hoodies"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/Chicago_Black_V2.svg?v=1765547087",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/Chicago_White_Done.svg?v=1765547087"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "White",
-            "Black"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "45739825496300": {
-          "id": "45739825496300",
-          "title": "White / Small",
-          "options": [
-            "White",
-            "Small"
-          ],
-          "sku": "GH038-S",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "45739825529068": {
-          "id": "45739825529068",
-          "title": "White / Medium",
-          "options": [
-            "White",
-            "Medium"
-          ],
-          "sku": "GH038-M",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "45739825561836": {
-          "id": "45739825561836",
-          "title": "White / Large",
-          "options": [
-            "White",
-            "Large"
-          ],
-          "sku": "GH038-L",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "45739825594604": {
-          "id": "45739825594604",
-          "title": "White / XL",
-          "options": [
-            "White",
-            "XL"
-          ],
-          "sku": "GH038-XL",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "44064764035308": {
-          "id": "44064764035308",
-          "title": "Black / Small",
-          "options": [
-            "Black",
-            "Small"
-          ],
-          "sku": "GH025-S",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "44064764068076": {
-          "id": "44064764068076",
-          "title": "Black / Medium",
-          "options": [
-            "Black",
-            "Medium"
-          ],
-          "sku": "GH025-M",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "44064764100844": {
-          "id": "44064764100844",
-          "title": "Black / Large",
-          "options": [
-            "Black",
-            "Large"
-          ],
-          "sku": "GH025-L",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        },
-        "44064764133612": {
-          "id": "44064764133612",
-          "title": "Black / XL",
-          "options": [
-            "Black",
-            "XL"
-          ],
-          "sku": "GH025-XL",
-          "available": false,
-          "price": 280000,
-          "compare_at_price": 320000
-        }
-      },
-      "available": false
-    },
     "7583184912620": {
       "id": "7583184912620",
       "title": "Chill Out",
@@ -7548,107 +7548,6 @@
           "available": true,
           "price": 160000,
           "compare_at_price": 200000
-        }
-      },
-      "available": true
-    },
-    "8894202249452": {
-      "id": "8894202249452",
-      "title": "Chrome Hearts Full Sleeves Jersey",
-      "handle": "chrome-hearts-full-sleeves-jersey",
-      "url": "https://groovypakistan.com/products/chrome-hearts-full-sleeves-jersey",
-      "vendor": "GROOVY",
-      "type": "Basketball Jersey",
-      "description": "<p data-start=\"289\" data-end=\"679\" class=\"\">Introducing <em data-start=\"301\" data-end=\"329\">Chrome Hearts Full Sleeves</em> — a full-throttle tribute to gothic streetwear, inspired by the bold legacy of Chrome Hearts. Crafted in breathable mesh with a relaxed oversized cut, this piece is a statement from every angle. Gothic typography stretches across the front, grunge-core prints run down both sleeves, and a powerful back graphic seals the look with cult-level energy.</p>\n<p data-start=\"681\" data-end=\"852\" class=\"\">Whether you're on the streets or in the studio, this long-sleeve black jersey is built for the disruptors of the norm — those who wear grit and self-expression like armor.</p>\n<p data-start=\"854\" data-end=\"1069\" class=\"\">If you're looking for <strong data-start=\"876\" data-end=\"909\">grunge streetwear in Pakistan</strong>, <strong data-start=\"911\" data-end=\"940\">gothic oversized t-shirts</strong>, or <strong data-start=\"945\" data-end=\"973\">bold full sleeve jerseys</strong>, this is the one. Designed by GROOVY for the ones who live loud, move fast, and never fade out.</p>\n<p>Proudly produced In Pakistan. </p>\n<p>Colors may vary due to screen settings, please expect a +/- 10% difference In actual product look. Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "20-off",
-        "Afterdark Volume VIII",
-        "SYNC",
-        "jerseys"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/10_8b284fd2-adf6-4dc5-a81e-08a1febdd16a.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/11_ea7b04c5-9d15-4996-9b3b-e9b4a975a06a.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/12_8a5fb564-45dd-40ce-acc7-c231208555b2.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/13_07d6b646-5184-483d-9a79-a505842a7e16.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/14_4f575194-74cf-46a8-a30f-c5f12d4aed47.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/1_787c7c86-d715-4c4f-82b8-e294e13bdb1e.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/2_4cdc7baf-4e5d-43b2-93b3-065ad4041607.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/3_9957fbca-48b7-4220-9a8c-9f4e64ba8b70.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/4_b5e4322a-5d72-48fc-85e6-f69f01dae105.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/5_4e921e5a-b668-4183-b2d7-c4c96b454706.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/6_d8113493-3ea1-4432-b5ba-cff1635d3b28.jpg?v=1746524539",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/7_ef316594-60a7-4b79-99ef-dfb8704e5041.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/8_def5acb8-0ab4-4365-a274-509fdf18cfd0.jpg?v=1746380834",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/9_a758c7bd-110f-4e99-9642-d81cd650695d.jpg?v=1746380834"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Black"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "46416675143916": {
-          "id": "46416675143916",
-          "title": "Black / S",
-          "options": [
-            "Black",
-            "S"
-          ],
-          "sku": "GJ001-S",
-          "available": true,
-          "price": 240000,
-          "compare_at_price": 300000
-        },
-        "46416675176684": {
-          "id": "46416675176684",
-          "title": "Black / M",
-          "options": [
-            "Black",
-            "M"
-          ],
-          "sku": "GJ001-M",
-          "available": false,
-          "price": 240000,
-          "compare_at_price": 300000
-        },
-        "46416675209452": {
-          "id": "46416675209452",
-          "title": "Black / L",
-          "options": [
-            "Black",
-            "L"
-          ],
-          "sku": "GJ001-L",
-          "available": true,
-          "price": 240000,
-          "compare_at_price": 300000
-        },
-        "46416675242220": {
-          "id": "46416675242220",
-          "title": "Black / XL",
-          "options": [
-            "Black",
-            "XL"
-          ],
-          "sku": "GJ001-XL",
-          "available": false,
-          "price": 240000,
-          "compare_at_price": 300000
         }
       },
       "available": true
@@ -13271,7 +13170,7 @@
             "S"
           ],
           "sku": "GH005-S",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -13826,7 +13725,7 @@
       "url": "https://groovypakistan.com/products/denim-jacket-washed-black",
       "vendor": "GROOVY",
       "type": "Jacket",
-      "description": "<p>[M] Model is 5’11 with a 30 waist, wearing size M<br></p>\n<h3>Washed black, worn-in feel.</h3>\n<p><em><strong>Only Available on Pre-Order* Dispatching till 10th - 12th Nov.</strong></em></p>\n<p>A trucker-style jacket in washed black denim with mottled fading, chest patch pockets and a button front. Made to layer over the hoodies in this drop.</p>\n<p>Washed denim with a collar, button front, two chest patch pockets and a boxy fit.</p>\n<p>Fades that look earned.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "description": "<p>[M] Model is 5’11 with a 30 waist, wearing size M<br></p>\n<h3>Washed black, worn-in feel.</h3>\n<p>A trucker-style jacket in washed black denim with mottled fading, chest patch pockets and a button front. Made to layer over the hoodies in this drop.</p>\n<p>Washed denim with a collar, button front, two chest patch pockets and a boxy fit.</p>\n<p>Fades that look earned.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
       "tags": [
         "SYNC",
         "Twill",
@@ -14702,7 +14601,7 @@
             "Dusty Olive"
           ],
           "sku": "GH062-L",
-          "available": false,
+          "available": true,
           "price": 380000,
           "compare_at_price": null
         },
@@ -14719,7 +14618,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8757223162092": {
       "id": "8757223162092",
@@ -17046,7 +16945,7 @@
             "S"
           ],
           "sku": "GH031-S",
-          "available": false,
+          "available": true,
           "price": 340000,
           "compare_at_price": null
         },
@@ -17068,7 +16967,7 @@
             "L"
           ],
           "sku": "GH031-L",
-          "available": false,
+          "available": true,
           "price": 340000,
           "compare_at_price": null
         },
@@ -17079,12 +16978,12 @@
             "XL"
           ],
           "sku": "GH031-XL",
-          "available": false,
+          "available": true,
           "price": 340000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8995613442284": {
       "id": "8995613442284",
@@ -17538,6 +17437,109 @@
       },
       "available": true
     },
+    "8894213062892": {
+      "id": "8894213062892",
+      "title": "Frost Split Basketball Jersey",
+      "handle": "frost-split-basketball-jersey",
+      "url": "https://groovypakistan.com/products/frost-split-basketball-jersey",
+      "vendor": "GROOVY",
+      "type": "Basketball Jersey",
+      "description": "<p data-start=\"220\" data-end=\"628\" class=\"\">For the first time ever, GROOVY introduces <strong data-start=\"263\" data-end=\"297\">basketball jerseys in Pakistan</strong> — and the <em data-start=\"308\" data-end=\"319\">Frost Split</em> sets the bar. With an electrifying mix of blues, whites, and greys, this jersey stands in defiance of the low-effort designs flooding the market. From the varsity-style “25” on the back to the bold front logo and sleeve detailing, every inch of this piece is inspired by sport, movement, and cultural energy.</p>\n<p data-start=\"630\" data-end=\"899\" class=\"\">Cut in an <strong data-start=\"640\" data-end=\"657\">oversized fit</strong>, the jersey features a breathable, mesh-like performance fabric, making it perfect for both lifestyle wear and on-court presence. Whether you're exploring <strong data-start=\"813\" data-end=\"850\">sportswear streetwear in Pakistan</strong>, or just want a standout piece, this is the one.</p>\n<p data-start=\"901\" data-end=\"1059\" class=\"\">The Frost Split is more than a jersey — it’s GROOVY’s vision for where Pakistani streetwear can go next.</p>\n<p data-start=\"901\" data-end=\"1059\" class=\"\">Limited pieces only*</p>\n<p>Colors may vary due to screen settings, please expect a +/- 10% difference In actual product look. Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "30-off",
+        "Afterdark Volume VIII",
+        "SYNC",
+        "jerseys"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/10_2af25d0f-aef1-47e0-ad68-61736f109a66.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/11_4a6d39a3-bff1-4b7b-9d53-586cf96a0e1a.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/12_14b7d0cf-da78-4618-8934-87f9ff3bd76f.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/13_fa136824-e5a7-49da-8f06-be5c5415d42a.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/14_d190c40f-27e4-45d3-a559-3193b1b8867b.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/15_c52357ff-9dab-4ca0-b05b-43970aea55c8.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/16_364c38b2-1e92-4ba7-952c-61e9f139e7db.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/1_21fa2fb0-2ea4-4dab-b7eb-b4f4e95e9a67.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/2_21309f4c-be50-443a-b7f2-b654057cb920.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/3_b6d47601-fa4e-4f16-a4c2-4d303555ca08.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/4_047b9e59-b85d-4930-bc5b-06ed73d49574.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/5_d6276c08-df7a-4475-86de-07c2bf28b8e0.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/6_4147db2f-b606-49e7-b221-d49f8c05d7fc.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/7_7935577c-4593-4451-bc86-49e5872aaa97.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/8_ed7c1364-c269-4965-8e08-2880a5a9aaa8.jpg?v=1746455619",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/9_4a076ea0-1ca8-4385-962c-f5b29a591b33.jpg?v=1746455619"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Frost Split"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "46416708894956": {
+          "id": "46416708894956",
+          "title": "Frost Split / S",
+          "options": [
+            "Frost Split",
+            "S"
+          ],
+          "sku": "GJ005-S",
+          "available": true,
+          "price": 199900,
+          "compare_at_price": 300000
+        },
+        "46416708927724": {
+          "id": "46416708927724",
+          "title": "Frost Split / M",
+          "options": [
+            "Frost Split",
+            "M"
+          ],
+          "sku": "GJ005-M",
+          "available": false,
+          "price": 199900,
+          "compare_at_price": 300000
+        },
+        "46416708960492": {
+          "id": "46416708960492",
+          "title": "Frost Split / L",
+          "options": [
+            "Frost Split",
+            "L"
+          ],
+          "sku": "GJ005-L",
+          "available": true,
+          "price": 199900,
+          "compare_at_price": 300000
+        },
+        "46416708993260": {
+          "id": "46416708993260",
+          "title": "Frost Split / XL",
+          "options": [
+            "Frost Split",
+            "XL"
+          ],
+          "sku": "GJ005-XL",
+          "available": true,
+          "price": 199900,
+          "compare_at_price": 300000
+        }
+      },
+      "available": true
+    },
     "15520363118828": {
       "id": "15520363118828",
       "title": "Gallery Sweatpants | Deep Blue",
@@ -17545,7 +17547,7 @@
       "url": "https://groovypakistan.com/products/gallery-sweatpants-deep-blue",
       "vendor": "GROOVY™ | Streetwear",
       "type": "Sweatpants",
-      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size M<br></p>\n<h3>Gallery sweats, in deep blue.</h3>\n<p><em><strong>Only Available on Pre-Order* Dispatching till 10th - 12th Nov.</strong></em></p>\n<p>A deep blue sweatpant made for slow evenings and easy days. A relaxed fit built for everyday wear.</p>\n<p>Simple comfort in a deep colour.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "description": "<p>[M] Model is 6’1 with a 32 waist, wearing size M<br></p>\n<h3>Gallery sweats, in deep blue.</h3>\n<p>A deep blue sweatpant made for slow evenings and easy days. A relaxed fit built for everyday wear.</p>\n<p>Simple comfort in a deep colour.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
       "tags": [
         "Printed",
         "Wide Leg",
@@ -17814,6 +17816,107 @@
           "available": true,
           "price": 249000,
           "compare_at_price": 0
+        }
+      },
+      "available": true
+    },
+    "8894202249452": {
+      "id": "8894202249452",
+      "title": "Gothic Script Full Sleeves Jersey",
+      "handle": "gothic-script-full-sleeves-jersey",
+      "url": "https://groovypakistan.com/products/gothic-script-full-sleeves-jersey",
+      "vendor": "GROOVY",
+      "type": "Basketball Jersey",
+      "description": "<p data-start=\"289\" data-end=\"679\" class=\"\">Introducing <em data-start=\"301\" data-end=\"329\">Gothic Script Full Sleeves</em> — a full-throttle tribute to gothic streetwear. Crafted in breathable mesh with a relaxed oversized cut, this piece is a statement from every angle. Gothic typography stretches across the front, grunge-core prints run down both sleeves, and a powerful back graphic seals the look with cult-level energy.</p>\n<p data-start=\"681\" data-end=\"852\" class=\"\">Whether you're on the streets or in the studio, this long-sleeve black jersey is built for the disruptors of the norm — those who wear grit and self-expression like armor.</p>\n<p data-start=\"854\" data-end=\"1069\" class=\"\">If you're looking for <strong data-start=\"876\" data-end=\"909\">grunge streetwear in Pakistan</strong>, <strong data-start=\"911\" data-end=\"940\">gothic oversized t-shirts</strong>, or <strong data-start=\"945\" data-end=\"973\">bold full sleeve jerseys</strong>, this is the one. Designed by GROOVY for the ones who live loud, move fast, and never fade out.</p>\n<p>Proudly produced In Pakistan. </p>\n<p>Colors may vary due to screen settings, please expect a +/- 10% difference In actual product look. Need help with sizing? Reach out to us on our socials.</p>",
+      "tags": [
+        "20-off",
+        "Afterdark Volume VIII",
+        "SYNC",
+        "jerseys"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/10_8b284fd2-adf6-4dc5-a81e-08a1febdd16a.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/11_ea7b04c5-9d15-4996-9b3b-e9b4a975a06a.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/12_8a5fb564-45dd-40ce-acc7-c231208555b2.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/13_07d6b646-5184-483d-9a79-a505842a7e16.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/14_4f575194-74cf-46a8-a30f-c5f12d4aed47.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/1_787c7c86-d715-4c4f-82b8-e294e13bdb1e.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/2_4cdc7baf-4e5d-43b2-93b3-065ad4041607.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/3_9957fbca-48b7-4220-9a8c-9f4e64ba8b70.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/4_b5e4322a-5d72-48fc-85e6-f69f01dae105.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/5_4e921e5a-b668-4183-b2d7-c4c96b454706.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/6_d8113493-3ea1-4432-b5ba-cff1635d3b28.jpg?v=1746524539",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/7_ef316594-60a7-4b79-99ef-dfb8704e5041.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/8_def5acb8-0ab4-4365-a274-509fdf18cfd0.jpg?v=1746380834",
+        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/9_a758c7bd-110f-4e99-9642-d81cd650695d.jpg?v=1746380834"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "46416675143916": {
+          "id": "46416675143916",
+          "title": "Black / S",
+          "options": [
+            "Black",
+            "S"
+          ],
+          "sku": "GJ001-S",
+          "available": true,
+          "price": 240000,
+          "compare_at_price": 300000
+        },
+        "46416675176684": {
+          "id": "46416675176684",
+          "title": "Black / M",
+          "options": [
+            "Black",
+            "M"
+          ],
+          "sku": "GJ001-M",
+          "available": false,
+          "price": 240000,
+          "compare_at_price": 300000
+        },
+        "46416675209452": {
+          "id": "46416675209452",
+          "title": "Black / L",
+          "options": [
+            "Black",
+            "L"
+          ],
+          "sku": "GJ001-L",
+          "available": true,
+          "price": 240000,
+          "compare_at_price": 300000
+        },
+        "46416675242220": {
+          "id": "46416675242220",
+          "title": "Black / XL",
+          "options": [
+            "Black",
+            "XL"
+          ],
+          "sku": "GJ001-XL",
+          "available": false,
+          "price": 240000,
+          "compare_at_price": 300000
         }
       },
       "available": true
@@ -21395,7 +21498,7 @@
       "url": "https://groovypakistan.com/products/leather-jacket-brown",
       "vendor": "GROOVY",
       "type": "Leather Jacket",
-      "description": "<p>[M] Model is 6’0 with a 31 waist, wearing size M<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Brown leather, easy warmth.</h3>\n<p><em><strong>Only Available on Pre-Order* Dispatching till 10th - 12th Nov.</strong></em></p>\n<p>A dark chocolate-brown leather jacket with a collar and front zip. A softer alternative to black that still sits well with denim, grey and cream. Collar, front zip and a relaxed fit.</p>\n<p>Rich tone, lived-in feel.</p>\n<p>Care: spot clean with a soft damp cloth. Do not machine wash.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "description": "<p>[M] Model is 6’0 with a 31 waist, wearing size M<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Brown leather, easy warmth.</h3>\n<p>A dark chocolate-brown leather jacket with a collar and front zip. A softer alternative to black that still sits well with denim, grey and cream. Collar, front zip and a relaxed fit.</p>\n<p>Rich tone, lived-in feel.</p>\n<p>Care: spot clean with a soft damp cloth. Do not machine wash.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
       "tags": [
         "Leather Jacket",
         "SYNC",
@@ -21494,7 +21597,7 @@
       "url": "https://groovypakistan.com/products/leather-jacket-burgundy",
       "vendor": "GROOVY",
       "type": "Leather Jacket",
-      "description": "<p>[M] Model is 6’0 with a 31 waist, wearing size M<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Burgundy leather, after-dark ready.</h3>\n<p><em><strong>Only Available on Pre-Order* Dispatching till 10th - 12th Nov.</strong></em></p>\n<p>A deep oxblood-burgundy leather jacket with a collar and front zip. A bolder option for winter evenings. Collar, front zip and a relaxed fit.</p>\n<p>A colour with presence.</p>\n<p>Care: spot clean with a soft damp cloth. Do not machine wash.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
+      "description": "<p>[M] Model is 6’0 with a 31 waist, wearing size M<br>[F] Model is 5’6 with a 26 waist, wearing size S</p>\n<h3>Burgundy leather, after-dark ready.</h3>\n<p>A deep oxblood-burgundy leather jacket with a collar and front zip. A bolder option for winter evenings. Collar, front zip and a relaxed fit.</p>\n<p>A colour with presence.</p>\n<p>Care: spot clean with a soft damp cloth. Do not machine wash.</p>\n<p><strong>Proudly produced in Pakistan.</strong></p>\n<p>Colors may vary slightly due to screen settings. Actual product color may differ by ±10%.<br>Need help with sizing? Reach out to us on our socials.</p>",
       "tags": [
         "Leather Jacket",
         "SYNC",
@@ -22681,7 +22784,7 @@
             "XL"
           ],
           "sku": "GST070-XL",
-          "available": false,
+          "available": true,
           "price": 224000,
           "compare_at_price": 320000
         },
@@ -25655,7 +25758,7 @@
             "Chocolate Brown"
           ],
           "sku": "GH017-M",
-          "available": false,
+          "available": true,
           "price": 340000,
           "compare_at_price": null
         },
@@ -25970,109 +26073,6 @@
         }
       },
       "available": false
-    },
-    "8894213062892": {
-      "id": "8894213062892",
-      "title": "Oreo Dunk Basketball Jersey",
-      "handle": "oreo-dunk",
-      "url": "https://groovypakistan.com/products/oreo-dunk",
-      "vendor": "GROOVY",
-      "type": "Basketball Jersey",
-      "description": "<p data-start=\"220\" data-end=\"628\" class=\"\">For the first time ever, GROOVY introduces <strong data-start=\"263\" data-end=\"297\">basketball jerseys in Pakistan</strong> — and the <em data-start=\"308\" data-end=\"319\">Oreo Dunk</em> sets the bar. With an electrifying mix of blues, whites, and greys, this jersey stands in defiance of the low-effort designs flooding the market. From the varsity-style “25” on the back to the bold front logo and sleeve detailing, every inch of this piece is inspired by sport, movement, and cultural energy.</p>\n<p data-start=\"630\" data-end=\"899\" class=\"\">Cut in an <strong data-start=\"640\" data-end=\"657\">oversized fit</strong>, the jersey features a breathable, mesh-like performance fabric, making it perfect for both lifestyle wear and on-court presence. Whether you're exploring <strong data-start=\"813\" data-end=\"850\">sportswear streetwear in Pakistan</strong>, or just want a standout piece, this is the one.</p>\n<p data-start=\"901\" data-end=\"1059\" class=\"\">The Oreo Dunk is more than a jersey — it’s GROOVY’s vision for where Pakistani streetwear can go next.</p>\n<p data-start=\"901\" data-end=\"1059\" class=\"\">Limited pieces only*</p>\n<p>Colors may vary due to screen settings, please expect a +/- 10% difference In actual product look. Need help with sizing? Reach out to us on our socials.</p>",
-      "tags": [
-        "30-off",
-        "Afterdark Volume VIII",
-        "SYNC",
-        "jerseys"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/10_2af25d0f-aef1-47e0-ad68-61736f109a66.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/11_4a6d39a3-bff1-4b7b-9d53-586cf96a0e1a.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/12_14b7d0cf-da78-4618-8934-87f9ff3bd76f.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/13_fa136824-e5a7-49da-8f06-be5c5415d42a.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/14_d190c40f-27e4-45d3-a559-3193b1b8867b.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/15_c52357ff-9dab-4ca0-b05b-43970aea55c8.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/16_364c38b2-1e92-4ba7-952c-61e9f139e7db.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/1_21fa2fb0-2ea4-4dab-b7eb-b4f4e95e9a67.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/2_21309f4c-be50-443a-b7f2-b654057cb920.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/3_b6d47601-fa4e-4f16-a4c2-4d303555ca08.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/4_047b9e59-b85d-4930-bc5b-06ed73d49574.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/5_d6276c08-df7a-4475-86de-07c2bf28b8e0.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/6_4147db2f-b606-49e7-b221-d49f8c05d7fc.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/7_7935577c-4593-4451-bc86-49e5872aaa97.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/8_ed7c1364-c269-4965-8e08-2880a5a9aaa8.jpg?v=1746455619",
-        "https://cdn.shopify.com/s/files/1/0509/8730/3069/files/9_4a076ea0-1ca8-4385-962c-f5b29a591b33.jpg?v=1746455619"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "OREO Dunk"
-          ]
-        },
-        {
-          "name": "Size",
-          "position": 2,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "46416708894956": {
-          "id": "46416708894956",
-          "title": "OREO Dunk / S",
-          "options": [
-            "OREO Dunk",
-            "S"
-          ],
-          "sku": "GJ005-S",
-          "available": true,
-          "price": 199900,
-          "compare_at_price": 300000
-        },
-        "46416708927724": {
-          "id": "46416708927724",
-          "title": "OREO Dunk / M",
-          "options": [
-            "OREO Dunk",
-            "M"
-          ],
-          "sku": "GJ005-M",
-          "available": false,
-          "price": 199900,
-          "compare_at_price": 300000
-        },
-        "46416708960492": {
-          "id": "46416708960492",
-          "title": "OREO Dunk / L",
-          "options": [
-            "OREO Dunk",
-            "L"
-          ],
-          "sku": "GJ005-L",
-          "available": true,
-          "price": 199900,
-          "compare_at_price": 300000
-        },
-        "46416708993260": {
-          "id": "46416708993260",
-          "title": "OREO Dunk / XL",
-          "options": [
-            "OREO Dunk",
-            "XL"
-          ],
-          "sku": "GJ005-XL",
-          "available": true,
-          "price": 199900,
-          "compare_at_price": 300000
-        }
-      },
-      "available": true
     },
     "8989770809580": {
       "id": "8989770809580",
@@ -33080,7 +33080,7 @@
             "L"
           ],
           "sku": "GHZ024-L",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -33097,7 +33097,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "9123139518700": {
       "id": "9123139518700",
@@ -34103,7 +34103,7 @@
             "S"
           ],
           "sku": "GH066-S",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -34127,7 +34127,7 @@
             "L"
           ],
           "sku": "GH066-L",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -34144,7 +34144,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "9122948382956": {
       "id": "9122948382956",
@@ -35759,7 +35759,7 @@
             "L"
           ],
           "sku": "GB029-L",
-          "available": false,
+          "available": true,
           "price": 189000,
           "compare_at_price": null
         },
@@ -35776,7 +35776,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15520143737068": {
       "id": "15520143737068",
