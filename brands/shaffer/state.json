@@ -3,7 +3,7 @@
   "source": "https://shaffer.store/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-24T01:17:32.982809+00:00",
+  "checked_at": "2026-12-24T13:04:16.922261+00:00",
   "products": {
     "8686943633728": {
       "id": "8686943633728",
@@ -1295,19 +1295,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029169561920": {
           "id": "53029169561920",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -1316,9 +1316,9 @@
         },
         "53029169594688": {
           "id": "53029169594688",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -1327,9 +1327,9 @@
         },
         "53029169627456": {
           "id": "53029169627456",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -1338,9 +1338,9 @@
         },
         "53029169660224": {
           "id": "53029169660224",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -1370,19 +1370,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53199566897472": {
           "id": "53199566897472",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "CSH-000049",
           "available": true,
@@ -1391,9 +1391,9 @@
         },
         "53199566930240": {
           "id": "53199566930240",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "CSH-000049",
           "available": true,
@@ -1402,9 +1402,9 @@
         },
         "53199566963008": {
           "id": "53199566963008",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "CSH-000049",
           "available": true,
@@ -1413,9 +1413,9 @@
         },
         "53199566995776": {
           "id": "53199566995776",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "CSH-000049",
           "available": true,
@@ -2763,7 +2763,7 @@
             "Jet Black"
           ],
           "sku": "BS-002472",
-          "available": true,
+          "available": false,
           "price": 970000,
           "compare_at_price": 970000
         }
@@ -2879,12 +2879,12 @@
             "Default Title"
           ],
           "sku": "PSQ-000042",
-          "available": false,
+          "available": true,
           "price": 150000,
           "compare_at_price": 150000
         }
       },
-      "available": false
+      "available": true
     },
     "10071288807744": {
       "id": "10071288807744",
@@ -5322,19 +5322,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53159738999104": {
           "id": "53159738999104",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000660",
           "available": true,
@@ -5343,9 +5343,9 @@
         },
         "53159739031872": {
           "id": "53159739031872",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -5354,9 +5354,9 @@
         },
         "53159739064640": {
           "id": "53159739064640",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000660",
           "available": true,
@@ -5365,9 +5365,9 @@
         },
         "53159739097408": {
           "id": "53159739097408",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -6146,7 +6146,7 @@
             "M"
           ],
           "sku": "GSS-000687",
-          "available": true,
+          "available": false,
           "price": 1300000,
           "compare_at_price": 1300000
         },
@@ -6785,19 +6785,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52846601666880": {
           "id": "52846601666880",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000642",
           "available": false,
@@ -6806,9 +6806,9 @@
         },
         "52846601699648": {
           "id": "52846601699648",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000642",
           "available": true,
@@ -6817,9 +6817,9 @@
         },
         "52846601732416": {
           "id": "52846601732416",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000642",
           "available": false,
@@ -6828,9 +6828,9 @@
         },
         "52846601765184": {
           "id": "52846601765184",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000642",
           "available": false,
@@ -7877,7 +7877,7 @@
             "M"
           ],
           "sku": "GSS-000686",
-          "available": true,
+          "available": false,
           "price": 1300000,
           "compare_at_price": 1300000
         },
@@ -10353,19 +10353,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52846602060096": {
           "id": "52846602060096",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000643",
           "available": true,
@@ -10374,9 +10374,9 @@
         },
         "52846602092864": {
           "id": "52846602092864",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000643",
           "available": true,
@@ -10385,9 +10385,9 @@
         },
         "52846602125632": {
           "id": "52846602125632",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000643",
           "available": true,
@@ -10396,9 +10396,9 @@
         },
         "52846602158400": {
           "id": "52846602158400",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000643",
           "available": true,
@@ -11117,19 +11117,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961194672448": {
           "id": "52961194672448",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -11138,9 +11138,9 @@
         },
         "52961194705216": {
           "id": "52961194705216",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -11149,9 +11149,9 @@
         },
         "52961194737984": {
           "id": "52961194737984",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -11160,9 +11160,9 @@
         },
         "52961194770752": {
           "id": "52961194770752",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -12490,19 +12490,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53137218011456": {
           "id": "53137218011456",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -12511,9 +12511,9 @@
         },
         "53137218044224": {
           "id": "53137218044224",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -12522,9 +12522,9 @@
         },
         "53137218076992": {
           "id": "53137218076992",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -12533,9 +12533,9 @@
         },
         "53137218109760": {
           "id": "53137218109760",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000651",
           "available": false,
@@ -13080,19 +13080,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52846610088256": {
           "id": "52846610088256",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000644",
           "available": true,
@@ -13101,9 +13101,9 @@
         },
         "52846610121024": {
           "id": "52846610121024",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000644",
           "available": true,
@@ -13112,9 +13112,9 @@
         },
         "52846610153792": {
           "id": "52846610153792",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000644",
           "available": false,
@@ -13123,9 +13123,9 @@
         },
         "52846610186560": {
           "id": "52846610186560",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000644",
           "available": false,
@@ -13160,19 +13160,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53079488627008": {
           "id": "53079488627008",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -13181,9 +13181,9 @@
         },
         "53079488659776": {
           "id": "53079488659776",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -13192,9 +13192,9 @@
         },
         "53079488692544": {
           "id": "53079488692544",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -13203,9 +13203,9 @@
         },
         "53079488725312": {
           "id": "53079488725312",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -14144,7 +14144,7 @@
             "Small"
           ],
           "sku": "V/C - 00155",
-          "available": false,
+          "available": true,
           "price": 255000,
           "compare_at_price": 850000
         },
@@ -14824,19 +14824,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029174477120": {
           "id": "53029174477120",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -14845,9 +14845,9 @@
         },
         "53029174509888": {
           "id": "53029174509888",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -14856,9 +14856,9 @@
         },
         "53029174542656": {
           "id": "53029174542656",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -14867,9 +14867,9 @@
         },
         "53029174575424": {
           "id": "53029174575424",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -21533,19 +21533,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029175460160": {
           "id": "53029175460160",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -21554,9 +21554,9 @@
         },
         "53029175492928": {
           "id": "53029175492928",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -21565,9 +21565,9 @@
         },
         "53029175525696": {
           "id": "53029175525696",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -21576,9 +21576,9 @@
         },
         "53029175558464": {
           "id": "53029175558464",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -22764,19 +22764,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961290649920": {
           "id": "52961290649920",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000654",
           "available": false,
@@ -22785,9 +22785,9 @@
         },
         "52961290682688": {
           "id": "52961290682688",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000654",
           "available": true,
@@ -22796,9 +22796,9 @@
         },
         "52961290715456": {
           "id": "52961290715456",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000654",
           "available": false,
@@ -22807,9 +22807,9 @@
         },
         "52961290748224": {
           "id": "52961290748224",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000654",
           "available": true,
@@ -23421,7 +23421,7 @@
             "Off White"
           ],
           "sku": "BS-002344",
-          "available": true,
+          "available": false,
           "price": 1100000,
           "compare_at_price": 1100000
         },
@@ -23625,19 +23625,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961254408512": {
           "id": "52961254408512",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000652",
           "available": false,
@@ -23646,9 +23646,9 @@
         },
         "52961254441280": {
           "id": "52961254441280",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000652",
           "available": true,
@@ -23657,9 +23657,9 @@
         },
         "52961254474048": {
           "id": "52961254474048",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000652",
           "available": false,
@@ -23668,9 +23668,9 @@
         },
         "52961254506816": {
           "id": "52961254506816",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000652",
           "available": false,
@@ -23707,19 +23707,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53159708197184": {
           "id": "53159708197184",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -23728,9 +23728,9 @@
         },
         "53159708229952": {
           "id": "53159708229952",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -23739,9 +23739,9 @@
         },
         "53159708262720": {
           "id": "53159708262720",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -23750,9 +23750,9 @@
         },
         "53159708295488": {
           "id": "53159708295488",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000660",
           "available": false,
@@ -24239,19 +24239,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961181729088": {
           "id": "52961181729088",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000646",
           "available": false,
@@ -24260,9 +24260,9 @@
         },
         "52961181761856": {
           "id": "52961181761856",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -24271,9 +24271,9 @@
         },
         "52961181794624": {
           "id": "52961181794624",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -24282,9 +24282,9 @@
         },
         "52961181827392": {
           "id": "52961181827392",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000646",
           "available": true,
@@ -26702,19 +26702,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53077190738240": {
           "id": "53077190738240",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -26723,9 +26723,9 @@
         },
         "53077190771008": {
           "id": "53077190771008",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -26734,9 +26734,9 @@
         },
         "53077190803776": {
           "id": "53077190803776",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -26745,9 +26745,9 @@
         },
         "53077190836544": {
           "id": "53077190836544",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000656",
           "available": false,
@@ -26782,19 +26782,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53137195368768": {
           "id": "53137195368768",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000650",
           "available": true,
@@ -26803,9 +26803,9 @@
         },
         "53137195401536": {
           "id": "53137195401536",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000650",
           "available": true,
@@ -26814,9 +26814,9 @@
         },
         "53137195434304": {
           "id": "53137195434304",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000650",
           "available": true,
@@ -26825,9 +26825,9 @@
         },
         "53137195467072": {
           "id": "53137195467072",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000650",
           "available": true,
@@ -32098,19 +32098,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029178704192": {
           "id": "53029178704192",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000645",
           "available": true,
@@ -32119,9 +32119,9 @@
         },
         "53029178736960": {
           "id": "53029178736960",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000645",
           "available": true,
@@ -32130,9 +32130,9 @@
         },
         "53029178769728": {
           "id": "53029178769728",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000645",
           "available": true,
@@ -32141,9 +32141,9 @@
         },
         "53029178802496": {
           "id": "53029178802496",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000645",
           "available": false,
@@ -32632,19 +32632,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52846604878144": {
           "id": "52846604878144",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000643",
           "available": true,
@@ -32653,9 +32653,9 @@
         },
         "52846604910912": {
           "id": "52846604910912",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000643",
           "available": false,
@@ -32664,9 +32664,9 @@
         },
         "52846604943680": {
           "id": "52846604943680",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000643",
           "available": false,
@@ -32675,9 +32675,9 @@
         },
         "52846604976448": {
           "id": "52846604976448",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000643",
           "available": false,
@@ -32714,19 +32714,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961155907904": {
           "id": "52961155907904",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000647",
           "available": false,
@@ -32735,9 +32735,9 @@
         },
         "52961155940672": {
           "id": "52961155940672",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000647",
           "available": true,
@@ -32746,9 +32746,9 @@
         },
         "52961155973440": {
           "id": "52961155973440",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000647",
           "available": true,
@@ -32757,9 +32757,9 @@
         },
         "52961156006208": {
           "id": "52961156006208",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000647",
           "available": true,
@@ -32795,19 +32795,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53077277966656": {
           "id": "53077277966656",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -32816,9 +32816,9 @@
         },
         "53077277999424": {
           "id": "53077277999424",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -32827,9 +32827,9 @@
         },
         "53077278032192": {
           "id": "53077278032192",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -32838,9 +32838,9 @@
         },
         "53077278064960": {
           "id": "53077278064960",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -32874,19 +32874,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53137176527168": {
           "id": "53137176527168",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000649",
           "available": false,
@@ -32895,9 +32895,9 @@
         },
         "53137176559936": {
           "id": "53137176559936",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000649",
           "available": true,
@@ -32906,9 +32906,9 @@
         },
         "53137176592704": {
           "id": "53137176592704",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000649",
           "available": true,
@@ -32917,9 +32917,9 @@
         },
         "53137176625472": {
           "id": "53137176625472",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000649",
           "available": true,
@@ -33369,7 +33369,7 @@
             "Small"
           ],
           "sku": "PTS-000016",
-          "available": true,
+          "available": false,
           "price": 990000,
           "compare_at_price": null
         },
@@ -33779,7 +33779,7 @@
             "Medium"
           ],
           "sku": "CSH-000046",
-          "available": false,
+          "available": true,
           "price": 900000,
           "compare_at_price": 900000
         },
@@ -34326,7 +34326,7 @@
             "S"
           ],
           "sku": "GSS-000689",
-          "available": false,
+          "available": true,
           "price": 1200000,
           "compare_at_price": 1200000
         },
@@ -36185,6 +36185,139 @@
       },
       "available": true
     },
+    "10112604438848": {
+      "id": "10112604438848",
+      "title": "Leon Modal",
+      "handle": "leon-modal",
+      "url": "https://shaffer.store/products/leon-modal",
+      "vendor": "Shaffer",
+      "type": "Blended Fabric",
+      "description": "<p data-start=\"0\" data-end=\"48\"><strong data-start=\"0\" data-end=\"46\">Leon Modal Blended Fabric</strong></p>\n<p data-start=\"50\" data-end=\"224\">A smooth and finely crafted modal blended fabric featuring a clean surface with a soft, uniform texture. Its minimal and refined appearance gives it a neat and modern look. Lightweight and breathable, it offers a soft touch with a relaxed drape, making it suitable for everyday wear. Easy to handle and maintain, this fabric is a comfortable and practical choice for regular use.</p>\n<ul>\n<li>\n<strong>Fabric Base:</strong> Blended</li>\n<li>\n<strong>Width:</strong> 56-58 Inch</li>\n</ul>\n<p><strong>Care &amp; Instructions:</strong></p>\n<ul>\n<li>Wash in Cold Water</li>\n<li>No Bleach</li>\n<li>No Tumble Dry in Hot Air</li>\n<li>Dry in the Shade</li>\n</ul>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0721/7482/9888/files/AH1I6893.jpg?v=1777101510",
+        "https://cdn.shopify.com/s/files/1/0721/7482/9888/files/AH1I6902.jpg?v=1777101494"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "4.25 Meter",
+            "4.5 Meter",
+            "5 Meter",
+            "5.5 Meter"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Off White",
+            "Butter Cream"
+          ]
+        }
+      ],
+      "variants": {
+        "51883187667264": {
+          "id": "51883187667264",
+          "title": "4.25 Meter / Off White",
+          "options": [
+            "4.25 Meter",
+            "Off White"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1147500,
+          "compare_at_price": null
+        },
+        "51883187700032": {
+          "id": "51883187700032",
+          "title": "4.25 Meter / Butter Cream",
+          "options": [
+            "4.25 Meter",
+            "Butter Cream"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1147500,
+          "compare_at_price": null
+        },
+        "51883187732800": {
+          "id": "51883187732800",
+          "title": "4.5 Meter / Off White",
+          "options": [
+            "4.5 Meter",
+            "Off White"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1215000,
+          "compare_at_price": null
+        },
+        "51883187765568": {
+          "id": "51883187765568",
+          "title": "4.5 Meter / Butter Cream",
+          "options": [
+            "4.5 Meter",
+            "Butter Cream"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1215000,
+          "compare_at_price": null
+        },
+        "51883187798336": {
+          "id": "51883187798336",
+          "title": "5 Meter / Off White",
+          "options": [
+            "5 Meter",
+            "Off White"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "51883187831104": {
+          "id": "51883187831104",
+          "title": "5 Meter / Butter Cream",
+          "options": [
+            "5 Meter",
+            "Butter Cream"
+          ],
+          "sku": "TH-001027",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "51883187863872": {
+          "id": "51883187863872",
+          "title": "5.5 Meter / Off White",
+          "options": [
+            "5.5 Meter",
+            "Off White"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1485000,
+          "compare_at_price": null
+        },
+        "51883187896640": {
+          "id": "51883187896640",
+          "title": "5.5 Meter / Butter Cream",
+          "options": [
+            "5.5 Meter",
+            "Butter Cream"
+          ],
+          "sku": "TH-001027",
+          "available": false,
+          "price": 1485000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "15397135483200": {
       "id": "15397135483200",
       "title": "Light Beige  Suede Effect Jacket",
@@ -36369,19 +36502,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029186076992": {
           "id": "53029186076992",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -36390,9 +36523,9 @@
         },
         "53029186109760": {
           "id": "53029186109760",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -36401,9 +36534,9 @@
         },
         "53029186142528": {
           "id": "53029186142528",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -36412,9 +36545,9 @@
         },
         "53029186175296": {
           "id": "53029186175296",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -38197,12 +38330,12 @@
             "6.25 MTR"
           ],
           "sku": "BS-002085",
-          "available": true,
+          "available": false,
           "price": 3315000,
           "compare_at_price": 3315000
         }
       },
-      "available": true
+      "available": false
     },
     "8686894907712": {
       "id": "8686894907712",
@@ -38782,12 +38915,12 @@
             "Default Title"
           ],
           "sku": "(MF-000009)",
-          "available": false,
+          "available": true,
           "price": 582500,
           "compare_at_price": 1165000
         }
       },
-      "available": false
+      "available": true
     },
     "10048686195008": {
       "id": "10048686195008",
@@ -39043,19 +39176,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961306542400": {
           "id": "52961306542400",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000654",
           "available": true,
@@ -39064,9 +39197,9 @@
         },
         "52961306575168": {
           "id": "52961306575168",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000654",
           "available": true,
@@ -39075,9 +39208,9 @@
         },
         "52961306607936": {
           "id": "52961306607936",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000654",
           "available": false,
@@ -39086,9 +39219,9 @@
         },
         "52961306640704": {
           "id": "52961306640704",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000654",
           "available": true,
@@ -39123,19 +39256,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53077286486336": {
           "id": "53077286486336",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -39144,9 +39277,9 @@
         },
         "53077286519104": {
           "id": "53077286519104",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -39155,9 +39288,9 @@
         },
         "53077286551872": {
           "id": "53077286551872",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000657",
           "available": true,
@@ -39166,9 +39299,9 @@
         },
         "53077286584640": {
           "id": "53077286584640",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000657",
           "available": false,
@@ -39766,19 +39899,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961212727616": {
           "id": "52961212727616",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -39787,9 +39920,9 @@
         },
         "52961212760384": {
           "id": "52961212760384",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -39798,9 +39931,9 @@
         },
         "52961212793152": {
           "id": "52961212793152",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -39809,9 +39942,9 @@
         },
         "52961212825920": {
           "id": "52961212825920",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -41576,19 +41709,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53029192237376": {
           "id": "53029192237376",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -41597,9 +41730,9 @@
         },
         "53029192270144": {
           "id": "53029192270144",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -41608,9 +41741,9 @@
         },
         "53029192302912": {
           "id": "53029192302912",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000645",
           "available": false,
@@ -41619,9 +41752,9 @@
         },
         "53029192335680": {
           "id": "53029192335680",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000645",
           "available": true,
@@ -42510,19 +42643,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52846599864640": {
           "id": "52846599864640",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000642",
           "available": true,
@@ -42531,9 +42664,9 @@
         },
         "52846599897408": {
           "id": "52846599897408",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000642",
           "available": true,
@@ -42542,9 +42675,9 @@
         },
         "52846599930176": {
           "id": "52846599930176",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000642",
           "available": true,
@@ -42553,9 +42686,9 @@
         },
         "52846599962944": {
           "id": "52846599962944",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000642",
           "available": true,
@@ -42592,19 +42725,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961261027648": {
           "id": "52961261027648",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000653",
           "available": true,
@@ -42613,9 +42746,9 @@
         },
         "52961261060416": {
           "id": "52961261060416",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000653",
           "available": true,
@@ -42624,9 +42757,9 @@
         },
         "52961261093184": {
           "id": "52961261093184",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000653",
           "available": true,
@@ -42635,9 +42768,9 @@
         },
         "52961261125952": {
           "id": "52961261125952",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000653",
           "available": false,
@@ -42673,19 +42806,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53077146665280": {
           "id": "53077146665280",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000656",
           "available": false,
@@ -42694,9 +42827,9 @@
         },
         "53077146698048": {
           "id": "53077146698048",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -42705,9 +42838,9 @@
         },
         "53077146730816": {
           "id": "53077146730816",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -42716,9 +42849,9 @@
         },
         "53077146763584": {
           "id": "53077146763584",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000656",
           "available": true,
@@ -42753,19 +42886,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53137206247744": {
           "id": "53137206247744",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -42774,9 +42907,9 @@
         },
         "53137206280512": {
           "id": "53137206280512",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -42785,9 +42918,9 @@
         },
         "53137206313280": {
           "id": "53137206313280",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -42796,9 +42929,9 @@
         },
         "53137206346048": {
           "id": "53137206346048",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000651",
           "available": true,
@@ -46416,10 +46549,10 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         },
         {
@@ -46434,9 +46567,9 @@
       "variants": {
         "52732457976128": {
           "id": "52732457976128",
-          "title": "Small / Slim Fit",
+          "title": "S / Slim Fit",
           "options": [
-            "Small",
+            "S",
             "Slim Fit"
           ],
           "sku": "GSS-000621",
@@ -46446,9 +46579,9 @@
         },
         "52732458008896": {
           "id": "52732458008896",
-          "title": "Small / Classic Fit",
+          "title": "S / Classic Fit",
           "options": [
-            "Small",
+            "S",
             "Classic Fit"
           ],
           "sku": "GSS-000622",
@@ -46458,9 +46591,9 @@
         },
         "52732458041664": {
           "id": "52732458041664",
-          "title": "Medium / Slim Fit",
+          "title": "M / Slim Fit",
           "options": [
-            "Medium",
+            "M",
             "Slim Fit"
           ],
           "sku": "GSS-000621",
@@ -46470,9 +46603,9 @@
         },
         "52732458074432": {
           "id": "52732458074432",
-          "title": "Medium / Classic Fit",
+          "title": "M / Classic Fit",
           "options": [
-            "Medium",
+            "M",
             "Classic Fit"
           ],
           "sku": "GSS-000622",
@@ -46482,9 +46615,9 @@
         },
         "52732458107200": {
           "id": "52732458107200",
-          "title": "Large / Slim Fit",
+          "title": "L / Slim Fit",
           "options": [
-            "Large",
+            "L",
             "Slim Fit"
           ],
           "sku": "GSS-000621",
@@ -46494,9 +46627,9 @@
         },
         "52732458139968": {
           "id": "52732458139968",
-          "title": "Large / Classic Fit",
+          "title": "L / Classic Fit",
           "options": [
-            "Large",
+            "L",
             "Classic Fit"
           ],
           "sku": "GSS-000622",
@@ -46506,9 +46639,9 @@
         },
         "52732458172736": {
           "id": "52732458172736",
-          "title": "Extra Large / Slim Fit",
+          "title": "XL / Slim Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Slim Fit"
           ],
           "sku": "GSS-000621",
@@ -46518,9 +46651,9 @@
         },
         "52732458205504": {
           "id": "52732458205504",
-          "title": "Extra Large / Classic Fit",
+          "title": "XL / Classic Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Classic Fit"
           ],
           "sku": "GSS-000622",
@@ -46558,19 +46691,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961252802880": {
           "id": "52961252802880",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000652",
           "available": false,
@@ -46579,9 +46712,9 @@
         },
         "52961252835648": {
           "id": "52961252835648",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000652",
           "available": false,
@@ -46590,9 +46723,9 @@
         },
         "52961252868416": {
           "id": "52961252868416",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000652",
           "available": true,
@@ -46601,9 +46734,9 @@
         },
         "52961252901184": {
           "id": "52961252901184",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000652",
           "available": true,
@@ -47024,19 +47157,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53159800701248": {
           "id": "53159800701248",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -47045,9 +47178,9 @@
         },
         "53159800734016": {
           "id": "53159800734016",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -47056,9 +47189,9 @@
         },
         "53159800766784": {
           "id": "53159800766784",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -47067,9 +47200,9 @@
         },
         "53159800799552": {
           "id": "53159800799552",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000662",
           "available": false,
@@ -48698,19 +48831,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53079480828224": {
           "id": "53079480828224",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -48719,9 +48852,9 @@
         },
         "53079480860992": {
           "id": "53079480860992",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -48730,9 +48863,9 @@
         },
         "53079480893760": {
           "id": "53079480893760",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000658",
           "available": true,
@@ -48741,9 +48874,9 @@
         },
         "53079480926528": {
           "id": "53079480926528",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000658",
           "available": false,
@@ -49301,12 +49434,12 @@
             "Default Title"
           ],
           "sku": "SWL-000082",
-          "available": false,
+          "available": true,
           "price": 850000,
           "compare_at_price": 850000
         }
       },
-      "available": false
+      "available": true
     },
     "10070240133440": {
       "id": "10070240133440",
@@ -49439,10 +49572,10 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         },
         {
@@ -49457,9 +49590,9 @@
       "variants": {
         "52115644612928": {
           "id": "52115644612928",
-          "title": "Small / Slim Fit",
+          "title": "S / Slim Fit",
           "options": [
-            "Small",
+            "S",
             "Slim Fit"
           ],
           "sku": "GSS-000640",
@@ -49469,9 +49602,9 @@
         },
         "52115644645696": {
           "id": "52115644645696",
-          "title": "Small / Classic Fit",
+          "title": "S / Classic Fit",
           "options": [
-            "Small",
+            "S",
             "Classic Fit"
           ],
           "sku": "GSS-000641",
@@ -49481,9 +49614,9 @@
         },
         "52115644678464": {
           "id": "52115644678464",
-          "title": "Medium / Slim Fit",
+          "title": "M / Slim Fit",
           "options": [
-            "Medium",
+            "M",
             "Slim Fit"
           ],
           "sku": "GSS-000640",
@@ -49493,9 +49626,9 @@
         },
         "52115644711232": {
           "id": "52115644711232",
-          "title": "Medium / Classic Fit",
+          "title": "M / Classic Fit",
           "options": [
-            "Medium",
+            "M",
             "Classic Fit"
           ],
           "sku": "GSS-000641",
@@ -49505,9 +49638,9 @@
         },
         "52115644744000": {
           "id": "52115644744000",
-          "title": "Large / Slim Fit",
+          "title": "L / Slim Fit",
           "options": [
-            "Large",
+            "L",
             "Slim Fit"
           ],
           "sku": "GSS-000640",
@@ -49517,9 +49650,9 @@
         },
         "52115644776768": {
           "id": "52115644776768",
-          "title": "Large / Classic Fit",
+          "title": "L / Classic Fit",
           "options": [
-            "Large",
+            "L",
             "Classic Fit"
           ],
           "sku": "GSS-000641",
@@ -49529,9 +49662,9 @@
         },
         "52115644809536": {
           "id": "52115644809536",
-          "title": "Extra Large / Slim Fit",
+          "title": "XL / Slim Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Slim Fit"
           ],
           "sku": "GSS-000640",
@@ -49541,9 +49674,9 @@
         },
         "52115644842304": {
           "id": "52115644842304",
-          "title": "Extra Large / Classic Fit",
+          "title": "XL / Classic Fit",
           "options": [
-            "Extra Large",
+            "XL",
             "Classic Fit"
           ],
           "sku": "GSS-000641",
@@ -59414,19 +59547,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "52961220723008": {
           "id": "52961220723008",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -59435,9 +59568,9 @@
         },
         "52961220755776": {
           "id": "52961220755776",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -59446,9 +59579,9 @@
         },
         "52961220788544": {
           "id": "52961220788544",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -59457,9 +59590,9 @@
         },
         "52961220821312": {
           "id": "52961220821312",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000648",
           "available": true,
@@ -59493,19 +59626,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53137156636992": {
           "id": "53137156636992",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "Gss-000649",
           "available": true,
@@ -59514,9 +59647,9 @@
         },
         "53137156669760": {
           "id": "53137156669760",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "Gss-000649",
           "available": true,
@@ -59525,9 +59658,9 @@
         },
         "53137156702528": {
           "id": "53137156702528",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "Gss-000649",
           "available": true,
@@ -59536,12 +59669,12 @@
         },
         "53137156735296": {
           "id": "53137156735296",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "Gss-000649",
-          "available": false,
+          "available": true,
           "price": 1350000,
           "compare_at_price": null
         }
@@ -59574,19 +59707,19 @@
           "name": "Size",
           "position": 1,
           "values": [
-            "Small",
-            "Medium",
-            "Large",
-            "Extra Large"
+            "S",
+            "M",
+            "L",
+            "XL"
           ]
         }
       ],
       "variants": {
         "53159811547456": {
           "id": "53159811547456",
-          "title": "Small",
+          "title": "S",
           "options": [
-            "Small"
+            "S"
           ],
           "sku": "GSS-000662",
           "available": false,
@@ -59595,9 +59728,9 @@
         },
         "53159811580224": {
           "id": "53159811580224",
-          "title": "Medium",
+          "title": "M",
           "options": [
-            "Medium"
+            "M"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -59606,9 +59739,9 @@
         },
         "53159811612992": {
           "id": "53159811612992",
-          "title": "Large",
+          "title": "L",
           "options": [
-            "Large"
+            "L"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -59617,9 +59750,9 @@
         },
         "53159811645760": {
           "id": "53159811645760",
-          "title": "Extra Large",
+          "title": "XL",
           "options": [
-            "Extra Large"
+            "XL"
           ],
           "sku": "GSS-000662",
           "available": true,
@@ -60608,7 +60741,7 @@
             "30"
           ],
           "sku": "CT-000014",
-          "available": true,
+          "available": false,
           "price": 750000,
           "compare_at_price": 750000
         },
@@ -61135,7 +61268,7 @@
             "Small"
           ],
           "sku": "GPS-000210",
-          "available": true,
+          "available": false,
           "price": 1300000,
           "compare_at_price": 1300000
         },
