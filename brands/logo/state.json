@@ -3,7 +3,7 @@
   "source": "https://www.logoofficial.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-24T02:34:23.948159+00:00",
+  "checked_at": "2026-12-24T14:07:02.876903+00:00",
   "products": {
     "15408372809788": {
       "id": "15408372809788",
@@ -2045,7 +2045,7 @@
             "42"
           ],
           "sku": "012046-042-BLS",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -3027,7 +3027,7 @@
             "42"
           ],
           "sku": "013041-042-BKW",
-          "available": false,
+          "available": true,
           "price": 2450000,
           "compare_at_price": null
         },
@@ -4806,7 +4806,7 @@
             "44"
           ],
           "sku": "011067-044-BKM",
-          "available": false,
+          "available": true,
           "price": 1790000,
           "compare_at_price": null
         },
@@ -6047,7 +6047,7 @@
             "44"
           ],
           "sku": "010046-044-BKC",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -6398,7 +6398,7 @@
             "43"
           ],
           "sku": "006909-043-BRA",
-          "available": true,
+          "available": false,
           "price": 475000,
           "compare_at_price": 950000
         },
@@ -6425,7 +6425,7 @@
           "compare_at_price": 950000
         }
       },
-      "available": true
+      "available": false
     },
     "9068643156028": {
       "id": "9068643156028",
@@ -6526,6 +6526,111 @@
           "sku": "006909-045-GYS",
           "available": true,
           "price": 950000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15566210531388": {
+      "id": "15566210531388",
+      "title": "ASHCROFT SLIPPER",
+      "handle": "6909-bla",
+      "url": "https://www.logoofficial.com/products/6909-bla",
+      "vendor": "LOGO",
+      "type": "SLIPPER",
+      "description": "<p>These blue men's slippers feature a full grain leather upper finished with signature LOGO buckle details for a distinctive look. A soft, flexible lining and comfortable textured insole complete the design, making them a practical choice for relaxed everyday wear.</p>\n\n<p>Key Features:</p>\n\n<p>- Full Grain Leather Upper With Signature LOGO Buckle Details For A Distinctive Finish<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Comfortable And Textured Insole For Added Underfoot Comfort<br/>\n- Flexible Outsole For Easy Movement</p>\n\n<p>Perfect for everyday wear, casual outings, and relaxed occasions.</p>",
+      "tags": [
+        "LEATHER SLIPPER",
+        "SLIPPER",
+        "color_BLUE",
+        "newarrival"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/6909BLA_1.jpg?v=1798120997",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/6909BLA_2.jpg?v=1798120998",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/6909BLA_3.jpg?v=1798120997",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/6909BLA_4.jpg?v=1798120997",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/6909BLA_5.jpg?v=1798120997"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493415153724": {
+          "id": "68493415153724",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "006909-040-BLA",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": null
+        },
+        "68493415186492": {
+          "id": "68493415186492",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "006909-041-BLA",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": null
+        },
+        "68493415219260": {
+          "id": "68493415219260",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "006909-042-BLA",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": null
+        },
+        "68493415252028": {
+          "id": "68493415252028",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "006909-043-BLA",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": null
+        },
+        "68493415284796": {
+          "id": "68493415284796",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "006909-044-BLA",
+          "available": true,
+          "price": 900000,
+          "compare_at_price": null
+        },
+        "68493415317564": {
+          "id": "68493415317564",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "006909-045-BLA",
+          "available": true,
+          "price": 900000,
           "compare_at_price": null
         }
       },
@@ -7847,7 +7952,7 @@
             "40"
           ],
           "sku": "007768-040-BKS",
-          "available": false,
+          "available": true,
           "price": 1250000,
           "compare_at_price": null
         },
@@ -8662,7 +8767,7 @@
             "42"
           ],
           "sku": "012043-042-BRM",
-          "available": false,
+          "available": true,
           "price": 1950000,
           "compare_at_price": null
         },
@@ -8700,7 +8805,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8861139304508": {
       "id": "8861139304508",
@@ -10331,7 +10436,7 @@
             "41"
           ],
           "sku": "002501-041-BRA",
-          "available": false,
+          "available": true,
           "price": 699500,
           "compare_at_price": 931000
         },
@@ -10369,7 +10474,7 @@
           "compare_at_price": 931000
         }
       },
-      "available": false
+      "available": true
     },
     "8875248255036": {
       "id": "8875248255036",
@@ -11341,7 +11446,7 @@
             "44"
           ],
           "sku": "011044-044-BKC",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -11654,7 +11759,7 @@
             "44"
           ],
           "sku": "004262-044-BLU",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -13166,7 +13271,7 @@
             "43"
           ],
           "sku": "010056-043-BKM",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -16522,113 +16627,6 @@
       },
       "available": true
     },
-    "8842554441788": {
-      "id": "8842554441788",
-      "title": "BELLARMIN LACE UPS",
-      "handle": "2807-black",
-      "url": "https://www.logoofficial.com/products/2807-black",
-      "vendor": "LOGO",
-      "type": "FORMAL SHOES",
-      "description": "<p>Designed to make a strong formal impression, these shiny black lace-up shoes feature a striking croc patent finish for a bold look. The cushioned inner linning ensures comfort while maintaining a sharp, structured style for formal wear.</p>\n<p>Crocodile Patent Leather Upper with High-shine Finish<br>Lace-Up Closure for Secure Fit Ensures an Adjustable Grip<br>Soft Inner Lining Provides a Smooth and Comfortable Feel <br>Extra Soft Cushioned Footbed Adds Underfoot Comfort to Reduce Fatigue <br>Anti-Slip Rubber Sole Offers Traction and Stability on Different Surfaces</p>\n<p>Perfect for formal events, office wear, business meetings, and evening occasions.</p>\n<!---->",
-      "tags": [
-        "FORMAL",
-        "LOGO",
-        "RD_SHOES",
-        "add5",
-        "color_BLACK",
-        "reddot"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2807BKA_1.jpg?v=1781174999",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2807BKA_2.jpg?v=1781174999",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2807BKA_3.jpg?v=1781174998",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2807BKA_4.jpg?v=1781174998",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2807BKA_5.jpg?v=1781174998"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "40",
-            "41",
-            "42",
-            "43",
-            "44",
-            "45"
-          ]
-        }
-      ],
-      "variants": {
-        "44001718140988": {
-          "id": "44001718140988",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "002807-040-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        },
-        "44001718173756": {
-          "id": "44001718173756",
-          "title": "41",
-          "options": [
-            "41"
-          ],
-          "sku": "002807-041-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        },
-        "44001718206524": {
-          "id": "44001718206524",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "002807-042-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        },
-        "44001718239292": {
-          "id": "44001718239292",
-          "title": "43",
-          "options": [
-            "43"
-          ],
-          "sku": "002807-043-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        },
-        "44001718272060": {
-          "id": "44001718272060",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "002807-044-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        },
-        "44001718304828": {
-          "id": "44001718304828",
-          "title": "45",
-          "options": [
-            "45"
-          ],
-          "sku": "002807-045-BLACK",
-          "available": false,
-          "price": 1490000,
-          "compare_at_price": null
-        }
-      },
-      "available": false
-    },
     "7951980953660": {
       "id": "7951980953660",
       "title": "BELLAROSE LOAFER",
@@ -18026,7 +18024,7 @@
             "44"
           ],
           "sku": "006928-044-BRA",
-          "available": false,
+          "available": true,
           "price": 500000,
           "compare_at_price": 1050000
         },
@@ -18588,7 +18586,7 @@
             "43"
           ],
           "sku": "012098-043-WHT",
-          "available": false,
+          "available": true,
           "price": 1650000,
           "compare_at_price": null
         },
@@ -18670,7 +18668,7 @@
             "41"
           ],
           "sku": "012098-041-BKM",
-          "available": false,
+          "available": true,
           "price": 1650000,
           "compare_at_price": null
         },
@@ -21453,7 +21451,7 @@
             "42"
           ],
           "sku": "011051-042-BRM",
-          "available": false,
+          "available": true,
           "price": 1790000,
           "compare_at_price": null
         },
@@ -23626,7 +23624,7 @@
             "42"
           ],
           "sku": "010041-042-BKW",
-          "available": false,
+          "available": true,
           "price": 2150000,
           "compare_at_price": null
         },
@@ -23664,7 +23662,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8823608410172": {
       "id": "8823608410172",
@@ -23834,7 +23832,7 @@
             "36"
           ],
           "sku": "007165-036-BLA",
-          "available": false,
+          "available": true,
           "price": 499500,
           "compare_at_price": null
         },
@@ -23872,7 +23870,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8832513376316": {
       "id": "8832513376316",
@@ -24156,7 +24154,7 @@
             "42"
           ],
           "sku": "002008-042-BRM",
-          "available": false,
+          "available": true,
           "price": 725000,
           "compare_at_price": 965000
         },
@@ -24194,7 +24192,7 @@
           "compare_at_price": 965000
         }
       },
-      "available": false
+      "available": true
     },
     "15450737868860": {
       "id": "15450737868860",
@@ -24271,7 +24269,7 @@
             "42"
           ],
           "sku": "002637-042-BKM",
-          "available": false,
+          "available": true,
           "price": 826000,
           "compare_at_price": 1180000
         },
@@ -24447,7 +24445,7 @@
           ],
           "sku": "011053-040-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42551192092732": {
@@ -24458,7 +24456,7 @@
           ],
           "sku": "011053-041-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42551192125500": {
@@ -24469,7 +24467,7 @@
           ],
           "sku": "011053-042-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42551192158268": {
@@ -24480,7 +24478,7 @@
           ],
           "sku": "011053-043-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42551192191036": {
@@ -24491,7 +24489,7 @@
           ],
           "sku": "011053-044-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42551192223804": {
@@ -24502,7 +24500,7 @@
           ],
           "sku": "011053-045-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         }
       },
@@ -24554,7 +24552,7 @@
           ],
           "sku": "011053-040-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42554161233980": {
@@ -24565,7 +24563,7 @@
           ],
           "sku": "011053-041-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42554161266748": {
@@ -24576,7 +24574,7 @@
           ],
           "sku": "011053-042-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42554161299516": {
@@ -24587,7 +24585,7 @@
           ],
           "sku": "011053-043-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42554161332284": {
@@ -24598,7 +24596,7 @@
           ],
           "sku": "011053-044-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "42554161365052": {
@@ -24609,7 +24607,7 @@
           ],
           "sku": "011053-045-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         }
       },
@@ -29952,7 +29950,7 @@
             "42"
           ],
           "sku": "002901-042-BROWN",
-          "available": true,
+          "available": false,
           "price": 1085000,
           "compare_at_price": 1550000
         },
@@ -30068,7 +30066,7 @@
             "42"
           ],
           "sku": "022103-042-BLACK",
-          "available": false,
+          "available": true,
           "price": 800000,
           "compare_at_price": 1600000
         },
@@ -30277,7 +30275,7 @@
             "41"
           ],
           "sku": "002004-041-BROWN",
-          "available": false,
+          "available": true,
           "price": 400000,
           "compare_at_price": 532000
         },
@@ -30326,7 +30324,7 @@
           "compare_at_price": 532000
         }
       },
-      "available": false
+      "available": true
     },
     "15550810488892": {
       "id": "15550810488892",
@@ -33309,7 +33307,7 @@
             "42"
           ],
           "sku": "002316-042-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -33342,7 +33340,7 @@
             "45"
           ],
           "sku": "002316-045-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         }
@@ -34184,7 +34182,7 @@
             "42"
           ],
           "sku": "9103-042-BRA",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -34222,7 +34220,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "4681126215740": {
       "id": "4681126215740",
@@ -34290,7 +34288,7 @@
             "42"
           ],
           "sku": "9103-042-BKA",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -35286,7 +35284,7 @@
             "43"
           ],
           "sku": "012001-043-BKS",
-          "available": false,
+          "available": true,
           "price": 1550000,
           "compare_at_price": null
         },
@@ -37481,7 +37479,7 @@
             "43"
           ],
           "sku": "002075-043-BRA",
-          "available": true,
+          "available": false,
           "price": 525000,
           "compare_at_price": 1050000
         },
@@ -38098,6 +38096,110 @@
           "available": true,
           "price": 1690000,
           "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15566209744956": {
+      "id": "15566209744956",
+      "title": "CEVANO MOCCASIN",
+      "handle": "2160-bra",
+      "url": "https://www.logoofficial.com/products/2160-bra",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>These brown men's moccasins stand out with an animal-textured vegan leather upper and premium metal buckle details. Their soft lining, medicated insole, and lightweight outsole make them a comfortable option for everyday styling.</p>\n\n<p>Key Features:</p>\n\n<p>- Animal-Textured Vegan Leather Upper With Premium Metal Buckle Details For A Distinctive Look<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Medicated Insole For Added Underfoot Comfort<br/>\n- Flexible And Lightweight Outsole For Easy Movement</p>\n\n<p>Perfect for everyday dressing, casual gatherings, and relaxed occasions.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BROWN"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2160BRA_1.jpg?v=1798120934",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2160BRA_2.jpg?v=1798120934",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2160BRA_3.jpg?v=1798120934",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2160BRA_4.jpg?v=1798120934",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2160BRA_5.jpg?v=1798120934"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493413417020": {
+          "id": "68493413417020",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002160-040-BRA",
+          "available": false,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493413449788": {
+          "id": "68493413449788",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002160-041-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493413482556": {
+          "id": "68493413482556",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002160-042-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493413515324": {
+          "id": "68493413515324",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002160-043-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493413548092": {
+          "id": "68493413548092",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002160-044-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493413580860": {
+          "id": "68493413580860",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002160-045-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
         }
       },
       "available": true
@@ -38866,7 +38968,7 @@
             "40"
           ],
           "sku": "002625-040-BKA",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -43961,7 +44063,7 @@
             "M"
           ],
           "sku": "BS0006-002-BKA",
-          "available": false,
+          "available": true,
           "price": 250000,
           "compare_at_price": 500000
         },
@@ -45446,8 +45548,8 @@
           ],
           "sku": "006971-040-BRA",
           "available": false,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314278756412": {
           "id": "68314278756412",
@@ -45457,8 +45559,8 @@
           ],
           "sku": "006971-041-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314278789180": {
           "id": "68314278789180",
@@ -45468,8 +45570,8 @@
           ],
           "sku": "006971-042-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314278821948": {
           "id": "68314278821948",
@@ -45479,8 +45581,8 @@
           ],
           "sku": "006971-043-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314278854716": {
           "id": "68314278854716",
@@ -45490,8 +45592,8 @@
           ],
           "sku": "006971-044-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314278887484": {
           "id": "68314278887484",
@@ -45501,8 +45603,8 @@
           ],
           "sku": "006971-045-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         }
       },
       "available": true
@@ -45656,7 +45758,7 @@
             "42"
           ],
           "sku": "004263-042-BLK",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -48844,7 +48946,7 @@
             "42"
           ],
           "sku": "002810-042-BKA",
-          "available": false,
+          "available": true,
           "price": 1550000,
           "compare_at_price": null
         },
@@ -48882,7 +48984,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8947839467580": {
       "id": "8947839467580",
@@ -51079,7 +51181,7 @@
             "41"
           ],
           "sku": "004268-041-GRY",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -51205,7 +51307,7 @@
             "43"
           ],
           "sku": "004265-043-BLK",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -51232,7 +51334,7 @@
           "compare_at_price": 531000
         }
       },
-      "available": true
+      "available": false
     },
     "10316323782716": {
       "id": "10316323782716",
@@ -51331,7 +51433,7 @@
             "45"
           ],
           "sku": "004265-045-BLU",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 531000
         }
@@ -52512,7 +52614,7 @@
             "44"
           ],
           "sku": "013031-044-BRS",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -52638,7 +52740,7 @@
             "42"
           ],
           "sku": "002072-042-BRA",
-          "available": false,
+          "available": true,
           "price": 525000,
           "compare_at_price": 1050000
         },
@@ -52677,6 +52779,110 @@
         }
       },
       "available": true
+    },
+    "15566209220668": {
+      "id": "15566209220668",
+      "title": "FELANO MOCCASIN",
+      "handle": "2072-bka",
+      "url": "https://www.logoofficial.com/products/2072-bka",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>Simple and versatile, these black men's moccasins feature a clean vegan leather upper paired with a comfortable inner design. The medicated insole and flexible, lightweight outsole make them a practical addition to everyday footwear.</p>\n\n<p>Key Features:</p>\n\n<p>- Vegan Leather Upper For A Clean And Versatile Look<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Medicated Insole For Added Underfoot Comfort <br/>\n- Flexible And Lightweight Outsole For Easy Movement</p>\n\n<p>Perfect for daily wear, casual occasions, and relaxed everyday styling.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BLACK"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2072BKA_1.jpg?v=1798120224",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2072BKA_2.jpg?v=1798120224",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2072BKA_3.jpg?v=1798120224",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2072BKA_4.jpg?v=1798120224",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2072BKA_5.jpg?v=1798120224"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493410893884": {
+          "id": "68493410893884",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002072-040-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410926652": {
+          "id": "68493410926652",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002072-041-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410959420": {
+          "id": "68493410959420",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002072-042-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410992188": {
+          "id": "68493410992188",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002072-043-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411024956": {
+          "id": "68493411024956",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002072-044-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411057724": {
+          "id": "68493411057724",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002072-045-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        }
+      },
+      "available": false
     },
     "15550810685500": {
       "id": "15550810685500",
@@ -52741,7 +52947,7 @@
             "42"
           ],
           "sku": "004555-042-BGE",
-          "available": true,
+          "available": false,
           "price": 595000,
           "compare_at_price": 850000
         },
@@ -52779,7 +52985,7 @@
           "compare_at_price": 850000
         }
       },
-      "available": true
+      "available": false
     },
     "8909208485948": {
       "id": "8909208485948",
@@ -55827,7 +56033,7 @@
             "41"
           ],
           "sku": "002612-041-BLACK",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -55876,7 +56082,7 @@
           "compare_at_price": 997500
         }
       },
-      "available": false
+      "available": true
     },
     "8937413935164": {
       "id": "8937413935164",
@@ -57579,7 +57785,7 @@
             "42"
           ],
           "sku": "007693-042-SND",
-          "available": false,
+          "available": true,
           "price": 475000,
           "compare_at_price": 950000
         },
@@ -58071,7 +58277,7 @@
             "40"
           ],
           "sku": "007815-040-BRA",
-          "available": true,
+          "available": false,
           "price": 850000,
           "compare_at_price": null
         },
@@ -58842,7 +59048,7 @@
             "42"
           ],
           "sku": "013029-042-BGS",
-          "available": false,
+          "available": true,
           "price": 1750000,
           "compare_at_price": null
         },
@@ -58947,7 +59153,7 @@
             "42"
           ],
           "sku": "013029-042-GRS",
-          "available": false,
+          "available": true,
           "price": 1750000,
           "compare_at_price": null
         },
@@ -60102,7 +60308,7 @@
             "43"
           ],
           "sku": "002521-043-BROWN",
-          "available": false,
+          "available": true,
           "price": 599000,
           "compare_at_price": 797000
         },
@@ -60547,7 +60753,7 @@
             "42"
           ],
           "sku": "004269-042-BLK",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -60651,7 +60857,7 @@
             "42"
           ],
           "sku": "004269-042-BLU",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -62341,7 +62547,7 @@
             "44"
           ],
           "sku": "010084-044-BRM",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -62542,7 +62748,7 @@
             "42"
           ],
           "sku": "012099-042-GRA",
-          "available": false,
+          "available": true,
           "price": 1690000,
           "compare_at_price": null
         },
@@ -64590,7 +64796,7 @@
             "42"
           ],
           "sku": "014018-042-BRC",
-          "available": true,
+          "available": false,
           "price": 1690000,
           "compare_at_price": null
         },
@@ -64736,7 +64942,7 @@
             "42"
           ],
           "sku": "002073-042-BRA",
-          "available": false,
+          "available": true,
           "price": 525000,
           "compare_at_price": 1050000
         },
@@ -64769,6 +64975,110 @@
             "45"
           ],
           "sku": "002073-045-BRA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        }
+      },
+      "available": true
+    },
+    "15566209384508": {
+      "id": "15566209384508",
+      "title": "JALVEN MOCCASIN",
+      "handle": "2073-bka",
+      "url": "https://www.logoofficial.com/products/2073-bka",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>Featuring a smart vegan leather upper with premium metal buckle details, these black men's moccasins offer a smart look with a comfortable feel. Their flexible lining and medicated insole make them a practical option for everyday dressing.</p>\n\n<p>Key Features:</p>\n\n<p>- Vegan Leather Upper With Premium Metal Buckle Details For A Smart Finish<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Medicated Insole For Added Underfoot Comfort<br/>\n- Flexible And Lightweight Outsole For Easy Movement</p>\n\n<p>Perfect for casual gatherings, daily wear, and smart-casual looks.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BLACK"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2073BKA_1.jpg?v=1798120237",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2073BKA_2.jpg?v=1798120237",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2073BKA_3.jpg?v=1798120237",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2073BKA_4.jpg?v=1798120237",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2073BKA_5.jpg?v=1798120237"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493411647548": {
+          "id": "68493411647548",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002073-040-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411680316": {
+          "id": "68493411680316",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002073-041-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411713084": {
+          "id": "68493411713084",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002073-042-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411745852": {
+          "id": "68493411745852",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002073-043-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411778620": {
+          "id": "68493411778620",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002073-044-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493411811388": {
+          "id": "68493411811388",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002073-045-BKA",
           "available": false,
           "price": 525000,
           "compare_at_price": 1050000
@@ -67657,12 +67967,12 @@
             "39"
           ],
           "sku": "007119-039-BKS",
-          "available": false,
+          "available": true,
           "price": 300000,
           "compare_at_price": 550000
         }
       },
-      "available": false
+      "available": true
     },
     "15454916116540": {
       "id": "15454916116540",
@@ -76874,7 +77184,7 @@
             "34"
           ],
           "sku": "A1349-034-BKA",
-          "available": false,
+          "available": true,
           "price": 179500,
           "compare_at_price": 445000
         },
@@ -76912,7 +77222,7 @@
           "compare_at_price": 445000
         }
       },
-      "available": false
+      "available": true
     },
     "8583110590524": {
       "id": "8583110590524",
@@ -77178,7 +77488,7 @@
             "36"
           ],
           "sku": "A1343-036-BKA",
-          "available": true,
+          "available": false,
           "price": 232500,
           "compare_at_price": 465000
         },
@@ -77820,7 +78130,7 @@
             "42"
           ],
           "sku": "011097-042-GRA",
-          "available": false,
+          "available": true,
           "price": 1950000,
           "compare_at_price": null
         },
@@ -78947,7 +79257,7 @@
             "43"
           ],
           "sku": "004437-043-BRA",
-          "available": true,
+          "available": false,
           "price": 725000,
           "compare_at_price": 1450000
         },
@@ -78974,7 +79284,7 @@
           "compare_at_price": 1450000
         }
       },
-      "available": true
+      "available": false
     },
     "8832513343548": {
       "id": "8832513343548",
@@ -80710,7 +81020,7 @@
             "41"
           ],
           "sku": "013013-041-OLV",
-          "available": false,
+          "available": true,
           "price": 849500,
           "compare_at_price": 1650000
         },
@@ -80759,7 +81069,7 @@
           "compare_at_price": 1650000
         }
       },
-      "available": false
+      "available": true
     },
     "15403681316924": {
       "id": "15403681316924",
@@ -82009,7 +82319,7 @@
           ],
           "sku": "011031-040-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43444344946748": {
@@ -82020,7 +82330,7 @@
           ],
           "sku": "011031-041-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43444344979516": {
@@ -82031,7 +82341,7 @@
           ],
           "sku": "011031-042-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43444345012284": {
@@ -82042,7 +82352,7 @@
           ],
           "sku": "011031-043-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43444345045052": {
@@ -82053,7 +82363,7 @@
           ],
           "sku": "011031-044-BKM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43444345077820": {
@@ -82064,7 +82374,7 @@
           ],
           "sku": "011031-045-BKM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         }
       },
@@ -82117,7 +82427,7 @@
           ],
           "sku": "011031-040-BRM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43566086619196": {
@@ -82128,7 +82438,7 @@
           ],
           "sku": "011031-041-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43566086651964": {
@@ -82139,7 +82449,7 @@
           ],
           "sku": "011031-042-BRM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43566086684732": {
@@ -82150,7 +82460,7 @@
           ],
           "sku": "011031-043-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43566086717500": {
@@ -82161,7 +82471,7 @@
           ],
           "sku": "011031-044-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "43566086750268": {
@@ -82172,7 +82482,7 @@
           ],
           "sku": "011031-045-BRM",
           "available": true,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         },
         "67656240103484": {
@@ -82183,7 +82493,7 @@
           ],
           "sku": "011031-046-BRM",
           "available": false,
-          "price": 1690000,
+          "price": 1790000,
           "compare_at_price": null
         }
       },
@@ -82371,7 +82681,7 @@
             "43"
           ],
           "sku": "002207-043-BROWN",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 799000
         },
@@ -85888,7 +86198,7 @@
             "43"
           ],
           "sku": "002301-043-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -85915,7 +86225,7 @@
           "compare_at_price": 797500
         }
       },
-      "available": false
+      "available": true
     },
     "8836678680636": {
       "id": "8836678680636",
@@ -85985,7 +86295,7 @@
             "42"
           ],
           "sku": "002301-042-BROWN",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -85996,7 +86306,7 @@
             "43"
           ],
           "sku": "002301-043-BROWN",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -88299,7 +88609,7 @@
             "40"
           ],
           "sku": "006943-040-BLA",
-          "available": true,
+          "available": false,
           "price": 630000,
           "compare_at_price": 900000
         },
@@ -89116,7 +89426,7 @@
             "36"
           ],
           "sku": "A1336-036-BKA",
-          "available": false,
+          "available": true,
           "price": 226500,
           "compare_at_price": 565000
         },
@@ -89143,7 +89453,7 @@
           "compare_at_price": 565000
         }
       },
-      "available": false
+      "available": true
     },
     "7511619141692": {
       "id": "7511619141692",
@@ -89244,7 +89554,7 @@
             "45"
           ],
           "sku": "010048-045-BKC",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         }
@@ -92764,7 +93074,7 @@
             "42"
           ],
           "sku": "025005-042-BLACK",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 999000
         },
@@ -92963,7 +93273,7 @@
             "42"
           ],
           "sku": "013025-042-BKW",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -93648,7 +93958,7 @@
             "42"
           ],
           "sku": "002651-042-BRA",
-          "available": false,
+          "available": true,
           "price": 826000,
           "compare_at_price": 1180000
         },
@@ -94892,7 +95202,7 @@
             "44"
           ],
           "sku": "002407-044-BLS",
-          "available": false,
+          "available": true,
           "price": 845000,
           "compare_at_price": 1125000
         },
@@ -94908,7 +95218,7 @@
           "compare_at_price": 1125000
         }
       },
-      "available": false
+      "available": true
     },
     "15486822875196": {
       "id": "15486822875196",
@@ -95403,7 +95713,7 @@
             "42"
           ],
           "sku": "004261-042-GRY",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -95483,6 +95793,110 @@
           "available": false,
           "price": 599500,
           "compare_at_price": null
+        }
+      },
+      "available": false
+    },
+    "15566209089596": {
+      "id": "15566209089596",
+      "title": "MENRO MOCCASIN",
+      "handle": "2071-bkp",
+      "url": "https://www.logoofficial.com/products/2071-bkp",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>These black men's moccasins bring subtle character to a classic style with a textured vegan leather upper and premium metal buckle details. The soft lining, medicated insole, and lightweight outsole make them suitable for comfortable everyday wear.</p>\n\n<p>Key Features:</p>\n\n<p>- Textured Vegan Leather Upper With Premium Metal Buckle Details For A Distinctive Finish<br/>\n- Soft And Flexible Lining Material For A Comfortable Fit<br/>\n- Medicated Insole For Added Underfoot Comfort<br/>\n- Flexible And Lightweight Outsole For Easy, Comfortable Movement</p>\n\n<p>Perfect for everyday dressing, casual outings, and relaxed occasions.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BLACK"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2071BKP_1.jpg?v=1798120210",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2071BKP_2.jpg?v=1798120211",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2071BKP_3.jpg?v=1798120210",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2071BKP_4.jpg?v=1798120210",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2071BKP_5.jpg?v=1798120211"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493410107452": {
+          "id": "68493410107452",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002071-040-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410140220": {
+          "id": "68493410140220",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002071-041-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410172988": {
+          "id": "68493410172988",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002071-042-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410205756": {
+          "id": "68493410205756",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002071-043-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410238524": {
+          "id": "68493410238524",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002071-044-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493410271292": {
+          "id": "68493410271292",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002071-045-BKP",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
         }
       },
       "available": false
@@ -96632,12 +97046,12 @@
             "Default Title"
           ],
           "sku": "AS163-000-0BW",
-          "available": false,
+          "available": true,
           "price": 52500,
           "compare_at_price": 105000
         }
       },
-      "available": false
+      "available": true
     },
     "8804594614332": {
       "id": "8804594614332",
@@ -97418,7 +97832,7 @@
             "42"
           ],
           "sku": "002623-042-BRA",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -97429,7 +97843,7 @@
             "43"
           ],
           "sku": "002623-043-BRA",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -100340,21 +100754,19 @@
       "url": "https://www.logoofficial.com/products/12061-bra",
       "vendor": "LOGO",
       "type": "CASUAL SHOES",
-      "description": "<p>These chocolate brown formal shoes are made from soft upper leather. The imported rubber sole ensures durability and a steady grip for everyday wear.<br><br>Key Features<br><br> • Soft genuine leather upper<br> • Comfortable cushioned insole<br> • Imported rubber sole for durability and traction</p>\n<!---->",
+      "description": "<p>These brown men's casual loafers feature a premium full grain leather upper accented with metal buckle details for a polished look. The flexible lining and foam-padded insole provide added comfort, while the anti-slip outsole makes them suitable for regular wear.</p>\n\n<p>Key Features:</p>\n\n<p>- Premium Full Grain Leather Upper With Metal Buckle Details For A Refined Finish<br/>\n- Flexible Lining Material For Comfortable Wear<br/>\n- Foam-Padded Insole For Added Underfoot Comfort<br/>\n- Anti-Slip Outsole For Better Grip</p>\n\n<p>Perfect for casual gatherings, office wear, and smart-casual occasions.</p>",
       "tags": [
         "CASUAL",
-        "ESS",
         "LOGO",
-        "MZ",
-        "RD_SHOES",
         "color_BROWN",
-        "reddot"
+        "newarrival"
       ],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/01_16b348a1-fdbf-4674-9542-eb4bb449d07b.jpg?v=1794018052",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_1.jpg?v=1766057609",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_2.jpg?v=1766057609",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_3.jpg?v=1766057609"
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_1_e43f750d-258b-4700-a2e0-cbdcdb5113dc.jpg?v=1798121162",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_2_8c6623ab-5b9d-48c0-927a-4e86f2dd72e2.jpg?v=1798121163",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_3_33bf0556-c253-4e25-b4fa-e7b492e1955c.jpg?v=1798121162",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_4.jpg?v=1798121162",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/12061BRA_5.jpg?v=1798121162"
       ],
       "options": [
         {
@@ -100517,7 +100929,7 @@
             "43"
           ],
           "sku": "012050-043-GRS",
-          "available": true,
+          "available": false,
           "price": 1750000,
           "compare_at_price": null
         },
@@ -107849,7 +108261,7 @@
             "41"
           ],
           "sku": "011009-041-BKM",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -108103,7 +108515,7 @@
             "34"
           ],
           "sku": "A1292-034-BRA",
-          "available": false,
+          "available": true,
           "price": 192500,
           "compare_at_price": 480000
         },
@@ -109078,7 +109490,7 @@
           "sku": "007334-040-BKS",
           "available": false,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475980808252": {
           "id": "68475980808252",
@@ -109089,7 +109501,7 @@
           "sku": "007334-041-BKS",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475980841020": {
           "id": "68475980841020",
@@ -109100,7 +109512,7 @@
           "sku": "007334-042-BKS",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475980873788": {
           "id": "68475980873788",
@@ -109111,7 +109523,7 @@
           "sku": "007334-043-BKS",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475980906556": {
           "id": "68475980906556",
@@ -109122,7 +109534,7 @@
           "sku": "007334-044-BKS",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475980939324": {
           "id": "68475980939324",
@@ -109133,7 +109545,7 @@
           "sku": "007334-045-BKS",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         }
       },
       "available": true
@@ -109855,7 +110267,7 @@
             "43"
           ],
           "sku": "025014-043-BLACK",
-          "available": true,
+          "available": false,
           "price": 750000,
           "compare_at_price": 999000
         },
@@ -110111,7 +110523,7 @@
             "34"
           ],
           "sku": "VGS001-034-BLK",
-          "available": false,
+          "available": true,
           "price": 132900,
           "compare_at_price": 189900
         },
@@ -110619,7 +111031,7 @@
             "45"
           ],
           "sku": "007314-045-BRA",
-          "available": true,
+          "available": false,
           "price": 475000,
           "compare_at_price": 950000
         }
@@ -110785,7 +111197,7 @@
             "39"
           ],
           "sku": "001926-039-BKA",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 800000
         },
@@ -110856,7 +111268,7 @@
           "compare_at_price": 800000
         }
       },
-      "available": true
+      "available": false
     },
     "8840982265916": {
       "id": "8840982265916",
@@ -111833,7 +112245,7 @@
             "42"
           ],
           "sku": "023053-042-TAN",
-          "available": true,
+          "available": false,
           "price": 720000,
           "compare_at_price": 959000
         },
@@ -116117,111 +116529,6 @@
       },
       "available": true
     },
-    "9068643680316": {
-      "id": "9068643680316",
-      "title": "PATRICONE LOAFER",
-      "handle": "13057-bkf",
-      "url": "https://www.logoofficial.com/products/13057-bkf",
-      "vendor": "LOGO",
-      "type": "FORMAL SHOES",
-      "description": "<p>Distinctive texture gives this brown men's footwear a trendy edge, featuring a leather upper with an elegant ostrich-look finish. Its refined appearance adds character while remaining versatile for polished everyday styling.</p>\n<p>Ostrich-Look Leather Upper Creates a Distinctive Textured Appearance.<br>Refined Leather Design Offers Durability and a Premium Feel.<br>Unique Texture Adds Character to the Overall Design.<br>Classic Silhouette Provides Versatile Styling Options.<br>Comfort-Focused Design Supports Everyday Wear.</p>\n<p>Perfect for office wear, dinners, gatherings, and smart-casual occasions.</p>\n<!---->",
-      "tags": [
-        "FORMAL",
-        "LOGO",
-        "add5",
-        "color_BLACK"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/13057BKF_1_890a991e-995d-4292-a0b5-756d864ff23c.jpg?v=1793364094",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/13057BKF_1_b759f4d4-9549-4122-9921-0e9b5efc898d.jpg?v=1788761517",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/13057BKF_2_d9fc2c21-1121-4e72-bbfc-93e8972bf0d1.jpg?v=1788761516",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/13057BKF_3_ad1995e5-fa38-4785-a431-63215a8a2133.jpg?v=1788761517",
-        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/13057BKF_5_df3e3d61-0f13-4fec-a37e-471a354273cb.jpg?v=1788761516"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "40",
-            "41",
-            "42",
-            "43",
-            "44",
-            "45"
-          ]
-        }
-      ],
-      "variants": {
-        "46124490981436": {
-          "id": "46124490981436",
-          "title": "40",
-          "options": [
-            "40"
-          ],
-          "sku": "013057-040-BKF",
-          "available": true,
-          "price": 1890000,
-          "compare_at_price": null
-        },
-        "46124491014204": {
-          "id": "46124491014204",
-          "title": "41",
-          "options": [
-            "41"
-          ],
-          "sku": "013057-041-BKF",
-          "available": true,
-          "price": 1890000,
-          "compare_at_price": null
-        },
-        "46124491046972": {
-          "id": "46124491046972",
-          "title": "42",
-          "options": [
-            "42"
-          ],
-          "sku": "013057-042-BKF",
-          "available": true,
-          "price": 1890000,
-          "compare_at_price": null
-        },
-        "46124491079740": {
-          "id": "46124491079740",
-          "title": "43",
-          "options": [
-            "43"
-          ],
-          "sku": "013057-043-BKF",
-          "available": false,
-          "price": 1890000,
-          "compare_at_price": null
-        },
-        "46124491112508": {
-          "id": "46124491112508",
-          "title": "44",
-          "options": [
-            "44"
-          ],
-          "sku": "013057-044-BKF",
-          "available": false,
-          "price": 1890000,
-          "compare_at_price": null
-        },
-        "46124491145276": {
-          "id": "46124491145276",
-          "title": "45",
-          "options": [
-            "45"
-          ],
-          "sku": "013057-045-BKF",
-          "available": false,
-          "price": 1890000,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "9027459514428": {
       "id": "9027459514428",
       "title": "PATRIZO MOCCASIN",
@@ -117494,7 +117801,7 @@
             "42"
           ],
           "sku": "004267-042-GRY",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -117505,7 +117812,7 @@
             "43"
           ],
           "sku": "004267-043-GRY",
-          "available": false,
+          "available": true,
           "price": 399000,
           "compare_at_price": 531000
         },
@@ -117571,12 +117878,12 @@
             "Default Title"
           ],
           "sku": "000137-000-MIX",
-          "available": false,
+          "available": true,
           "price": 39500,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "4424674869308": {
       "id": "4424674869308",
@@ -118771,7 +119078,7 @@
             "42"
           ],
           "sku": "002074-042-BRA",
-          "available": false,
+          "available": true,
           "price": 525000,
           "compare_at_price": 1050000
         },
@@ -118810,6 +119117,110 @@
         }
       },
       "available": true
+    },
+    "15566209515580": {
+      "id": "15566209515580",
+      "title": "QORIND MOCCASIN",
+      "handle": "2074-bka",
+      "url": "https://www.logoofficial.com/products/2074-bka",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>These black men's moccasins feature a textured vegan leather upper enhanced with a signature tie design with a soft, flexible lining and medicated insole. They offer a comfortable option for days when you want a polished yet relaxed look.</p>\n\n<p>Key Features:</p>\n\n<p>- Textured Vegan Leather Upper With Signature Tie Design For A Refined Look<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Medicated Insole For Added Underfoot Comfort<br/>\n- Flexible And Lightweight Outsole For Easy Movement</p>\n\n<p>Perfect for casual outings, social gatherings, and smart-casual dressing.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BLACK"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2074BKA_1.jpg?v=1798120245",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2074BKA_2.jpg?v=1798120245",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2074BKA_3.jpg?v=1798120245",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2074BKA_4.jpg?v=1798120245",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2074BKA_5.jpg?v=1798120245"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493411975228": {
+          "id": "68493411975228",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002074-040-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493412007996": {
+          "id": "68493412007996",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002074-041-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493412040764": {
+          "id": "68493412040764",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002074-042-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493412073532": {
+          "id": "68493412073532",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002074-043-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493412106300": {
+          "id": "68493412106300",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002074-044-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        },
+        "68493412139068": {
+          "id": "68493412139068",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002074-045-BKA",
+          "available": false,
+          "price": 525000,
+          "compare_at_price": 1050000
+        }
+      },
+      "available": false
     },
     "15509957083196": {
       "id": "15509957083196",
@@ -118952,12 +119363,12 @@
             "Default Title"
           ],
           "sku": "QS1201-000-BLU",
-          "available": true,
+          "available": false,
           "price": 75000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8947843104828": {
       "id": "8947843104828",
@@ -119876,12 +120287,12 @@
             "45"
           ],
           "sku": "002203-045-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 799000
         }
       },
-      "available": false
+      "available": true
     },
     "8600630231100": {
       "id": "8600630231100",
@@ -121314,7 +121725,7 @@
             "41"
           ],
           "sku": "019055-041-BKC",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -121325,7 +121736,7 @@
             "42"
           ],
           "sku": "019055-042-BKC",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -121336,7 +121747,7 @@
             "43"
           ],
           "sku": "019055-043-BKC",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -121347,12 +121758,12 @@
             "44"
           ],
           "sku": "019055-044-BKC",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         }
       },
-      "available": false
+      "available": true
     },
     "7222943023164": {
       "id": "7222943023164",
@@ -122453,8 +122864,8 @@
           ],
           "sku": "007694-040-BRA",
           "available": false,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314279837756": {
           "id": "68314279837756",
@@ -122464,8 +122875,8 @@
           ],
           "sku": "007694-041-BRA",
           "available": false,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314279870524": {
           "id": "68314279870524",
@@ -122475,8 +122886,8 @@
           ],
           "sku": "007694-042-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314279903292": {
           "id": "68314279903292",
@@ -122486,8 +122897,8 @@
           ],
           "sku": "007694-043-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314279936060": {
           "id": "68314279936060",
@@ -122497,8 +122908,8 @@
           ],
           "sku": "007694-044-BRA",
           "available": true,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         },
         "68314279968828": {
           "id": "68314279968828",
@@ -122508,8 +122919,8 @@
           ],
           "sku": "007694-045-BRA",
           "available": false,
-          "price": 450000,
-          "compare_at_price": 900000
+          "price": 900000,
+          "compare_at_price": null
         }
       },
       "available": true
@@ -124490,7 +124901,7 @@
             "41"
           ],
           "sku": "002303-041-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -124501,7 +124912,7 @@
             "42"
           ],
           "sku": "002303-042-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         },
@@ -124534,12 +124945,12 @@
             "45"
           ],
           "sku": "002303-045-BLACK",
-          "available": false,
+          "available": true,
           "price": 599500,
           "compare_at_price": 797500
         }
       },
-      "available": false
+      "available": true
     },
     "8734464475196": {
       "id": "8734464475196",
@@ -125990,7 +126401,7 @@
             "42"
           ],
           "sku": "012048-042-BKM",
-          "available": false,
+          "available": true,
           "price": 1950000,
           "compare_at_price": null
         },
@@ -126001,7 +126412,7 @@
             "43"
           ],
           "sku": "012048-043-BKM",
-          "available": false,
+          "available": true,
           "price": 1950000,
           "compare_at_price": null
         },
@@ -126298,7 +126709,7 @@
             "34"
           ],
           "sku": "A1348-034-BKA",
-          "available": false,
+          "available": true,
           "price": 222500,
           "compare_at_price": 445000
         },
@@ -127495,12 +127906,12 @@
             "Default Title"
           ],
           "sku": "CH1111-000-BKA",
-          "available": false,
+          "available": true,
           "price": 129500,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "7805730979900": {
       "id": "7805730979900",
@@ -127639,7 +128050,7 @@
             "43"
           ],
           "sku": "002614-043-BROWN",
-          "available": true,
+          "available": false,
           "price": 899500,
           "compare_at_price": 1197000
         },
@@ -127714,7 +128125,7 @@
             "39"
           ],
           "sku": "002614-039-BLACK",
-          "available": true,
+          "available": false,
           "price": 899500,
           "compare_at_price": 1197000
         },
@@ -130750,12 +131161,12 @@
             "Default Title"
           ],
           "sku": "000143-000-NTR",
-          "available": true,
+          "available": false,
           "price": 49500,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "15399413678140": {
       "id": "15399413678140",
@@ -131400,7 +131811,7 @@
             "43"
           ],
           "sku": "011004-043-BRA",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -132397,7 +132808,7 @@
             "40"
           ],
           "sku": "SL1210-040-COF",
-          "available": false,
+          "available": true,
           "price": 55000,
           "compare_at_price": null
         },
@@ -132413,7 +132824,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15403680858172": {
       "id": "15403680858172",
@@ -133234,12 +133645,12 @@
             "Default Title"
           ],
           "sku": "000136-000-BKA",
-          "available": false,
+          "available": true,
           "price": 39500,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "7129447366716": {
       "id": "7129447366716",
@@ -137370,7 +137781,7 @@
             "41"
           ],
           "sku": "013063-041-BKA",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -137498,7 +137909,7 @@
             "43"
           ],
           "sku": "013063-043-BRA",
-          "available": false,
+          "available": true,
           "price": 1890000,
           "compare_at_price": null
         },
@@ -138225,7 +138636,7 @@
             "43"
           ],
           "sku": "022207-043-BROWN",
-          "available": false,
+          "available": true,
           "price": 800000,
           "compare_at_price": 1600000
         },
@@ -138252,7 +138663,7 @@
           "compare_at_price": 1600000
         }
       },
-      "available": false
+      "available": true
     },
     "8997008408636": {
       "id": "8997008408636",
@@ -140866,7 +141277,7 @@
             "42"
           ],
           "sku": "013008-042-BRS",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -140888,7 +141299,7 @@
             "44"
           ],
           "sku": "013008-044-BRS",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -140904,7 +141315,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15509957017660": {
       "id": "15509957017660",
@@ -140971,7 +141382,7 @@
             "42"
           ],
           "sku": "013008-042-TNS",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -141009,7 +141420,7 @@
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8759722082364": {
       "id": "8759722082364",
@@ -142430,7 +142841,7 @@
             "44"
           ],
           "sku": "011091-044-BRM",
-          "available": true,
+          "available": false,
           "price": 1790000,
           "compare_at_price": null
         },
@@ -142796,7 +143207,7 @@
             "44"
           ],
           "sku": "006938-044-BRA",
-          "available": true,
+          "available": false,
           "price": 450000,
           "compare_at_price": 950000
         },
@@ -144038,12 +144449,12 @@
             "Default Title"
           ],
           "sku": "NW489-000-BKA",
-          "available": false,
+          "available": true,
           "price": 385000,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "8010341580860": {
       "id": "8010341580860",
@@ -144574,7 +144985,7 @@
             "44"
           ],
           "sku": "010067-044-BRM",
-          "available": false,
+          "available": true,
           "price": 699500,
           "compare_at_price": 1750000
         },
@@ -144590,7 +145001,7 @@
           "compare_at_price": 1750000
         }
       },
-      "available": false
+      "available": true
     },
     "8649400451132": {
       "id": "8649400451132",
@@ -144639,7 +145050,7 @@
             "40"
           ],
           "sku": "012053-040-BRA",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": null
         },
@@ -146584,7 +146995,7 @@
             "45"
           ],
           "sku": "006925-045-BKA",
-          "available": true,
+          "available": false,
           "price": 950000,
           "compare_at_price": null
         }
@@ -147245,7 +147656,7 @@
             "42"
           ],
           "sku": "002621-042-BRA",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -147256,7 +147667,7 @@
             "43"
           ],
           "sku": "002621-043-BRA",
-          "available": true,
+          "available": false,
           "price": 750000,
           "compare_at_price": 997500
         },
@@ -147583,7 +147994,7 @@
             "42"
           ],
           "sku": "002643-042-BKM",
-          "available": false,
+          "available": true,
           "price": 826000,
           "compare_at_price": 1180000
         },
@@ -149718,7 +150129,7 @@
           "sku": "007335-040-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475981267004": {
           "id": "68475981267004",
@@ -149729,7 +150140,7 @@
           "sku": "007335-041-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475981299772": {
           "id": "68475981299772",
@@ -149740,7 +150151,7 @@
           "sku": "007335-042-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475981332540": {
           "id": "68475981332540",
@@ -149751,7 +150162,7 @@
           "sku": "007335-043-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475981365308": {
           "id": "68475981365308",
@@ -149762,7 +150173,7 @@
           "sku": "007335-044-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         },
         "68475981398076": {
           "id": "68475981398076",
@@ -149773,7 +150184,7 @@
           "sku": "007335-045-BKA",
           "available": true,
           "price": 950000,
-          "compare_at_price": 950000
+          "compare_at_price": null
         }
       },
       "available": true
@@ -150249,7 +150660,7 @@
             "41"
           ],
           "sku": "001904-041-BKM",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -150260,7 +150671,7 @@
             "42"
           ],
           "sku": "001904-042-BKM",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -150271,7 +150682,7 @@
             "43"
           ],
           "sku": "001904-043-BKM",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         },
@@ -150282,12 +150693,12 @@
             "44"
           ],
           "sku": "001904-044-BKM",
-          "available": false,
+          "available": true,
           "price": 325000,
           "compare_at_price": 649500
         }
       },
-      "available": false
+      "available": true
     },
     "8649400287292": {
       "id": "8649400287292",
@@ -150743,6 +151154,238 @@
       },
       "available": true
     },
+    "15566208860220": {
+      "id": "15566208860220",
+      "title": "VELVIA SLIPPER",
+      "handle": "1942-bka",
+      "url": "https://www.logoofficial.com/products/1942-bka",
+      "vendor": "LOGO",
+      "type": "SLIPPER",
+      "description": "<p>Designed for relaxed everyday wear, these black men's comfort slippers feature a premium milled vegan leather upper with metal buckle details. The lightweight inner sole and flexible lining offer a comfortable feel, while the flexible outsole completes the practical design.</p>\n\n<p>Key Features:</p>\n\n<p>- Premium Milled Vegan Leather Upper With Metal Buckle Details For A Refined Finish<br/>\n- Flexible Lining Material For Comfortable Everyday Wear<br/>\n- Highly Comfortable And Lightweight Inner Sole For Added Ease<br/>\n- Anti-Slip And Flexible Outsole For Better Grip And Easy Movement</p>\n\n<p>Perfect for everyday wear, casual outings, and relaxed occasions.</p>",
+      "tags": [
+        "LEATHER SLIPPER",
+        "SLIPPER",
+        "color_BLACK"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BKA_1.jpg?v=1798120180",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BKA_2.jpg?v=1798120180",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BKA_3.jpg?v=1798120180",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BKA_4.jpg?v=1798120180",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BKA_5.jpg?v=1798120180"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493409026108": {
+          "id": "68493409026108",
+          "title": "39",
+          "options": [
+            "39"
+          ],
+          "sku": "001942-039-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409058876": {
+          "id": "68493409058876",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "001942-040-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409091644": {
+          "id": "68493409091644",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "001942-041-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409124412": {
+          "id": "68493409124412",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "001942-042-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409157180": {
+          "id": "68493409157180",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "001942-043-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409189948": {
+          "id": "68493409189948",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "001942-044-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409222716": {
+          "id": "68493409222716",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "001942-045-BKA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        }
+      },
+      "available": true
+    },
+    "15566208958524": {
+      "id": "15566208958524",
+      "title": "VELVIA SLIPPER",
+      "handle": "1942-bra",
+      "url": "https://www.logoofficial.com/products/1942-bra",
+      "vendor": "LOGO",
+      "type": "SLIPPER",
+      "description": "<p>Designed for relaxed everyday wear, these brown men's comfort slippers feature a premium milled vegan leather upper with metal buckle details. The lightweight inner sole and flexible lining offer a comfortable feel, while the flexible outsole completes the practical design.</p>\n\n<p>Key Features:</p>\n\n<p>- Premium Milled Vegan Leather Upper With Metal Buckle Details For A Refined Finish<br/>\n- Flexible Lining Material For Comfortable Everyday Wear<br/>\n- Highly Comfortable And Lightweight Inner Sole For Added Ease<br/>\n- Anti-Slip And Flexible Outsole For Better Grip And Easy Movement</p>\n\n<p>Perfect for everyday wear, casual outings, and relaxed occasions.</p>",
+      "tags": [
+        "LEATHER SLIPPER",
+        "SLIPPER",
+        "color_BROWN"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BRA_1.jpg?v=1798120194",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BRA_2.jpg?v=1798120194",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BRA_3.jpg?v=1798120194",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BRA_4.jpg?v=1798120194",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/1942BRA_5.jpg?v=1798120194"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493409779772": {
+          "id": "68493409779772",
+          "title": "39",
+          "options": [
+            "39"
+          ],
+          "sku": "001942-039-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409812540": {
+          "id": "68493409812540",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "001942-040-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409845308": {
+          "id": "68493409845308",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "001942-041-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409878076": {
+          "id": "68493409878076",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "001942-042-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409910844": {
+          "id": "68493409910844",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "001942-043-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409943612": {
+          "id": "68493409943612",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "001942-044-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        },
+        "68493409976380": {
+          "id": "68493409976380",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "001942-045-BRA",
+          "available": true,
+          "price": 399000,
+          "compare_at_price": 800000
+        }
+      },
+      "available": true
+    },
     "15491445751868": {
       "id": "15491445751868",
       "title": "VENEZEEA SLIPPER",
@@ -151075,7 +151718,7 @@
             "43"
           ],
           "sku": "011068-043-BRM",
-          "available": true,
+          "available": false,
           "price": 849500,
           "compare_at_price": 1790000
         },
@@ -154823,7 +155466,7 @@
             "45"
           ],
           "sku": "013030-045-BLS",
-          "available": false,
+          "available": true,
           "price": 1690000,
           "compare_at_price": null
         }
@@ -155344,7 +155987,7 @@
             "45"
           ],
           "sku": "013030-045-CMS",
-          "available": true,
+          "available": false,
           "price": 1690000,
           "compare_at_price": null
         }
@@ -155729,7 +156372,7 @@
             "42"
           ],
           "sku": "013030-042-TNS",
-          "available": false,
+          "available": true,
           "price": 1690000,
           "compare_at_price": null
         },
@@ -155740,7 +156383,7 @@
             "43"
           ],
           "sku": "013030-043-TNS",
-          "available": false,
+          "available": true,
           "price": 1690000,
           "compare_at_price": null
         },
@@ -156045,7 +156688,7 @@
             "42"
           ],
           "sku": "011005-042-BRW",
-          "available": true,
+          "available": false,
           "price": 2090000,
           "compare_at_price": null
         },
@@ -156466,7 +157109,7 @@
             "42"
           ],
           "sku": "002647-042-BKA",
-          "available": false,
+          "available": true,
           "price": 826000,
           "compare_at_price": 1180000
         },
@@ -156672,7 +157315,7 @@
             "43"
           ],
           "sku": "013017-043-BLS",
-          "available": false,
+          "available": true,
           "price": 899500,
           "compare_at_price": 1750000
         },
@@ -157217,6 +157860,110 @@
           "available": true,
           "price": 445000,
           "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "15566209646652": {
+      "id": "15566209646652",
+      "title": "XANDIX MOCCASIN",
+      "handle": "2159-bra",
+      "url": "https://www.logoofficial.com/products/2159-bra",
+      "vendor": "LOGO",
+      "type": "CASUAL SHOES",
+      "description": "<p>Featuring a milled vegan leather upper with premium metal buckle details, these brown men's moccasins offer a smart and versatile look. The soft, flexible lining and medicated insole provide added comfort, while the lightweight outsole makes them easy to wear.</p>\n\n<p>Key Features:</p>\n\n<p>- Milled Vegan Leather Upper With Premium Metal Buckle Details For A Refined Finish<br/>\n- Soft And Flexible Lining Material For Comfortable Wear<br/>\n- Medicated Insole For Added Underfoot Comfort<br/>\n- Flexible And Lightweight Outsole For Easy Movement</p>\n\n<p>Perfect for casual outings, social gatherings, and smart-casual dressing.</p>",
+      "tags": [
+        "CASUAL",
+        "LOGO",
+        "color_BROWN"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2159BRA_1.jpg?v=1798120342",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2159BRA_2.jpg?v=1798120342",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2159BRA_3.jpg?v=1798120342",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2159BRA_4.jpg?v=1798120342",
+        "https://cdn.shopify.com/s/files/1/0097/2075/8332/files/2159BRA_5.jpg?v=1798120342"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        }
+      ],
+      "variants": {
+        "68493412696124": {
+          "id": "68493412696124",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "002159-040-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493412728892": {
+          "id": "68493412728892",
+          "title": "41",
+          "options": [
+            "41"
+          ],
+          "sku": "002159-041-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493412761660": {
+          "id": "68493412761660",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "002159-042-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493412794428": {
+          "id": "68493412794428",
+          "title": "43",
+          "options": [
+            "43"
+          ],
+          "sku": "002159-043-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493412827196": {
+          "id": "68493412827196",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "002159-044-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
+        },
+        "68493412859964": {
+          "id": "68493412859964",
+          "title": "45",
+          "options": [
+            "45"
+          ],
+          "sku": "002159-045-BRA",
+          "available": true,
+          "price": 699500,
+          "compare_at_price": 1350000
         }
       },
       "available": true
@@ -158016,7 +158763,7 @@
             "30"
           ],
           "sku": "VBS001-030-BLK",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -158120,7 +158867,7 @@
           "compare_at_price": 199900
         }
       },
-      "available": true
+      "available": false
     },
     "8937414131772": {
       "id": "8937414131772",
@@ -158178,7 +158925,7 @@
             "40"
           ],
           "sku": "025001-040-BLACK",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 999000
         },
@@ -158189,7 +158936,7 @@
             "41"
           ],
           "sku": "025001-041-BLACK",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 999000
         },
@@ -158200,7 +158947,7 @@
             "42"
           ],
           "sku": "025001-042-BLACK",
-          "available": false,
+          "available": true,
           "price": 750000,
           "compare_at_price": 999000
         },
@@ -158211,7 +158958,7 @@
             "43"
           ],
           "sku": "025001-043-BLACK",
-          "available": true,
+          "available": false,
           "price": 750000,
           "compare_at_price": 999000
         },
