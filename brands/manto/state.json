@@ -3,7 +3,7 @@
   "source": "https://www.shopmanto.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-23T23:35:05.338687+00:00",
+  "checked_at": "2026-12-24T11:21:38.653618+00:00",
   "products": {
     "7867896496190": {
       "id": "7867896496190",
@@ -3901,7 +3901,7 @@
             "XXL"
           ],
           "sku": "1012273",
-          "available": true,
+          "available": false,
           "price": 1050000,
           "compare_at_price": 0
         }
@@ -5207,7 +5207,7 @@
             "L"
           ],
           "sku": "1014042",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
@@ -9934,7 +9934,7 @@
             "L"
           ],
           "sku": "1014479",
-          "available": true,
+          "available": false,
           "price": 840000,
           "compare_at_price": 0
         },
@@ -9956,7 +9956,7 @@
             "XXL"
           ],
           "sku": "1014484",
-          "available": true,
+          "available": false,
           "price": 840000,
           "compare_at_price": 0
         }
@@ -10996,12 +10996,12 @@
             "Default Title"
           ],
           "sku": "1012882",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7937389985854": {
       "id": "7937389985854",
@@ -11501,7 +11501,7 @@
             "XXL"
           ],
           "sku": "1014448",
-          "available": true,
+          "available": false,
           "price": 1080000,
           "compare_at_price": 0
         }
@@ -12875,7 +12875,7 @@
             "L"
           ],
           "sku": "1009487",
-          "available": true,
+          "available": false,
           "price": 3500000,
           "compare_at_price": null
         },
@@ -13164,6 +13164,113 @@
           "sku": "1009892",
           "available": false,
           "price": 5000000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "8270124187710": {
+      "id": "8270124187710",
+      "title": "Haqeeqat Shirt",
+      "handle": "haqeeqat-shirt",
+      "url": "https://www.shopmanto.com/products/haqeeqat-shirt",
+      "vendor": "Velvet",
+      "type": "Overshirts",
+      "description": "<p><meta charset=\"utf-8\"></p>\n<p dir=\"ltr\"><span>Haqeeqat Shirt, is a shirt made using Velvet features the words of Jigar Moradabadi calligraphed throughout.</span></p>\n<p>&nbsp;</p>",
+      "tags": [
+        "New In",
+        "Overshirt",
+        "Overshirts",
+        "tleqaleen",
+        "velvet",
+        "winter",
+        "winter-collection"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_2f1c1ff1-28fa-49ec-adb7-5a7851f1640a.jpg?v=1796036302",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_b4b5e5e2-3fc6-472c-8aab-570eeed0e4e5.jpg?v=1796036302",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_3_6229eca3-a3b7-4427-9251-da0ec54a1761.jpg?v=1796036302",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_5c9ac599-17e3-4c96-baf8-fa2ff98b2969.jpg?v=1796036302"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XS",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "44053580283966": {
+          "id": "44053580283966",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "1013961",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "44053580316734": {
+          "id": "44053580316734",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "1013960",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "44053580349502": {
+          "id": "44053580349502",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "1013959",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "44053580382270": {
+          "id": "44053580382270",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "1013962",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "68620296880190": {
+          "id": "68620296880190",
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "sku": "1013963",
+          "available": true,
+          "price": 1350000,
+          "compare_at_price": null
+        },
+        "44053580415038": {
+          "id": "44053580415038",
+          "title": "XXL",
+          "options": [
+            "XXL"
+          ],
+          "sku": "1013964",
+          "available": true,
+          "price": 1350000,
           "compare_at_price": null
         }
       },
@@ -16379,7 +16486,7 @@
             "M"
           ],
           "sku": "1012467",
-          "available": true,
+          "available": false,
           "price": 980000,
           "compare_at_price": null
         },
@@ -16406,7 +16513,7 @@
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8054399500350": {
       "id": "8054399500350",
@@ -22689,12 +22796,12 @@
             "Default Title"
           ],
           "sku": "1014321",
-          "available": true,
+          "available": false,
           "price": 195000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8142892007486": {
       "id": "8142892007486",
@@ -45466,7 +45573,7 @@
             "XL-2XL"
           ],
           "sku": "1014137",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
