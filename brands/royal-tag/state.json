@@ -3,7 +3,7 @@
   "source": "https://royaltag.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-25T01:06:07.004343+00:00",
+  "checked_at": "2026-12-25T13:59:40.401967+00:00",
   "products": {
     "8875920720046": {
       "id": "8875920720046",
@@ -2904,7 +2904,7 @@
             "BEIGE"
           ],
           "sku": "169263",
-          "available": false,
+          "available": true,
           "price": 162500,
           "compare_at_price": 325000
         },
@@ -3126,7 +3126,7 @@
             "BEIGE"
           ],
           "sku": "169572",
-          "available": true,
+          "available": false,
           "price": 367500,
           "compare_at_price": 525000
         },
@@ -4680,7 +4680,7 @@
             "Smart Fit"
           ],
           "sku": "163681",
-          "available": false,
+          "available": true,
           "price": 367500,
           "compare_at_price": 525000
         },
@@ -4732,7 +4732,7 @@
             "Smart Fit"
           ],
           "sku": "163685",
-          "available": true,
+          "available": false,
           "price": 367500,
           "compare_at_price": 525000
         },
@@ -14074,7 +14074,7 @@
             "BROWN"
           ],
           "sku": "172427",
-          "available": true,
+          "available": false,
           "price": 738750,
           "compare_at_price": 985000
         },
@@ -18261,7 +18261,7 @@
             "BLACK"
           ],
           "sku": "171736",
-          "available": true,
+          "available": false,
           "price": 371250,
           "compare_at_price": 495000
         },
@@ -19491,7 +19491,7 @@
             "CH.Grey"
           ],
           "sku": "168451",
-          "available": false,
+          "available": true,
           "price": 483750,
           "compare_at_price": 645000
         },
@@ -19680,7 +19680,7 @@
             "CH.Grey"
           ],
           "sku": "165000",
-          "available": true,
+          "available": false,
           "price": 1325000,
           "compare_at_price": 2650000
         },
@@ -20731,7 +20731,7 @@
             "CH.Grey"
           ],
           "sku": "169905",
-          "available": false,
+          "available": true,
           "price": 626500,
           "compare_at_price": 895000
         }
@@ -21313,110 +21313,6 @@
       },
       "available": true
     },
-    "9049140166830": {
-      "id": "9049140166830",
-      "title": "Charcoal Grey Timeless Polo",
-      "handle": "rtsf251296-gr",
-      "url": "https://royaltag.com.pk/products/rtsf251296-gr",
-      "vendor": "Royal Tag",
-      "type": "SP126 POLO SHIRT",
-      "description": "<p>Classic polo shirts blending comfort with smart-casual style, ideal for all-season wear.<br><br><strong>STYLE: RTSF251296-GR</strong></p>",
-      "tags": [
-        "Casual",
-        "Polo Shirts",
-        "Summer Clearance Sale 2026",
-        "Top"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/RTSF251296-GR_1.jpg?v=1773827297",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/RTSF251296-GR_2.jpg?v=1773827297",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/RTSF251296-GR_3.jpg?v=1773827297",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/RTSF251296-GR_4.jpg?v=1773827297"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL",
-            "2XL"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "CH.Grey"
-          ]
-        }
-      ],
-      "variants": {
-        "47645151330478": {
-          "id": "47645151330478",
-          "title": "S / CH.Grey",
-          "options": [
-            "S",
-            "CH.Grey"
-          ],
-          "sku": "166134",
-          "available": true,
-          "price": 162500,
-          "compare_at_price": 325000
-        },
-        "47645151363246": {
-          "id": "47645151363246",
-          "title": "M / CH.Grey",
-          "options": [
-            "M",
-            "CH.Grey"
-          ],
-          "sku": "166135",
-          "available": false,
-          "price": 162500,
-          "compare_at_price": 325000
-        },
-        "47645151396014": {
-          "id": "47645151396014",
-          "title": "L / CH.Grey",
-          "options": [
-            "L",
-            "CH.Grey"
-          ],
-          "sku": "166136",
-          "available": false,
-          "price": 162500,
-          "compare_at_price": 325000
-        },
-        "47645151428782": {
-          "id": "47645151428782",
-          "title": "XL / CH.Grey",
-          "options": [
-            "XL",
-            "CH.Grey"
-          ],
-          "sku": "166137",
-          "available": false,
-          "price": 162500,
-          "compare_at_price": 325000
-        },
-        "47645151461550": {
-          "id": "47645151461550",
-          "title": "2XL / CH.Grey",
-          "options": [
-            "2XL",
-            "CH.Grey"
-          ],
-          "sku": "166138",
-          "available": false,
-          "price": 162500,
-          "compare_at_price": 325000
-        }
-      },
-      "available": true
-    },
     "15555209429166": {
       "id": "15555209429166",
       "title": "Charcoal Grey Wool Waistcoat",
@@ -21735,7 +21631,7 @@
             "CHARCOAL"
           ],
           "sku": "171035",
-          "available": true,
+          "available": false,
           "price": 4450000,
           "compare_at_price": 0
         },
@@ -21747,7 +21643,7 @@
             "CHARCOAL"
           ],
           "sku": "171036",
-          "available": true,
+          "available": false,
           "price": 4450000,
           "compare_at_price": 0
         },
@@ -22918,7 +22814,7 @@
             "WHITE"
           ],
           "sku": "171699",
-          "available": false,
+          "available": true,
           "price": 858750,
           "compare_at_price": 1145000
         },
@@ -27684,7 +27580,7 @@
             "COFFEE"
           ],
           "sku": "171113",
-          "available": false,
+          "available": true,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -29982,96 +29878,6 @@
           "available": false,
           "price": 296250,
           "compare_at_price": 395000
-        }
-      },
-      "available": true
-    },
-    "15524363960494": {
-      "id": "15524363960494",
-      "title": "Crewneck Sweatshirt",
-      "handle": "crtsc260914-gr",
-      "url": "https://royaltag.com.pk/products/crtsc260914-gr",
-      "vendor": "Royal Tag",
-      "type": "W26 SWEATSHIRT",
-      "description": "<p>A classic-fit sweatshirt crafted from soft modal fabric, featuring a round neckline, long sleeves, and elasticated cuffs for a comfortable, refined finish.<br><br><br><strong>STYLE: CRTSC260914-GR</strong></p>",
-      "tags": [
-        "12-12-26",
-        "W26 SWEATSHIRT",
-        "quiad-sale-26"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTSC260914-GR_1.jpg?v=1796383523",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTSC260914-GR_2.jpg?v=1796383523",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTSC260914-GR_3.jpg?v=1796383523",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTSC260914-GR_4.jpg?v=1796383523"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L",
-            "XL",
-            "2XL"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "GREY"
-          ]
-        }
-      ],
-      "variants": {
-        "68346786152622": {
-          "id": "68346786152622",
-          "title": "M / GREY",
-          "options": [
-            "M",
-            "GREY"
-          ],
-          "sku": "172947",
-          "available": false,
-          "price": 318750,
-          "compare_at_price": 425000
-        },
-        "68346786185390": {
-          "id": "68346786185390",
-          "title": "L / GREY",
-          "options": [
-            "L",
-            "GREY"
-          ],
-          "sku": "172948",
-          "available": true,
-          "price": 318750,
-          "compare_at_price": 425000
-        },
-        "68346786218158": {
-          "id": "68346786218158",
-          "title": "XL / GREY",
-          "options": [
-            "XL",
-            "GREY"
-          ],
-          "sku": "172949",
-          "available": false,
-          "price": 318750,
-          "compare_at_price": 425000
-        },
-        "68346786250926": {
-          "id": "68346786250926",
-          "title": "2XL / GREY",
-          "options": [
-            "2XL",
-            "GREY"
-          ],
-          "sku": "172950",
-          "available": false,
-          "price": 318750,
-          "compare_at_price": 425000
         }
       },
       "available": true
@@ -33825,97 +33631,6 @@
       },
       "available": true
     },
-    "15491395748014": {
-      "id": "15491395748014",
-      "title": "Fleece Pull-On Hoodie",
-      "handle": "crthc260804-br",
-      "url": "https://royaltag.com.pk/products/crthc260804-br",
-      "vendor": "Royal Tag",
-      "type": "W26 Hood",
-      "description": "<p>A modern fleece hoodie designed with a comfortable pull-on style.<br><br><strong>STYLE: CRTHC260804-BR</strong></p>",
-      "tags": [
-        "12-12-26",
-        "W26 Hood",
-        "bless-friday-26",
-        "quiad-sale-26"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTHC260804-BR_1.jpg?v=1795257156",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTHC260804-BR_2.jpg?v=1795257155",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTHC260804-BR_3.jpg?v=1795257155",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/CRTHC260804-BR_4.jpg?v=1795257156"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "M",
-            "L",
-            "XL",
-            "2XL"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "BROWN"
-          ]
-        }
-      ],
-      "variants": {
-        "68162139193518": {
-          "id": "68162139193518",
-          "title": "M / BROWN",
-          "options": [
-            "M",
-            "BROWN"
-          ],
-          "sku": "172381",
-          "available": false,
-          "price": 393750,
-          "compare_at_price": 525000
-        },
-        "68162139226286": {
-          "id": "68162139226286",
-          "title": "L / BROWN",
-          "options": [
-            "L",
-            "BROWN"
-          ],
-          "sku": "172382",
-          "available": false,
-          "price": 393750,
-          "compare_at_price": 525000
-        },
-        "68162139259054": {
-          "id": "68162139259054",
-          "title": "XL / BROWN",
-          "options": [
-            "XL",
-            "BROWN"
-          ],
-          "sku": "172383",
-          "available": true,
-          "price": 393750,
-          "compare_at_price": 525000
-        },
-        "68162139291822": {
-          "id": "68162139291822",
-          "title": "2XL / BROWN",
-          "options": [
-            "2XL",
-            "BROWN"
-          ],
-          "sku": "172384",
-          "available": false,
-          "price": 393750,
-          "compare_at_price": 525000
-        }
-      },
-      "available": true
-    },
     "15499322785966": {
       "id": "15499322785966",
       "title": "Fleece Pull-On Hoodie",
@@ -34179,7 +33894,7 @@
             "BLACK"
           ],
           "sku": "173138",
-          "available": true,
+          "available": false,
           "price": 438750,
           "compare_at_price": 585000
         }
@@ -35939,7 +35654,7 @@
             "GREY"
           ],
           "sku": "172967",
-          "available": true,
+          "available": false,
           "price": 483750,
           "compare_at_price": 645000
         },
@@ -38133,7 +37848,7 @@
             "GREY"
           ],
           "sku": "167685",
-          "available": false,
+          "available": true,
           "price": 2600000,
           "compare_at_price": 3250000
         }
@@ -38666,7 +38381,7 @@
             "GREY"
           ],
           "sku": "166011",
-          "available": false,
+          "available": true,
           "price": 162500,
           "compare_at_price": 325000
         },
@@ -45095,7 +44810,7 @@
             "Khaki"
           ],
           "sku": "167023",
-          "available": true,
+          "available": false,
           "price": 107500,
           "compare_at_price": 215000
         },
@@ -49853,7 +49568,7 @@
             "L-grey"
           ],
           "sku": "168359",
-          "available": false,
+          "available": true,
           "price": 483750,
           "compare_at_price": 645000
         },
@@ -50719,7 +50434,7 @@
             "Classic Fit"
           ],
           "sku": "165040",
-          "available": true,
+          "available": false,
           "price": 625000,
           "compare_at_price": 625000
         },
@@ -51603,7 +51318,7 @@
             "LT-Olive"
           ],
           "sku": "171096",
-          "available": false,
+          "available": true,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -52886,7 +52601,7 @@
             "Green"
           ],
           "sku": "161493",
-          "available": true,
+          "available": false,
           "price": 865000,
           "compare_at_price": 2450000
         },
@@ -54648,7 +54363,7 @@
             "BROWN"
           ],
           "sku": "167210",
-          "available": true,
+          "available": false,
           "price": 262500,
           "compare_at_price": 525000
         }
@@ -60255,7 +59970,7 @@
             "NAVY"
           ],
           "sku": "170972",
-          "available": true,
+          "available": false,
           "price": 172500,
           "compare_at_price": 345000
         }
@@ -63030,7 +62745,7 @@
             "OLIVE"
           ],
           "sku": "166460",
-          "available": false,
+          "available": true,
           "price": 262500,
           "compare_at_price": 525000
         },
@@ -65118,7 +64833,7 @@
             "NAVY"
           ],
           "sku": "171844",
-          "available": true,
+          "available": false,
           "price": 689500,
           "compare_at_price": 985000
         },
@@ -68675,54 +68390,6 @@
       },
       "available": true
     },
-    "9206172975278": {
-      "id": "9206172975278",
-      "title": "Pocket Square",
-      "handle": "ps-393",
-      "url": "https://royaltag.com.pk/products/ps-393",
-      "vendor": "Royal Tag",
-      "type": "SM326 Pocket Square",
-      "description": "<p>Elegant pocket squares crafted to enhance formal attire with a touch of personality and sophistication.<br><br><strong>STYLE: PS-393</strong></p>",
-      "tags": [
-        "Full Price Pocket Square",
-        "bless-friday-26"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/PS-393_1.jpg?v=1785996220",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/PS-393_2.jpg?v=1785996220"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "-"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "-"
-          ]
-        }
-      ],
-      "variants": {
-        "48886280781998": {
-          "id": "48886280781998",
-          "title": "- / -",
-          "options": [
-            "-",
-            "-"
-          ],
-          "sku": "170260",
-          "available": true,
-          "price": 165000,
-          "compare_at_price": 165000
-        }
-      },
-      "available": true
-    },
     "9206173008046": {
       "id": "9206173008046",
       "title": "Pocket Square",
@@ -71720,7 +71387,7 @@
             "BROWN"
           ],
           "sku": "165653",
-          "available": false,
+          "available": true,
           "price": 875000,
           "compare_at_price": 1250000
         }
@@ -78362,7 +78029,7 @@
             "BLUE"
           ],
           "sku": "173583",
-          "available": true,
+          "available": false,
           "price": 708750,
           "compare_at_price": 945000
         },
@@ -79743,7 +79410,7 @@
             "BEIGE"
           ],
           "sku": "172861",
-          "available": true,
+          "available": false,
           "price": 438750,
           "compare_at_price": 585000
         },
@@ -81886,7 +81553,7 @@
             "DARK BLUE"
           ],
           "sku": "173345",
-          "available": true,
+          "available": false,
           "price": 408750,
           "compare_at_price": 545000
         },
@@ -85346,7 +85013,7 @@
             "NAVY"
           ],
           "sku": "172450",
-          "available": true,
+          "available": false,
           "price": 296250,
           "compare_at_price": 395000
         },
@@ -90250,54 +89917,6 @@
       },
       "available": true
     },
-    "9207310385326": {
-      "id": "9207310385326",
-      "title": "TIES",
-      "handle": "tx-273",
-      "url": "https://royaltag.com.pk/products/tx-273",
-      "vendor": "Royal Tag",
-      "type": "SM326 TIES",
-      "description": "<p>Classic ties designed to complement formal looks with timeless style and sophistication.<br><br><strong>STYLE: TX-273</strong></p>",
-      "tags": [
-        "Full Price Ties",
-        "bless-friday-26"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/TX-273_2.jpg?v=1786101668",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/TX-273_3.jpg?v=1786101668"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "-"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "-"
-          ]
-        }
-      ],
-      "variants": {
-        "48891284652206": {
-          "id": "48891284652206",
-          "title": "- / -",
-          "options": [
-            "-",
-            "-"
-          ],
-          "sku": "170347",
-          "available": true,
-          "price": 265000,
-          "compare_at_price": 265000
-        }
-      },
-      "available": true
-    },
     "9207310418094": {
       "id": "9207310418094",
       "title": "TIES",
@@ -91121,54 +90740,6 @@
             "-"
           ],
           "sku": "170379",
-          "available": true,
-          "price": 265000,
-          "compare_at_price": 265000
-        }
-      },
-      "available": true
-    },
-    "9207311335598": {
-      "id": "9207311335598",
-      "title": "TIES",
-      "handle": "ft-233",
-      "url": "https://royaltag.com.pk/products/ft-233",
-      "vendor": "Royal Tag",
-      "type": "SM326 TIES",
-      "description": "<p>Classic ties designed to complement formal looks with timeless style and sophistication.<br><br><strong>STYLE: FT-233</strong></p>",
-      "tags": [
-        "Full Price Ties",
-        "bless-friday-26"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/FT-233_2.jpg?v=1786101211",
-        "https://cdn.shopify.com/s/files/1/1033/9361/files/FT-233_3.jpg?v=1786101211"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "-"
-          ]
-        },
-        {
-          "name": "Color",
-          "position": 2,
-          "values": [
-            "-"
-          ]
-        }
-      ],
-      "variants": {
-        "48891285602478": {
-          "id": "48891285602478",
-          "title": "- / -",
-          "options": [
-            "-",
-            "-"
-          ],
-          "sku": "170380",
           "available": true,
           "price": 265000,
           "compare_at_price": 265000
@@ -97347,7 +96918,7 @@
             "WHITE"
           ],
           "sku": "166132",
-          "available": false,
+          "available": true,
           "price": 162500,
           "compare_at_price": 325000
         },
@@ -99406,7 +98977,7 @@
             "LT-BROWN"
           ],
           "sku": "174168",
-          "available": true,
+          "available": false,
           "price": 3712500,
           "compare_at_price": 4950000
         },
@@ -101147,7 +100718,7 @@
             "COFFEE"
           ],
           "sku": "173513",
-          "available": true,
+          "available": false,
           "price": 1087500,
           "compare_at_price": 1450000
         },

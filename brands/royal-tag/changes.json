@@ -1,851 +1,288 @@
 {
-  "checked_at": "2026-12-25T01:06:07.004343+00:00",
+  "checked_at": "2026-12-25T13:59:40.401967+00:00",
   "baseline_created": false,
-  "product_count": 1155,
-  "change_count": 117,
+  "product_count": 1149,
+  "change_count": 40,
   "changes": [
     {
-      "product_id": "10324863287470",
-      "title": "Textured Sweatshirt",
-      "url": "https://royaltag.com.pk/products/rtsc260764-khi?variant=50536141127854",
-      "kind": "Sold out",
-      "detail": "2XL / Khaki"
+      "product_id": "10324861812910",
+      "title": "Quilted full zip Gilet",
+      "url": "https://royaltag.com.pk/products/faj2504-br?variant=50536134803630",
+      "kind": "Back in stock",
+      "detail": "3XL / BROWN"
     },
     {
-      "product_id": "15423224086702",
-      "title": "Smart Fit Zip-Pocket Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260801-bk?variant=67775594660014",
+      "product_id": "15418349420718",
+      "title": "Padded Gilet",
+      "url": "https://royaltag.com.pk/products/jsg260537-ny?variant=67726942470318",
       "kind": "Sold out",
-      "detail": "36 / BLACK"
+      "detail": "L / NAVY"
     },
     {
-      "product_id": "15423227166894",
-      "title": "Classic Fit Textured Chino",
-      "url": "https://royaltag.com.pk/products/krtcs260892-cg?variant=67775602852014",
+      "product_id": "15423224512686",
+      "title": "Cargo Trouser",
+      "url": "https://royaltag.com.pk/products/rjt260786-bk?variant=67775595675822",
       "kind": "Sold out",
-      "detail": "34 / CH.Grey"
+      "detail": "L / BLACK"
     },
     {
-      "product_id": "15444200915118",
-      "title": "Black Waistcoat",
-      "url": "https://royaltag.com.pk/products/rwc260773-bk?variant=67903118147758",
+      "product_id": "15442024005806",
+      "title": "Smart Fit Textured Chino",
+      "url": "https://royaltag.com.pk/products/krtcs260894-bg?variant=67892204077230",
       "kind": "Sold out",
-      "detail": "M / BLACK"
+      "detail": "32 / BEIGE"
+    },
+    {
+      "product_id": "15442024169646",
+      "title": "Zip-Up Textured Jacket",
+      "url": "https://royaltag.com.pk/products/jkll2654-cof?variant=67892204732590",
+      "kind": "Sold out",
+      "detail": "M / COFFEE"
+    },
+    {
+      "product_id": "15444200980654",
+      "title": "Classic Collar Kameez Shalwar",
+      "url": "https://royaltag.com.pk/products/sk260814-wt?variant=67903118344366",
+      "kind": "Back in stock",
+      "detail": "L / WHITE"
     },
     {
       "product_id": "15467708940462",
       "title": "Slim-Fit Jeans in Stretch Cotton Blend",
-      "url": "https://royaltag.com.pk/products/j2607-bl?variant=68043243684014",
+      "url": "https://royaltag.com.pk/products/j2607-bl?variant=68043243749550",
       "kind": "Sold out",
-      "detail": "34 / BLUE"
+      "detail": "38 / BLUE"
     },
     {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk",
-      "kind": "Product updated",
-      "detail": "tags: ['W26 COATS'] → ['W26 COATS', 'quiad-sale-26']",
-      "field": "tags",
-      "before": [
-        "W26 COATS"
-      ],
-      "after": [
-        "W26 COATS",
-        "quiad-sale-26"
-      ]
-    },
-    {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk?variant=68200856060078",
-      "kind": "Price decreased",
-      "detail": "36 / BLACK: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk?variant=68200856092846",
-      "kind": "Price decreased",
-      "detail": "38 / BLACK: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk?variant=68200856125614",
-      "kind": "Price decreased",
-      "detail": "40 / BLACK: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk?variant=68200856158382",
-      "kind": "Price decreased",
-      "detail": "42 / BLACK: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245879470",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261012-bk?variant=68200856191150",
-      "kind": "Price decreased",
-      "detail": "44 / BLACK: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol",
-      "kind": "Product updated",
-      "detail": "tags: ['W26 COATS'] → ['W26 COATS', 'quiad-sale-26']",
-      "field": "tags",
-      "before": [
-        "W26 COATS"
-      ],
-      "after": [
-        "W26 COATS",
-        "quiad-sale-26"
-      ]
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol?variant=68200856223918",
-      "kind": "Price decreased",
-      "detail": "36 / OLIVE: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol?variant=68200856256686",
-      "kind": "Price decreased",
-      "detail": "38 / OLIVE: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol?variant=68200856289454",
-      "kind": "Price decreased",
-      "detail": "40 / OLIVE: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol?variant=68200856322222",
-      "kind": "Price decreased",
-      "detail": "42 / OLIVE: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499245912238",
-      "title": "Harrogate",
-      "url": "https://royaltag.com.pk/products/fcl261010-ol?variant=68200856354990",
-      "kind": "Price decreased",
-      "detail": "44 / OLIVE: PKR 24,500.00 → PKR 18,375.00"
-    },
-    {
-      "product_id": "15499322949806",
-      "title": "Smart Fit Textured Chino",
-      "url": "https://royaltag.com.pk/products/krtcs260893-gr?variant=68201599631534",
+      "product_id": "15488257392814",
+      "title": "Wool Blend Double Fabric Jacket",
+      "url": "https://royaltag.com.pk/products/jp8258-lbr?variant=68148382433454",
       "kind": "Sold out",
-      "detail": "32 / GREY"
+      "detail": "2XL / LT-BROWN"
     },
     {
-      "product_id": "15524364452014",
+      "product_id": "15491395748014",
       "title": "Fleece Pull-On Hoodie",
-      "url": "https://royaltag.com.pk/products/hcf264-03-bg?variant=68346787496110",
+      "url": "https://royaltag.com.pk/products/crthc260804-br",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "15505519378606",
+      "title": "Textured Long sleeve polo",
+      "url": "https://royaltag.com.pk/products/crtcf260883-ny?variant=68234494476462",
       "kind": "Sold out",
-      "detail": "M / BEIGE"
+      "detail": "M / NAVY"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny",
-      "kind": "Product updated",
-      "detail": "tags: ['W26 COATS'] → ['W26 COATS', 'quiad-sale-26']",
-      "field": "tags",
-      "before": [
-        "W26 COATS"
-      ],
-      "after": [
-        "W26 COATS",
-        "quiad-sale-26"
-      ]
+      "product_id": "15524363960494",
+      "title": "Crewneck Sweatshirt",
+      "url": "https://royaltag.com.pk/products/crtsc260914-gr",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny?variant=68463427682478",
-      "kind": "Price decreased",
-      "detail": "36 / NAVY: PKR 24,500.00 → PKR 18,375.00"
+      "product_id": "15524364026030",
+      "title": "Funnel-Neck Scuba Hoodie",
+      "url": "https://royaltag.com.pk/products/hcf264-09-gr?variant=68346786316462",
+      "kind": "Sold out",
+      "detail": "M / GREY"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny?variant=68463427715246",
-      "kind": "Price decreased",
-      "detail": "38 / NAVY: PKR 24,500.00 → PKR 18,375.00"
+      "product_id": "15524364550318",
+      "title": "Fleece Pull-On Hoodie",
+      "url": "https://royaltag.com.pk/products/hcf264-04-bk?variant=68346787791022",
+      "kind": "Sold out",
+      "detail": "2XL / BLACK"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny?variant=68463427748014",
-      "kind": "Price decreased",
-      "detail": "40 / NAVY: PKR 24,500.00 → PKR 18,375.00"
+      "product_id": "15527306625198",
+      "title": "Straight-Leg Jean",
+      "url": "https://royaltag.com.pk/products/jcf264-09-dbl?variant=68369980850350",
+      "kind": "Sold out",
+      "detail": "32 / DARK BLUE"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny?variant=68463427780782",
-      "kind": "Price decreased",
-      "detail": "42 / NAVY: PKR 24,500.00 → PKR 18,375.00"
+      "product_id": "15555208773806",
+      "title": "Brown Check Waistcoat",
+      "url": "https://royaltag.com.pk/products/rwc260828-br?variant=68561967808686",
+      "kind": "Sold out",
+      "detail": "L / BROWN"
     },
     {
-      "product_id": "15537744183470",
-      "title": "Kensington",
-      "url": "https://royaltag.com.pk/products/fcl261011-ny?variant=68463427813550",
-      "kind": "Price decreased",
-      "detail": "44 / NAVY: PKR 24,500.00 → PKR 18,375.00"
+      "product_id": "8875922784430",
+      "title": "Long Plain Green Casual Coat",
+      "url": "https://royaltag.com.pk/products/fcl250637-gn?variant=47149530906798",
+      "kind": "Sold out",
+      "detail": "42 / Green"
     },
     {
-      "product_id": "8814464237742",
-      "title": "Traditional pajama",
-      "url": "https://royaltag.com.pk/products/tpj250422-wt?variant=46799656091822",
-      "kind": "Price decreased",
-      "detail": "S / White: PKR 1,480.00 → PKR 1,387.50"
+      "product_id": "8944300589230",
+      "title": "Beige Sovereign Chino",
+      "url": "https://royaltag.com.pk/products/rtcs250923-bg?variant=47259698200750",
+      "kind": "Back in stock",
+      "detail": "30 / BEIGE / Smart Fit"
     },
     {
-      "product_id": "8814464237742",
-      "title": "Traditional pajama",
-      "url": "https://royaltag.com.pk/products/tpj250422-wt?variant=46799656124590",
-      "kind": "Price decreased",
-      "detail": "M / White: PKR 1,480.00 → PKR 1,387.50"
+      "product_id": "8944300589230",
+      "title": "Beige Sovereign Chino",
+      "url": "https://royaltag.com.pk/products/rtcs250923-bg?variant=47259698331822",
+      "kind": "Sold out",
+      "detail": "38 / BEIGE / Smart Fit"
     },
     {
-      "product_id": "8814464237742",
-      "title": "Traditional pajama",
-      "url": "https://royaltag.com.pk/products/tpj250422-wt?variant=46799656157358",
-      "kind": "Price decreased",
-      "detail": "L / White: PKR 1,480.00 → PKR 1,387.50"
+      "product_id": "8944302784686",
+      "title": "Charcoal Grey Coat",
+      "url": "https://royaltag.com.pk/products/sf5231-gr?variant=47259704459438",
+      "kind": "Sold out",
+      "detail": "34 / CH.Grey"
     },
     {
-      "product_id": "8814464237742",
-      "title": "Traditional pajama",
-      "url": "https://royaltag.com.pk/products/tpj250422-wt?variant=46799656190126",
-      "kind": "Price decreased",
-      "detail": "XL / White: PKR 1,480.00 → PKR 1,387.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720814766",
-      "kind": "Price decreased",
-      "detail": "30 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720847534",
-      "kind": "Price decreased",
-      "detail": "32 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720880302",
-      "kind": "Price decreased",
-      "detail": "34 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720913070",
-      "kind": "Price decreased",
-      "detail": "36 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720945838",
-      "kind": "Price decreased",
-      "detail": "38 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8951873536174",
-      "title": "BEIGE CHINO",
-      "url": "https://royaltag.com.pk/products/rtcs250926-bg?variant=47283720978606",
-      "kind": "Price decreased",
-      "detail": "40 / BEIGE / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158291118",
-      "kind": "Price decreased",
-      "detail": "30 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158323886",
-      "kind": "Price decreased",
-      "detail": "32 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158356654",
-      "kind": "Price decreased",
-      "detail": "34 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158389422",
-      "kind": "Price decreased",
-      "detail": "36 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158422190",
-      "kind": "Price decreased",
-      "detail": "38 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "8992278118574",
-      "title": "Brown Imperial Chino",
-      "url": "https://royaltag.com.pk/products/rtcs251047-br?variant=47454158454958",
-      "kind": "Price decreased",
-      "detail": "40 / BROWN / Smart Fit: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "8989984063662",
+      "title": "Light Grey Prestige Dress Shirt",
+      "url": "https://royaltag.com.pk/products/cfp251104-lgr?variant=47861390344366",
+      "kind": "Sold out",
+      "detail": "15.5 / LT-GRAY / Classic Fit"
     },
     {
       "product_id": "9049140035758",
       "title": "Grey Essential Tee",
       "url": "https://royaltag.com.pk/products/rtnc251210-gr?variant=47645151035566",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "XL / GREY"
     },
     {
       "product_id": "9049140134062",
       "title": "White Prestige Polo",
       "url": "https://royaltag.com.pk/products/rtsf251136-wt?variant=47645151264942",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "XL / WHITE"
     },
     {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045794478",
-      "kind": "Price decreased",
-      "detail": "30 / GREY: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "9049140166830",
+      "title": "Charcoal Grey Timeless Polo",
+      "url": "https://royaltag.com.pk/products/rtsf251296-gr",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045827246",
-      "kind": "Price decreased",
-      "detail": "32 / GREY: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "9049141706926",
+      "title": "Khaki Essential Tee",
+      "url": "https://royaltag.com.pk/products/rtns260215-khi?variant=47645157130414",
+      "kind": "Sold out",
+      "detail": "XL / Khaki"
     },
     {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045860014",
-      "kind": "Price decreased",
-      "detail": "34 / GREY: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "9067534024878",
+      "title": "Grey Classic Suit",
+      "url": "https://royaltag.com.pk/products/3fs260170-gr?variant=47713304084654",
+      "kind": "Back in stock",
+      "detail": "44 / GREY"
     },
     {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045892782",
-      "kind": "Price decreased",
-      "detail": "36 / GREY: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "9067534418094",
+      "title": "Olive Essential Chinos",
+      "url": "https://royaltag.com.pk/products/rtcs251264-ol?variant=47713306116270",
+      "kind": "Back in stock",
+      "detail": "34 / OLIVE"
     },
     {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045925550",
-      "kind": "Price decreased",
-      "detail": "38 / GREY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9081296781486",
-      "title": "Grey Classic Chino",
-      "url": "https://royaltag.com.pk/products/rtcs260271-gr?variant=47750045958318",
-      "kind": "Price decreased",
-      "detail": "40 / GREY: PKR 4,200.00 → PKR 3,937.50"
+      "product_id": "9067534450862",
+      "title": "Mocha Essential Chinos",
+      "url": "https://royaltag.com.pk/products/rtcs251265-br?variant=47713306411182",
+      "kind": "Sold out",
+      "detail": "40 / BROWN"
     },
     {
       "product_id": "9139957891246",
       "title": "Light Grey Everyday Chino",
       "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952469885102",
-      "kind": "Price decreased",
-      "detail": "30 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139957891246",
-      "title": "Light Grey Everyday Chino",
-      "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952469917870",
-      "kind": "Price decreased",
-      "detail": "32 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139957891246",
-      "title": "Light Grey Everyday Chino",
-      "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952469950638",
-      "kind": "Price decreased",
-      "detail": "34 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139957891246",
-      "title": "Light Grey Everyday Chino",
-      "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952469983406",
-      "kind": "Price decreased",
-      "detail": "36 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139957891246",
-      "title": "Light Grey Everyday Chino",
-      "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952470016174",
-      "kind": "Price decreased",
-      "detail": "38 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139957891246",
-      "title": "Light Grey Everyday Chino",
-      "url": "https://royaltag.com.pk/products/cts2603055-lgr?variant=47952470048942",
-      "kind": "Price decreased",
-      "detail": "40 / L-grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139958022318",
-      "title": "Khaki Refined Waistcoat",
-      "url": "https://royaltag.com.pk/products/rwc260423-khi?variant=47952470278318",
-      "kind": "Price decreased",
-      "detail": "S / Khaki: PKR 7,160.00 → PKR 6,712.50"
-    },
-    {
-      "product_id": "9139958022318",
-      "title": "Khaki Refined Waistcoat",
-      "url": "https://royaltag.com.pk/products/rwc260423-khi?variant=47952470311086",
-      "kind": "Price decreased",
-      "detail": "M / Khaki: PKR 7,160.00 → PKR 6,712.50"
-    },
-    {
-      "product_id": "9139958022318",
-      "title": "Khaki Refined Waistcoat",
-      "url": "https://royaltag.com.pk/products/rwc260423-khi?variant=47952470343854",
-      "kind": "Price decreased",
-      "detail": "L / Khaki: PKR 7,160.00 → PKR 6,712.50"
-    },
-    {
-      "product_id": "9139958022318",
-      "title": "Khaki Refined Waistcoat",
-      "url": "https://royaltag.com.pk/products/rwc260423-khi?variant=47952470376622",
-      "kind": "Price decreased",
-      "detail": "XL / Khaki: PKR 7,160.00 → PKR 6,712.50"
-    },
-    {
-      "product_id": "9139958186158",
-      "title": "Charcoal Grey Chino",
-      "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952470868142",
-      "kind": "Price decreased",
-      "detail": "30 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139958186158",
-      "title": "Charcoal Grey Chino",
-      "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952470900910",
-      "kind": "Price decreased",
-      "detail": "32 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139958186158",
-      "title": "Charcoal Grey Chino",
-      "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952470933678",
-      "kind": "Price decreased",
-      "detail": "34 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139958186158",
-      "title": "Charcoal Grey Chino",
-      "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952470966446",
-      "kind": "Price decreased",
-      "detail": "36 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
+      "kind": "Back in stock",
+      "detail": "30 / L-grey"
     },
     {
       "product_id": "9139958186158",
       "title": "Charcoal Grey Chino",
       "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952470999214",
-      "kind": "Price decreased",
-      "detail": "38 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
-    },
-    {
-      "product_id": "9139958186158",
-      "title": "Charcoal Grey Chino",
-      "url": "https://royaltag.com.pk/products/rct260358-cg?variant=47952471031982",
-      "kind": "Price decreased",
-      "detail": "40 / CH.Grey: PKR 5,160.00 → PKR 4,837.50"
+      "kind": "Back in stock",
+      "detail": "38 / CH.Grey"
     },
     {
       "product_id": "9161606463662",
       "title": "Beige Everyday Polo",
       "url": "https://royaltag.com.pk/products/rtcf260410-bg?variant=48035342778542",
+      "kind": "Back in stock",
+      "detail": "XL / BEIGE"
+    },
+    {
+      "product_id": "9206172975278",
+      "title": "Pocket Square",
+      "url": "https://royaltag.com.pk/products/ps-393",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9207310385326",
+      "title": "TIES",
+      "url": "https://royaltag.com.pk/products/tx-273",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9207311335598",
+      "title": "TIES",
+      "url": "https://royaltag.com.pk/products/ft-233",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "9208049303726",
+      "title": "Beige Heritage 5 Pocket",
+      "url": "https://royaltag.com.pk/products/rtbs260581-bg?variant=48894407082158",
       "kind": "Sold out",
-      "detail": "XL / BEIGE"
+      "detail": "36 / BEIGE"
     },
     {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726424750",
-      "kind": "Price decreased",
-      "detail": "30 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
+      "product_id": "9241445662894",
+      "title": "Navy Signature Polo",
+      "url": "https://royaltag.com.pk/products/rtsf260723-ny?variant=49291170578606",
+      "kind": "Sold out",
+      "detail": "2XL / NAVY"
     },
     {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726457518",
-      "kind": "Price decreased",
-      "detail": "32 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
+      "product_id": "9241446154414",
+      "title": "Charcoal Refined Suit",
+      "url": "https://royaltag.com.pk/products/3sp3052-cg?variant=49291171922094",
+      "kind": "Sold out",
+      "detail": "38 / CHARCOAL"
     },
     {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726490286",
-      "kind": "Price decreased",
-      "detail": "34 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
+      "product_id": "9241446154414",
+      "title": "Charcoal Refined Suit",
+      "url": "https://royaltag.com.pk/products/3sp3052-cg?variant=49291171954862",
+      "kind": "Sold out",
+      "detail": "40 / CHARCOAL"
     },
     {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726523054",
-      "kind": "Price decreased",
-      "detail": "36 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726555822",
-      "kind": "Price decreased",
-      "detail": "38 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9192104853678",
-      "title": "Dark Brown Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-dbr?variant=48234726588590",
-      "kind": "Price decreased",
-      "detail": "40 / DARK BROWN: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019674798",
-      "kind": "Price decreased",
-      "detail": "30 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019707566",
-      "kind": "Price decreased",
-      "detail": "32 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019740334",
-      "kind": "Price decreased",
-      "detail": "34 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019773102",
-      "kind": "Price decreased",
-      "detail": "36 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019805870",
-      "kind": "Price decreased",
-      "detail": "38 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9197742620846",
-      "title": "Charcoal Grey Signature 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-cg?variant=48641019838638",
-      "kind": "Price decreased",
-      "detail": "40 / CH.Grey: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407180462",
-      "kind": "Price decreased",
-      "detail": "30 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407213230",
-      "kind": "Price decreased",
-      "detail": "32 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407245998",
-      "kind": "Price decreased",
-      "detail": "34 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407278766",
-      "kind": "Price decreased",
-      "detail": "36 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407311534",
-      "kind": "Price decreased",
-      "detail": "38 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049336494",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260579-ny?variant=48894407344302",
-      "kind": "Price decreased",
-      "detail": "40 / NAVY: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408720558",
-      "kind": "Price decreased",
-      "detail": "30 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408753326",
-      "kind": "Price decreased",
-      "detail": "32 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408786094",
-      "kind": "Price decreased",
-      "detail": "34 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408818862",
-      "kind": "Price decreased",
-      "detail": "36 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408851630",
-      "kind": "Price decreased",
-      "detail": "38 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049696942",
-      "title": "Light Grey Signature Chino",
-      "url": "https://royaltag.com.pk/products/c2603-lgr?variant=48894408884398",
-      "kind": "Price decreased",
-      "detail": "40 / LT-GRAY: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409113774",
-      "kind": "Price decreased",
-      "detail": "30 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409146542",
-      "kind": "Price decreased",
-      "detail": "32 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409179310",
-      "kind": "Price decreased",
-      "detail": "34 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409212078",
-      "kind": "Price decreased",
-      "detail": "36 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409244846",
-      "kind": "Price decreased",
-      "detail": "38 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208049762478",
-      "title": "Beige Refined Chino",
-      "url": "https://royaltag.com.pk/products/ck2606-bg?variant=48894409277614",
-      "kind": "Price decreased",
-      "detail": "40 / BEIGE: PKR 7,560.00 → PKR 7,087.50"
-    },
-    {
-      "product_id": "9208050319534",
-      "title": "Beige Essential Tee",
-      "url": "https://royaltag.com.pk/products/rtns260716-bg?variant=48894411899054",
+      "product_id": "9241446777006",
+      "title": "Light Olive Heritage Coat",
+      "url": "https://royaltag.com.pk/products/sf1784-ol?variant=49291173658798",
       "kind": "Back in stock",
-      "detail": "XL / BEIGE"
-    },
-    {
-      "product_id": "9208050385070",
-      "title": "Brown Essential Tee",
-      "url": "https://royaltag.com.pk/products/rtns260719-br?variant=48894412226734",
-      "kind": "Back in stock",
-      "detail": "XL / BROWN"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090110638",
-      "kind": "Price decreased",
-      "detail": "30 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090143406",
-      "kind": "Price decreased",
-      "detail": "32 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090176174",
-      "kind": "Price decreased",
-      "detail": "34 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090208942",
-      "kind": "Price decreased",
-      "detail": "36 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090241710",
-      "kind": "Price decreased",
-      "detail": "38 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209813958830",
-      "title": "Black Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/rtbs260577-bk?variant=48903090274478",
-      "kind": "Price decreased",
-      "detail": "40 / BLACK: PKR 4,200.00 → PKR 3,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091290286",
-      "kind": "Price decreased",
-      "detail": "30 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091323054",
-      "kind": "Price decreased",
-      "detail": "32 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091355822",
-      "kind": "Price decreased",
-      "detail": "34 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091388590",
-      "kind": "Price decreased",
-      "detail": "36 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091421358",
-      "kind": "Price decreased",
-      "detail": "38 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814253742",
-      "title": "Beige Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2697-bg?variant=48903091454126",
-      "kind": "Price decreased",
-      "detail": "40 / BEIGE: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091486894",
-      "kind": "Price decreased",
-      "detail": "30 / NAVY: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091519662",
-      "kind": "Price decreased",
-      "detail": "32 / NAVY: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091552430",
-      "kind": "Price decreased",
-      "detail": "34 / NAVY: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091585198",
-      "kind": "Price decreased",
-      "detail": "36 / NAVY: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091617966",
-      "kind": "Price decreased",
-      "detail": "38 / NAVY: PKR 7,400.00 → PKR 6,937.50"
-    },
-    {
-      "product_id": "9209814286510",
-      "title": "Navy Heritage 5 Pocket",
-      "url": "https://royaltag.com.pk/products/b2698-ny?variant=48903091650734",
-      "kind": "Price decreased",
-      "detail": "40 / NAVY: PKR 7,400.00 → PKR 6,937.50"
+      "detail": "34 / LT-Olive"
     },
     {
       "product_id": "9241446875310",
       "title": "Coffee Signature Coat",
-      "url": "https://royaltag.com.pk/products/sf1916-cof?variant=49291173953710",
-      "kind": "Sold out",
-      "detail": "34 / COFFEE"
+      "url": "https://royaltag.com.pk/products/sf1916-cof?variant=49291174052014",
+      "kind": "Back in stock",
+      "detail": "40 / COFFEE"
+    },
+    {
+      "product_id": "9257548841134",
+      "title": "Charcoal Grey Refined Waistcoat",
+      "url": "https://royaltag.com.pk/products/rwc260582-cg?variant=49320172486830",
+      "kind": "Back in stock",
+      "detail": "2XL / CH.Grey"
     }
   ]
 }
