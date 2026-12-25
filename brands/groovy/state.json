@@ -3,7 +3,7 @@
   "source": "https://groovypakistan.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-24T23:48:02.220734+00:00",
+  "checked_at": "2026-12-25T12:43:09.149916+00:00",
   "products": {
     "8989896114412": {
       "id": "8989896114412",
@@ -1876,7 +1876,7 @@
             "M"
           ],
           "sku": "GSO011-M",
-          "available": true,
+          "available": false,
           "price": 129900,
           "compare_at_price": 199000
         },
@@ -3369,7 +3369,7 @@
             "Ash Grey",
             "S"
           ],
-          "sku": "CARGO-010",
+          "sku": "GC018-S",
           "available": false,
           "price": 180000,
           "compare_at_price": 230000
@@ -3381,7 +3381,7 @@
             "Ash Grey",
             "M"
           ],
-          "sku": "CARGO-011",
+          "sku": "GC018-M",
           "available": false,
           "price": 180000,
           "compare_at_price": 230000
@@ -3393,7 +3393,7 @@
             "Ash Grey",
             "L"
           ],
-          "sku": "CARGO-012",
+          "sku": "GC018-L",
           "available": false,
           "price": 180000,
           "compare_at_price": 230000
@@ -3405,7 +3405,7 @@
             "Ash Grey",
             "XL"
           ],
-          "sku": "CARGO-013",
+          "sku": "GC018-XL",
           "available": false,
           "price": 180000,
           "compare_at_price": 230000
@@ -8812,7 +8812,7 @@
             "S"
           ],
           "sku": "GH049-S",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8824,7 +8824,7 @@
             "M"
           ],
           "sku": "GH049-M",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8836,7 +8836,7 @@
             "L"
           ],
           "sku": "GH049-L",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         },
@@ -8848,12 +8848,12 @@
             "XL"
           ],
           "sku": "GH049-XL",
-          "available": false,
+          "available": true,
           "price": 349900,
           "compare_at_price": null
         }
       },
-      "available": false
+      "available": true
     },
     "15502925463788": {
       "id": "15502925463788",
@@ -10104,7 +10104,7 @@
             "XL"
           ],
           "sku": "GST083-XL",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": null
         }
@@ -10439,7 +10439,7 @@
             "Black & Ash Grey",
             "S"
           ],
-          "sku": "FOG-02",
+          "sku": "GH068-S",
           "available": false,
           "price": 180000,
           "compare_at_price": 250000
@@ -10451,7 +10451,7 @@
             "Black & Ash Grey",
             "M"
           ],
-          "sku": "FOG-03",
+          "sku": "GH068-M",
           "available": false,
           "price": 180000,
           "compare_at_price": 250000
@@ -10463,7 +10463,7 @@
             "Black & Ash Grey",
             "L"
           ],
-          "sku": "FOG-04",
+          "sku": "GH068-L",
           "available": false,
           "price": 180000,
           "compare_at_price": 250000
@@ -10475,7 +10475,7 @@
             "Black & Ash Grey",
             "XL"
           ],
-          "sku": "FOG-05",
+          "sku": "GH068-XL",
           "available": false,
           "price": 180000,
           "compare_at_price": 250000
@@ -21139,7 +21139,7 @@
             "Ice Blue",
             "XS"
           ],
-          "sku": null,
+          "sku": "GBT022-XS",
           "available": false,
           "price": 189900,
           "compare_at_price": 249000
@@ -21151,7 +21151,7 @@
             "Ice Blue",
             "S"
           ],
-          "sku": null,
+          "sku": "GBT022-S",
           "available": false,
           "price": 189900,
           "compare_at_price": 249000
@@ -21163,7 +21163,7 @@
             "Ice Blue",
             "M"
           ],
-          "sku": null,
+          "sku": "GBT022-M",
           "available": false,
           "price": 189900,
           "compare_at_price": 249000
@@ -21175,7 +21175,7 @@
             "Ice Blue",
             "L"
           ],
-          "sku": null,
+          "sku": "GBT022-L",
           "available": false,
           "price": 189900,
           "compare_at_price": 249000
@@ -22278,7 +22278,7 @@
             "M"
           ],
           "sku": "GST065-M",
-          "available": true,
+          "available": false,
           "price": 320000,
           "compare_at_price": 320000
         },
@@ -24044,7 +24044,7 @@
             "S"
           ],
           "sku": "GHZ010-S",
-          "available": false,
+          "available": true,
           "price": 320000,
           "compare_at_price": null
         },
@@ -32424,7 +32424,7 @@
             "Midnight Blue",
             "S"
           ],
-          "sku": null,
+          "sku": "GP104-S",
           "available": false,
           "price": 149900,
           "compare_at_price": 200000
@@ -32436,7 +32436,7 @@
             "Midnight Blue",
             "M"
           ],
-          "sku": null,
+          "sku": "GP104-M",
           "available": false,
           "price": 149900,
           "compare_at_price": 200000
@@ -32448,7 +32448,7 @@
             "Midnight Blue",
             "L"
           ],
-          "sku": null,
+          "sku": "GP104-L",
           "available": false,
           "price": 149900,
           "compare_at_price": 200000
@@ -32460,7 +32460,7 @@
             "Midnight Blue",
             "XL"
           ],
-          "sku": null,
+          "sku": "GP104-XL",
           "available": false,
           "price": 149900,
           "compare_at_price": 200000
@@ -36008,7 +36008,7 @@
             "White",
             "XS"
           ],
-          "sku": null,
+          "sku": "GBT021-XS",
           "available": true,
           "price": 189900,
           "compare_at_price": 249000
@@ -36020,7 +36020,7 @@
             "White",
             "S"
           ],
-          "sku": null,
+          "sku": "GBT021-S",
           "available": true,
           "price": 189900,
           "compare_at_price": 249000
@@ -36032,7 +36032,7 @@
             "White",
             "M"
           ],
-          "sku": null,
+          "sku": "GBT021-M",
           "available": true,
           "price": 189900,
           "compare_at_price": 249000
@@ -36044,7 +36044,7 @@
             "White",
             "L"
           ],
-          "sku": null,
+          "sku": "GBT021-L",
           "available": false,
           "price": 189900,
           "compare_at_price": 249000
