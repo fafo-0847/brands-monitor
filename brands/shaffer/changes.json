@@ -1,36 +1,181 @@
 {
-  "checked_at": "2026-12-26T01:04:07.356493+00:00",
+  "checked_at": "2026-12-26T13:00:07.592794+00:00",
   "baseline_created": false,
   "product_count": 731,
-  "change_count": 4,
+  "change_count": 20,
   "changes": [
     {
-      "product_id": "10111120605504",
-      "title": "Dark Olive Detailing Kameez Shalwar",
-      "url": "https://shaffer.store/products/dark-olive-detailing-kameez-shalwar?variant=51878568362304",
-      "kind": "Sold out",
-      "detail": "Large"
-    },
-    {
-      "product_id": "15476287832384",
-      "title": "Dark Charcoal Birdseye Waistcoat",
-      "url": "https://shaffer.store/products/dark-charcoal-birdseye-waistcoat-1?variant=68053522219328",
-      "kind": "Sold out",
-      "detail": "Small"
-    },
-    {
-      "product_id": "15476287832384",
-      "title": "Dark Charcoal Birdseye Waistcoat",
-      "url": "https://shaffer.store/products/dark-charcoal-birdseye-waistcoat-1?variant=68053522317632",
-      "kind": "Sold out",
-      "detail": "Extra Large"
-    },
-    {
-      "product_id": "8181746827584",
-      "title": "Navy Plain Cotton Muffler",
-      "url": "https://shaffer.store/products/navy-plain-cotton-muffler?variant=44573822681408",
+      "product_id": "10069242478912",
+      "title": "Farasha Pocket Square",
+      "url": "https://shaffer.store/products/farasha-pocket-square?variant=51611280081216",
       "kind": "Sold out",
       "detail": "Default Title"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "brown-beige",
+            "carbon-black",
+            "chocolate-brown",
+            "dark-maroon",
+            "lavender-grey",
+            "leather-brown",
+            "mustard-brown",
+            "warm-grey"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Brown Beige",
+            "Carbon Dlack",
+            "Chocolate Brown",
+            "Dark Maroon",
+            "Lavender Grey",
+            "Leather Brown",
+            "Mustard Brown",
+            "Warm Grey"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408339264",
+      "kind": "Size/option updated",
+      "detail": "Brown Beige title: brown-beige → Brown Beige"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408339264",
+      "kind": "Size/option updated",
+      "detail": "Brown Beige options: ['brown-beige'] → ['Brown Beige']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408372032",
+      "kind": "Size/option updated",
+      "detail": "Carbon Dlack title: carbon-black → Carbon Dlack"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408372032",
+      "kind": "Size/option updated",
+      "detail": "Carbon Dlack options: ['carbon-black'] → ['Carbon Dlack']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408404800",
+      "kind": "Size/option updated",
+      "detail": "Chocolate Brown title: chocolate-brown → Chocolate Brown"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408404800",
+      "kind": "Size/option updated",
+      "detail": "Chocolate Brown options: ['chocolate-brown'] → ['Chocolate Brown']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408437568",
+      "kind": "Size/option updated",
+      "detail": "Dark Maroon title: dark-maroon → Dark Maroon"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408437568",
+      "kind": "Size/option updated",
+      "detail": "Dark Maroon options: ['dark-maroon'] → ['Dark Maroon']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408470336",
+      "kind": "Size/option updated",
+      "detail": "Lavender Grey title: lavender-grey → Lavender Grey"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408470336",
+      "kind": "Size/option updated",
+      "detail": "Lavender Grey options: ['lavender-grey'] → ['Lavender Grey']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408503104",
+      "kind": "Size/option updated",
+      "detail": "Leather Brown title: leather-brown → Leather Brown"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408503104",
+      "kind": "Size/option updated",
+      "detail": "Leather Brown options: ['leather-brown'] → ['Leather Brown']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408535872",
+      "kind": "Size/option updated",
+      "detail": "Mustard Brown title: mustard-brown → Mustard Brown"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408535872",
+      "kind": "Size/option updated",
+      "detail": "Mustard Brown options: ['mustard-brown'] → ['Mustard Brown']"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408568640",
+      "kind": "Size/option updated",
+      "detail": "Warm Grey title: warm-grey → Warm Grey"
+    },
+    {
+      "product_id": "15685138121024",
+      "title": "Mont Blanc",
+      "url": "https://shaffer.store/products/mont-blanc?variant=69235408568640",
+      "kind": "Size/option updated",
+      "detail": "Warm Grey options: ['warm-grey'] → ['Warm Grey']"
+    },
+    {
+      "product_id": "8454907920704",
+      "title": "Auburn Maroon Egyptian Giza Cotton Shirt (CSH-000040)",
+      "url": "https://shaffer.store/products/auburn-maroon-egyptian-giza-cotton-shirt-csh-000040?variant=45547978981696",
+      "kind": "Back in stock",
+      "detail": "Xlarge"
+    },
+    {
+      "product_id": "9712538255680",
+      "title": "Luxurious Bosky Unstitched",
+      "url": "https://shaffer.store/products/luxurious-bosky-unstitched?variant=50216348287296",
+      "kind": "Back in stock",
+      "detail": "Yoke White / 6.25 MTR"
     }
   ]
 }

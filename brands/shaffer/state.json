@@ -3,7 +3,7 @@
   "source": "https://shaffer.store/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-26T01:04:07.356493+00:00",
+  "checked_at": "2026-12-26T13:00:07.592794+00:00",
   "products": {
     "8686943633728": {
       "id": "8686943633728",
@@ -2839,7 +2839,7 @@
             "Xlarge"
           ],
           "sku": "45599",
-          "available": false,
+          "available": true,
           "price": 277500,
           "compare_at_price": 555000
         }
@@ -23550,12 +23550,12 @@
             "Default Title"
           ],
           "sku": "PSQ-000030",
-          "available": true,
+          "available": false,
           "price": 150000,
           "compare_at_price": 150000
         }
       },
-      "available": true
+      "available": false
     },
     "8181703508288": {
       "id": "8181703508288",
@@ -38330,12 +38330,12 @@
             "6.25 MTR"
           ],
           "sku": "BS-002085",
-          "available": false,
+          "available": true,
           "price": 3315000,
           "compare_at_price": 3315000
         }
       },
-      "available": false
+      "available": true
     },
     "8686894907712": {
       "id": "8686894907712",
@@ -40649,23 +40649,23 @@
           "name": "Color",
           "position": 1,
           "values": [
-            "brown-beige",
-            "carbon-black",
-            "chocolate-brown",
-            "dark-maroon",
-            "lavender-grey",
-            "leather-brown",
-            "mustard-brown",
-            "warm-grey"
+            "Brown Beige",
+            "Carbon Dlack",
+            "Chocolate Brown",
+            "Dark Maroon",
+            "Lavender Grey",
+            "Leather Brown",
+            "Mustard Brown",
+            "Warm Grey"
           ]
         }
       ],
       "variants": {
         "69235408339264": {
           "id": "69235408339264",
-          "title": "brown-beige",
+          "title": "Brown Beige",
           "options": [
-            "brown-beige"
+            "Brown Beige"
           ],
           "sku": null,
           "available": true,
@@ -40674,9 +40674,9 @@
         },
         "69235408372032": {
           "id": "69235408372032",
-          "title": "carbon-black",
+          "title": "Carbon Dlack",
           "options": [
-            "carbon-black"
+            "Carbon Dlack"
           ],
           "sku": null,
           "available": true,
@@ -40685,9 +40685,9 @@
         },
         "69235408404800": {
           "id": "69235408404800",
-          "title": "chocolate-brown",
+          "title": "Chocolate Brown",
           "options": [
-            "chocolate-brown"
+            "Chocolate Brown"
           ],
           "sku": null,
           "available": true,
@@ -40696,9 +40696,9 @@
         },
         "69235408437568": {
           "id": "69235408437568",
-          "title": "dark-maroon",
+          "title": "Dark Maroon",
           "options": [
-            "dark-maroon"
+            "Dark Maroon"
           ],
           "sku": null,
           "available": true,
@@ -40707,9 +40707,9 @@
         },
         "69235408470336": {
           "id": "69235408470336",
-          "title": "lavender-grey",
+          "title": "Lavender Grey",
           "options": [
-            "lavender-grey"
+            "Lavender Grey"
           ],
           "sku": null,
           "available": true,
@@ -40718,9 +40718,9 @@
         },
         "69235408503104": {
           "id": "69235408503104",
-          "title": "leather-brown",
+          "title": "Leather Brown",
           "options": [
-            "leather-brown"
+            "Leather Brown"
           ],
           "sku": null,
           "available": true,
@@ -40729,9 +40729,9 @@
         },
         "69235408535872": {
           "id": "69235408535872",
-          "title": "mustard-brown",
+          "title": "Mustard Brown",
           "options": [
-            "mustard-brown"
+            "Mustard Brown"
           ],
           "sku": null,
           "available": true,
@@ -40740,9 +40740,9 @@
         },
         "69235408568640": {
           "id": "69235408568640",
-          "title": "warm-grey",
+          "title": "Warm Grey",
           "options": [
-            "warm-grey"
+            "Warm Grey"
           ],
           "sku": null,
           "available": true,
