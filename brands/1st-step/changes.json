@@ -1,253 +1,3230 @@
 {
-  "checked_at": "2026-12-26T00:02:39.522465+00:00",
+  "checked_at": "2026-12-26T11:55:30.167689+00:00",
   "baseline_created": false,
-  "product_count": 5646,
-  "change_count": 35,
+  "product_count": 5634,
+  "change_count": 327,
   "changes": [
     {
-      "product_id": "10533721964847",
-      "title": "Maroon Bridal Slippers 0412719",
-      "url": "https://1ststep.pk/products/maroon-bridal-slippers-0412719?variant=51125059813679",
-      "kind": "Sold out",
-      "detail": "MAROON / 41"
+      "product_id": "10505915564335",
+      "title": "Girl Black Casual Sandals 0720916",
+      "url": "https://1ststep.pk/products/baby-girls-black-casual-sandals-0720916",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "10745532186927",
-      "title": "Gulnaar - 3 Piece Stitched Lawn Suit 15D0096",
-      "url": "https://1ststep.pk/products/3-pc-printed-lawn-grey-15d0096?variant=51860279886127",
+      "product_id": "10570855776559",
+      "title": "Tiffany Silver Bridal Heel Sandals 0421268",
+      "url": "https://1ststep.pk/products/womens-silver-fancy-bridal-sandals-0421268",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_1.webp?v=1746039629",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_2.webp?v=1746039629",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_3.webp?v=1746039629"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/Tiffany-Silver-Bridal-Heel-Sandals-0421268.webp?v=1798280783",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_1.webp?v=1746039629",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_2.webp?v=1746039629",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/womens_silver_fancy_bridal_sandals_0421268_3.webp?v=1746039629"
+      ]
+    },
+    {
+      "product_id": "10586148045103",
+      "title": "Girl Fawn Casual Sandal 0721042",
+      "url": "https://1ststep.pk/products/baby-fawn-casual-sandal-0721042",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10586148045103",
+      "title": "Girl Fawn Casual Sandal 0721042",
+      "url": "https://1ststep.pk/products/baby-fawn-casual-sandal-0721042",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Casual Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10586148208943",
+      "title": "Girl Pink Casual Sandal 0721042",
+      "url": "https://1ststep.pk/products/baby-pink-casual-sandal-0721042",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10586148208943",
+      "title": "Girl Pink Casual Sandal 0721042",
+      "url": "https://1ststep.pk/products/baby-pink-casual-sandal-0721042",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Casual Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10675127320879",
+      "title": "Boy Fawn Sports Sandals 0620902",
+      "url": "https://1ststep.pk/products/baba-fawn-sports-sandals-0620902",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127320879",
+      "title": "Boy Fawn Sports Sandals 0620902",
+      "url": "https://1ststep.pk/products/baba-fawn-sports-sandals-0620902",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127484719",
+      "title": "Boy Gray Sports Sandals 0620902",
+      "url": "https://1ststep.pk/products/baba-gray-sports-sandals-0620902",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127484719",
+      "title": "Boy Gray Sports Sandals 0620902",
+      "url": "https://1ststep.pk/products/baba-gray-sports-sandals-0620902",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127550255",
+      "title": "Boy Fawn Sports Sandals 0620903",
+      "url": "https://1ststep.pk/products/baba-fawn-sports-sandals-0620903",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127550255",
+      "title": "Boy Fawn Sports Sandals 0620903",
+      "url": "https://1ststep.pk/products/baba-fawn-sports-sandals-0620903",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127681327",
+      "title": "Boy Gray Sports Sandals for  0620903",
+      "url": "https://1ststep.pk/products/gray-sports-sandals-for-baba-0620903",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675127681327",
+      "title": "Boy Gray Sports Sandals for  0620903",
+      "url": "https://1ststep.pk/products/gray-sports-sandals-for-baba-0620903",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675158483247",
+      "title": "Boy Blue Sports Sandals 0620906",
+      "url": "https://1ststep.pk/products/baba-blue-sports-sandals-0620906",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675158483247",
+      "title": "Boy Blue Sports Sandals 0620906",
+      "url": "https://1ststep.pk/products/baba-blue-sports-sandals-0620906",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675158516015",
+      "title": "Boy Green Sports Sandals 0620906",
+      "url": "https://1ststep.pk/products/baba-green-sports-sandals-0620906",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boys → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boys",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10675158516015",
+      "title": "Boy Green Sports Sandals 0620906",
+      "url": "https://1ststep.pk/products/baba-green-sports-sandals-0620906",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "10716590145839",
+      "title": "Girl Peach Casual Sandal 0720814",
+      "url": "https://1ststep.pk/products/peach-casual-sandal-0720814",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10716590145839",
+      "title": "Girl Peach Casual Sandal 0720814",
+      "url": "https://1ststep.pk/products/peach-casual-sandal-0720814",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Casual Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10716590571823",
+      "title": "Girl Purple Casual Sandal 0721070",
+      "url": "https://1ststep.pk/products/purple-casual-sandal-0721070",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10716590571823",
+      "title": "Girl Purple Casual Sandal 0721070",
+      "url": "https://1ststep.pk/products/purple-casual-sandal-0721070",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Casual Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10716590833967",
+      "title": "Girl Fawn Fancy Sandal 0721075",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721075",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716590833967",
+      "title": "Girl Fawn Fancy Sandal 0721075",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721075",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716590833967",
+      "title": "Girl Fawn Fancy Sandal 0721075",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721075?variant=51744492749103",
       "kind": "Sold out",
-      "detail": "Grey / M"
+      "detail": "Fawn / 29"
+    },
+    {
+      "product_id": "10716590866735",
+      "title": "Girl Peach Fancy Sandal 0721075",
+      "url": "https://1ststep.pk/products/peach-fancy-sandal-0721075",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716590866735",
+      "title": "Girl Peach Fancy Sandal 0721075",
+      "url": "https://1ststep.pk/products/peach-fancy-sandal-0721075",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591227183",
+      "title": "Girl Fawn Fancy Sandal 0721098",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721098",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591227183",
+      "title": "Girl Fawn Fancy Sandal 0721098",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721098",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591259951",
+      "title": "Girl Pink Fancy Sandal 0721098",
+      "url": "https://1ststep.pk/products/pink-fancy-sandal-0721098",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591259951",
+      "title": "Girl Pink Fancy Sandal 0721098",
+      "url": "https://1ststep.pk/products/pink-fancy-sandal-0721098",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591292719",
+      "title": "Girl Fawn Fancy Sandal 0721099",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721099",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591292719",
+      "title": "Girl Fawn Fancy Sandal 0721099",
+      "url": "https://1ststep.pk/products/fawn-fancy-sandal-0721099",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591358255",
+      "title": "Girl Pink Fancy Sandal 0721099",
+      "url": "https://1ststep.pk/products/pink-fancy-sandal-0721099",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716591358255",
+      "title": "Girl Pink Fancy Sandal 0721099",
+      "url": "https://1ststep.pk/products/pink-fancy-sandal-0721099",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Fancy Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "10716592374063",
+      "title": "Girl Black Jogger Shoes 0750328",
+      "url": "https://1ststep.pk/products/black-jogger-shoes-0750328",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Girls → Baby Jogger Shoes",
+      "field": "vendor",
+      "before": "Kids Girls",
+      "after": "Baby Jogger Shoes"
+    },
+    {
+      "product_id": "10716592374063",
+      "title": "Girl Black Jogger Shoes 0750328",
+      "url": "https://1ststep.pk/products/black-jogger-shoes-0750328",
+      "kind": "Product updated",
+      "detail": "type:  → Baby Jogger Shoes",
+      "field": "type",
+      "before": "",
+      "after": "Baby Jogger Shoes"
+    },
+    {
+      "product_id": "10738660704559",
+      "title": "Black Formal Shoes 0111398",
+      "url": "https://1ststep.pk/products/black-formal-shoes-0111398",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "10760559034671",
       "title": "Fancy Slipper Black 0413484",
-      "url": "https://1ststep.pk/products/fancy-slipper-black-0413484?variant=51905270120751",
-      "kind": "Sold out",
-      "detail": "Black / 37"
+      "url": "https://1ststep.pk/products/fancy-slipper-black-0413484",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "10760559034671",
-      "title": "Fancy Slipper Black 0413484",
-      "url": "https://1ststep.pk/products/fancy-slipper-black-0413484?variant=51905270153519",
-      "kind": "Sold out",
-      "detail": "Black / 38"
+      "product_id": "10775797301551",
+      "title": "Women Sneaker Shoes Blue 0440884",
+      "url": "https://1ststep.pk/products/sneaker-shoes-blue-0440884",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_70b99bdb-63e4-44b7-a3dc-16c89d0a0cc6.webp?v=1761390469",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_f5b6df41-b0e8-492e-89af-f230d0488de6.webp?v=1761390470",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_21259025-a0be-442f-a670-17d4ab57049b.webp?v=1761390470"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_70b99bdb-63e4-44b7-a3dc-16c89d0a0cc6.webp?v=1761390469",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_f5b6df41-b0e8-492e-89af-f230d0488de6.webp?v=1761390470",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_21259025-a0be-442f-a670-17d4ab57049b.webp?v=1761390470",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/Women-Sneaker-Shoes-Blue-0440884-sneakers-shoes-for-womens.webp?v=1798280844"
+      ]
     },
     {
-      "product_id": "10760559132975",
-      "title": "Fancy Slipper Pink 0413484",
-      "url": "https://1ststep.pk/products/fancy-slipper-pink-0413484?variant=51905270907183",
+      "product_id": "10790178324783",
+      "title": "Sneaker Shoes Blue 0120665",
+      "url": "https://1ststep.pk/products/sneaker-shoes-blue-0120665?variant=51995808727343",
       "kind": "Sold out",
-      "detail": "Pink / 42"
+      "detail": "Blue / 40"
+    },
+    {
+      "product_id": "10804381614383",
+      "title": "Girl Casual Sandal Black 0721120",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721120",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10804381614383",
+      "title": "Girl Casual Sandal Black 0721120",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721120",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Casual Sandal",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10804381647151",
+      "title": "Girl Casual Sandal Mustard 0721120",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-mustard-0721120",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "10804381647151",
+      "title": "Girl Casual Sandal Mustard 0721120",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-mustard-0721120",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Casual Sandal",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Casual Sandal"
     },
     {
       "product_id": "10815550062895",
       "title": "Women Sneaker Shoes Fawn 0440869",
-      "url": "https://1ststep.pk/products/sneaker-shoes-fawn-0440869?variant=52107914215727",
-      "kind": "Sold out",
-      "detail": "Fawn / 37"
+      "url": "https://1ststep.pk/products/sneaker-shoes-fawn-0440869",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "11562149839151",
-      "title": "Boy Jogger Shoes Black 0650723",
-      "url": "https://1ststep.pk/products/baba-jogger-shoes-black-0650723?variant=52924363505967",
+      "product_id": "10816387449135",
+      "title": "Moccasin Shoes Navy Blue 0440949",
+      "url": "https://1ststep.pk/products/moccasin-shoes-navy-blue-0440949?variant=52111298593071",
       "kind": "Sold out",
-      "detail": "Black / 29"
+      "detail": "Navy Blue / 38"
     },
     {
-      "product_id": "11562158489903",
-      "title": "Boy Jogger Shoes Blue 0650731",
-      "url": "https://1ststep.pk/products/baba-jogger-shoes-blue-0650731?variant=52924375597359",
+      "product_id": "10825950527791",
+      "title": "Girl Casual Pumps Fawn 0710660",
+      "url": "https://1ststep.pk/products/baby-casual-pumps-brown-fawn",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "10825950527791",
+      "title": "Girl Casual Pumps Fawn 0710660",
+      "url": "https://1ststep.pk/products/baby-casual-pumps-brown-fawn",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "10986892886319",
+      "title": "Boy Formal Sandal Brown 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-brown-0620736",
+      "kind": "Product updated",
+      "detail": "vendor: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "vendor",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10986892886319",
+      "title": "Boy Formal Sandal Brown 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-brown-0620736",
+      "kind": "Product updated",
+      "detail": "type: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "type",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10986892919087",
+      "title": "Boy Formal Sandal Black 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-black-0620736",
+      "kind": "Product updated",
+      "detail": "vendor: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "vendor",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10986892919087",
+      "title": "Boy Formal Sandal Black 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-black-0620736",
+      "kind": "Product updated",
+      "detail": "type: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "type",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10986892951855",
+      "title": "Boy Formal Sandal Mustard 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-mustard-0620736",
+      "kind": "Product updated",
+      "detail": "vendor: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "vendor",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10986892951855",
+      "title": "Boy Formal Sandal Mustard 0620736",
+      "url": "https://1ststep.pk/products/baba-formal-sandal-mustard-0620736",
+      "kind": "Product updated",
+      "detail": "type: Boy Formal Shoes → Baba Formal Sandal",
+      "field": "type",
+      "before": "Boy Formal Shoes",
+      "after": "Baba Formal Sandal"
+    },
+    {
+      "product_id": "10988688343343",
+      "title": "Formal Sandal Mustard 0421643",
+      "url": "https://1ststep.pk/products/formal-sandal-mustard-0421643?variant=52328429322543",
       "kind": "Sold out",
-      "detail": "Blue / 41"
+      "detail": "Mustard / 37"
+    },
+    {
+      "product_id": "11159397237039",
+      "title": "Girl Fancy Pumps Black 0710627",
+      "url": "https://1ststep.pk/products/baby-fancy-pumps-black-0710627",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Fancy Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Fancy Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "11159397237039",
+      "title": "Girl Fancy Pumps Black 0710627",
+      "url": "https://1ststep.pk/products/baby-fancy-pumps-black-0710627",
+      "kind": "Product updated",
+      "detail": "type: Babay Fancy Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Fancy Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "11799619698991",
+      "title": "Roman Sandal Khaki 0141404",
+      "url": "https://1ststep.pk/products/roman-sandal-khaki-0141404",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "11801652691247",
+      "title": "Boy Sport Sandal Fawn 0621007",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621007",
+      "kind": "Product updated",
+      "detail": "vendor: Baba Sport Sandal Fawn → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Baba Sport Sandal Fawn",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "11801652691247",
+      "title": "Boy Sport Sandal Fawn 0621007",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621007",
+      "kind": "Product updated",
+      "detail": "type:  → Baba Sport Sandal",
+      "field": "type",
+      "before": "",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "11801654198575",
+      "title": "Boy Sport Sandal Black 0621010",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-black-0621010",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boy → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boy",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "11801654198575",
+      "title": "Boy Sport Sandal Black 0621010",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-black-0621010",
+      "kind": "Product updated",
+      "detail": "type: Kids Boy → Baba Sport Sandal",
+      "field": "type",
+      "before": "Kids Boy",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "11801654559023",
+      "title": "Boy Sport Sandal Fawn 0621010",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621010",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boy → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "Kids Boy",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "11801654559023",
+      "title": "Boy Sport Sandal Fawn 0621010",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621010",
+      "kind": "Product updated",
+      "detail": "type: Kids Boy → Baba Sport Sandal",
+      "field": "type",
+      "before": "Kids Boy",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "12589922976047",
+      "title": "Boy Peshawari Sandal Black 0620968",
+      "url": "https://1ststep.pk/products/baba-peshawari-sandal-black-0620968",
+      "kind": "Product updated",
+      "detail": "vendor: BABA PESHAWARI SANDAL → Baba Peshawari Sandal",
+      "field": "vendor",
+      "before": "BABA PESHAWARI SANDAL",
+      "after": "Baba Peshawari Sandal"
+    },
+    {
+      "product_id": "12589922976047",
+      "title": "Boy Peshawari Sandal Black 0620968",
+      "url": "https://1ststep.pk/products/baba-peshawari-sandal-black-0620968",
+      "kind": "Product updated",
+      "detail": "type: BABA PESHAWARI SANDAL → Baba Peshawari Sandal",
+      "field": "type",
+      "before": "BABA PESHAWARI SANDAL",
+      "after": "Baba Peshawari Sandal"
+    },
+    {
+      "product_id": "12590124826927",
+      "title": "Girl Fancy Sandal Silver 0721122",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721122",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590124826927",
+      "title": "Girl Fancy Sandal Silver 0721122",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721122",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590125449519",
+      "title": "Girl Fancy Sandal Golden 0721122",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721122",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590125449519",
+      "title": "Girl Fancy Sandal Golden 0721122",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721122",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126104879",
+      "title": "Girl Fancy Sandal Golden 0721124",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721124",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126104879",
+      "title": "Girl Fancy Sandal Golden 0721124",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721124",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126104879",
+      "title": "Girl Fancy Sandal Golden 0721124",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721124?variant=54147065741615",
+      "kind": "Sold out",
+      "detail": "Golden / 35"
+    },
+    {
+      "product_id": "12590126399791",
+      "title": "Girl Fancy Sandal Peach 0721124",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721124",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126399791",
+      "title": "Girl Fancy Sandal Peach 0721124",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721124",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126629167",
+      "title": "Girl Fancy Sandal Black 0721170",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721170",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590126629167",
+      "title": "Girl Fancy Sandal Black 0721170",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721170",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590127317295",
+      "title": "Girl Fancy Sandal Fawn 0721170",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721170",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590127317295",
+      "title": "Girl Fancy Sandal Fawn 0721170",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721170",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590127972655",
+      "title": "Girl Casual Sandal Black 0721181",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721181",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590127972655",
+      "title": "Girl Casual Sandal Black 0721181",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721181",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590128333103",
+      "title": "Girl Casual Sandal Maroon 0721181",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-maroon-0721181",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590128333103",
+      "title": "Girl Casual Sandal Maroon 0721181",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-maroon-0721181",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590128922927",
+      "title": "Girl Fancy Sandal Silver 0721186",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721186",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590128922927",
+      "title": "Girl Fancy Sandal Silver 0721186",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721186",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590129414447",
+      "title": "Girl Fancy Sandal Golden 0721186",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721186",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590129414447",
+      "title": "Girl Fancy Sandal Golden 0721186",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721186",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590129873199",
+      "title": "Girl Casual Sandal Black 0721195",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721195",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590129873199",
+      "title": "Girl Casual Sandal Black 0721195",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721195",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590130364719",
+      "title": "Girl Casual Sandal Fawn 0721195",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-fawn-0721195",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590130364719",
+      "title": "Girl Casual Sandal Fawn 0721195",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-fawn-0721195",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12590131183919",
+      "title": "Girl Fancy Sandal Black 0721196",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721196",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590131183919",
+      "title": "Girl Fancy Sandal Black 0721196",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721196",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590131839279",
+      "title": "Girl Fancy Sandal Silver 0721239",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721239",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590131839279",
+      "title": "Girl Fancy Sandal Silver 0721239",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721239",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590132166959",
+      "title": "Girl Fancy Sandal Golden 0721239",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721239",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590132166959",
+      "title": "Girl Fancy Sandal Golden 0721239",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721239",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590138884399",
+      "title": "Girl Fancy Sandal Fawn 0721304",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721304",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12590138884399",
+      "title": "Girl Fancy Sandal Fawn 0721304",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721304",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692851458351",
+      "title": "Girl Casual Sandal Golden 0721147",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-golden-0721147",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692851458351",
+      "title": "Girl Casual Sandal Golden 0721147",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-golden-0721147",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692851949871",
+      "title": "Girl Casual Sandal Peach 0721147",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-peach-0721147",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692851949871",
+      "title": "Girl Casual Sandal Peach 0721147",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-peach-0721147",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692852605231",
+      "title": "Girl Fancy Sandal Blue 0721177",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-blue-0721177",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692852605231",
+      "title": "Girl Fancy Sandal Blue 0721177",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-blue-0721177",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692853031215",
+      "title": "Girl Fancy Sandal Maroon 0721177",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-maroon-0721177",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692853031215",
+      "title": "Girl Fancy Sandal Maroon 0721177",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-maroon-0721177",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692854112559",
+      "title": "Girl Fancy Sandal Black 0721178",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721178",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692854112559",
+      "title": "Girl Fancy Sandal Black 0721178",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721178",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692854571311",
+      "title": "Girl Fancy Sandal Blue 0721178",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-blue-0721178",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692854571311",
+      "title": "Girl Fancy Sandal Blue 0721178",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-blue-0721178",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692854964527",
+      "title": "Girl Casual Sandal Black 0721202",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721202",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692854964527",
+      "title": "Girl Casual Sandal Black 0721202",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-black-0721202",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692854997295",
+      "title": "Girl Casual Sandal Maroon 0721202",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-maroon-0721202",
+      "kind": "Product updated",
+      "detail": "vendor: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692854997295",
+      "title": "Girl Casual Sandal Maroon 0721202",
+      "url": "https://1ststep.pk/products/baby-casual-sandal-maroon-0721202",
+      "kind": "Product updated",
+      "detail": "type: BABY CASUAL SANDAL → Baby Casual Sandal",
+      "field": "type",
+      "before": "BABY CASUAL SANDAL",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "12692855030063",
+      "title": "Girl Fancy Sandal Black 0721216",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721216",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855030063",
+      "title": "Girl Fancy Sandal Black 0721216",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721216",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855062831",
+      "title": "Girl Fancy Sandal Peach 0721216",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721216",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855062831",
+      "title": "Girl Fancy Sandal Peach 0721216",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721216",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855095599",
+      "title": "Girl Fancy Sandal Black 0721217",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721217",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855095599",
+      "title": "Girl Fancy Sandal Black 0721217",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-black-0721217",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855128367",
+      "title": "Girl Fancy Sandal Golden 0721217",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721217",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855128367",
+      "title": "Girl Fancy Sandal Golden 0721217",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-golden-0721217",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855193903",
+      "title": "Girl Fancy Sandal Silver 0721228",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721228",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855193903",
+      "title": "Girl Fancy Sandal Silver 0721228",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-silver-0721228",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855226671",
+      "title": "Girl Fancy Sandal Peach 0721228",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721228",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855226671",
+      "title": "Girl Fancy Sandal Peach 0721228",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721228",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855292207",
+      "title": "Girl Fancy Sandal Fawn 0721322",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721322",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855292207",
+      "title": "Girl Fancy Sandal Fawn 0721322",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721322",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855554351",
+      "title": "Girl Fancy Sandal Pink 0721332",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-pink-0721332",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855554351",
+      "title": "Girl Fancy Sandal Pink 0721332",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-pink-0721332",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
       "product_id": "12692855652655",
       "title": "Girl Fancy Sandal Fawn 0721334",
-      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721334?variant=54257887215919",
-      "kind": "Sold out",
-      "detail": "Fawn / 32"
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721334",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "12921952370991",
-      "title": "Fancy Sandal Fawn 0421667",
-      "url": "https://1ststep.pk/products/fancy-sandal-fawn-0421667?variant=54501489213743",
-      "kind": "Sold out",
-      "detail": "Fawn / 38"
+      "product_id": "12692855652655",
+      "title": "Girl Fancy Sandal Fawn 0721334",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721334",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "13055714722095",
-      "title": "Fancy Slipper Olive 0413689",
-      "url": "https://1ststep.pk/products/fancy-slipper-olive-0413689?variant=54666095231279",
-      "kind": "Sold out",
-      "detail": "Olive / 37"
+      "product_id": "12692855685423",
+      "title": "Girl Fancy Sandal Peach 0721334",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721334",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855685423",
+      "title": "Girl Fancy Sandal Peach 0721334",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-peach-0721334",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855718191",
+      "title": "Girl Fancy Sandal Fawn 0721335",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721335",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855718191",
+      "title": "Girl Fancy Sandal Fawn 0721335",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-fawn-0721335",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855882031",
+      "title": "Girl Fancy Sandal White 0721337",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-white-0721337",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855882031",
+      "title": "Girl Fancy Sandal White 0721337",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-white-0721337",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855980335",
+      "title": "Girl Fancy Sandal Pink 0721338",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-pink-0721338",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692855980335",
+      "title": "Girl Fancy Sandal Pink 0721338",
+      "url": "https://1ststep.pk/products/baby-fancy-sandal-pink-0721338",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "12692856471855",
+      "title": "Girl Fancy Slipper Silver 0730392",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-silver-0730392",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "vendor",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856471855",
+      "title": "Girl Fancy Slipper Silver 0730392",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-silver-0730392",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "type",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856504623",
+      "title": "Girl Fancy Slipper Golden 0730392",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-golden-0730392",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "vendor",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856504623",
+      "title": "Girl Fancy Slipper Golden 0730392",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-golden-0730392",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "type",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856570159",
+      "title": "Girl Fancy Slipper Black 0730395",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-black-0730395",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "vendor",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856570159",
+      "title": "Girl Fancy Slipper Black 0730395",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-black-0730395",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "type",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856602927",
+      "title": "Girl Fancy Slipper Golden 0730395",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-golden-0730395",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "vendor",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
+    },
+    {
+      "product_id": "12692856602927",
+      "title": "Girl Fancy Slipper Golden 0730395",
+      "url": "https://1ststep.pk/products/baby-fancy-slipper-golden-0730395",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SLIPPER → Baby Fancy Slipper",
+      "field": "type",
+      "before": "BABY FANCY SLIPPER",
+      "after": "Baby Fancy Slipper"
     },
     {
       "product_id": "13073579508015",
       "title": "Sport Sandal Brown 0141442",
-      "url": "https://1ststep.pk/products/sport-sandal-brown-0141442?variant=54659066986799",
-      "kind": "Sold out",
-      "detail": "Brown / 45"
+      "url": "https://1ststep.pk/products/sport-sandal-brown-0141442",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "13554572362031",
-      "title": "Casual Slipper Brown 0151395",
-      "url": "https://1ststep.pk/products/casual-slipper-brown-0151395?variant=55327918424367",
+      "product_id": "13327106998575",
+      "title": "Casual Slipper Dark Brown 0151392",
+      "url": "https://1ststep.pk/products/casual-slipper-dark-brown-0151392?variant=55034174243119",
       "kind": "Sold out",
-      "detail": "Brown / 40"
+      "detail": "Dark Brown / 40"
     },
     {
-      "product_id": "14204292661551",
-      "title": "Fancy Slipper Mustard 0413774",
-      "url": "https://1ststep.pk/products/fancy-slipper-mustard-0413774?variant=56007462191407",
+      "product_id": "14343881490735",
+      "title": "Boy Casual Sandal Gray 0620988",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-gray-0620988",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "vendor",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343881490735",
+      "title": "Boy Casual Sandal Gray 0620988",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-gray-0620988",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "type",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343882965295",
+      "title": "Boy Casual Sandal Mustard 0620988",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-mustard-0620988",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "vendor",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343882965295",
+      "title": "Boy Casual Sandal Mustard 0620988",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-mustard-0620988",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "type",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343884177711",
+      "title": "Boy Casual Sandal Black 0620990",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-black-0620990",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "vendor",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343884177711",
+      "title": "Boy Casual Sandal Black 0620990",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-black-0620990",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "type",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343885586735",
+      "title": "Boy Casual Sandal Khaki 0620990",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-khaki-0620990",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "vendor",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343885586735",
+      "title": "Boy Casual Sandal Khaki 0620990",
+      "url": "https://1ststep.pk/products/baba-casual-sandal-khaki-0620990",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SANDAL → Baba Casual Sandal",
+      "field": "type",
+      "before": "BABA CASUAL SANDAL",
+      "after": "Baba Casual Sandal"
+    },
+    {
+      "product_id": "14343892107567",
+      "title": "Boy Sport Sandal Green 0621065",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-green-0621065",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343892107567",
+      "title": "Boy Sport Sandal Green 0621065",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-green-0621065",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343893516591",
+      "title": "Boy Sport Sandal Gray 0621065",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621065",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343893516591",
+      "title": "Boy Sport Sandal Gray 0621065",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621065",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343895384367",
+      "title": "Boy Sport Sandal Fawn 0621066",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621066",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343895384367",
+      "title": "Boy Sport Sandal Fawn 0621066",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621066",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343897678127",
+      "title": "Boy Sport Sandal Gray 0621066",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621066",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343897678127",
+      "title": "Boy Sport Sandal Gray 0621066",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621066",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343899676975",
+      "title": "Boy Sport Sandal Fawn 0621068",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621068",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343899676975",
+      "title": "Boy Sport Sandal Fawn 0621068",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621068",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343901741359",
+      "title": "Boy Sport Sandal Green 0621068",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-green-0621068",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343901741359",
+      "title": "Boy Sport Sandal Green 0621068",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-green-0621068",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343908950319",
+      "title": "Boy Sport Sandal Fawn 0621071",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621071",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343908950319",
+      "title": "Boy Sport Sandal Fawn 0621071",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621071",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343910261039",
+      "title": "Boy Sport Sandal Gray 0621071",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621071",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343910261039",
+      "title": "Boy Sport Sandal Gray 0621071",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621071",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343911964975",
+      "title": "Boy Sport Sandal Fawn 0621072",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621072",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343911964975",
+      "title": "Boy Sport Sandal Fawn 0621072",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-fawn-0621072",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343912882479",
+      "title": "Boy Sport Sandal Gray 0621072",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621072",
+      "kind": "Product updated",
+      "detail": "vendor: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "vendor",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343912882479",
+      "title": "Boy Sport Sandal Gray 0621072",
+      "url": "https://1ststep.pk/products/baba-sport-sandal-gray-0621072",
+      "kind": "Product updated",
+      "detail": "type: BABA SPORT SANDAL → Baba Sport Sandal",
+      "field": "type",
+      "before": "BABA SPORT SANDAL",
+      "after": "Baba Sport Sandal"
+    },
+    {
+      "product_id": "14343914357039",
+      "title": "Boy Formal Slipper Brown 0630304",
+      "url": "https://1ststep.pk/products/baba-formal-slipper-brown-0630304",
+      "kind": "Product updated",
+      "detail": "vendor: BABA FORMAL SLIPPER → Baba Formal Slipper",
+      "field": "vendor",
+      "before": "BABA FORMAL SLIPPER",
+      "after": "Baba Formal Slipper"
+    },
+    {
+      "product_id": "14343914357039",
+      "title": "Boy Formal Slipper Brown 0630304",
+      "url": "https://1ststep.pk/products/baba-formal-slipper-brown-0630304",
+      "kind": "Product updated",
+      "detail": "type: BABA FORMAL SLIPPER → Baba Formal Slipper",
+      "field": "type",
+      "before": "BABA FORMAL SLIPPER",
+      "after": "Baba Formal Slipper"
+    },
+    {
+      "product_id": "14343915798831",
+      "title": "Boy Formal Slipper Black 0630304",
+      "url": "https://1ststep.pk/products/baba-formal-slipper-black-0630304",
+      "kind": "Product updated",
+      "detail": "vendor: BABA FORMAL SLIPPER → Baba Formal Slipper",
+      "field": "vendor",
+      "before": "BABA FORMAL SLIPPER",
+      "after": "Baba Formal Slipper"
+    },
+    {
+      "product_id": "14343915798831",
+      "title": "Boy Formal Slipper Black 0630304",
+      "url": "https://1ststep.pk/products/baba-formal-slipper-black-0630304",
+      "kind": "Product updated",
+      "detail": "type: BABA FORMAL SLIPPER → Baba Formal Slipper",
+      "field": "type",
+      "before": "BABA FORMAL SLIPPER",
+      "after": "Baba Formal Slipper"
+    },
+    {
+      "product_id": "14343918092591",
+      "title": "Boy Casual Slipper Black 0630314",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-black-0630314",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343918092591",
+      "title": "Boy Casual Slipper Black 0630314",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-black-0630314",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343920779567",
+      "title": "Boy Casual Slipper Mustard 0630314",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-mustard-0630314",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343920779567",
+      "title": "Boy Casual Slipper Mustard 0630314",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-mustard-0630314",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343921860911",
+      "title": "Boy Casual Slipper Green 0630330",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-green-0630330",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343921860911",
+      "title": "Boy Casual Slipper Green 0630330",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-green-0630330",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343923335471",
+      "title": "Boy Casual Slipper Mustard 0630330",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-mustard-0630330",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343923335471",
+      "title": "Boy Casual Slipper Mustard 0630330",
+      "url": "https://1ststep.pk/products/baba-casual-slipper-mustard-0630330",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "14343927693615",
+      "title": "Boy Jogger Shoes Brown 0650793",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-brown-0650793",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "14343929004335",
+      "title": "Boy Jogger Shoes Black 0650793",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-black-0650793",
+      "kind": "Product updated",
+      "detail": "vendor: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "vendor",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343929004335",
+      "title": "Boy Jogger Shoes Black 0650793",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-black-0650793",
+      "kind": "Product updated",
+      "detail": "type: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "type",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343930315055",
+      "title": "Boy Jogger Shoes Fawn 0650794",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-fawn-0650794",
+      "kind": "Product updated",
+      "detail": "vendor: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "vendor",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343930315055",
+      "title": "Boy Jogger Shoes Fawn 0650794",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-fawn-0650794",
+      "kind": "Product updated",
+      "detail": "type: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "type",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343931330863",
+      "title": "Boy Jogger Shoes Gray 0650794",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-gray-0650794",
+      "kind": "Product updated",
+      "detail": "vendor: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "vendor",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343931330863",
+      "title": "Boy Jogger Shoes Gray 0650794",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-gray-0650794",
+      "kind": "Product updated",
+      "detail": "type: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "type",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343931986223",
+      "title": "Boy Jogger Shoes Gray 0650796",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-gray-0650796",
+      "kind": "Product updated",
+      "detail": "vendor: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "vendor",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14343931986223",
+      "title": "Boy Jogger Shoes Gray 0650796",
+      "url": "https://1ststep.pk/products/baba-jogger-shoes-gray-0650796",
+      "kind": "Product updated",
+      "detail": "type: BABA JOGGER SHOES → Baba Jogger Shoes",
+      "field": "type",
+      "before": "BABA JOGGER SHOES",
+      "after": "Baba Jogger Shoes"
+    },
+    {
+      "product_id": "14489201344815",
+      "title": "Casual Wallet Green 0310412",
+      "url": "https://1ststep.pk/products/casual-wallet-green-0310412?variant=56312019779887",
       "kind": "Sold out",
-      "detail": "Mustard / 38"
+      "detail": "Green"
+    },
+    {
+      "product_id": "14533210702127",
+      "title": "Boy Peshawari Sandal Mustard 0620977",
+      "url": "https://1ststep.pk/products/baba-peshawari-sandal-mustard-0620977",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boy → Baba Peshawari Sandal",
+      "field": "vendor",
+      "before": "Kids Boy",
+      "after": "Baba Peshawari Sandal"
+    },
+    {
+      "product_id": "14533210702127",
+      "title": "Boy Peshawari Sandal Mustard 0620977",
+      "url": "https://1ststep.pk/products/baba-peshawari-sandal-mustard-0620977",
+      "kind": "Product updated",
+      "detail": "type: Kids Boy → Baba Peshawari Sandal",
+      "field": "type",
+      "before": "Kids Boy",
+      "after": "Baba Peshawari Sandal"
+    },
+    {
+      "product_id": "16003893068079",
+      "title": "Casual Slipper Black 0413986",
+      "url": "https://1ststep.pk/products/casual-slipper-black-0413986?variant=57958416646447",
+      "kind": "Sold out",
+      "detail": "Black / 36"
+    },
+    {
+      "product_id": "16032227295535",
+      "title": "Boy School Shoes Black 0650819",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0650819",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Boy → baba School Shoes",
+      "field": "vendor",
+      "before": "Kids Boy",
+      "after": "baba School Shoes"
     },
     {
       "product_id": "16032669237551",
       "title": "Casual Shoulder Bag Black 0331764",
-      "url": "https://1ststep.pk/products/casual-shoulder-bag-black-0331764?variant=58101510439215",
-      "kind": "Sold out",
-      "detail": "Black"
+      "url": "https://1ststep.pk/products/casual-shoulder-bag-black-0331764",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "16048703144239",
-      "title": "Casual Sandal Fawn 0421883",
-      "url": "https://1ststep.pk/products/casual-slipper-fawn-0421883?variant=58143326273839",
-      "kind": "Sold out",
-      "detail": "Fawn / 36"
+      "product_id": "16096238076207",
+      "title": "Boy School Shoes Black 0610462",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610462",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Baba → baba School Shoes",
+      "field": "vendor",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096238076207",
+      "title": "Boy School Shoes Black 0610462",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610462",
+      "kind": "Product updated",
+      "detail": "type: Kids Baba → baba School Shoes",
+      "field": "type",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096240009519",
+      "title": "Boy School Shoes Black 0610463",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610463",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Baba → baba School Shoes",
+      "field": "vendor",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096240009519",
+      "title": "Boy School Shoes Black 0610463",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610463",
+      "kind": "Product updated",
+      "detail": "type: Kids Baba → baba School Shoes",
+      "field": "type",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096240632111",
+      "title": "Boy School Shoes Black 0610464",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610464",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Baba → baba School Shoes",
+      "field": "vendor",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096240632111",
+      "title": "Boy School Shoes Black 0610464",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610464",
+      "kind": "Product updated",
+      "detail": "type: Kids Baba → baba School Shoes",
+      "field": "type",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096242958639",
+      "title": "Boy School Shoes Black 0610465",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610465",
+      "kind": "Product updated",
+      "detail": "vendor: Kids Baba → baba School Shoes",
+      "field": "vendor",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16096242958639",
+      "title": "Boy School Shoes Black 0610465",
+      "url": "https://1ststep.pk/products/baba-school-shoes-black-0610465",
+      "kind": "Product updated",
+      "detail": "type: Kids Baba → baba School Shoes",
+      "field": "type",
+      "before": "Kids Baba",
+      "after": "baba School Shoes"
+    },
+    {
+      "product_id": "16134866960687",
+      "title": "Hand Bag Light Brown 0322323",
+      "url": "https://1ststep.pk/products/hand-bag-light-brown-0322323",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
       "product_id": "16186476658991",
       "title": "Sneaker Shoes Dark Brown 0120764",
       "url": "https://1ststep.pk/products/sneaker-shoes-dark-brown-0120764?variant=58540181651759",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "Dark Brown / 45"
     },
     {
-      "product_id": "16192742588719",
-      "title": "Casual Sandal Black 0421646",
-      "url": "https://1ststep.pk/products/casual-sandal-black-0421646?variant=58568512667951",
-      "kind": "Sold out",
-      "detail": "Black / 38"
+      "product_id": "16189247619375",
+      "title": "Girl Fancy Sandal Black 0721383",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-black-0721383",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16202960175407",
-      "title": "Formal Shoes Brown 0111910",
-      "url": "https://1ststep.pk/products/formal-shoes-brown-0111910?variant=58621188669743",
-      "kind": "Back in stock",
-      "detail": "Brown / 41"
+      "product_id": "16189247619375",
+      "title": "Girl Fancy Sandal Black 0721383",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-black-0721383",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16189247684911",
+      "title": "Girl Fancy Sandal Fawn 0721383",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721383",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16189247684911",
+      "title": "Girl Fancy Sandal Fawn 0721383",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721383",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16202850238767",
+      "title": "Sneaker Shoes Black 0120771",
+      "url": "https://1ststep.pk/products/sneaker-shoes-black-0120771?variant=58620808659247",
+      "kind": "Sold out",
+      "detail": "Black / 42"
+    },
+    {
+      "product_id": "16202927210799",
+      "title": "Loafer Shoes Brown 0131184",
+      "url": "https://1ststep.pk/products/loafer-shoes-brown-0131184",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "16202960240943",
+      "title": "Formal Shoes Black 0111910",
+      "url": "https://1ststep.pk/products/formal-shoes-black-0111910?variant=58621188964655",
+      "kind": "Sold out",
+      "detail": "Black / 44"
+    },
+    {
+      "product_id": "16204917047599",
+      "title": "Boy Casual Slipper Brown 0630341",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-brown-0630341",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16204917047599",
+      "title": "Boy Casual Slipper Brown 0630341",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-brown-0630341",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16204917080367",
+      "title": "Boy Casual Slipper Black 0630341",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630341",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16204917080367",
+      "title": "Boy Casual Slipper Black 0630341",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630341",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16214332080431",
+      "title": "Girl Fancy Pumps Pink 0710727",
+      "url": "https://1ststep.pk/products/girl-fancy-pumps-pink-0710727",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Fancy Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Fancy Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16214332080431",
+      "title": "Girl Fancy Pumps Pink 0710727",
+      "url": "https://1ststep.pk/products/girl-fancy-pumps-pink-0710727",
+      "kind": "Product updated",
+      "detail": "type: Babay Fancy Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Fancy Pumps",
+      "after": "Baby Fancy Pumps"
     },
     {
       "product_id": "16216737972527",
       "title": "Hand bag Green 0322343",
-      "url": "https://1ststep.pk/products/hand-bag-green-0322343?variant=58669431816495",
-      "kind": "Sold out",
-      "detail": "Green"
+      "url": "https://1ststep.pk/products/hand-bag-green-0322343",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
     },
     {
-      "product_id": "16220204859695",
-      "title": "Casual Slipper Black 0151422",
-      "url": "https://1ststep.pk/products/casual-slipper-black-0151422?variant=58687775899951",
-      "kind": "Sold out",
-      "detail": "Black / 41"
+      "product_id": "16218213646639",
+      "title": "Girl Fancy Sandal Fawn 0721389",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721389",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16228990026031",
-      "title": "Sneaker Shoes Blue 0120776",
-      "url": "https://1ststep.pk/products/sneaker-shoes-blue-0120776?variant=58727809646895",
-      "kind": "Sold out",
-      "detail": "Blue / 42"
+      "product_id": "16218213646639",
+      "title": "Girl Fancy Sandal Fawn 0721389",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721389",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16233952543023",
-      "title": "Boy Jogger Shoes  Gray 0650854",
-      "url": "https://1ststep.pk/products/boy-jogger-shoes-gray-0650854?variant=58752247693615",
-      "kind": "Sold out",
-      "detail": "Gray / 25"
+      "product_id": "16218213744943",
+      "title": "Girl Fancy Sandal Peach 0721389",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-peach-0721389",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16244785479983",
-      "title": "Moccasin Shoes Mustard 0441116",
-      "url": "https://1ststep.pk/products/moccasin-shoes-mustard-0441116?variant=58798337917231",
-      "kind": "Sold out",
-      "detail": "Mustard / 36"
+      "product_id": "16218213744943",
+      "title": "Girl Fancy Sandal Peach 0721389",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-peach-0721389",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16271208546607",
-      "title": "Women Sneaker Shoes Black 0441147",
-      "url": "https://1ststep.pk/products/women-sneaker-shoes-black-0441147?variant=58877591126319",
-      "kind": "Sold out",
-      "detail": "Black / 39"
+      "product_id": "16218213777711",
+      "title": "Girl Fancy Sandal White 0721390",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721390",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16275192774959",
-      "title": "Moccasin Shoes Light Brown 0441145",
-      "url": "https://1ststep.pk/products/moccasin-shoes-light-brown-0441145?variant=58896527622447",
-      "kind": "Sold out",
-      "detail": "Light Brown / 37"
+      "product_id": "16218213777711",
+      "title": "Girl Fancy Sandal White 0721390",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721390",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16293895274799",
-      "title": "Fancy Slipper Golden 0421894",
-      "url": "https://1ststep.pk/products/fancy-slipper-golden-0421894?variant=59027345309999",
-      "kind": "Sold out",
-      "detail": "Golden / 37"
+      "product_id": "16218213876015",
+      "title": "Girl Fancy Sandal Peach 0721390",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-peach-0721390",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16304037789999",
-      "title": "Gulnaar – 3 Piece Stitched Cambric Cotton Suit 1512315",
-      "url": "https://1ststep.pk/products/gulnaar-3-piece-stitched-cambric-cotton-suit-1512315?variant=59065510166831",
-      "kind": "Sold out",
-      "detail": "Dark Purple / L"
+      "product_id": "16218213876015",
+      "title": "Girl Fancy Sandal Peach 0721390",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-peach-0721390",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16309174108463",
-      "title": "Loafer Shoes Black 0131220",
-      "url": "https://1ststep.pk/products/loafer-shoes-black-0131220?variant=59086932541743",
-      "kind": "Sold out",
-      "detail": "Black / 43"
+      "product_id": "16218213941551",
+      "title": "Girl Fancy Sandal Fawn 0721391",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721391",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
     },
     {
-      "product_id": "16311989371183",
-      "title": "Classic Black Chelsea Boots 0111970",
-      "url": "https://1ststep.pk/products/classic-black-chelsea-boots-0111970?variant=59097605701935",
+      "product_id": "16218213941551",
+      "title": "Girl Fancy Sandal Fawn 0721391",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721391",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218213974319",
+      "title": "Girl Fancy Sandal Pink 0721391",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721391",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218213974319",
+      "title": "Girl Fancy Sandal Pink 0721391",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721391",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214039855",
+      "title": "Girl Fancy Sandal Fawn 0721392",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721392",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214039855",
+      "title": "Girl Fancy Sandal Fawn 0721392",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721392",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214105391",
+      "title": "Girl Fancy Sandal Pink 0721392",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721392",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214105391",
+      "title": "Girl Fancy Sandal Pink 0721392",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721392",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214170927",
+      "title": "Girl Fancy Sandal Fawn 0721393",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721393",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214170927",
+      "title": "Girl Fancy Sandal Fawn 0721393",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721393",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214236463",
+      "title": "Girl Fancy Sandal Pink 0721393",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721393",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214236463",
+      "title": "Girl Fancy Sandal Pink 0721393",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721393",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214269231",
+      "title": "Girl Fancy Sandal White 0721394",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721394",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214269231",
+      "title": "Girl Fancy Sandal White 0721394",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721394",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214334767",
+      "title": "Girl Fancy Sandal Pink 0721394",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721394",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214334767",
+      "title": "Girl Fancy Sandal Pink 0721394",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721394",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214400303",
+      "title": "Girl Fancy Sandal White 0721395",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721395",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214400303",
+      "title": "Girl Fancy Sandal White 0721395",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721395",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214465839",
+      "title": "Girl Fancy Sandal Pink 0721395",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721395",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214465839",
+      "title": "Girl Fancy Sandal Pink 0721395",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721395",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214498607",
+      "title": "Girl Fancy Sandal Fawn 0721396",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721396",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214498607",
+      "title": "Girl Fancy Sandal Fawn 0721396",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-fawn-0721396",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214596911",
+      "title": "Girl Fancy Sandal Pink 0721396",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721396",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214596911",
+      "title": "Girl Fancy Sandal Pink 0721396",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721396",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214695215",
+      "title": "Girl Fancy Sandal White 0721397",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721397",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214695215",
+      "title": "Girl Fancy Sandal White 0721397",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721397",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214727983",
+      "title": "Girl Fancy Sandal Pink 0721397",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721397",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16218214727983",
+      "title": "Girl Fancy Sandal Pink 0721397",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721397",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16219978072367",
+      "title": "Girl Fancy Sandal White 0721388",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721388",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16219978072367",
+      "title": "Girl Fancy Sandal White 0721388",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-white-0721388",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16219978236207",
+      "title": "Girl Fancy Sandal Pink 0721388",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721388",
+      "kind": "Product updated",
+      "detail": "vendor: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "vendor",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16219978236207",
+      "title": "Girl Fancy Sandal Pink 0721388",
+      "url": "https://1ststep.pk/products/girl-fancy-sandal-pink-0721388",
+      "kind": "Product updated",
+      "detail": "type: BABY FANCY SANDAL → Baby Fancy Sandal",
+      "field": "type",
+      "before": "BABY FANCY SANDAL",
+      "after": "Baby Fancy Sandal"
+    },
+    {
+      "product_id": "16228997792047",
+      "title": "Formal Shoes Black 0111840",
+      "url": "https://1ststep.pk/products/formal-shoes-black-0111840?variant=58727879311663",
+      "kind": "Back in stock",
+      "detail": "Black / 45"
+    },
+    {
+      "product_id": "16229993251119",
+      "title": "Girl Jogger Shoes Pink 0750599",
+      "url": "https://1ststep.pk/products/girl-jogger-shoes-pink-0750599",
+      "kind": "Product updated",
+      "detail": "vendor: Babar Jogger Shoes → Baby Jogger Shoes",
+      "field": "vendor",
+      "before": "Babar Jogger Shoes",
+      "after": "Baby Jogger Shoes"
+    },
+    {
+      "product_id": "16229999018287",
+      "title": "Girl Casual Pumps Black 0710676",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710676",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999018287",
+      "title": "Girl Casual Pumps Black 0710676",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710676",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999083823",
+      "title": "Girl Casual Pumps Fawn 0710676",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710676",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999083823",
+      "title": "Girl Casual Pumps Fawn 0710676",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710676",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999182127",
+      "title": "Girl Casual Pumps Black 0710739",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710739",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999182127",
+      "title": "Girl Casual Pumps Black 0710739",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710739",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999280431",
+      "title": "Girl Casual Pumps Fawn 0710739",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710739",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999280431",
+      "title": "Girl Casual Pumps Fawn 0710739",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710739",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999345967",
+      "title": "Girl Casual Pumps Black 0710740",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710740",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999345967",
+      "title": "Girl Casual Pumps Black 0710740",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-black-0710740",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999411503",
+      "title": "Girl Casual Pumps Fawn 0710740",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710740",
+      "kind": "Product updated",
+      "detail": "vendor: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "vendor",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16229999411503",
+      "title": "Girl Casual Pumps Fawn 0710740",
+      "url": "https://1ststep.pk/products/girl-casual-pumps-fawn-0710740",
+      "kind": "Product updated",
+      "detail": "type: Babay Casual Pumps → Baby Fancy Pumps",
+      "field": "type",
+      "before": "Babay Casual Pumps",
+      "after": "Baby Fancy Pumps"
+    },
+    {
+      "product_id": "16230004359471",
+      "title": "Girl Casual Sandal Black 0721386",
+      "url": "https://1ststep.pk/products/girl-casual-sandal-black-0721386",
+      "kind": "Product updated",
+      "detail": "vendor: Baba Casual Sandal → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Baba Casual Sandal",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "16230004359471",
+      "title": "Girl Casual Sandal Black 0721386",
+      "url": "https://1ststep.pk/products/girl-casual-sandal-black-0721386",
+      "kind": "Product updated",
+      "detail": "type: Baba Casual Sandal → Baby Casual Sandal",
+      "field": "type",
+      "before": "Baba Casual Sandal",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "16230004392239",
+      "title": "Girl Casual Sandal Fawn 0721386",
+      "url": "https://1ststep.pk/products/girl-casual-sandal-fawn-0721386",
+      "kind": "Product updated",
+      "detail": "vendor: Baba Casual Sandal → Baby Casual Sandal",
+      "field": "vendor",
+      "before": "Baba Casual Sandal",
+      "after": "Baby Casual Sandal"
+    },
+    {
+      "product_id": "16237399769391",
+      "title": "Boy Casual Slipper Black 0630347",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630347",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16237399769391",
+      "title": "Boy Casual Slipper Black 0630347",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630347",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265718923567",
+      "title": "Boy Casual Slipper Blue 0630349",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630349",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265718923567",
+      "title": "Boy Casual Slipper Blue 0630349",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630349",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719087407",
+      "title": "Boy Casual Slipper Gray 0630349",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630349",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719087407",
+      "title": "Boy Casual Slipper Gray 0630349",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630349",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719120175",
+      "title": "Boy Casual Slipper Blue 0630350",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630350",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719120175",
+      "title": "Boy Casual Slipper Blue 0630350",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630350",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719185711",
+      "title": "Boy Casual Slipper Dark Blue 0630350",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-dark-blue-0630350",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719185711",
+      "title": "Boy Casual Slipper Dark Blue 0630350",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-dark-blue-0630350",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719251247",
+      "title": "Boy Casual Slipper Blue 0630351",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630351",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719251247",
+      "title": "Boy Casual Slipper Blue 0630351",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630351",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719316783",
+      "title": "Boy Casual Slipper Gray 0630351",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630351",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719316783",
+      "title": "Boy Casual Slipper Gray 0630351",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630351",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719382319",
+      "title": "Boy Casual Slipper Blue 0630352",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630352",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719382319",
+      "title": "Boy Casual Slipper Blue 0630352",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630352",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719447855",
+      "title": "Boy Casual Slipper Gray 0630352",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630352",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719447855",
+      "title": "Boy Casual Slipper Gray 0630352",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-gray-0630352",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719480623",
+      "title": "Boy Casual Slipper Black 0630353",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630353",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719480623",
+      "title": "Boy Casual Slipper Black 0630353",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-black-0630353",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719546159",
+      "title": "Boy Casual Slipper Blue 0630353",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630353",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719546159",
+      "title": "Boy Casual Slipper Blue 0630353",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-blue-0630353",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719677231",
+      "title": "Boy Casual Slipper Red 0630356",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-red-0630356",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16265719677231",
+      "title": "Boy Casual Slipper Red 0630356",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-red-0630356",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16289996570927",
+      "title": "Sneaker Shoes Khaki 0120820",
+      "url": "https://1ststep.pk/products/sneaker-shoes-khaki-0120820?variant=59008423854383",
       "kind": "Sold out",
-      "detail": "Black / 41"
+      "detail": "Khaki / 41"
+    },
+    {
+      "product_id": "16289997488431",
+      "title": "Sneaker Shoes Fawn 0120824",
+      "url": "https://1ststep.pk/products/sneaker-shoes-fawn-0120824?variant=59008426869039",
+      "kind": "Back in stock",
+      "detail": "Fawn / 40"
+    },
+    {
+      "product_id": "16317669179695",
+      "title": "Sneaker Shoes Black 0120835",
+      "url": "https://1ststep.pk/products/sneaker-shoes-black-0120835?variant=59120928424239",
+      "kind": "Sold out",
+      "detail": "Black / 44"
     },
     {
       "product_id": "16326379405615",
       "title": "Sneaker Shoes Khaki 0120838",
       "url": "https://1ststep.pk/products/sneaker-shoes-khaki-0120838?variant=59172651696431",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "Khaki / 41"
     },
     {
-      "product_id": "16326380192047",
-      "title": "Sneaker Shoes Brown 0120843",
-      "url": "https://1ststep.pk/products/sneaker-shoes-brown-0120843?variant=59172655694127",
+      "product_id": "16326380060975",
+      "title": "Sneaker Shoes Khaki 0120842",
+      "url": "https://1ststep.pk/products/sneaker-shoes-khaki-0120842?variant=59172654940463",
       "kind": "Sold out",
-      "detail": "Brown / 41"
+      "detail": "Khaki / 40"
     },
     {
-      "product_id": "16326712852783",
-      "title": "Formal Shoes Mustard 0111794",
-      "url": "https://1ststep.pk/products/formal-shoes-mustard-0111794?variant=59174288785711",
+      "product_id": "16326380060975",
+      "title": "Sneaker Shoes Khaki 0120842",
+      "url": "https://1ststep.pk/products/sneaker-shoes-khaki-0120842?variant=59172655038767",
       "kind": "Sold out",
-      "detail": "Mustard / 40"
+      "detail": "Khaki / 43"
     },
     {
-      "product_id": "16335971057967",
-      "title": "Boy Jogger Shoes Green 0650898",
-      "url": "https://1ststep.pk/products/boy-jogger-shoes-green-0650898?variant=59219602473263",
-      "kind": "Sold out",
-      "detail": "Green / 29"
+      "product_id": "16333367738671",
+      "title": "Moccasin Shoes Maroon 0441052",
+      "url": "https://1ststep.pk/products/moccasin-shoes-maroon-0441052",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_be817805-fa7e-49ad-8c7a-48530410746b.webp?v=1796908841",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_541060bc-2b44-46ad-8f16-e1c34c78f33f.webp?v=1796908841",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_0e92f586-2d70-4c9d-83f7-468e6d5863a0.webp?v=1796908841"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_be817805-fa7e-49ad-8c7a-48530410746b.webp?v=1796908841",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_541060bc-2b44-46ad-8f16-e1c34c78f33f.webp?v=1796908841",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_0e92f586-2d70-4c9d-83f7-468e6d5863a0.webp?v=1796908841",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/Moccasin-Shoes-Maroon-0441052.webp?v=1798280986"
+      ]
     },
     {
-      "product_id": "16335971582255",
-      "title": "Boy Jogger Shoes Black 0650899",
-      "url": "https://1ststep.pk/products/boy-jogger-shoes-black-0650899?variant=59219605422383",
+      "product_id": "16333367836975",
+      "title": "Moccasin Shoes Silver 0441053",
+      "url": "https://1ststep.pk/products/moccasin-shoes-silver-0441053",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_315b4130-90af-4d20-9249-59963f6d26d6.webp?v=1796908930",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/5_baa09b0e-093f-4da0-9113-78f0ecd32f68.webp?v=1796908930",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/6_64cd74c3-96ce-4d44-8d4c-e7290e37ec9c.webp?v=1796908930"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/4_315b4130-90af-4d20-9249-59963f6d26d6.webp?v=1796908930",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/5_baa09b0e-093f-4da0-9113-78f0ecd32f68.webp?v=1796908930",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/6_64cd74c3-96ce-4d44-8d4c-e7290e37ec9c.webp?v=1796908930",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/Moccasin-Shoes-Silver-0441053.webp?v=1798280881"
+      ]
+    },
+    {
+      "product_id": "16335973384495",
+      "title": "Boy Jogger Shoes White 0650903",
+      "url": "https://1ststep.pk/products/boy-jogger-shoes-white-0650903?variant=59219615154479",
       "kind": "Sold out",
-      "detail": "Black / 38"
+      "detail": "White / 35"
+    },
+    {
+      "product_id": "16337039720751",
+      "title": "Casual Slipper Fawn 0414152",
+      "url": "https://1ststep.pk/products/casual-slipper-fawn-0414152",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_bc815332-b7e4-4232-ae46-78393e614869.webp?v=1796993254",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_e844f1f5-494f-48a7-891e-08666c604ee1.webp?v=1796993254",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_b6963fb2-3272-4f04-b9d1-1e4e7b0921d0.webp?v=1796993254"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/1_bc815332-b7e4-4232-ae46-78393e614869.webp?v=1796993254",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/2_e844f1f5-494f-48a7-891e-08666c604ee1.webp?v=1796993254",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/3_b6963fb2-3272-4f04-b9d1-1e4e7b0921d0.webp?v=1796993254",
+        "https://cdn.shopify.com/s/files/1/0777/3657/5279/files/CasualSlipperFawn0414152_ffa9552a-d44b-4adf-bbb7-7d8238fe4a89.webp?v=1798280054"
+      ]
+    },
+    {
+      "product_id": "16348139094319",
+      "title": "Casual Shoulder Bag Maroon 0331879",
+      "url": "https://1ststep.pk/products/casual-shoulder-bag-maroon-0331879",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "16366307049775",
+      "title": "Boy Casual Slipper Brown 0630359",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-brown-0630359",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16366307049775",
+      "title": "Boy Casual Slipper Brown 0630359",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-brown-0630359",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16366307311919",
+      "title": "Boy Casual Slipper Khaki 0630359",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-khaki-0630359",
+      "kind": "Product updated",
+      "detail": "vendor: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "vendor",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
+    },
+    {
+      "product_id": "16366307311919",
+      "title": "Boy Casual Slipper Khaki 0630359",
+      "url": "https://1ststep.pk/products/boy-casual-slipper-khaki-0630359",
+      "kind": "Product updated",
+      "detail": "type: BABA CASUAL SLIPPER → Baba Casual Slipper",
+      "field": "type",
+      "before": "BABA CASUAL SLIPPER",
+      "after": "Baba Casual Slipper"
     }
   ]
 }
