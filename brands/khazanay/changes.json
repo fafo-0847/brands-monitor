@@ -1,113 +1,995 @@
 {
-  "checked_at": "2026-12-26T00:31:15.009974+00:00",
+  "checked_at": "2026-12-26T12:25:01.734224+00:00",
   "baseline_created": false,
   "product_count": 25000,
-  "change_count": 15,
+  "change_count": 120,
   "changes": [
     {
-      "product_id": "14955283120323",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-mens-regular-sports-t-shirt-sm-sts-22921?variant=54124742475971",
+      "product_id": "14942792974531",
+      "title": "ADIDAS ADILETTE",
+      "url": "https://www.khazanay.pk/products/adidas-adilette-s-876702?variant=54070275768515",
+      "kind": "Price decreased",
+      "detail": "EUR 36 / Excellent / Blue: PKR 3,732.00 → PKR 1,490.00"
+    },
+    {
+      "product_id": "14942792974531",
+      "title": "ADIDAS ADILETTE",
+      "url": "https://www.khazanay.pk/products/adidas-adilette-s-876702?variant=54070275768515",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 36 / Excellent / Blue: PKR 5,332.00 → —"
+    },
+    {
+      "product_id": "14944431833283",
+      "title": "ADIDAS FORUM LOW",
+      "url": "https://www.khazanay.pk/products/adidas-forum-low-s-878847?variant=54073608831171",
+      "kind": "Back in stock",
+      "detail": "EUR 35 / Excellent / White"
+    },
+    {
+      "product_id": "14944448348355",
+      "title": "ADIDAS SUPERSTAR 360",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-360-s-877910",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 21"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Premium+"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 21"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Excellent"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "14944448348355",
+      "title": "ADIDAS SUPERSTAR 360",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-360-s-877910?variant=54073658704067",
+      "kind": "Price decreased",
+      "detail": "EUR 21 / Excellent / Black: PKR 3,428.00 → PKR 2,590.00"
+    },
+    {
+      "product_id": "14944448348355",
+      "title": "ADIDAS SUPERSTAR 360",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-360-s-877910?variant=54073658704067",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 21 / Excellent / Black: PKR 5,713.00 → —"
+    },
+    {
+      "product_id": "14944448348355",
+      "title": "ADIDAS SUPERSTAR 360",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-360-s-877910?variant=54073658704067",
+      "kind": "Size/option updated",
+      "detail": "EUR 21 / Excellent / Black title: EUR 21 / Premium+ / Black → EUR 21 / Excellent / Black"
+    },
+    {
+      "product_id": "14944448348355",
+      "title": "ADIDAS SUPERSTAR 360",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-360-s-877910?variant=54073658704067",
+      "kind": "Size/option updated",
+      "detail": "EUR 21 / Excellent / Black options: ['EUR 21', 'Premium+', 'Black'] → ['EUR 21', 'Excellent', 'Black']"
+    },
+    {
+      "product_id": "14945231700163",
+      "title": "ADIDAS NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-s-881033?variant=54077022306499",
+      "kind": "Price increased",
+      "detail": "EUR 44.5 / Very Good / Black: PKR 4,642.00 → PKR 4,990.00"
+    },
+    {
+      "product_id": "14945231700163",
+      "title": "ADIDAS NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-s-881033?variant=54077022306499",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 44.5 / Very Good / Black: PKR 7,141.00 → —"
+    },
+    {
+      "product_id": "14945248215235",
+      "title": "ADIDAS FORTARUN X FROZEN II",
+      "url": "https://www.khazanay.pk/products/adidas-fortarun-x-frozen-ii-s-880814?variant=54077041049795",
+      "kind": "Price decreased",
+      "detail": "EUR 28.5 / Excellent / Orange: PKR 2,599.00 → PKR 2,590.00"
+    },
+    {
+      "product_id": "14945248215235",
+      "title": "ADIDAS FORTARUN X FROZEN II",
+      "url": "https://www.khazanay.pk/products/adidas-fortarun-x-frozen-ii-s-880814?variant=54077041049795",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 28.5 / Excellent / Orange: PKR 3,465.00 → —"
+    },
+    {
+      "product_id": "14948100833475",
+      "title": "ADIDAS  NEO QUESTAR X BYD",
+      "url": "https://www.khazanay.pk/products/adidas-neo-questar-x-byd-s-887988?variant=54091182932163",
+      "kind": "Price increased",
+      "detail": "EUR 41.5 / Excellent / Grey: PKR 5,226.00 → PKR 7,990.00"
+    },
+    {
+      "product_id": "14948100833475",
+      "title": "ADIDAS  NEO QUESTAR X BYD",
+      "url": "https://www.khazanay.pk/products/adidas-neo-questar-x-byd-s-887988?variant=54091182932163",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 41.5 / Excellent / Grey: PKR 7,465.00 → —"
+    },
+    {
+      "product_id": "14950522781891",
+      "title": "ADIDAS D ROSE 8",
+      "url": "https://www.khazanay.pk/products/adidas-d-rose-8-s-894766?variant=54101887582403",
+      "kind": "Price increased",
+      "detail": "EUR 44.5 / Excellent / Grey: PKR 9,299.00 → PKR 13,990.00"
+    },
+    {
+      "product_id": "14950522781891",
+      "title": "ADIDAS D ROSE 8",
+      "url": "https://www.khazanay.pk/products/adidas-d-rose-8-s-894766?variant=54101887582403",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 44.5 / Excellent / Grey: PKR 12,398.67 → —"
+    },
+    {
+      "product_id": "14951766360259",
+      "title": "32 Degrees Heat Zip-up Hoodie — Men",
+      "url": "https://www.khazanay.pk/products/32-degrees-heat-mens-zip-up-hoodie-wm-zuh-08980",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "14951964704963",
+      "title": "ADIDAS ADIZERO BOSTON 13",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-boston-13-s-896146",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 44"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Premium+"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Grey"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 44"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Premium"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Grey"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "14951964704963",
+      "title": "ADIDAS ADIZERO BOSTON 13",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-boston-13-s-896146?variant=54108739928259",
+      "kind": "Price decreased",
+      "detail": "EUR 44 / Premium / Grey: PKR 24,699.00 → PKR 21,990.00"
+    },
+    {
+      "product_id": "14951964704963",
+      "title": "ADIDAS ADIZERO BOSTON 13",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-boston-13-s-896146?variant=54108739928259",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 44 / Premium / Grey: PKR 35,284.29 → —"
+    },
+    {
+      "product_id": "14951964704963",
+      "title": "ADIDAS ADIZERO BOSTON 13",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-boston-13-s-896146?variant=54108739928259",
+      "kind": "Size/option updated",
+      "detail": "EUR 44 / Premium / Grey title: EUR 44 / Premium+ / Grey → EUR 44 / Premium / Grey"
+    },
+    {
+      "product_id": "14951964704963",
+      "title": "ADIDAS ADIZERO BOSTON 13",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-boston-13-s-896146?variant=54108739928259",
+      "kind": "Size/option updated",
+      "detail": "EUR 44 / Premium / Grey options: ['EUR 44', 'Premium+', 'Grey'] → ['EUR 44', 'Premium', 'Grey']"
+    },
+    {
+      "product_id": "14955266506947",
+      "title": "Adidas Sports Zip-up",
+      "url": "https://www.khazanay.pk/products/adidas-mens-sports-zip-up-wm-szp-19950?variant=54124667797699",
       "kind": "Sold out",
-      "detail": "L / Premium / Grey"
+      "detail": "S / Premium / Black"
     },
     {
-      "product_id": "14958198423747",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-mens-regular-sports-t-shirt-sm-sts-31040?variant=54158902624451",
+      "product_id": "14955292295363",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-men-eu-47-5-us-12-5-uk-12?variant=54124768460995",
       "kind": "Price decreased",
-      "detail": "L / Premium / Red: PKR 1,510.00 → PKR 1,230.00"
+      "detail": "EUR 47.5 / Excellent: PKR 10,990.00 → PKR 9,340.00"
     },
     {
-      "product_id": "14958198554819",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-mens-compression-sports-t-shirt-sm-sts-31000?variant=54158902755523",
+      "product_id": "14955292295363",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-men-eu-47-5-us-12-5-uk-12?variant=54124768460995",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 47.5 / Excellent: — → PKR 10,990.00"
+    },
+    {
+      "product_id": "14955292950723",
+      "title": "Adidas Pro Spark",
+      "url": "https://www.khazanay.pk/products/adidas-pro-spark-men-eu-40-us-7-uk-6-5?variant=54124769116355",
       "kind": "Price decreased",
-      "detail": "L / Excellent / Blue: PKR 1,030.00 → PKR 840.00"
+      "detail": "EUR 40 / Excellent: PKR 6,990.00 → PKR 5,940.00"
     },
     {
-      "product_id": "14958200193219",
-      "title": "Adidas Sports Shorts",
-      "url": "https://www.khazanay.pk/products/adidas-mens-regular-sports-shorts-sm-ssh-30595?variant=54158904885443",
+      "product_id": "14955292950723",
+      "title": "Adidas Pro Spark",
+      "url": "https://www.khazanay.pk/products/adidas-pro-spark-men-eu-40-us-7-uk-6-5?variant=54124769116355",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40 / Excellent: — → PKR 6,990.00"
+    },
+    {
+      "product_id": "14955293507779",
+      "title": "Adidas s2g spikeless",
+      "url": "https://www.khazanay.pk/products/adidas-s2g-spikeless-men-eu-44-5-us-10-5-uk-10?variant=54124769673411",
       "kind": "Price decreased",
-      "detail": "S / Excellent / Blue: PKR 950.00 → PKR 770.00"
+      "detail": "EUR 44.5 / Excellent: PKR 8,990.00 → PKR 7,640.00"
     },
     {
-      "product_id": "14958201176259",
-      "title": "Adidas Sports Hoodie",
-      "url": "https://www.khazanay.pk/products/adidas-womens-sports-hoodie-ww-wsd-30163?variant=54158906196163",
+      "product_id": "14955293507779",
+      "title": "Adidas s2g spikeless",
+      "url": "https://www.khazanay.pk/products/adidas-s2g-spikeless-men-eu-44-5-us-10-5-uk-10?variant=54124769673411",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 44.5 / Excellent: — → PKR 8,990.00"
+    },
+    {
+      "product_id": "14955293573315",
+      "title": "Adidas Originals FORUM 84",
+      "url": "https://www.khazanay.pk/products/adidas-originals-forum-84-men-eu-39-5-us-6-5-uk-6?variant=54124769738947",
       "kind": "Price decreased",
-      "detail": "L / Excellent / Grey: PKR 1,270.00 → PKR 1,030.00"
+      "detail": "EUR 39.5 / Very Good: PKR 3,490.00 → PKR 2,970.00"
     },
     {
-      "product_id": "14958201536707",
-      "title": "Abercrombie & Fitch Sweater",
-      "url": "https://www.khazanay.pk/products/abercrombie-and-fitch-womens-regular-fine-knit-sweater-ww-wsw-30050?variant=54158906556611",
+      "product_id": "14955293573315",
+      "title": "Adidas Originals FORUM 84",
+      "url": "https://www.khazanay.pk/products/adidas-originals-forum-84-men-eu-39-5-us-6-5-uk-6?variant=54124769738947",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Very Good: — → PKR 3,490.00"
+    },
+    {
+      "product_id": "14955293769923",
+      "title": "Adidas Performance OWNTHEGAME 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-performance-ownthegame-2-0-men-eu-41-5-us-8-uk-7-5?variant=54124769935555",
       "kind": "Price decreased",
-      "detail": "M / Excellent / Grey: PKR 1,190.00 → PKR 970.00"
+      "detail": "EUR 41.5 / Excellent: PKR 7,990.00 → PKR 6,790.00"
     },
     {
-      "product_id": "14958202126531",
-      "title": "Adidas Sports Trouser",
-      "url": "https://www.khazanay.pk/products/adidas-teen-boys-sports-trouser-wt-sax-29106?variant=54158907211971",
+      "product_id": "14955293769923",
+      "title": "Adidas Performance OWNTHEGAME 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-performance-ownthegame-2-0-men-eu-41-5-us-8-uk-7-5?variant=54124769935555",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 41.5 / Excellent: — → PKR 7,990.00"
+    },
+    {
+      "product_id": "14955344232643",
+      "title": "Adidas neo raleigh mid",
+      "url": "https://www.khazanay.pk/products/adidas-neo-raleigh-mid?variant=54124996526275",
       "kind": "Price decreased",
-      "detail": "10-12Y / Excellent / Black: PKR 790.00 → PKR 740.00"
+      "detail": "EUR 47.5 / Premium+: PKR 25,990.00 → PKR 22,090.00"
     },
     {
-      "product_id": "14958202192067",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-teen-boys-sports-t-shirt-wt-sap-29101?variant=54158907277507",
+      "product_id": "14955344232643",
+      "title": "Adidas neo raleigh mid",
+      "url": "https://www.khazanay.pk/products/adidas-neo-raleigh-mid?variant=54124996526275",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 47.5 / Premium+: — → PKR 25,990.00"
+    },
+    {
+      "product_id": "14955344625859",
+      "title": "Adidas Puremotion",
+      "url": "https://www.khazanay.pk/products/adidas-puremotion?variant=54124996919491",
       "kind": "Price decreased",
-      "detail": "14-16Y / Premium / Yellow: PKR 1,190.00 → PKR 970.00"
+      "detail": "EUR 38.5 / Excellent: PKR 7,490.00 → PKR 6,370.00"
     },
     {
-      "product_id": "14958202290371",
-      "title": "Adidas Sports Trouser",
-      "url": "https://www.khazanay.pk/products/adidas-teen-girls-sports-trouser-wn-sax-29097?variant=54158907375811",
+      "product_id": "14955344625859",
+      "title": "Adidas Puremotion",
+      "url": "https://www.khazanay.pk/products/adidas-puremotion?variant=54124996919491",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Excellent: — → PKR 7,490.00"
+    },
+    {
+      "product_id": "14955345019075",
+      "title": "Adidas Anthony Edwards 2",
+      "url": "https://www.khazanay.pk/products/adidas-anthony-edwards-2?variant=54124997312707",
       "kind": "Price decreased",
-      "detail": "14-16Y / Excellent / Grey: PKR 790.00 → PKR 740.00"
+      "detail": "EUR 37.5 / Excellent: PKR 4,290.00 → PKR 3,650.00"
     },
     {
-      "product_id": "14958202388675",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-teen-boys-sports-t-shirt-wt-sap-28388?variant=54158907474115",
+      "product_id": "14955345019075",
+      "title": "Adidas Anthony Edwards 2",
+      "url": "https://www.khazanay.pk/products/adidas-anthony-edwards-2?variant=54124997312707",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 37.5 / Excellent: — → PKR 4,290.00"
+    },
+    {
+      "product_id": "14955345248451",
+      "title": "Adidas Adiwear thin tech",
+      "url": "https://www.khazanay.pk/products/adidas-adiwear-thin-tech?variant=54124997542083",
       "kind": "Price decreased",
-      "detail": "14-16Y / Excellent / Blue: PKR 790.00 → PKR 640.00"
+      "detail": "EUR 40 / Excellent: PKR 8,990.00 → PKR 7,640.00"
     },
     {
-      "product_id": "14958202486979",
-      "title": "Adidas Sports T-shirt",
-      "url": "https://www.khazanay.pk/products/adidas-teen-boys-sports-t-shirt-st-sap-23073?variant=54158907572419",
+      "product_id": "14955345248451",
+      "title": "Adidas Adiwear thin tech",
+      "url": "https://www.khazanay.pk/products/adidas-adiwear-thin-tech?variant=54124997542083",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40 / Excellent: — → PKR 8,990.00"
+    },
+    {
+      "product_id": "14955345969347",
+      "title": "Adidas Cloudfoam Pure '",
+      "url": "https://www.khazanay.pk/products/adidas-cloudfoam-pure?variant=54124998262979",
       "kind": "Price decreased",
-      "detail": "14-16Y / Excellent / Red: PKR 790.00 → PKR 640.00"
+      "detail": "EUR 41.5 / Excellent: PKR 7,990.00 → PKR 6,790.00"
     },
     {
-      "product_id": "14958202552515",
+      "product_id": "14955345969347",
+      "title": "Adidas Cloudfoam Pure '",
+      "url": "https://www.khazanay.pk/products/adidas-cloudfoam-pure?variant=54124998262979",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 41.5 / Excellent: — → PKR 7,990.00"
+    },
+    {
+      "product_id": "14955347050691",
+      "title": "Adidas Farm Rio Questar Flow",
+      "url": "https://www.khazanay.pk/products/adidas-farm-rio-questar-flow?variant=54124999409859",
+      "kind": "Price decreased",
+      "detail": "EUR 42.5 / Excellent: PKR 8,990.00 → PKR 7,640.00"
+    },
+    {
+      "product_id": "14955347050691",
+      "title": "Adidas Farm Rio Questar Flow",
+      "url": "https://www.khazanay.pk/products/adidas-farm-rio-questar-flow?variant=54124999409859",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 42.5 / Excellent: — → PKR 8,990.00"
+    },
+    {
+      "product_id": "14955347542211",
+      "title": "Adidas Pro Model",
+      "url": "https://www.khazanay.pk/products/adidas-pro-model-1?variant=54124999901379",
+      "kind": "Price decreased",
+      "detail": "EUR 48 / Excellent: PKR 9,990.00 → PKR 8,490.00"
+    },
+    {
+      "product_id": "14955347542211",
+      "title": "Adidas Pro Model",
+      "url": "https://www.khazanay.pk/products/adidas-pro-model-1?variant=54124999901379",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 48 / Excellent: — → PKR 9,990.00"
+    },
+    {
+      "product_id": "14955348000963",
+      "title": "Adidas AdiCross II",
+      "url": "https://www.khazanay.pk/products/adidas-adicross-ii?variant=54125000523971",
+      "kind": "Price decreased",
+      "detail": "EUR 41.5 / Excellent: PKR 9,990.00 → PKR 8,490.00"
+    },
+    {
+      "product_id": "14955348000963",
+      "title": "Adidas AdiCross II",
+      "url": "https://www.khazanay.pk/products/adidas-adicross-ii?variant=54125000523971",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 41.5 / Excellent: — → PKR 9,990.00"
+    },
+    {
+      "product_id": "14955348426947",
+      "title": "Adidas Galaxy 6",
+      "url": "https://www.khazanay.pk/products/adidas-galaxy-6?variant=54125000917187",
+      "kind": "Price decreased",
+      "detail": "EUR 39.5 / Premium: PKR 12,490.00 → PKR 10,620.00"
+    },
+    {
+      "product_id": "14955348426947",
+      "title": "Adidas Galaxy 6",
+      "url": "https://www.khazanay.pk/products/adidas-galaxy-6?variant=54125000917187",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Premium: — → PKR 12,490.00"
+    },
+    {
+      "product_id": "14955348558019",
+      "title": "Adidas Grand Court 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-grand-court-2-0?variant=54125001048259",
+      "kind": "Price decreased",
+      "detail": "EUR 42.5 / Excellent: PKR 9,990.00 → PKR 8,490.00"
+    },
+    {
+      "product_id": "14955348558019",
+      "title": "Adidas Grand Court 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-grand-court-2-0?variant=54125001048259",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 42.5 / Excellent: — → PKR 9,990.00"
+    },
+    {
+      "product_id": "14955349835971",
+      "title": "Adidas Adizero One",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-one?variant=54125002522819",
+      "kind": "Price decreased",
+      "detail": "EUR 46.5 / Excellent: PKR 10,990.00 → PKR 9,340.00"
+    },
+    {
+      "product_id": "14955349835971",
+      "title": "Adidas Adizero One",
+      "url": "https://www.khazanay.pk/products/adidas-adizero-one?variant=54125002522819",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 46.5 / Excellent: — → PKR 10,990.00"
+    },
+    {
+      "product_id": "14955349868739",
+      "title": "Adidas Performance FALCON",
+      "url": "https://www.khazanay.pk/products/adidas-performance-falcon?variant=54125002555587",
+      "kind": "Price decreased",
+      "detail": "EUR 38.5 / Excellent: PKR 5,990.00 → PKR 5,090.00"
+    },
+    {
+      "product_id": "14955349868739",
+      "title": "Adidas Performance FALCON",
+      "url": "https://www.khazanay.pk/products/adidas-performance-falcon?variant=54125002555587",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Excellent: — → PKR 5,990.00"
+    },
+    {
+      "product_id": "14955349901507",
+      "title": "ABEO MXV Shift Metatarsal",
+      "url": "https://www.khazanay.pk/products/abeo-mxv-shift-metatarsal?variant=54125002588355",
+      "kind": "Price decreased",
+      "detail": "EUR 43 / Excellent: PKR 8,990.00 → PKR 7,640.00"
+    },
+    {
+      "product_id": "14955349901507",
+      "title": "ABEO MXV Shift Metatarsal",
+      "url": "https://www.khazanay.pk/products/abeo-mxv-shift-metatarsal?variant=54125002588355",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 43 / Excellent: — → PKR 8,990.00"
+    },
+    {
+      "product_id": "14955350163651",
+      "title": "Adidas Ozelia",
+      "url": "https://www.khazanay.pk/products/adidas-ozelia?variant=54125002850499",
+      "kind": "Back in stock",
+      "detail": "EUR 39.5 / Excellent"
+    },
+    {
+      "product_id": "14955350163651",
+      "title": "Adidas Ozelia",
+      "url": "https://www.khazanay.pk/products/adidas-ozelia?variant=54125002850499",
+      "kind": "Price decreased",
+      "detail": "EUR 39.5 / Excellent: PKR 7,990.00 → PKR 6,790.00"
+    },
+    {
+      "product_id": "14955350163651",
+      "title": "Adidas Ozelia",
+      "url": "https://www.khazanay.pk/products/adidas-ozelia?variant=54125002850499",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Excellent: — → PKR 7,990.00"
+    },
+    {
+      "product_id": "14955351376067",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-1?variant=54125004882115",
+      "kind": "Price decreased",
+      "detail": "EUR 38.5 / Excellent: PKR 9,490.00 → PKR 8,070.00"
+    },
+    {
+      "product_id": "14955351376067",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-1?variant=54125004882115",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Excellent: — → PKR 9,490.00"
+    },
+    {
+      "product_id": "14955352031427",
+      "title": "Adidas SenseBOUNCE +",
+      "url": "https://www.khazanay.pk/products/adidas-sensebounce?variant=54125005537475",
+      "kind": "Price decreased",
+      "detail": "EUR 38.5 / Premium: PKR 13,990.00 → PKR 11,890.00"
+    },
+    {
+      "product_id": "14955352031427",
+      "title": "Adidas SenseBOUNCE +",
+      "url": "https://www.khazanay.pk/products/adidas-sensebounce?variant=54125005537475",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Premium: — → PKR 13,990.00"
+    },
+    {
+      "product_id": "14955354357955",
+      "title": "Adidas Lite Racer Adapt 7",
+      "url": "https://www.khazanay.pk/products/adidas-lite-racer-adapt-7?variant=54125008093379",
+      "kind": "Price decreased",
+      "detail": "EUR 38.5 / Excellent: PKR 7,490.00 → PKR 6,370.00"
+    },
+    {
+      "product_id": "14955354357955",
+      "title": "Adidas Lite Racer Adapt 7",
+      "url": "https://www.khazanay.pk/products/adidas-lite-racer-adapt-7?variant=54125008093379",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Excellent: — → PKR 7,490.00"
+    },
+    {
+      "product_id": "14955354882243",
+      "title": "Adidas Gamecourt 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-gamecourt-2-0?variant=54125008683203",
+      "kind": "Price decreased",
+      "detail": "EUR 40 / Excellent: PKR 6,490.00 → PKR 5,520.00"
+    },
+    {
+      "product_id": "14955354882243",
+      "title": "Adidas Gamecourt 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-gamecourt-2-0?variant=54125008683203",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40 / Excellent: — → PKR 6,490.00"
+    },
+    {
+      "product_id": "14955355111619",
+      "title": "Adidas Edge Lux 3",
+      "url": "https://www.khazanay.pk/products/adidas-edge-lux-4?variant=54125008912579",
+      "kind": "Price decreased",
+      "detail": "EUR 39.5 / Excellent: PKR 6,990.00 → PKR 5,940.00"
+    },
+    {
+      "product_id": "14955355111619",
+      "title": "Adidas Edge Lux 3",
+      "url": "https://www.khazanay.pk/products/adidas-edge-lux-4?variant=54125008912579",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Excellent: — → PKR 6,990.00"
+    },
+    {
+      "product_id": "14955355373763",
+      "title": "Adidas Questar Flow",
+      "url": "https://www.khazanay.pk/products/adidas-questar-flow?variant=54125009174723",
+      "kind": "Price decreased",
+      "detail": "EUR 41.5 / Very Good: PKR 5,490.00 → PKR 4,670.00"
+    },
+    {
+      "product_id": "14955355373763",
+      "title": "Adidas Questar Flow",
+      "url": "https://www.khazanay.pk/products/adidas-questar-flow?variant=54125009174723",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 41.5 / Very Good: — → PKR 5,490.00"
+    },
+    {
+      "product_id": "14955356061891",
+      "title": "Adidas CrossKnit Boost",
+      "url": "https://www.khazanay.pk/products/adidas-crossknit-boost?variant=54125009862851",
+      "kind": "Price decreased",
+      "detail": "EUR 44.5 / Very Good: PKR 6,490.00 → PKR 5,520.00"
+    },
+    {
+      "product_id": "14955356061891",
+      "title": "Adidas CrossKnit Boost",
+      "url": "https://www.khazanay.pk/products/adidas-crossknit-boost?variant=54125009862851",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 44.5 / Very Good: — → PKR 6,490.00"
+    },
+    {
+      "product_id": "14955356684483",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-4?variant=54125010485443",
+      "kind": "Price decreased",
+      "detail": "EUR 36.5 / Excellent: PKR 9,490.00 → PKR 8,070.00"
+    },
+    {
+      "product_id": "14955356684483",
+      "title": "Adidas NMD R1",
+      "url": "https://www.khazanay.pk/products/adidas-nmd-r1-4?variant=54125010485443",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 36.5 / Excellent: — → PKR 9,490.00"
+    },
+    {
+      "product_id": "14955357176003",
+      "title": "Adidas Swift Run",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run?variant=54125011009731",
+      "kind": "Price decreased",
+      "detail": "EUR 38.5 / Excellent: PKR 7,490.00 → PKR 6,370.00"
+    },
+    {
+      "product_id": "14955357176003",
+      "title": "Adidas Swift Run",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run?variant=54125011009731",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 38.5 / Excellent: — → PKR 7,490.00"
+    },
+    {
+      "product_id": "14955358355651",
+      "title": "Adidas Edge Lux",
+      "url": "https://www.khazanay.pk/products/adidas-edge-lux-1?variant=54125012287683",
+      "kind": "Price decreased",
+      "detail": "EUR 39.5 / Excellent: PKR 7,990.00 → PKR 6,790.00"
+    },
+    {
+      "product_id": "14955358355651",
+      "title": "Adidas Edge Lux",
+      "url": "https://www.khazanay.pk/products/adidas-edge-lux-1?variant=54125012287683",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Excellent: — → PKR 7,990.00"
+    },
+    {
+      "product_id": "14955358912707",
+      "title": "Adidas Cross 'Em Up Select",
+      "url": "https://www.khazanay.pk/products/adidas-cross-em-up-select?variant=54125012844739",
+      "kind": "Price decreased",
+      "detail": "EUR 37.5 / Excellent: PKR 7,490.00 → PKR 6,370.00"
+    },
+    {
+      "product_id": "14955358912707",
+      "title": "Adidas Cross 'Em Up Select",
+      "url": "https://www.khazanay.pk/products/adidas-cross-em-up-select?variant=54125012844739",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 37.5 / Excellent: — → PKR 7,490.00"
+    },
+    {
+      "product_id": "14955359207619",
+      "title": "Adidas Solar Glide 19",
+      "url": "https://www.khazanay.pk/products/adidas-solar-glide-19?variant=54125013172419",
+      "kind": "Price decreased",
+      "detail": "EUR 40.5 / Excellent: PKR 9,990.00 → PKR 8,490.00"
+    },
+    {
+      "product_id": "14955359207619",
+      "title": "Adidas Solar Glide 19",
+      "url": "https://www.khazanay.pk/products/adidas-solar-glide-19?variant=54125013172419",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40.5 / Excellent: — → PKR 9,990.00"
+    },
+    {
+      "product_id": "14955360583875",
+      "title": "Adidas Adistar",
+      "url": "https://www.khazanay.pk/products/adidas-adistar?variant=54125014548675",
+      "kind": "Price decreased",
+      "detail": "EUR 40.5 / Excellent: PKR 11,990.00 → PKR 10,190.00"
+    },
+    {
+      "product_id": "14955360583875",
+      "title": "Adidas Adistar",
+      "url": "https://www.khazanay.pk/products/adidas-adistar?variant=54125014548675",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40.5 / Excellent: — → PKR 11,990.00"
+    },
+    {
+      "product_id": "14955361697987",
+      "title": "Adidas Stan Smith",
+      "url": "https://www.khazanay.pk/products/adidas-stan-smith-1?variant=54125015695555",
+      "kind": "Price decreased",
+      "detail": "EUR 42 / Very Good: PKR 4,990.00 → PKR 4,240.00"
+    },
+    {
+      "product_id": "14955361697987",
+      "title": "Adidas Stan Smith",
+      "url": "https://www.khazanay.pk/products/adidas-stan-smith-1?variant=54125015695555",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 42 / Very Good: — → PKR 4,990.00"
+    },
+    {
+      "product_id": "14955361960131",
+      "title": "Adidas Puremotion",
+      "url": "https://www.khazanay.pk/products/adidas-puremotion-1?variant=54125015924931",
+      "kind": "Price decreased",
+      "detail": "EUR 42 / Excellent: PKR 7,490.00 → PKR 6,370.00"
+    },
+    {
+      "product_id": "14955361960131",
+      "title": "Adidas Puremotion",
+      "url": "https://www.khazanay.pk/products/adidas-puremotion-1?variant=54125015924931",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 42 / Excellent: — → PKR 7,490.00"
+    },
+    {
+      "product_id": "14955816878275",
       "title": "Adidas Sports Polo",
-      "url": "https://www.khazanay.pk/products/adidas-mens-sports-polo-sm-spo-16569?variant=54158907637955",
+      "url": "https://www.khazanay.pk/products/adidas-mens-sports-polo-sm-spo-26532?variant=54152099365059",
+      "kind": "Sold out",
+      "detail": "M / Premium / Black"
+    },
+    {
+      "product_id": "14957749731523",
+      "title": "Adidas Kaptir Flow",
+      "url": "https://www.khazanay.pk/products/adidas-kaptir-flow-1?variant=54157299515587",
+      "kind": "Back in stock",
+      "detail": "EUR 40.5 / Excellent"
+    },
+    {
+      "product_id": "14959258501315",
+      "title": "Adidas Sports Trouser",
+      "url": "https://www.khazanay.pk/products/adidas-mens-jogger-sports-trouser-wm-ssp-30296?variant=54163313721539",
+      "kind": "Sold out",
+      "detail": "L / Excellent / Green"
+    },
+    {
+      "product_id": "14959600271555",
+      "title": "Adidas Rapidazen",
+      "url": "https://www.khazanay.pk/products/adidas-rapidazen?variant=54164754563267",
+      "kind": "Sold out",
+      "detail": "EUR 30 / Excellent"
+    },
+    {
+      "product_id": "14959600795843",
+      "title": "Adidas Breaknet 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-breaknet-2-0?variant=54164755480771",
+      "kind": "Sold out",
+      "detail": "EUR 34 / Excellent"
+    },
+    {
+      "product_id": "14959602761923",
+      "title": "Adidas Breaknet 2.0",
+      "url": "https://www.khazanay.pk/products/adidas-breaknet-2-1?variant=54164757971139",
+      "kind": "Sold out",
+      "detail": "EUR 30 / Excellent"
+    },
+    {
+      "product_id": "14959672131779",
+      "title": "Adidas Superstar",
+      "url": "https://www.khazanay.pk/products/adidas-superstar-4?variant=54164941177027",
+      "kind": "Sold out",
+      "detail": "EUR 44.5 / Very Good"
+    },
+    {
+      "product_id": "1645478707290",
+      "title": "ADIDAS Techfit",
+      "url": "https://www.khazanay.pk/products/adidas-techfit-s-13023",
+      "kind": "New product",
+      "detail": "Price: PKR 2,499.00; available sizes/options: None"
+    },
+    {
+      "product_id": "8004450058435",
+      "title": "ADIDAS CRATER IMPACT",
+      "url": "https://www.khazanay.pk/products/adidas-crater-impact-s-557123?variant=44859455209667",
+      "kind": "Back in stock",
+      "detail": "EUR 40 / Excellent / Black"
+    },
+    {
+      "product_id": "8122250363075",
+      "title": "ADIDAS MARATHON TECH",
+      "url": "https://www.khazanay.pk/products/adidas-marathon-tech-s-664248?variant=44248913969347",
+      "kind": "Price increased",
+      "detail": "EUR 40.5 / Excellent / Grey: PKR 4,533.00 → PKR 9,990.00"
+    },
+    {
+      "product_id": "8122250363075",
+      "title": "ADIDAS MARATHON TECH",
+      "url": "https://www.khazanay.pk/products/adidas-marathon-tech-s-664248?variant=44248913969347",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40.5 / Excellent / Grey: PKR 9,065.00 → —"
+    },
+    {
+      "product_id": "8136629256387",
+      "title": "ADIDAS COUDFOAM QT RACER",
+      "url": "https://www.khazanay.pk/products/adidas-cloudfoam-qt-racer-s-678152",
+      "kind": "Product updated",
+      "detail": "title: ADIDAS  CLOUDFOAM QT RACER → ADIDAS COUDFOAM QT RACER",
+      "field": "title",
+      "before": "ADIDAS  CLOUDFOAM QT RACER",
+      "after": "ADIDAS COUDFOAM QT RACER"
+    },
+    {
+      "product_id": "8136629256387",
+      "title": "ADIDAS COUDFOAM QT RACER",
+      "url": "https://www.khazanay.pk/products/adidas-cloudfoam-qt-racer-s-678152?variant=44289369768131",
+      "kind": "Price increased",
+      "detail": "EUR 39.5 / Excellent / Grey: PKR 4,693.00 → PKR 6,490.00"
+    },
+    {
+      "product_id": "8136629256387",
+      "title": "ADIDAS COUDFOAM QT RACER",
+      "url": "https://www.khazanay.pk/products/adidas-cloudfoam-qt-racer-s-678152?variant=44289369768131",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Excellent / Grey: PKR 8,532.00 → —"
+    },
+    {
+      "product_id": "8164683514051",
+      "title": "ADIDAS  PUREBOOST GO",
+      "url": "https://www.khazanay.pk/products/adidas-pureboost-go-s-709281?variant=44396708298947",
+      "kind": "Price increased",
+      "detail": "EUR 46.5 / Excellent / Blue: PKR 4,320.00 → PKR 9,990.00"
+    },
+    {
+      "product_id": "8164683514051",
+      "title": "ADIDAS  PUREBOOST GO",
+      "url": "https://www.khazanay.pk/products/adidas-pureboost-go-s-709281?variant=44396708298947",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 46.5 / Excellent / Blue: PKR 10,799.00 → —"
+    },
+    {
+      "product_id": "8235107090627",
+      "title": "ADIDAS  SWIFT RUN",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run-s-783511",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 40"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Premium+"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "EUR 40"
+          ]
+        },
+        {
+          "name": "Condition",
+          "position": 2,
+          "values": [
+            "Premium"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 3,
+          "values": [
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "8235107090627",
+      "title": "ADIDAS  SWIFT RUN",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run-s-783511?variant=45025777713347",
+      "kind": "Price increased",
+      "detail": "EUR 40 / Premium / Black: PKR 11,378.00 → PKR 15,490.00"
+    },
+    {
+      "product_id": "8235107090627",
+      "title": "ADIDAS  SWIFT RUN",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run-s-783511?variant=45025777713347",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 40 / Premium / Black: PKR 25,284.00 → —"
+    },
+    {
+      "product_id": "8235107090627",
+      "title": "ADIDAS  SWIFT RUN",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run-s-783511?variant=45025777713347",
+      "kind": "Size/option updated",
+      "detail": "EUR 40 / Premium / Black title: EUR 40 / Premium+ / Black → EUR 40 / Premium / Black"
+    },
+    {
+      "product_id": "8235107090627",
+      "title": "ADIDAS  SWIFT RUN",
+      "url": "https://www.khazanay.pk/products/adidas-swift-run-s-783511?variant=45025777713347",
+      "kind": "Size/option updated",
+      "detail": "EUR 40 / Premium / Black options: ['EUR 40', 'Premium+', 'Black'] → ['EUR 40', 'Premium', 'Black']"
+    },
+    {
+      "product_id": "8248444649667",
+      "title": "ADIDAS QUESTAR BYD CLOUDFOAM",
+      "url": "https://www.khazanay.pk/products/adidas-questar-byd-s-819973",
+      "kind": "Product updated",
+      "detail": "title: ADIDAS  QUESTAR BYD → ADIDAS QUESTAR BYD CLOUDFOAM",
+      "field": "title",
+      "before": "ADIDAS  QUESTAR BYD",
+      "after": "ADIDAS QUESTAR BYD CLOUDFOAM"
+    },
+    {
+      "product_id": "8248444649667",
+      "title": "ADIDAS QUESTAR BYD CLOUDFOAM",
+      "url": "https://www.khazanay.pk/products/adidas-questar-byd-s-819973?variant=45144063639747",
+      "kind": "Price increased",
+      "detail": "EUR 39.5 / Excellent / Pink: PKR 5,919.00 → PKR 6,990.00"
+    },
+    {
+      "product_id": "8248444649667",
+      "title": "ADIDAS QUESTAR BYD CLOUDFOAM",
+      "url": "https://www.khazanay.pk/products/adidas-questar-byd-s-819973?variant=45144063639747",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 39.5 / Excellent / Pink: PKR 9,865.00 → —"
+    },
+    {
+      "product_id": "8256345145539",
+      "title": "ADIDAS  ULTRA BOOST 3.0",
+      "url": "https://www.khazanay.pk/products/adidas-ultra-boost-3-0-s-837009?variant=45187522855107",
+      "kind": "Price increased",
+      "detail": "EUR 43.5 / Very Good / White: PKR 4,735.00 → PKR 5,490.00"
+    },
+    {
+      "product_id": "8256345145539",
+      "title": "ADIDAS  ULTRA BOOST 3.0",
+      "url": "https://www.khazanay.pk/products/adidas-ultra-boost-3-0-s-837009?variant=45187522855107",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 43.5 / Very Good / White: PKR 7,284.00 → —"
+    },
+    {
+      "product_id": "8256369524931",
+      "title": "361 MERAKI 1",
+      "url": "https://www.khazanay.pk/products/361-meraki-1-s-836628?variant=45187553722563",
       "kind": "Price decreased",
-      "detail": "XL / Premium / Pink: PKR 1,590.00 → PKR 1,290.00"
+      "detail": "EUR 42 / Very Good / Grey: PKR 3,713.00 → PKR 3,490.00"
     },
     {
-      "product_id": "8239817654467",
-      "title": "ADIDAS  ZNCHILL LIGHTMOTION+",
-      "url": "https://www.khazanay.pk/products/adidas-znchill-lightmotion-s-803001?variant=45081513885891",
-      "kind": "Sold out",
-      "detail": "EUR 40.5 / Excellent / Black"
-    },
-    {
-      "product_id": "8239828041923",
-      "title": "ADIDAS  NITE JOGGER",
-      "url": "https://www.khazanay.pk/products/adidas-nite-jogger-s-801970?variant=45081576997059",
-      "kind": "Sold out",
-      "detail": "EUR 40.5 / Excellent / Grey"
-    },
-    {
-      "product_id": "8250299318467",
-      "title": "ADIDAS  CRAZYFLIGHT MID",
-      "url": "https://www.khazanay.pk/products/adidas-crazyflight-mid-s-822726?variant=45157035507907",
-      "kind": "Sold out",
-      "detail": "EUR 39.5 / Very Good / Black"
+      "product_id": "8256369524931",
+      "title": "361 MERAKI 1",
+      "url": "https://www.khazanay.pk/products/361-meraki-1-s-836628?variant=45187553722563",
+      "kind": "Compare-at price changed",
+      "detail": "EUR 42 / Very Good / Grey: PKR 5,713.00 → —"
     }
   ]
 }
