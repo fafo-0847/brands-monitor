@@ -3,7 +3,7 @@
   "source": "https://www.urbansole.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-26T23:09:03.443862+00:00",
+  "checked_at": "2026-12-27T12:08:47.190180+00:00",
   "products": {
     "9339350286568": {
       "id": "9339350286568",
@@ -9567,7 +9567,7 @@
             "44"
           ],
           "sku": "US-MD-6302COFFEE44",
-          "available": true,
+          "available": false,
           "price": 720930,
           "compare_at_price": 1029900
         },
@@ -10107,7 +10107,7 @@
             "42"
           ],
           "sku": "TR-7155EXPRESSO42",
-          "available": true,
+          "available": false,
           "price": 1079920,
           "compare_at_price": 1349900
         },
@@ -13245,7 +13245,7 @@
             "41"
           ],
           "sku": "US-VL-5301COFFEE41",
-          "available": true,
+          "available": false,
           "price": 1119930,
           "compare_at_price": 1599900
         },
@@ -15239,7 +15239,7 @@
             "40"
           ],
           "sku": "US-KT-6201BLACK40",
-          "available": false,
+          "available": true,
           "price": 829900,
           "compare_at_price": 829900
         },
@@ -16256,7 +16256,7 @@
             "41/8"
           ],
           "sku": "US-MD-5107CAMELLO41",
-          "available": true,
+          "available": false,
           "price": 629930,
           "compare_at_price": 899900
         },
@@ -17592,7 +17592,7 @@
             "45"
           ],
           "sku": "US-RF-5104TAN45",
-          "available": true,
+          "available": false,
           "price": 454930,
           "compare_at_price": 649900
         }
@@ -18327,7 +18327,7 @@
             "43"
           ],
           "sku": "US-TM-3302BLACK43",
-          "available": false,
+          "available": true,
           "price": 599950,
           "compare_at_price": 1199900
         },
@@ -29470,6 +29470,127 @@
           ],
           "sku": "US-BL-5304D. BROWN44",
           "available": true,
+          "price": 164950,
+          "compare_at_price": 329900
+        }
+      },
+      "available": true
+    },
+    "9246164058344": {
+      "id": "9246164058344",
+      "title": "Men's Leather Belt US-BL-5305",
+      "handle": "mens-belt-us-bl-5305-black",
+      "url": "https://www.urbansole.com.pk/products/mens-belt-us-bl-5305-black",
+      "vendor": "Men",
+      "type": "Belts",
+      "description": "<p><span>This textured leather belt is a staple accessory for any man's wardrobe. Made with high-quality materials, it boasts a timeless design that will elevate any outfit. The belt is durable and versatile, perfect for both casual and formal occasions. Available in a range of sizes for a comfortable fit.</span></p>",
+      "tags": [
+        "30% sale",
+        "50% sale",
+        "ACCESSORIES",
+        "Men",
+        "belts",
+        "mens",
+        "mens new belt",
+        "sale",
+        "urbansole"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0466/9653/0085/files/US-EL_5305_BLACK_1.jpg?v=1762238436",
+        "https://cdn.shopify.com/s/files/1/0466/9653/0085/files/US-EL_5305_BLACK_2.jpg?v=1762238436",
+        "https://cdn.shopify.com/s/files/1/0466/9653/0085/files/US-EL_5305_BLACK_3.jpg?v=1762238436"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "BLACK"
+          ]
+        },
+        {
+          "name": "Size",
+          "position": 2,
+          "values": [
+            "34",
+            "36",
+            "38",
+            "40",
+            "42",
+            "44"
+          ]
+        }
+      ],
+      "variants": {
+        "47778877604072": {
+          "id": "47778877604072",
+          "title": "BLACK / 34",
+          "options": [
+            "BLACK",
+            "34"
+          ],
+          "sku": "US-BL-5305BLACK34",
+          "available": false,
+          "price": 164950,
+          "compare_at_price": 329900
+        },
+        "47778877636840": {
+          "id": "47778877636840",
+          "title": "BLACK / 36",
+          "options": [
+            "BLACK",
+            "36"
+          ],
+          "sku": "US-BL-5305BLACK36",
+          "available": false,
+          "price": 164950,
+          "compare_at_price": 329900
+        },
+        "47778877669608": {
+          "id": "47778877669608",
+          "title": "BLACK / 38",
+          "options": [
+            "BLACK",
+            "38"
+          ],
+          "sku": "US-BL-5305BLACK38",
+          "available": true,
+          "price": 164950,
+          "compare_at_price": 329900
+        },
+        "47778877702376": {
+          "id": "47778877702376",
+          "title": "BLACK / 40",
+          "options": [
+            "BLACK",
+            "40"
+          ],
+          "sku": "US-BL-5305BLACK40",
+          "available": false,
+          "price": 164950,
+          "compare_at_price": 329900
+        },
+        "47778877735144": {
+          "id": "47778877735144",
+          "title": "BLACK / 42",
+          "options": [
+            "BLACK",
+            "42"
+          ],
+          "sku": "US-BL-5305BLACK42",
+          "available": false,
+          "price": 164950,
+          "compare_at_price": 329900
+        },
+        "47778877767912": {
+          "id": "47778877767912",
+          "title": "BLACK / 44",
+          "options": [
+            "BLACK",
+            "44"
+          ],
+          "sku": "US-BL-5305BLACK44",
+          "available": false,
           "price": 164950,
           "compare_at_price": 329900
         }
@@ -41527,7 +41648,7 @@
             "41"
           ],
           "sku": "US-TE-4303BLACK41",
-          "available": false,
+          "available": true,
           "price": 309950,
           "compare_at_price": 619900
         },
@@ -59552,7 +59673,7 @@
             "45"
           ],
           "sku": "US-BT-6303GREY45",
-          "available": true,
+          "available": false,
           "price": 311920,
           "compare_at_price": 389900
         }
@@ -60950,7 +61071,7 @@
             "42"
           ],
           "sku": "US-PL-5302MILITRY GN42",
-          "available": true,
+          "available": false,
           "price": 223920,
           "compare_at_price": 279900
         },
@@ -61497,7 +61618,7 @@
             "45"
           ],
           "sku": "US-PL-5304GREY45",
-          "available": true,
+          "available": false,
           "price": 195930,
           "compare_at_price": 279900
         }
@@ -91975,7 +92096,7 @@
             "41"
           ],
           "sku": "US-AM-5355MAROON41",
-          "available": true,
+          "available": false,
           "price": 398930,
           "compare_at_price": 569900
         }
@@ -95386,7 +95507,7 @@
             "40"
           ],
           "sku": "US-LY-5303BLACK40",
-          "available": true,
+          "available": false,
           "price": 398930,
           "compare_at_price": 569900
         },
@@ -110878,7 +110999,7 @@
             "36"
           ],
           "sku": "US-ZN-6351FAWN36",
-          "available": true,
+          "available": false,
           "price": 375920,
           "compare_at_price": 469900
         },
