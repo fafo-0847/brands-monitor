@@ -3,7 +3,7 @@
   "source": "https://www.oxford.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-26T14:26:00.143581+00:00",
+  "checked_at": "2026-12-27T01:37:41.914124+00:00",
   "products": {
     "10652043772223": {
       "id": "10652043772223",
@@ -5815,7 +5815,7 @@
             "M"
           ],
           "sku": "OA Knitted CRD Maroon-M",
-          "available": true,
+          "available": false,
           "price": 591750,
           "compare_at_price": 789000
         },
@@ -6281,7 +6281,7 @@
             "XL"
           ],
           "sku": "OA Knitted CRD Navy-XL",
-          "available": false,
+          "available": true,
           "price": 591750,
           "compare_at_price": 789000
         }
@@ -14965,7 +14965,7 @@
             "38"
           ],
           "sku": "L-210 S/L CRD Black-38",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -15003,7 +15003,7 @@
           "compare_at_price": 895000
         }
       },
-      "available": true
+      "available": false
     },
     "15441697210687": {
       "id": "15441697210687",
@@ -16244,7 +16244,7 @@
             "44"
           ],
           "sku": "205 Pullover Brown-44",
-          "available": true,
+          "available": false,
           "price": 731250,
           "compare_at_price": 975000
         },
@@ -16529,7 +16529,7 @@
             "42"
           ],
           "sku": "243 LMB S/L Brown-42",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -17750,7 +17750,7 @@
             "40"
           ],
           "sku": "269 LMB S/L Charcoal Black-40",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -17849,7 +17849,7 @@
             "40"
           ],
           "sku": "243 LMB S/L N Black-40",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -19073,6 +19073,80 @@
       },
       "available": true
     },
+    "15441697112383": {
+      "id": "15441697112383",
+      "title": "100% Lambswool Dark Brown Cardigan",
+      "handle": "100-lambswool-cardigan-40",
+      "url": "https://www.oxford.com.pk/products/100-lambswool-cardigan-40",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p>The lambs wool cardigan you've been searching for is here. This cardigan, which is made of the softest, purest lambs wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Leather_2_7da8961e-ca81-41a7-8817-ffbb29c4637e.webp?v=1792153179",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Leather_3_2fdd8878-c04d-4a2c-92f1-9b7c2cd1164d.webp?v=1792153179",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Leather_4_df86ee8e-ff93-4005-b507-10daa43e3301.webp?v=1792153179"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "38",
+            "40",
+            "42",
+            "44"
+          ]
+        }
+      ],
+      "variants": {
+        "67787226906943": {
+          "id": "67787226906943",
+          "title": "38",
+          "options": [
+            "38"
+          ],
+          "sku": "L-204 F/S CRD Leather-38",
+          "available": true,
+          "price": 731250,
+          "compare_at_price": 975000
+        },
+        "67787226939711": {
+          "id": "67787226939711",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "L-204 F/S CRD Leather-40",
+          "available": false,
+          "price": 731250,
+          "compare_at_price": 975000
+        },
+        "67787226972479": {
+          "id": "67787226972479",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "L-204 F/S CRD Leather-42",
+          "available": false,
+          "price": 731250,
+          "compare_at_price": 975000
+        },
+        "67787227005247": {
+          "id": "67787227005247",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "L-204 F/S CRD Leather-44",
+          "available": false,
+          "price": 731250,
+          "compare_at_price": 975000
+        }
+      },
+      "available": true
+    },
     "15441692000575": {
       "id": "15441692000575",
       "title": "100% Lambswool Dark Brown Long Coat",
@@ -19118,7 +19192,7 @@
             "40"
           ],
           "sku": "F-55 LMB COAT D Brown-40",
-          "available": true,
+          "available": false,
           "price": 1046250,
           "compare_at_price": 1395000
         },
@@ -19671,7 +19745,7 @@
             "42"
           ],
           "sku": "217 PULLOVER DK Vale-42",
-          "available": false,
+          "available": true,
           "price": 746250,
           "compare_at_price": 995000
         },
@@ -20792,7 +20866,7 @@
             "42"
           ],
           "sku": "255 F/S ZIP Gray Mix-42",
-          "available": true,
+          "available": false,
           "price": 896250,
           "compare_at_price": 1195000
         },
@@ -22471,7 +22545,7 @@
             "44"
           ],
           "sku": "251 LMB S/L Jeans-44",
-          "available": true,
+          "available": false,
           "price": 690000,
           "compare_at_price": 920000
         },
@@ -23358,7 +23432,7 @@
             "44"
           ],
           "sku": "213 Pullover Lt Leather-44",
-          "available": false,
+          "available": true,
           "price": 731250,
           "compare_at_price": 975000
         },
@@ -24095,7 +24169,7 @@
             "44"
           ],
           "sku": "219 Pullover N Lt Beige-44",
-          "available": true,
+          "available": false,
           "price": 761250,
           "compare_at_price": 1015000
         },
@@ -24183,7 +24257,7 @@
             "42"
           ],
           "sku": "257 LMB S/L N Lt Beige-42",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -24282,7 +24356,7 @@
             "42"
           ],
           "sku": "245 LMB S/L N Lt Beige-42",
-          "available": false,
+          "available": true,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -24380,7 +24454,7 @@
             "42"
           ],
           "sku": "207 LMB S/L N Lt Beige-42",
-          "available": false,
+          "available": true,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -24564,7 +24638,7 @@
             "42"
           ],
           "sku": "255 F/S ZIP N Lt Beige-42",
-          "available": true,
+          "available": false,
           "price": 896250,
           "compare_at_price": 1195000
         },
@@ -24575,7 +24649,7 @@
             "44"
           ],
           "sku": "255 F/S ZIP N Lt Beige-44",
-          "available": false,
+          "available": true,
           "price": 896250,
           "compare_at_price": 1195000
         },
@@ -25095,7 +25169,7 @@
             "40"
           ],
           "sku": "231 LMB S/L Lt Brown Mix-40",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -25427,7 +25501,7 @@
             "40"
           ],
           "sku": "L-112 S/L CRD Lt Expressoo-40",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -25454,7 +25528,7 @@
           "compare_at_price": 895000
         }
       },
-      "available": true
+      "available": false
     },
     "15448710054207": {
       "id": "15448710054207",
@@ -25819,7 +25893,7 @@
             "44"
           ],
           "sku": "L-204 F/S CRD Mix Lt Green-44",
-          "available": true,
+          "available": false,
           "price": 731250,
           "compare_at_price": 975000
         }
@@ -26804,7 +26878,7 @@
             "44"
           ],
           "sku": "205 LMB S/L L Savana-44",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -27268,7 +27342,7 @@
             "44"
           ],
           "sku": "255 S/L ZIP Lt Savana-44",
-          "available": true,
+          "available": false,
           "price": 821250,
           "compare_at_price": 1095000
         },
@@ -27344,7 +27418,7 @@
             "40"
           ],
           "sku": "235 Pullover Lt vicuna-40",
-          "available": false,
+          "available": true,
           "price": 731250,
           "compare_at_price": 975000
         },
@@ -28426,7 +28500,7 @@
             "40"
           ],
           "sku": "231 LMB S/L UK Maroon-40",
-          "available": false,
+          "available": true,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -29421,7 +29495,7 @@
             "44"
           ],
           "sku": "261 S/L CRD Mushroom-44",
-          "available": true,
+          "available": false,
           "price": 772500,
           "compare_at_price": 1030000
         }
@@ -29877,7 +29951,7 @@
             "44"
           ],
           "sku": "271 LMB S/L N Blue-44",
-          "available": true,
+          "available": false,
           "price": 690000,
           "compare_at_price": 920000
         },
@@ -32177,7 +32251,7 @@
             "42"
           ],
           "sku": "227 F/S ZIP New Petrol-42",
-          "available": false,
+          "available": true,
           "price": 896250,
           "compare_at_price": 1195000
         },
@@ -35766,7 +35840,7 @@
             "40"
           ],
           "sku": "L-210 F/S CRD Pop Melange-40",
-          "available": true,
+          "available": false,
           "price": 731250,
           "compare_at_price": 975000
         },
@@ -35793,7 +35867,7 @@
           "compare_at_price": 975000
         }
       },
-      "available": true
+      "available": false
     },
     "9027745546559": {
       "id": "9027745546559",
@@ -37635,7 +37709,7 @@
             "42"
           ],
           "sku": "231 LMB S/L Reed-42",
-          "available": true,
+          "available": false,
           "price": 671250,
           "compare_at_price": 895000
         },
@@ -38658,7 +38732,7 @@
             "38"
           ],
           "sku": "255 S/L ZIP Rhapsody-38",
-          "available": true,
+          "available": false,
           "price": 821250,
           "compare_at_price": 1095000
         },
@@ -38886,7 +38960,7 @@
             "46"
           ],
           "sku": "GL-215-ZP N Rhapsody-46",
-          "available": true,
+          "available": false,
           "price": 896250,
           "compare_at_price": 1195000
         }
@@ -41343,6 +41417,106 @@
       },
       "available": true
     },
+    "10222371897663": {
+      "id": "10222371897663",
+      "title": "100% Lambswool Sleeveless",
+      "handle": "100-lambswool-sleeveless-copy-23",
+      "url": "https://www.oxford.com.pk/products/100-lambswool-sleeveless-copy-23",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "Pure lambswool construction delivers luxurious softness and natural breathability in a versatile sleeveless silhouette. The V-neck design offers elegant layering potential, while lambswool's inherent warmth and moisture-wicking properties ensure comfort from season to season. Lightweight yet insulating, this piece transitions effortlessly from casual to refined styling.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/16_59e6fbf8-3f53-4f04-a9b9-e8abd46c0755.webp?v=1777968200",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_1.webp?v=1769686344",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_2.webp?v=1769686344",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_3.webp?v=1769686344",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/801SLSavana_4.webp?v=1769686344"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "36",
+            "38",
+            "40",
+            "42",
+            "44",
+            "46"
+          ]
+        }
+      ],
+      "variants": {
+        "51926519611711": {
+          "id": "51926519611711",
+          "title": "36",
+          "options": [
+            "36"
+          ],
+          "sku": "801 LMB S/L Savana-36",
+          "available": true,
+          "price": 551850,
+          "compare_at_price": 849000
+        },
+        "51926519644479": {
+          "id": "51926519644479",
+          "title": "38",
+          "options": [
+            "38"
+          ],
+          "sku": "801 LMB S/L Savana-38",
+          "available": false,
+          "price": 551850,
+          "compare_at_price": 849000
+        },
+        "51926519677247": {
+          "id": "51926519677247",
+          "title": "40",
+          "options": [
+            "40"
+          ],
+          "sku": "801 LMB S/L Savana-40",
+          "available": false,
+          "price": 551850,
+          "compare_at_price": 849000
+        },
+        "51926519710015": {
+          "id": "51926519710015",
+          "title": "42",
+          "options": [
+            "42"
+          ],
+          "sku": "801 LMB S/L Savana-42",
+          "available": false,
+          "price": 551850,
+          "compare_at_price": 849000
+        },
+        "51926519742783": {
+          "id": "51926519742783",
+          "title": "44",
+          "options": [
+            "44"
+          ],
+          "sku": "801 LMB S/L Savana-44",
+          "available": false,
+          "price": 551850,
+          "compare_at_price": 849000
+        },
+        "51926519775551": {
+          "id": "51926519775551",
+          "title": "46",
+          "options": [
+            "46"
+          ],
+          "sku": "801 LMB S/L Savana-46",
+          "available": false,
+          "price": 551850,
+          "compare_at_price": 849000
+        }
+      },
+      "available": true
+    },
     "8948144341311": {
       "id": "8948144341311",
       "title": "100% Lambswool Sleeveless Zipper",
@@ -42139,7 +42313,7 @@
             "44"
           ],
           "sku": "209 LMB S/L Wicker-44",
-          "available": true,
+          "available": false,
           "price": 690000,
           "compare_at_price": 920000
         },
@@ -42770,7 +42944,7 @@
             "44"
           ],
           "sku": "GL-201 F/S ZIP Savana-44",
-          "available": true,
+          "available": false,
           "price": 896250,
           "compare_at_price": 1195000
         },
@@ -43951,6 +44125,79 @@
       },
       "available": true
     },
+    "15606950920511": {
+      "id": "15606950920511",
+      "title": "Acrylic Wool Cardigan",
+      "handle": "acrylic-wool-cardigan-copy-copy-copy-4",
+      "url": "https://www.oxford.com.pk/products/acrylic-wool-cardigan-copy-copy-copy-4",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Stay warm and stylish with this elegant cardigan, crafted from a soft and comfortable acrylic wool blend. Featuring a classic V-neckline, full-length sleeves, a button-down front, and two functional front pockets. The textured knitted pattern adds a sophisticated touch, while ribbed cuffs and hem provide a neat finish. Perfect for everyday wear, office styling, and winter layering.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_1_c696cf1d-a05f-48dd-b81b-831a2f9a9846.webp?v=1796213039",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Beige_2_42af9a12-eac9-4264-945e-1f8c38b7d46d.webp?v=1796213039"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "68304912744767": {
+          "id": "68304912744767",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "J-735 F/S CRD Beige-M",
+          "available": false,
+          "price": 696000,
+          "compare_at_price": 928000
+        },
+        "68304912777535": {
+          "id": "68304912777535",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "J-735 F/S CRD Beige-L",
+          "available": false,
+          "price": 696000,
+          "compare_at_price": 928000
+        },
+        "68304912810303": {
+          "id": "68304912810303",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "J-735 F/S CRD Beige-XL",
+          "available": false,
+          "price": 696000,
+          "compare_at_price": 928000
+        },
+        "68304912843071": {
+          "id": "68304912843071",
+          "title": "XXL",
+          "options": [
+            "XXL"
+          ],
+          "sku": "J-735 F/S CRD Beige-XXL",
+          "available": true,
+          "price": 696000,
+          "compare_at_price": 928000
+        }
+      },
+      "available": true
+    },
     "15626050961727": {
       "id": "15626050961727",
       "title": "Acrylic Wool Cardigan",
@@ -44055,7 +44302,7 @@
             "L"
           ],
           "sku": "J-745 F/S CRD Natural-L",
-          "available": true,
+          "available": false,
           "price": 717750,
           "compare_at_price": 957000
         },
@@ -44179,7 +44426,7 @@
             "M"
           ],
           "sku": "J-738 F/S CRD Beige-M",
-          "available": true,
+          "available": false,
           "price": 696000,
           "compare_at_price": 928000
         },
@@ -44252,7 +44499,7 @@
             "M"
           ],
           "sku": "J-737 F/S CRD Beige-M",
-          "available": true,
+          "available": false,
           "price": 717750,
           "compare_at_price": 957000
         },
@@ -44290,7 +44537,7 @@
           "compare_at_price": 957000
         }
       },
-      "available": true
+      "available": false
     },
     "15626051748159": {
       "id": "15626051748159",
@@ -44873,6 +45120,80 @@
       },
       "available": true
     },
+    "15568826958143": {
+      "id": "15568826958143",
+      "title": "Acrylic Wool Natural Sleeveless Cardigan",
+      "handle": "acrylic-wool-sleeveless-cardigan-copy-1",
+      "url": "https://www.oxford.com.pk/products/acrylic-wool-sleeveless-cardigan-copy-1",
+      "vendor": "Oxford Store",
+      "type": "Formal",
+      "description": "<p data-mce-fragment=\"1\">The acrylic wool sleeveless cardigan you've been searching for is here. This cardigan, which is made of the softest, purest acrylic wool and features a V-neck and twin pockets, is both warm and wonderfully fashionable. It can be worn with a shirt for a smart casual appearance or with a tie for a more formal appearance. Given that the colors of this sleeveless cardigan are stunning.</p>\n<p data-mce-fragment=\"1\">Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_1_728c74d3-cce7-45b8-9daa-bba89cbaa685.webp?v=1795435939",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_2_4982ef21-86ca-451d-9ccd-7702fdd70314.webp?v=1795435939",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Natural_3_21ec5d3a-37f2-4739-8074-4eb862b1cf0b.webp?v=1795435939"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ]
+        }
+      ],
+      "variants": {
+        "68205802225983": {
+          "id": "68205802225983",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "J-748 S/L CRD Natural-M",
+          "available": false,
+          "price": 669000,
+          "compare_at_price": 892000
+        },
+        "68205802258751": {
+          "id": "68205802258751",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "J-748 S/L CRD Natural-L",
+          "available": true,
+          "price": 669000,
+          "compare_at_price": 892000
+        },
+        "68205802291519": {
+          "id": "68205802291519",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "J-748 S/L CRD Natural-XL",
+          "available": true,
+          "price": 669000,
+          "compare_at_price": 892000
+        },
+        "68205802324287": {
+          "id": "68205802324287",
+          "title": "XXL",
+          "options": [
+            "XXL"
+          ],
+          "sku": "J-748 S/L CRD Natural-XXL",
+          "available": true,
+          "price": 669000,
+          "compare_at_price": 892000
+        }
+      },
+      "available": true
+    },
     "15568839246143": {
       "id": "15568839246143",
       "title": "Acrylic Wool Navy Blue Cardigan",
@@ -45146,7 +45467,7 @@
             "XL"
           ],
           "sku": "J-749 S/L CRD Natural-XL",
-          "available": true,
+          "available": false,
           "price": 669000,
           "compare_at_price": 892000
         },
@@ -45157,12 +45478,12 @@
             "XXL"
           ],
           "sku": "J-749 S/L CRD Natural-XXL",
-          "available": true,
+          "available": false,
           "price": 669000,
           "compare_at_price": 892000
         }
       },
-      "available": true
+      "available": false
     },
     "15606964289855": {
       "id": "15606964289855",
@@ -45584,7 +45905,7 @@
             "XL"
           ],
           "sku": "J-746 S/L CRD OFF White-XL",
-          "available": true,
+          "available": false,
           "price": 669000,
           "compare_at_price": 892000
         },
@@ -49155,6 +49476,82 @@
             "Free Size"
           ],
           "sku": "M-12 MUFF LT BROWN",
+          "available": true,
+          "price": 249000,
+          "compare_at_price": 332000
+        }
+      },
+      "available": true
+    },
+    "15608302403903": {
+      "id": "15608302403903",
+      "title": "Checkered Pattern Scarf Muffler",
+      "handle": "checkered-pattern-scarf-muffler-copy-copy-3",
+      "url": "https://www.oxford.com.pk/products/checkered-pattern-scarf-muffler-copy-copy-3",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Add a touch of elegance to your winter wardrobe with this stylish grey checkered scarf. Featuring a sophisticated mix of solid and patterned sections, it offers a timeless look that complements both casual and formal outfits. Crafted from a soft blend of </span><strong><span>80% Viscose and 20% Polyester</span></strong><span>, it provides a comfortable feel, a smooth texture, and a stylish drape. Finished with classic fringed edges, this scarf is a perfect accessory for keeping warm while elevating your everyday style.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/47_76a52a43-de4b-477f-87a6-4f8ffddbda25.webp?v=1796797047",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/SAvana_1_ff5930d1-e674-4301-84c6-a9aa4c90ddac.webp?v=1796212500",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/SAvana_2_00888858-fad5-4983-9beb-138e8f2c4dcf.webp?v=1796212500"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Free Size"
+          ]
+        }
+      ],
+      "variants": {
+        "68307847807295": {
+          "id": "68307847807295",
+          "title": "Free Size",
+          "options": [
+            "Free Size"
+          ],
+          "sku": "M-14 MUFF SAVANA",
+          "available": true,
+          "price": 249000,
+          "compare_at_price": 332000
+        }
+      },
+      "available": true
+    },
+    "15608302698815": {
+      "id": "15608302698815",
+      "title": "Checkered Pattern Scarf Muffler",
+      "handle": "checkered-pattern-scarf-muffler-copy-copy-copy-2",
+      "url": "https://www.oxford.com.pk/products/checkered-pattern-scarf-muffler-copy-copy-copy-2",
+      "vendor": "Oxford Store",
+      "type": "",
+      "description": "<p data-pm-slice=\"1 1 []\"><span>Add a touch of elegance to your winter wardrobe with this stylish grey checkered scarf. Featuring a sophisticated mix of solid and patterned sections, it offers a timeless look that complements both casual and formal outfits. Crafted from a soft blend of </span><strong><span>80% Viscose and 20% Polyester</span></strong><span>, it provides a comfortable feel, a smooth texture, and a stylish drape. Finished with classic fringed edges, this scarf is a perfect accessory for keeping warm while elevating your everyday style.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/37_1d0e601c-86c1-4e06-917e-2c46c0ff0173.webp?v=1796797078",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_1_5b4b0193-d4c6-4b54-b92c-e13ea11aceda.webp?v=1796211997",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Charcoal_2_8af76f76-df14-4d7a-a270-47aa0c7b716a.webp?v=1796211997"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Free Size"
+          ]
+        }
+      ],
+      "variants": {
+        "68307848102207": {
+          "id": "68307848102207",
+          "title": "Free Size",
+          "options": [
+            "Free Size"
+          ],
+          "sku": "M-14 MUFF CHARCOAL",
           "available": true,
           "price": 249000,
           "compare_at_price": 332000
@@ -62211,6 +62608,80 @@
       },
       "available": true
     },
+    "15572693614911": {
+      "id": "15572693614911",
+      "title": "Maroon Casual Style Printed Hoodie",
+      "handle": "fleece-jacket-with-hoodie-copy-copy",
+      "url": "https://www.oxford.com.pk/products/fleece-jacket-with-hoodie-copy-copy",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "<p><span>Stay warm and comfortable with this versatile fleece jacket featuring an integrated hoodie for added protection. Crafted from soft, breathable fleece material, it provides excellent insulation without excess bulk, making it ideal for layering or wearing standalone. The adjustable hood and practical design offer reliable warmth during cooler months. Perfect for casual outings, outdoor activities, or everyday wear, this jacket combines functionality with a modern silhouette that works with any wardrobe.</span></p>\n<p>Disclaimer: Actual product color may vary slightly from the image.</p>",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_1_6e5481d8-a474-4717-ab89-2efcfe5e2527.webp?v=1795516936",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Maroon_2_7ddd00dc-27e9-4f92-be6c-1b8d44c3ae7b.webp?v=1795516936",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/oce-14.webp?v=1795674714"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68212857962815": {
+          "id": "68212857962815",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "OCE 14 FJ HOOD Maroon-S",
+          "available": true,
+          "price": 221250,
+          "compare_at_price": 295000
+        },
+        "68212857995583": {
+          "id": "68212857995583",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OCE 14 FJ HOOD Maroon-M",
+          "available": false,
+          "price": 221250,
+          "compare_at_price": 295000
+        },
+        "68212858028351": {
+          "id": "68212858028351",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OCE 14 FJ HOOD Maroon-L",
+          "available": false,
+          "price": 221250,
+          "compare_at_price": 295000
+        },
+        "68212858061119": {
+          "id": "68212858061119",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "OCE 14 FJ HOOD Maroon-XL",
+          "available": false,
+          "price": 221250,
+          "compare_at_price": 295000
+        }
+      },
+      "available": true
+    },
     "10192986505535": {
       "id": "10192986505535",
       "title": "Maroon Fleece Jacket With Hoodie",
@@ -68754,7 +69225,7 @@
             "L"
           ],
           "sku": "OXV-3221 F/S ZIP-A Brown-L",
-          "available": false,
+          "available": true,
           "price": 1049625,
           "compare_at_price": 1399500
         }
@@ -68795,7 +69266,7 @@
             "M"
           ],
           "sku": "OXV-115 F/S ZIP-R Brown-M",
-          "available": false,
+          "available": true,
           "price": 768750,
           "compare_at_price": 1025000
         },
@@ -68806,7 +69277,7 @@
             "L"
           ],
           "sku": "OXV-115 F/S ZIP-R Brown-L",
-          "available": true,
+          "available": false,
           "price": 768750,
           "compare_at_price": 1025000
         },
@@ -72739,7 +73210,7 @@
             "L"
           ],
           "sku": "OXV-001 COAT-C Brown-L",
-          "available": false,
+          "available": true,
           "price": 671250,
           "compare_at_price": 895000
         }
@@ -73156,7 +73627,7 @@
             "L"
           ],
           "sku": "OXV-3526 F/S-A D Brown-L",
-          "available": true,
+          "available": false,
           "price": 855000,
           "compare_at_price": 1140000
         },
@@ -73170,6 +73641,58 @@
           "available": false,
           "price": 855000,
           "compare_at_price": 1140000
+        }
+      },
+      "available": false
+    },
+    "15612975022399": {
+      "id": "15612975022399",
+      "title": "Soft Acrylic Wool D Grey Zipper Jacket",
+      "handle": "soft-acrylic-wool-zipper-jacket",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-zipper-jacket",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "Soft Acrylic Wool Zipper Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey.webp?v=1796276384",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_1.webp?v=1796276384",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_2.webp?v=1796276384",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/DGrey_3.webp?v=1796276384"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "68318045143359": {
+          "id": "68318045143359",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-3804 F/S-A D Grey-M",
+          "available": false,
+          "price": 1087500,
+          "compare_at_price": 1450000
+        },
+        "68318045176127": {
+          "id": "68318045176127",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-3804 F/S-A D Grey-L",
+          "available": true,
+          "price": 1087500,
+          "compare_at_price": 1450000
         }
       },
       "available": true
@@ -73371,7 +73894,7 @@
             "M"
           ],
           "sku": "OXV-416 F/S ZIP-R Fawn-M",
-          "available": true,
+          "available": false,
           "price": 768750,
           "compare_at_price": 1025000
         },
@@ -73996,6 +74519,120 @@
           ],
           "sku": "OXV-410 F/S ZIP-R L Brown-L",
           "available": true,
+          "price": 768750,
+          "compare_at_price": 1025000
+        }
+      },
+      "available": true
+    },
+    "15612980691263": {
+      "id": "15612980691263",
+      "title": "Soft Acrylic Wool L Grey Zipper Jacket",
+      "handle": "soft-acrylic-wool-zipper-jacket-copy",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-zipper-jacket-copy",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "Soft Acrylic Wool Zipper Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/5_77b28ff0-03ec-46dd-8f8c-d6450081a720.jpg?v=1765000243",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LGrey_1.webp?v=1796276470",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LGrey_2.webp?v=1796276470",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LGrey_3.webp?v=1796276469"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "68318051860799": {
+          "id": "68318051860799",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-3804 F/S-A L Grey-M",
+          "available": true,
+          "price": 1087500,
+          "compare_at_price": 1450000
+        },
+        "68318051893567": {
+          "id": "68318051893567",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-3804 F/S-A L Grey-L",
+          "available": false,
+          "price": 1087500,
+          "compare_at_price": 1450000
+        }
+      },
+      "available": true
+    },
+    "15522303672639": {
+      "id": "15522303672639",
+      "title": "Soft Acrylic Wool L Olive Zipper",
+      "handle": "soft-acrylic-wool-zipper-copy-5",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-zipper-copy-5",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "Soft Acrylic Wool Zipper Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LOlive_1_a6a8ce87-413d-4e71-a81c-0abfb0ff46e2.webp?v=1794571768",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LOlive_2_2a4c7b85-7bad-448f-923e-34c5bc147fb6.webp?v=1794571767",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/LOlive_3_b6cd282a-09e7-4f22-9726-0ef449503f73.webp?v=1794571768",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fszip.webp?v=1793617909"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "68083311182143": {
+          "id": "68083311182143",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-115 F/S ZIP-R L Olive-M",
+          "available": true,
+          "price": 768750,
+          "compare_at_price": 1025000
+        },
+        "68083311214911": {
+          "id": "68083311214911",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-115 F/S ZIP-R L Olive-L",
+          "available": false,
+          "price": 768750,
+          "compare_at_price": 1025000
+        },
+        "68083311247679": {
+          "id": "68083311247679",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "OXV-115 F/S ZIP-R L Olive-XL",
+          "available": false,
           "price": 768750,
           "compare_at_price": 1025000
         }
@@ -76250,7 +76887,7 @@
             "L"
           ],
           "sku": "OXV-3501 S/L -A Peach-L",
-          "available": true,
+          "available": false,
           "price": 840000,
           "compare_at_price": 1120000
         },
@@ -76266,7 +76903,7 @@
           "compare_at_price": 1120000
         }
       },
-      "available": true
+      "available": false
     },
     "15454936826175": {
       "id": "15454936826175",
@@ -76660,7 +77297,7 @@
             "M"
           ],
           "sku": "OXV 105 S/L Black-M",
-          "available": true,
+          "available": false,
           "price": 675000,
           "compare_at_price": 900000
         },
@@ -76671,12 +77308,12 @@
             "L"
           ],
           "sku": "OXV 105 S/L Black-L",
-          "available": true,
+          "available": false,
           "price": 675000,
           "compare_at_price": 900000
         }
       },
-      "available": true
+      "available": false
     },
     "15459110125887": {
       "id": "15459110125887",
@@ -77107,6 +77744,69 @@
           "available": true,
           "price": 791250,
           "compare_at_price": 1055000
+        }
+      },
+      "available": true
+    },
+    "15483319484735": {
+      "id": "15483319484735",
+      "title": "Soft Acrylic Wool Zipper",
+      "handle": "soft-acrylic-wool-zipper-copy-1",
+      "url": "https://www.oxford.com.pk/products/soft-acrylic-wool-zipper-copy-1",
+      "vendor": "Oxford Store",
+      "type": "Casual",
+      "description": "Soft Acrylic Wool Zipper Sweater – A versatile layering essential with functional pockets and a smooth zip-up front. The premium acrylic-wool blend delivers warmth and comfort while the pocket design adds everyday practicality. Perfect as a mid-layer under jackets or worn standalone for effortless style and protection.<br><br>Disclaimer: Actual product color may vary slightly from the image.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_1_309ea7fd-0cf7-41a8-a69c-dfc3ca13d951.webp?v=1793621168",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_2_0a0b28a8-bdd0-48ac-a964-3b804b41feb5.webp?v=1793621168",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/Navy_3_caffca22-36d1-4c77-ad5f-19f81a95730b.webp?v=1793621168",
+        "https://cdn.shopify.com/s/files/1/0713/3698/4895/files/fszip.webp?v=1793617909"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "67924230734143": {
+          "id": "67924230734143",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "OXV-310 F/S ZIP-R Navy-M",
+          "available": false,
+          "price": 768750,
+          "compare_at_price": 1025000
+        },
+        "67924230766911": {
+          "id": "67924230766911",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "OXV-310 F/S ZIP-R Navy-L",
+          "available": false,
+          "price": 768750,
+          "compare_at_price": 1025000
+        },
+        "67924233158975": {
+          "id": "67924233158975",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "OXV-310 F/S ZIP-R Navy-XL",
+          "available": true,
+          "price": 768750,
+          "compare_at_price": 1025000
         }
       },
       "available": true
