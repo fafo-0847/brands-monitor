@@ -1,162 +1,695 @@
 {
-  "checked_at": "2026-12-27T22:54:14.574976+00:00",
+  "checked_at": "2026-12-28T12:27:34.768016+00:00",
   "baseline_created": false,
-  "product_count": 2262,
-  "change_count": 22,
+  "product_count": 2282,
+  "change_count": 92,
   "changes": [
     {
-      "product_id": "10327949115507",
-      "title": "Bata - Men",
-      "url": "https://www.bata.com.pk/products/889-9003?variant=66753684340851",
-      "kind": "Sold out",
-      "detail": "43/9 / Blue"
-    },
-    {
-      "product_id": "10354412224627",
-      "title": "Bubble Gummers - Toddler (2 Years - 5 Years)",
-      "url": "https://www.bata.com.pk/products/151-5610?variant=66883437658227",
-      "kind": "Sold out",
-      "detail": "24/7 / Pink"
-    },
-    {
-      "product_id": "10354414813299",
+      "product_id": "10325944107123",
       "title": "Bata - Women",
-      "url": "https://www.bata.com.pk/products/671-8440?variant=66883445227635",
-      "kind": "Sold out",
-      "detail": "40/7 / Silver"
+      "url": "https://www.bata.com.pk/products/551-8958?variant=66737771020403",
+      "kind": "Back in stock",
+      "detail": "36/3 / Pale-Yellow"
     },
     {
-      "product_id": "10354415009907",
-      "title": "Power - Men",
-      "url": "https://www.bata.com.pk/products/851-6503?variant=66883445751923",
+      "product_id": "10327949017203",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-6003?variant=66753683718259",
+      "kind": "Back in stock",
+      "detail": "42/8 / Black"
+    },
+    {
+      "product_id": "10327949017203",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-6003?variant=66753683751027",
+      "kind": "Back in stock",
+      "detail": "43/9 / Black"
+    },
+    {
+      "product_id": "10354412748915",
+      "title": "Power - Junior (10 Years - 14 Years)",
+      "url": "https://www.bata.com.pk/products/451-5038?variant=66883439263859",
+      "kind": "Back in stock",
+      "detail": "37/4 / Red"
+    },
+    {
+      "product_id": "10354412748915",
+      "title": "Power - Junior (10 Years - 14 Years)",
+      "url": "https://www.bata.com.pk/products/451-5038?variant=66883439296627",
       "kind": "Sold out",
-      "detail": "40/6 / Black"
+      "detail": "38/5 / Red"
+    },
+    {
+      "product_id": "10371416948851",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-3580?variant=66946143420531",
+      "kind": "Back in stock",
+      "detail": "40/6 / Camel"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40/6",
+            "41/7",
+            "42/8",
+            "43/9",
+            "44/10",
+            "45/11"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Brown"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "40/6",
+            "41/7",
+            "42/8",
+            "43/9",
+            "44/10",
+            "45/11"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710510707",
+      "kind": "Size/option updated",
+      "detail": "40/6 / Black title: 40/6 / Brown → 40/6 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710510707",
+      "kind": "Size/option updated",
+      "detail": "40/6 / Black options: ['40/6', 'Brown'] → ['40/6', 'Black']"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710543475",
+      "kind": "Size/option updated",
+      "detail": "41/7 / Black title: 41/7 / Brown → 41/7 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710543475",
+      "kind": "Size/option updated",
+      "detail": "41/7 / Black options: ['41/7', 'Brown'] → ['41/7', 'Black']"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710576243",
+      "kind": "Size/option updated",
+      "detail": "42/8 / Black title: 42/8 / Brown → 42/8 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710576243",
+      "kind": "Size/option updated",
+      "detail": "42/8 / Black options: ['42/8', 'Brown'] → ['42/8', 'Black']"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710609011",
+      "kind": "Size/option updated",
+      "detail": "43/9 / Black title: 43/9 / Brown → 43/9 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710609011",
+      "kind": "Size/option updated",
+      "detail": "43/9 / Black options: ['43/9', 'Brown'] → ['43/9', 'Black']"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710641779",
+      "kind": "Size/option updated",
+      "detail": "44/10 / Black title: 44/10 / Brown → 44/10 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710641779",
+      "kind": "Size/option updated",
+      "detail": "44/10 / Black options: ['44/10', 'Brown'] → ['44/10', 'Black']"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710674547",
+      "kind": "Size/option updated",
+      "detail": "45/11 / Black title: 45/11 / Brown → 45/11 / Black"
+    },
+    {
+      "product_id": "10373569118323",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-6508?variant=66956710674547",
+      "kind": "Size/option updated",
+      "detail": "45/11 / Black options: ['45/11', 'Brown'] → ['45/11', 'Black']"
+    },
+    {
+      "product_id": "10374806438003",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-2004?variant=66963322404979",
+      "kind": "Back in stock",
+      "detail": "45/11 / Grey"
+    },
+    {
+      "product_id": "10388966408307",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/551-7954?variant=67032913313907",
+      "kind": "Back in stock",
+      "detail": "39/6 / Pink"
     },
     {
       "product_id": "10388966703219",
       "title": "Weinbrenner - Men",
-      "url": "https://www.bata.com.pk/products/840-8017?variant=67032914034803",
+      "url": "https://www.bata.com.pk/products/840-8017?variant=67032914165875",
+      "kind": "Back in stock",
+      "detail": "45/11 / Beige"
+    },
+    {
+      "product_id": "10388967227507",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/890-6018?variant=67032915509363",
       "kind": "Sold out",
-      "detail": "41/7 / Beige"
+      "detail": "45/11 / Grey"
+    },
+    {
+      "product_id": "10396535980147",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-9029?variant=67074639364211",
+      "kind": "Back in stock",
+      "detail": "40/7 / Blue"
+    },
+    {
+      "product_id": "10396536045683",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-5029?variant=67074639626355",
+      "kind": "Back in stock",
+      "detail": "40/7 / Pink"
+    },
+    {
+      "product_id": "10401839415411",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-4028?variant=67092555071603",
+      "kind": "Back in stock",
+      "detail": "39/6 / Brown"
+    },
+    {
+      "product_id": "10403402874995",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/651-4948?variant=67101162471539",
+      "kind": "Back in stock",
+      "detail": "39/6 / Brown"
+    },
+    {
+      "product_id": "10426573258867",
+      "title": "Weinbrenner - Men",
+      "url": "https://www.bata.com.pk/products/854-4532",
+      "kind": "New product",
+      "detail": "Price: PKR 4,899.00; available sizes/options: 43/9 / Brown"
     },
     {
       "product_id": "10426573357171",
       "title": "Bata - Men",
       "url": "https://www.bata.com.pk/products/889-4005?variant=67180289949811",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "41/7 / Brown"
+    },
+    {
+      "product_id": "10457965166707",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/851-4046?variant=67322964836467",
+      "kind": "Back in stock",
+      "detail": "43/9 / Brown"
+    },
+    {
+      "product_id": "10476629065843",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/551-8934?variant=67416111349875",
+      "kind": "Back in stock",
+      "detail": "36/3 / Golden"
+    },
+    {
+      "product_id": "10493891444851",
+      "title": "Mocassino - Men",
+      "url": "https://www.bata.com.pk/products/851-4572?variant=67494817497203",
+      "kind": "Back in stock",
+      "detail": "43/9 / Brown"
+    },
+    {
+      "product_id": "4370789204083",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/854-6211?variant=31266025865331",
+      "kind": "Back in stock",
+      "detail": "43/9 / Black"
+    },
+    {
+      "product_id": "4370789204083",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/854-6211?variant=31266025898099",
+      "kind": "Back in stock",
+      "detail": "44/10 / Black"
+    },
+    {
+      "product_id": "4415232770163",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/571-5341",
+      "kind": "New product",
+      "detail": "Price: PKR 1,049.00; available sizes/options: 38/5 / Red, 40/7 / Red"
+    },
+    {
+      "product_id": "4480842825843",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/872-9122?variant=31621793513587",
+      "kind": "Back in stock",
+      "detail": "42/8 / Blue"
+    },
+    {
+      "product_id": "6535239041139",
+      "title": "Bata Premium Gel - Insole",
+      "url": "https://www.bata.com.pk/products/990-0062",
+      "kind": "New product",
+      "detail": "Price: PKR 1,049.00; available sizes/options: 10 / All-colors"
+    },
+    {
+      "product_id": "6539695390835",
+      "title": "Leena - Women",
+      "url": "https://www.bata.com.pk/products/571-6036?variant=39260751790195",
+      "kind": "Back in stock",
+      "detail": "39/6 / Black"
     },
     {
       "product_id": "6539695390835",
       "title": "Leena - Women",
       "url": "https://www.bata.com.pk/products/571-6036?variant=39544093638771",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "41/8 / Black"
     },
     {
-      "product_id": "7438325809267",
-      "title": "Peshawari - Men",
-      "url": "https://www.bata.com.pk/products/861-4576?variant=42848476692595",
+      "product_id": "6603855986803",
+      "title": "Sandak - Women",
+      "url": "https://www.bata.com.pk/products/672-5142?variant=39544093376627",
       "kind": "Sold out",
+      "detail": "41/8 / Red"
+    },
+    {
+      "product_id": "6762214916211",
+      "title": "B-first - Boys",
+      "url": "https://www.bata.com.pk/products/918-6118",
+      "kind": "New product",
+      "detail": "Price: PKR 49.00; available sizes/options: 10 / Black"
+    },
+    {
+      "product_id": "7103384354931",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/671-5171?variant=40724004405363",
+      "kind": "Sold out",
+      "detail": "39/6 / Maroon"
+    },
+    {
+      "product_id": "7157540847731",
+      "title": "Bata Care - Gel Foot \nCushions",
+      "url": "https://www.bata.com.pk/products/990-0066",
+      "kind": "New product",
+      "detail": "Price: PKR 89.00; available sizes/options: 10 / Neutral"
+    },
+    {
+      "product_id": "7310838628467",
+      "title": "B-first - Junior (10 Years - 14 Years)",
+      "url": "https://www.bata.com.pk/products/421-6183?variant=41080808570995",
+      "kind": "Back in stock",
+      "detail": "37/4 / Black"
+    },
+    {
+      "product_id": "7420161196147",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/871-4510?variant=42848479346803",
+      "kind": "Back in stock",
       "detail": "40/6 / Dark-Brown"
+    },
+    {
+      "product_id": "7527239778419",
+      "title": "Island - Women",
+      "url": "https://www.bata.com.pk/products/541-7416",
+      "kind": "New product",
+      "detail": "Price: PKR 1,399.00; available sizes/options: 40/7 / Grey"
+    },
+    {
+      "product_id": "7557081006195",
+      "title": "Peshawari - Men",
+      "url": "https://www.bata.com.pk/products/861-6530?variant=41730443903091",
+      "kind": "Back in stock",
+      "detail": "44/10 / Black"
     },
     {
       "product_id": "7561404940403",
       "title": "Bata - Women",
       "url": "https://www.bata.com.pk/products/571-5030?variant=41737738649715",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "40/7 / Maroon"
+    },
+    {
+      "product_id": "7565105037427",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/571-6516?variant=41747818348659",
+      "kind": "Back in stock",
+      "detail": "39/6 / Black"
+    },
+    {
+      "product_id": "7722033414259",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/851-9267?variant=42848432521331",
+      "kind": "Back in stock",
+      "detail": "40/6 / Dark-Blue"
+    },
+    {
+      "product_id": "7734338912371",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/851-7272?variant=42163072139379",
+      "kind": "Back in stock",
+      "detail": "41/7 / Camel"
+    },
+    {
+      "product_id": "7789432012915",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/671-9059",
+      "kind": "New product",
+      "detail": "Price: PKR 1,149.00; available sizes/options: 40/7 / Sky-Blue"
+    },
+    {
+      "product_id": "7798980739187",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/551-5031?variant=42415690678387",
+      "kind": "Back in stock",
+      "detail": "40/7 / Pink"
+    },
+    {
+      "product_id": "7798981263475",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/551-6137?variant=42415692611699",
+      "kind": "Sold out",
+      "detail": "37/4 / Black"
     },
     {
       "product_id": "7801244844147",
       "title": "Power - Men",
       "url": "https://www.bata.com.pk/products/851-2276?variant=42428657238131",
-      "kind": "Sold out",
+      "kind": "Back in stock",
       "detail": "45/11 / Grey"
+    },
+    {
+      "product_id": "7801245139059",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/851-9276?variant=42848421642355",
+      "kind": "Back in stock",
+      "detail": "40/6 / Dark-Blue"
+    },
+    {
+      "product_id": "7802666582131",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-5003?variant=42435355443315",
+      "kind": "Back in stock",
+      "detail": "39/6 / Multi"
+    },
+    {
+      "product_id": "7815044366451",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/551-3136?variant=43962865418355",
+      "kind": "Back in stock",
+      "detail": "36/3 / Camel"
+    },
+    {
+      "product_id": "7820360122483",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-9002?variant=42503084802163",
+      "kind": "Back in stock",
+      "detail": "41/7 / Blue"
+    },
+    {
+      "product_id": "7820360122483",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-9002?variant=42503084834931",
+      "kind": "Back in stock",
+      "detail": "42/8 / Blue"
+    },
+    {
+      "product_id": "7820360122483",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/889-9002?variant=42503084867699",
+      "kind": "Back in stock",
+      "detail": "43/9 / Blue"
+    },
+    {
+      "product_id": "7832682758259",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/851-4098",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: 43/9 / Dark-Brown"
+    },
+    {
+      "product_id": "7836507635827",
+      "title": "Power - Women",
+      "url": "https://www.bata.com.pk/products/551-2678?variant=42566256164979",
+      "kind": "Back in stock",
+      "detail": "37/4 / Black"
+    },
+    {
+      "product_id": "7885794836595",
+      "title": "Bubble Gummers - Boys (5 Years - 10 Years)",
+      "url": "https://www.bata.com.pk/products/361-6036?variant=42798745026675",
+      "kind": "Back in stock",
+      "detail": "34/1 / Black"
+    },
+    {
+      "product_id": "7892850770035",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/571-8013?variant=42822867058803",
+      "kind": "Back in stock",
+      "detail": "38/5 / Beige"
+    },
+    {
+      "product_id": "7915114692723",
+      "title": "Northstar - Men",
+      "url": "https://www.bata.com.pk/products/820-6145",
+      "kind": "New product",
+      "detail": "Price: PKR 5,599.00; available sizes/options: 42/8 / Grey"
     },
     {
       "product_id": "7916489736307",
       "title": "Bata - Women",
       "url": "https://www.bata.com.pk/products/561-4222",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 949.00; available sizes/options: 38/5 / Maroon"
     },
     {
-      "product_id": "8075572084851",
-      "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
-      "url": "https://www.bata.com.pk/products/351-5548?variant=43750488604787",
+      "product_id": "7968601604211",
+      "title": "Floatz - Women",
+      "url": "https://www.bata.com.pk/products/677-5064?variant=43014246039667",
       "kind": "Sold out",
-      "detail": "34/1 / Pink"
+      "detail": "38/5 / Pink"
     },
     {
-      "product_id": "8075572412531",
-      "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
-      "url": "https://www.bata.com.pk/products/351-9548?variant=43750490243187",
+      "product_id": "8030991188083",
+      "title": "B-first - Kids (5 Years - 10 Years)",
+      "url": "https://www.bata.com.pk/products/351-1091?variant=43177055649907",
       "kind": "Sold out",
-      "detail": "31/12 / Sky-Blue"
+      "detail": "28/10 / White"
+    },
+    {
+      "product_id": "8072653766771",
+      "title": "Northstar - Men",
+      "url": "https://www.bata.com.pk/products/851-1182",
+      "kind": "New product",
+      "detail": "Price: PKR 2,749.00; available sizes/options: 43/9 / White"
+    },
+    {
+      "product_id": "8072653799539",
+      "title": "Northstar - Men",
+      "url": "https://www.bata.com.pk/products/851-6182",
+      "kind": "New product",
+      "detail": "Price: PKR 2,749.00; available sizes/options: 43/9 / Black"
+    },
+    {
+      "product_id": "8082102812787",
+      "title": "Northstar - Women",
+      "url": "https://www.bata.com.pk/products/677-7514?variant=43980467535987",
+      "kind": "Sold out",
+      "detail": "38/5 / Sea-Green"
+    },
+    {
+      "product_id": "8086682894451",
+      "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
+      "url": "https://www.bata.com.pk/products/351-8051?variant=43781500862579",
+      "kind": "Sold out",
+      "detail": "31/12 / Cream"
+    },
+    {
+      "product_id": "8089224970355",
+      "title": "Power - Women",
+      "url": "https://www.bata.com.pk/products/551-1097",
+      "kind": "New product",
+      "detail": "Price: PKR 2,249.00; available sizes/options: 39/6 / White"
+    },
+    {
+      "product_id": "8101898453107",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/851-2614?variant=43957007089779",
+      "kind": "Back in stock",
+      "detail": "41/7 / Grey"
+    },
+    {
+      "product_id": "8102508953715",
+      "title": "Bata Comfit - Women",
+      "url": "https://www.bata.com.pk/products/603-4546?variant=43958963601523",
+      "kind": "Back in stock",
+      "detail": "39/6 / Brown"
+    },
+    {
+      "product_id": "8108286902387",
+      "title": "Weinbrenner - Men",
+      "url": "https://www.bata.com.pk/products/851-2194?variant=43977371746419",
+      "kind": "Back in stock",
+      "detail": "40/6 / Grey"
     },
     {
       "product_id": "8115042746483",
       "title": "Bata - Women",
       "url": "https://www.bata.com.pk/products/589-5004",
-      "kind": "Product removed",
-      "detail": "No longer listed in the collection"
+      "kind": "New product",
+      "detail": "Price: PKR 1,649.00; available sizes/options: 40/7 / Pink"
     },
     {
-      "product_id": "8117497233523",
-      "title": "Bubble Gummers - Girls (5 Years - 10 Years)",
-      "url": "https://www.bata.com.pk/products/351-2014?variant=44040618901619",
-      "kind": "Sold out",
-      "detail": "35/2 / Grey"
-    },
-    {
-      "product_id": "8142615150707",
-      "title": "Bubble Gummers - Boys (5 Years - 10 Years)",
-      "url": "https://www.bata.com.pk/products/351-6582?variant=44125705175155",
-      "kind": "Sold out",
-      "detail": "28/10 / Black"
-    },
-    {
-      "product_id": "8166645039219",
+      "product_id": "8115042779251",
       "title": "Bata - Women",
-      "url": "https://www.bata.com.pk/products/671-9064?variant=44216355422323",
-      "kind": "Sold out",
-      "detail": "41/8 / Grey"
+      "url": "https://www.bata.com.pk/products/589-9004?variant=44024010047603",
+      "kind": "Back in stock",
+      "detail": "38/5 / Blue"
     },
     {
-      "product_id": "8214580068467",
+      "product_id": "8115042779251",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-9004?variant=44024010145907",
+      "kind": "Back in stock",
+      "detail": "41/8 / Blue"
+    },
+    {
+      "product_id": "8116491321459",
       "title": "Power - Men",
-      "url": "https://www.bata.com.pk/products/867-7502?variant=44443396145267",
-      "kind": "Sold out",
-      "detail": "42/8 / Olive"
+      "url": "https://www.bata.com.pk/products/851-6092",
+      "kind": "New product",
+      "detail": "Price: PKR 2,749.00; available sizes/options: 42/8 / Black"
     },
     {
-      "product_id": "8357202329715",
+      "product_id": "8130214166643",
+      "title": "Bata - Women",
+      "url": "https://www.bata.com.pk/products/589-6005",
+      "kind": "New product",
+      "detail": "Price: PKR 1,399.00; available sizes/options: 39/6 / Black"
+    },
+    {
+      "product_id": "8132963500147",
+      "title": "Power - Women",
+      "url": "https://www.bata.com.pk/products/528-9178",
+      "kind": "New product",
+      "detail": "Price: PKR 4,999.00; available sizes/options: 37/4 / Purple"
+    },
+    {
+      "product_id": "8132963598451",
       "title": "Power - Men",
-      "url": "https://www.bata.com.pk/products/890-6013?variant=45344941113459",
-      "kind": "Sold out",
-      "detail": "41/7 / Black"
+      "url": "https://www.bata.com.pk/products/828-7178",
+      "kind": "New product",
+      "detail": "Price: PKR 5,499.00; available sizes/options: 43/9 / Olive"
     },
     {
-      "product_id": "8408591695987",
+      "product_id": "8142550335603",
+      "title": "Bata - Men",
+      "url": "https://www.bata.com.pk/products/854-4504?variant=44125540581491",
+      "kind": "Back in stock",
+      "detail": "41/7 / Brown"
+    },
+    {
+      "product_id": "8169763242099",
+      "title": "Bata Comfit - Women",
+      "url": "https://www.bata.com.pk/products/771-1463?variant=44225226080371",
+      "kind": "Back in stock",
+      "detail": "41/8 / Beige"
+    },
+    {
+      "product_id": "8170114547827",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/828-9857?variant=44226829353075",
+      "kind": "Back in stock",
+      "detail": "45/11 / Blue"
+    },
+    {
+      "product_id": "8200350662771",
+      "title": "Bata Comfit - Women",
+      "url": "https://www.bata.com.pk/products/661-2469",
+      "kind": "New product",
+      "detail": "Price: PKR 1,999.00; available sizes/options: 40/7 / Silver"
+    },
+    {
+      "product_id": "8227044196467",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/828-9198?variant=44509306716275",
+      "kind": "Sold out",
+      "detail": "42/8 / Blue"
+    },
+    {
+      "product_id": "8357201805427",
       "title": "Power - Women",
-      "url": "https://www.bata.com.pk/products/551-5004?variant=45520609935475",
-      "kind": "Sold out",
-      "detail": "39/6 / Pink"
+      "url": "https://www.bata.com.pk/products/590-8002?variant=45344938098803",
+      "kind": "Back in stock",
+      "detail": "39/6 / Beige"
     },
     {
-      "product_id": "8408591728755",
-      "title": "Power - Women",
-      "url": "https://www.bata.com.pk/products/551-6005?variant=45520610099315",
-      "kind": "Sold out",
-      "detail": "38/5 / Black"
+      "product_id": "8357202395251",
+      "title": "Power - Men",
+      "url": "https://www.bata.com.pk/products/890-9013?variant=45344941441139",
+      "kind": "Back in stock",
+      "detail": "44/10 / Blue"
     },
     {
-      "product_id": "8408591859827",
-      "title": "Northstar - Men",
-      "url": "https://www.bata.com.pk/products/851-6010?variant=45520610820211",
-      "kind": "Sold out",
-      "detail": "40/6 / Black"
+      "product_id": "8369558683763",
+      "title": "Water Bottle",
+      "url": "https://www.bata.com.pk/products/988-0035",
+      "kind": "New product",
+      "detail": "Price: PKR 2,799.00; available sizes/options: 10 / Grey"
     }
   ]
 }
