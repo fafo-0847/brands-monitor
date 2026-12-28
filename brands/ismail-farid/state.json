@@ -3,7 +3,7 @@
   "source": "https://www.ismailfarid.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-28T00:29:26.816749+00:00",
+  "checked_at": "2026-12-28T13:59:46.352824+00:00",
   "products": {
     "7423634800831": {
       "id": "7423634800831",
@@ -153799,6 +153799,40 @@
         }
       },
       "available": false
+    },
+    "15636700659903": {
+      "id": "15636700659903",
+      "title": "test product",
+      "handle": "test-product",
+      "url": "https://www.ismailfarid.com/products/test-product",
+      "vendor": "Ismail Farid",
+      "type": "",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": {
+        "69057646330047": {
+          "id": "69057646330047",
+          "title": "Default Title",
+          "options": [
+            "Default Title"
+          ],
+          "sku": null,
+          "available": true,
+          "price": 35000,
+          "compare_at_price": null
+        }
+      },
+      "available": true
     },
     "8226500247743": {
       "id": "8226500247743",
