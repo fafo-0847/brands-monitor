@@ -3,7 +3,7 @@
   "source": "https://charcoal.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-29T02:34:21.693283+00:00",
+  "checked_at": "2026-12-29T11:13:54.189418+00:00",
   "products": {
     "8662943465698": {
       "id": "8662943465698",
@@ -14487,12 +14487,12 @@
             "Default Title"
           ],
           "sku": "25CAP04-999-010",
-          "available": false,
+          "available": true,
           "price": 134750,
           "compare_at_price": 269500
         }
       },
-      "available": false
+      "available": true
     },
     "8991675318498": {
       "id": "8991675318498",
@@ -14526,12 +14526,12 @@
             "Default Title"
           ],
           "sku": "25CAP04-999-011",
-          "available": false,
+          "available": true,
           "price": 134750,
           "compare_at_price": 269500
         }
       },
-      "available": false
+      "available": true
     },
     "8991675449570": {
       "id": "8991675449570",
@@ -116139,7 +116139,7 @@
             "32"
           ],
           "sku": "24CP038-M32-GRY",
-          "available": true,
+          "available": false,
           "price": 267800,
           "compare_at_price": 669500
         },
@@ -116177,7 +116177,7 @@
           "compare_at_price": 669500
         }
       },
-      "available": true
+      "available": false
     },
     "8851235635426": {
       "id": "8851235635426",
@@ -127535,7 +127535,7 @@
             "Medium"
           ],
           "sku": "24CS124-0MD-BLK",
-          "available": true,
+          "available": false,
           "price": 187800,
           "compare_at_price": 469500
         },
@@ -219170,6 +219170,116 @@
       },
       "available": true
     },
+    "15711127404770": {
+      "id": "15711127404770",
+      "title": "CLASSIC KNITTED TURTLENECK SWEATER BLACK",
+      "handle": "classic-knitted-turtleneck-sweater-black-1",
+      "url": "https://charcoal.com.pk/products/classic-knitted-turtleneck-sweater-black-1",
+      "vendor": "Men (Pre Fall - 2026)",
+      "type": "sweaters",
+      "description": "<p><strong>Fit Type </strong>: Smart &nbsp;Fit<br><strong>Design Details</strong> :<br><strong>-</strong> Long Sleeves Turtleneck sweater<br><strong>-</strong> Rib knit cuffs<br><strong>-</strong> Rib knit hem<br><strong>-</strong> Vertical knitted tecture<br><strong>Fabric </strong>: 35% Viscose , 16% Polyamide , 25% Acrylic , 29% Polyester<br><strong>Hand Feel</strong> : Soft&nbsp;<br><strong>Size </strong>: Model wearing Medium size<br><strong>Occasion </strong>: Winter&nbsp;<br><span><strong>Description</strong> :<br>A refined Black turtleneck in a smart fit, featuring a vertical knit texture and long sleeves for a clean, versatile look. Ribbed cuffs and hem provide a neat finish, while the soft feel makes it a comfortable choice for winter. Made from a blend of viscose, polyamide, acrylic and polyester; model wears size Medium.</span><br></p>",
+      "tags": [
+        "ALL CASUAL",
+        "ALL OUTERWEAR",
+        "ALLOUTERWEAR",
+        "Acrylic",
+        "NEW",
+        "New Arrival",
+        "POLYESTER",
+        "PRE FALL 2026",
+        "Polymide",
+        "SWEATER",
+        "VISCOSE"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC005500.webp?v=1798541696",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC00550_8c9dc645-19fe-4d87-87ac-541c6d1a8a1e.webp?v=1798541696",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC005566.webp?v=1798541696"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "XL",
+            "XXL"
+          ]
+        },
+        {
+          "name": "Color",
+          "position": 2,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "variants": {
+        "68935869071586": {
+          "id": "68935869071586",
+          "title": "Small / Black",
+          "options": [
+            "Small",
+            "Black"
+          ],
+          "sku": "26SWT20-0SM-BLK",
+          "available": true,
+          "price": 644625,
+          "compare_at_price": 859500
+        },
+        "68935869104354": {
+          "id": "68935869104354",
+          "title": "Medium / Black",
+          "options": [
+            "Medium",
+            "Black"
+          ],
+          "sku": "26SWT20-0MD-BLK",
+          "available": true,
+          "price": 644625,
+          "compare_at_price": 859500
+        },
+        "68935869137122": {
+          "id": "68935869137122",
+          "title": "Large / Black",
+          "options": [
+            "Large",
+            "Black"
+          ],
+          "sku": "26SWT20-0LR-BLK",
+          "available": true,
+          "price": 644625,
+          "compare_at_price": 859500
+        },
+        "68935869169890": {
+          "id": "68935869169890",
+          "title": "XL / Black",
+          "options": [
+            "XL",
+            "Black"
+          ],
+          "sku": "26SWT20-0XL-BLK",
+          "available": false,
+          "price": 644625,
+          "compare_at_price": 859500
+        },
+        "68935869202658": {
+          "id": "68935869202658",
+          "title": "XXL / Black",
+          "options": [
+            "XXL",
+            "Black"
+          ],
+          "sku": "26SWT20-XXL-BLK",
+          "available": false,
+          "price": 644625,
+          "compare_at_price": 859500
+        }
+      },
+      "available": true
+    },
     "15668069007586": {
       "id": "15668069007586",
       "title": "CLASSIC KNITTED TURTLENECK SWEATER NAVY",
@@ -236099,7 +236209,7 @@
             "Medium"
           ],
           "sku": "24JKT07-0MD-BLK",
-          "available": false,
+          "available": true,
           "price": 419825,
           "compare_at_price": 1199500
         },
@@ -236137,7 +236247,7 @@
           "compare_at_price": 1199500
         }
       },
-      "available": false
+      "available": true
     },
     "8767853035746": {
       "id": "8767853035746",
@@ -236753,7 +236863,7 @@
             "Black"
           ],
           "sku": "25CP032-M36-BLK",
-          "available": true,
+          "available": false,
           "price": 324750,
           "compare_at_price": 649500
         },
@@ -238796,7 +238906,7 @@
             "38"
           ],
           "sku": "24CP049-M38-KHK",
-          "available": false,
+          "available": true,
           "price": 299800,
           "compare_at_price": 749500
         }
@@ -304742,7 +304852,7 @@
             "light grey"
           ],
           "sku": "26DP007-M30-LGR",
-          "available": true,
+          "available": false,
           "price": 759600,
           "compare_at_price": 949500
         },
@@ -305864,7 +305974,7 @@
             "36"
           ],
           "sku": "24DP017-M36-DOL",
-          "available": true,
+          "available": false,
           "price": 319800,
           "compare_at_price": 799500
         },
@@ -305946,7 +306056,7 @@
             "Charcoal Grey"
           ],
           "sku": "26DP009-M30-CHG",
-          "available": true,
+          "available": false,
           "price": 959600,
           "compare_at_price": 1199500
         },
@@ -310186,7 +310296,7 @@
             "36"
           ],
           "sku": "24DP009-M36-CHG",
-          "available": true,
+          "available": false,
           "price": 307800,
           "compare_at_price": 769500
         },
@@ -323553,7 +323663,7 @@
             "MAUVE"
           ],
           "sku": "26DS031-165-MVE",
-          "available": true,
+          "available": false,
           "price": 519600,
           "compare_at_price": 649500
         },
@@ -324548,7 +324658,7 @@
             "OFF White"
           ],
           "sku": "26DS031-165-OWT",
-          "available": true,
+          "available": false,
           "price": 519600,
           "compare_at_price": 649500
         },
@@ -377545,7 +377655,7 @@
             "Black"
           ],
           "sku": "26PF016-0XL-BLK",
-          "available": true,
+          "available": false,
           "price": 674625,
           "compare_at_price": 899500
         },
@@ -427675,7 +427785,7 @@
             "BLUE RINSE"
           ],
           "sku": "26JEN01-M30-BUI",
-          "available": true,
+          "available": false,
           "price": 274750,
           "compare_at_price": 549500
         },
@@ -427728,7 +427838,7 @@
           "compare_at_price": 549500
         }
       },
-      "available": true
+      "available": false
     },
     "8742646350050": {
       "id": "8742646350050",
@@ -432199,12 +432309,12 @@
             "XXL"
           ],
           "sku": "24HD001-XXL-NVY",
-          "available": true,
+          "available": false,
           "price": 238000,
           "compare_at_price": 595000
         }
       },
-      "available": true
+      "available": false
     },
     "8766416814306": {
       "id": "8766416814306",
@@ -502095,6 +502205,49 @@
       },
       "available": false
     },
+    "15711042568418": {
+      "id": "15711042568418",
+      "title": "MEN SELF DESIGN KNITTED SCARF CHARCOAL GREY",
+      "handle": "men-self-design-knitted-scarf-charcoal-grey",
+      "url": "https://charcoal.com.pk/products/men-self-design-knitted-scarf-charcoal-grey",
+      "vendor": "Charcoal Clothing",
+      "type": "accessories",
+      "description": "<p><strong>Design detail</strong>:<br><span>Knit from Nylon Acrylic Blended yarns, which are specially treated for easy care while maintaining durability and softness</span><br><strong>fabric</strong> : <span>Nylon Acrylic Blended</span><br><strong>size:</strong>*<span>*Dimension: Length:68 Inches&nbsp; &nbsp; &nbsp; Width: 10 Inches <br></span><strong>Description :</strong>This self-border knitted scarf is crafted from a nylon-acrylic blend, specially treated for easy care while maintaining its durability and softness. It measures 68 inches in length and 10 inches in width.<br></p>",
+      "tags": [
+        "Accessories",
+        "NEW",
+        "Nylon Acrylic",
+        "SCARF"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01564_b4ebe94d-1b9a-4261-9624-a91129744d5e.webp?v=1798539533",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01566_7b780cd6-3ae6-4c24-adb7-5fb87ac33f0d.webp?v=1798539533",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01568_d04ee911-3f66-4e46-89c4-3d89acaeeeb7.webp?v=1798539533"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Charcoal Grey"
+          ]
+        }
+      ],
+      "variants": {
+        "68935617413346": {
+          "id": "68935617413346",
+          "title": "Charcoal Grey",
+          "options": [
+            "Charcoal Grey"
+          ],
+          "sku": "26SCF04-999-CHG",
+          "available": true,
+          "price": 295600,
+          "compare_at_price": 369500
+        }
+      },
+      "available": true
+    },
     "15689027649762": {
       "id": "15689027649762",
       "title": "MEN SELF KNITTED SCARF BLACK",
@@ -502137,6 +502290,92 @@
         }
       },
       "available": false
+    },
+    "15711057805538": {
+      "id": "15711057805538",
+      "title": "MEN SELF KNITTED SCARF LIGHT GREY",
+      "handle": "men-self-knitted-scarf-light-grey",
+      "url": "https://charcoal.com.pk/products/men-self-knitted-scarf-light-grey",
+      "vendor": "Charcoal Clothing",
+      "type": "accessories",
+      "description": "<p><strong>Design detail</strong>:<br><span>Knit from Nylon Acrylic Blended yarns, which are specially treated for easy care while maintaining durability and softness</span><br><strong>fabric</strong> : <span>Nylon Acrylic Blended</span><br><strong>size:</strong>*<span>*Dimension: Length:68 Inches&nbsp; &nbsp; &nbsp; Width: 10 Inches <br></span><strong>Description :</strong>This self-border knitted scarf is crafted from a nylon-acrylic blend, specially treated for easy care while maintaining its durability and softness. It measures 68 inches in length and 10 inches in width.<br></p>",
+      "tags": [
+        "Accessories",
+        "NEW",
+        "Nylon Acrylic",
+        "SCARF"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01545.webp?v=1798539804",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01546.webp?v=1798539804",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01548_3c683fe4-4a51-4a06-a53e-b7c1c5471965.webp?v=1798539804"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "light grey"
+          ]
+        }
+      ],
+      "variants": {
+        "68935645593826": {
+          "id": "68935645593826",
+          "title": "light grey",
+          "options": [
+            "light grey"
+          ],
+          "sku": "26SCF05-999-LGR",
+          "available": true,
+          "price": 295600,
+          "compare_at_price": 369500
+        }
+      },
+      "available": true
+    },
+    "15711063671010": {
+      "id": "15711063671010",
+      "title": "MEN SELF KNITTED SCARF MAROON",
+      "handle": "men-self-knitted-scarf-maroon",
+      "url": "https://charcoal.com.pk/products/men-self-knitted-scarf-maroon",
+      "vendor": "Charcoal Clothing",
+      "type": "accessories",
+      "description": "<p><strong>Design detail</strong>:<br><span>Knit from Nylon Acrylic Blended yarns, which are specially treated for easy care while maintaining durability and softness</span><br><strong>fabric</strong> : <span>Nylon Acrylic Blended</span><br><strong>size:</strong>*<span>*Dimension: Length:68 Inches&nbsp; &nbsp; &nbsp; Width: 10 Inches <br></span><strong>Description :</strong>This self-border knitted scarf is crafted from a nylon-acrylic blend, specially treated for easy care while maintaining its durability and softness. It measures 68 inches in length and 10 inches in width.<br></p>",
+      "tags": [
+        "Accessories",
+        "NEW",
+        "Nylon Acrylic",
+        "SCARF"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01571_afea7c6b-c408-42ae-96fa-37bdbea14259.webp?v=1798539957",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01575_2c58784a-ac1a-4b4c-be88-d900a8cefac3.webp?v=1798539957",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC01578_6b56f46b-f581-44db-861a-d713b4c65bea.webp?v=1798539957"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "MAROON"
+          ]
+        }
+      ],
+      "variants": {
+        "68935678034146": {
+          "id": "68935678034146",
+          "title": "MAROON",
+          "options": [
+            "MAROON"
+          ],
+          "sku": "26SCF05-999-MRN",
+          "available": true,
+          "price": 295600,
+          "compare_at_price": 369500
+        }
+      },
+      "available": true
     },
     "15689031418082": {
       "id": "15689031418082",
@@ -502476,8 +502715,8 @@
           ],
           "sku": "26SCF01-999-008",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -502691,8 +502930,8 @@
           ],
           "sku": "26SCF01-999-013",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -503035,8 +503274,8 @@
           ],
           "sku": "26SCF01-999-021",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -503078,8 +503317,8 @@
           ],
           "sku": "26SCF01-999-022",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -503121,8 +503360,8 @@
           ],
           "sku": "26SCF01-999-023",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -503464,12 +503703,12 @@
             "Default Title"
           ],
           "sku": "26SCF01-999-031",
-          "available": false,
+          "available": true,
           "price": 199600,
           "compare_at_price": 249500
         }
       },
-      "available": false
+      "available": true
     },
     "15648600457442": {
       "id": "15648600457442",
@@ -503981,8 +504220,8 @@
           ],
           "sku": "26SCF01-999-043",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -504067,8 +504306,8 @@
           ],
           "sku": "26SCF01-999-045",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -504325,8 +504564,8 @@
           ],
           "sku": "26SCF01-999-051",
           "available": true,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": true
@@ -504410,12 +504649,12 @@
             "Default Title"
           ],
           "sku": "26SCF01-999-053",
-          "available": true,
+          "available": false,
           "price": 199600,
           "compare_at_price": 249500
         }
       },
-      "available": true
+      "available": false
     },
     "15648901038306": {
       "id": "15648901038306",
@@ -504583,8 +504822,8 @@
           ],
           "sku": "26SCF01-999-057",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -504883,12 +505122,12 @@
             "Default Title"
           ],
           "sku": "26SCF01-999-064",
-          "available": false,
+          "available": true,
           "price": 199600,
           "compare_at_price": 249500
         }
       },
-      "available": false
+      "available": true
     },
     "15649003372770": {
       "id": "15649003372770",
@@ -505271,8 +505510,8 @@
           ],
           "sku": "26SCF01-999-073",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -505357,8 +505596,8 @@
           ],
           "sku": "26SCF01-999-075",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -505400,8 +505639,8 @@
           ],
           "sku": "26SCF01-999-076",
           "available": false,
-          "price": 249500,
-          "compare_at_price": null
+          "price": 199600,
+          "compare_at_price": 249500
         }
       },
       "available": false
@@ -535379,7 +535618,7 @@
             "36"
           ],
           "sku": "25CP038-M36-DGR",
-          "available": true,
+          "available": false,
           "price": 314750,
           "compare_at_price": 629500
         },
@@ -578867,7 +579106,7 @@
             "Beige"
           ],
           "sku": "25HD001-0XL-SKN",
-          "available": true,
+          "available": false,
           "price": 324750,
           "compare_at_price": 649500
         },
@@ -598619,7 +598858,7 @@
             "XL"
           ],
           "sku": "25JKT03-0XL-CFE",
-          "available": false,
+          "available": true,
           "price": 949750,
           "compare_at_price": 1899500
         },
@@ -598635,7 +598874,7 @@
           "compare_at_price": 1899500
         }
       },
-      "available": false
+      "available": true
     },
     "8869417222370": {
       "id": "8869417222370",
@@ -612465,7 +612704,7 @@
             "Blue"
           ],
           "sku": "25JKT30-0SM-BLU",
-          "available": false,
+          "available": true,
           "price": 749750,
           "compare_at_price": 1499500
         },
@@ -612518,7 +612757,7 @@
           "compare_at_price": 1499500
         }
       },
-      "available": false
+      "available": true
     },
     "9049843826914": {
       "id": "9049843826914",
@@ -612801,7 +613040,7 @@
             "Navy"
           ],
           "sku": "26JKT32-0LR-NVY",
-          "available": true,
+          "available": false,
           "price": 1124625,
           "compare_at_price": 1499500
         },
@@ -617030,12 +617269,12 @@
             "Default Title"
           ],
           "sku": "26SOC02-999-BLK",
-          "available": true,
+          "available": false,
           "price": 76480,
           "compare_at_price": 95600
         }
       },
-      "available": true
+      "available": false
     },
     "9081964265698": {
       "id": "9081964265698",
@@ -617235,12 +617474,12 @@
             "Default Title"
           ],
           "sku": "26SOC02-999-GRY",
-          "available": true,
+          "available": false,
           "price": 76480,
           "compare_at_price": 95600
         }
       },
-      "available": true
+      "available": false
     },
     "9081964200162": {
       "id": "9081964200162",
@@ -638920,12 +639159,12 @@
             "Green"
           ],
           "sku": "26CAP05-999-GRN",
-          "available": true,
+          "available": false,
           "price": 231600,
           "compare_at_price": 289500
         }
       },
-      "available": true
+      "available": false
     },
     "15689100361954": {
       "id": "15689100361954",
@@ -639877,6 +640116,384 @@
         }
       },
       "available": false
+    },
+    "15708179071202": {
+      "id": "15708179071202",
+      "title": "SELF TEXTURED GOLF CAP BEIGE",
+      "handle": "herringbone-golf-cap-beige",
+      "url": "https://charcoal.com.pk/products/herringbone-golf-cap-beige",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Add a touch of timeless elegance to your wardrobe with this Classic &nbsp;Flat Cap. Designed with a sophisticated textured woven fabric, it features a traditional rounded crown, stylish curved brim, and adjustable side buckle detail for a refined finish. Its warm beige tone offers versatile styling, making it an ideal accessory for casual outings, weekend wear, and smart-casual occasions. A perfect blend of classic charm and everyday style.<br><strong>Description&nbsp;<br></strong>A refined herringbone golf cap featuring textured woven fabric, a traditional rounded crown and a curved brim for a timeless look<br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02565.webp?v=1798460646",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02566.webp?v=1798460646",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02567.webp?v=1798460646"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Beige"
+          ]
+        }
+      ],
+      "variants": {
+        "68920715608290": {
+          "id": "68920715608290",
+          "title": "Beige",
+          "options": [
+            "Beige"
+          ],
+          "sku": "26CAP07-999-BGE",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708258992354": {
+      "id": "15708258992354",
+      "title": "SELF TEXTURED GOLF CAP BEIGE",
+      "handle": "self-textured-golf-cap-beige",
+      "url": "https://charcoal.com.pk/products/self-textured-golf-cap-beige",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Refresh your everyday wardrobe with this Classic Textured Flat Cap, designed for timeless style and effortless comfort. Featuring a lightweight woven fabric with a natural look texture, it offers a refined appearance with a relaxed, modern feel. The traditional rounded crown and curved brim create a stylish silhouette, while the versatile colour options make it easy to pair with casual and smart-casual outfits. A perfect accessory for adding classic sophistication to any look.<br><strong>Description&nbsp;</strong><br>Made from lightweight woven fabric with a subtle herringbone texture, this khaki golf cap brings a refined touch to everyday wear.<strong><span> </span></strong><br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02581_cec48fb8-4adc-496f-81d1-d5de64a19aac.webp?v=1798463286",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02583_18a4c4e3-de65-4c38-97eb-a7f48f2dfa11.webp?v=1798463286",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02588_9aae1b13-423e-411e-82cb-0d900b125171.webp?v=1798463286"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Beige"
+          ]
+        }
+      ],
+      "variants": {
+        "68921001967842": {
+          "id": "68921001967842",
+          "title": "Beige",
+          "options": [
+            "Beige"
+          ],
+          "sku": "26CAP08-999-BGE",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708176711906": {
+      "id": "15708176711906",
+      "title": "SELF TEXTURED GOLF CAP BLACK",
+      "handle": "herringbone-golf-cap-black",
+      "url": "https://charcoal.com.pk/products/herringbone-golf-cap-black",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Add a touch of timeless elegance to your wardrobe with this Classic &nbsp;Flat Cap. Designed with a sophisticated textured woven fabric, it features a traditional rounded crown, stylish curved brim, and adjustable side buckle detail for a refined finish. Its warm beige tone offers versatile styling, making it an ideal accessory for casual outings, weekend wear, and smart-casual occasions. A perfect blend of classic charm and everyday style.<br><strong>Description&nbsp;<br></strong>A refined herringbone golf cap featuring textured woven fabric, a traditional rounded crown and a curved brim for a timeless look<br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02624_bf74f9d5-5d6e-4b2e-9394-cc5b61634b08.webp?v=1798460546",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02627.webp?v=1798460546",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02631.webp?v=1798460546"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "variants": {
+        "68920704663778": {
+          "id": "68920704663778",
+          "title": "Black",
+          "options": [
+            "Black"
+          ],
+          "sku": "26CAP07-999-BLK",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708231893218": {
+      "id": "15708231893218",
+      "title": "SELF TEXTURED GOLF CAP BLACK",
+      "handle": "self-textured-golf-cap-black",
+      "url": "https://charcoal.com.pk/products/self-textured-golf-cap-black",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Refresh your everyday wardrobe with this Classic Textured Flat Cap, designed for timeless style and effortless comfort. Featuring a lightweight woven fabric with a natural look texture, it offers a refined appearance with a relaxed, modern feel. The traditional rounded crown and curved brim create a stylish silhouette, while the versatile colour options make it easy to pair with casual and smart-casual outfits. A perfect accessory for adding classic sophistication to any look.<br><strong>Description&nbsp;</strong><br>Made from lightweight woven fabric with a subtle herringbone texture, this khaki golf cap brings a refined touch to everyday wear.<strong><span> </span></strong><br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02593.webp?v=1798462602",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02594_0ffc62f9-7f89-40f7-b996-01222af251b9.webp?v=1798462602",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02595.webp?v=1798462602"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Black"
+          ]
+        }
+      ],
+      "variants": {
+        "68920856510690": {
+          "id": "68920856510690",
+          "title": "Black",
+          "options": [
+            "Black"
+          ],
+          "sku": "26CAP08-999-BLK",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708228976866": {
+      "id": "15708228976866",
+      "title": "SELF TEXTURED GOLF CAP BLUE",
+      "handle": "self-textured-golf-cap-blue",
+      "url": "https://charcoal.com.pk/products/self-textured-golf-cap-blue",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Refresh your everyday wardrobe with this Classic Textured Flat Cap, designed for timeless style and effortless comfort. Featuring a lightweight woven fabric with a natural look texture, it offers a refined appearance with a relaxed, modern feel. The traditional rounded crown and curved brim create a stylish silhouette, while the versatile colour options make it easy to pair with casual and smart-casual outfits. A perfect accessory for adding classic sophistication to any look.<br><strong>Description&nbsp;</strong><br>Made from lightweight woven fabric with a subtle herringbone texture, this khaki golf cap brings a refined touch to everyday wear.<strong><span> </span></strong><br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02572.webp?v=1798462480",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02573.webp?v=1798462480",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02574_2a4cd2f8-3f54-41b7-922d-f003b5d1467c.webp?v=1798462480"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "BLUE"
+          ]
+        }
+      ],
+      "variants": {
+        "68920849236194": {
+          "id": "68920849236194",
+          "title": "BLUE",
+          "options": [
+            "BLUE"
+          ],
+          "sku": "26CAP08-999-BLU",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708151021794": {
+      "id": "15708151021794",
+      "title": "SELF TEXTURED GOLF CAP GREY",
+      "handle": "herringbone-golf-cap-grey",
+      "url": "https://charcoal.com.pk/products/herringbone-golf-cap-grey",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Add a touch of timeless elegance to your wardrobe with this Classic &nbsp;Flat Cap. Designed with a sophisticated textured woven fabric, it features a traditional rounded crown, stylish curved brim, and adjustable side buckle detail for a refined finish. Its warm beige tone offers versatile styling, making it an ideal accessory for casual outings, weekend wear, and smart-casual occasions. A perfect blend of classic charm and everyday style.<br><strong>Description&nbsp;<br></strong>A refined herringbone golf cap featuring textured woven fabric, a traditional rounded crown and a curved brim for a timeless look<br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02608_fbe90570-dce0-42f7-bba1-80b2304f7d9f.webp?v=1798459897",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02610.webp?v=1798459897",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02612.webp?v=1798459897"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Grey"
+          ]
+        }
+      ],
+      "variants": {
+        "68920533024994": {
+          "id": "68920533024994",
+          "title": "Grey",
+          "options": [
+            "Grey"
+          ],
+          "sku": "26CAP07-999-GRY",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708226060514": {
+      "id": "15708226060514",
+      "title": "SELF TEXTURED GOLF CAP GREY",
+      "handle": "self-textured-golf-cap-grey",
+      "url": "https://charcoal.com.pk/products/self-textured-golf-cap-grey",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Refresh your everyday wardrobe with this Classic Textured Flat Cap, designed for timeless style and effortless comfort. Featuring a lightweight woven fabric with a natural look texture, it offers a refined appearance with a relaxed, modern feel. The traditional rounded crown and curved brim create a stylish silhouette, while the versatile colour options make it easy to pair with casual and smart-casual outfits. A perfect accessory for adding classic sophistication to any look.<br><strong>Description&nbsp;</strong><br>Made from lightweight woven fabric with a subtle herringbone texture, this khaki golf cap brings a refined touch to everyday wear.<strong><span> </span></strong><br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02632.webp?v=1798462349",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02634.webp?v=1798462349",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02635.webp?v=1798462349"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Grey"
+          ]
+        }
+      ],
+      "variants": {
+        "68920843665634": {
+          "id": "68920843665634",
+          "title": "Grey",
+          "options": [
+            "Grey"
+          ],
+          "sku": "26CAP08-999-GRY",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708131426530": {
+      "id": "15708131426530",
+      "title": "SELF TEXTURED GOLF CAP KHAKI",
+      "handle": "herringbone-golf-cap",
+      "url": "https://charcoal.com.pk/products/herringbone-golf-cap",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Add a touch of timeless elegance to your wardrobe with this Classic &nbsp;Flat Cap. Designed with a sophisticated textured woven fabric, it features a traditional rounded crown, stylish curved brim, and adjustable side buckle detail for a refined finish. Its warm beige tone offers versatile styling, making it an ideal accessory for casual outings, weekend wear, and smart-casual occasions. A perfect blend of classic charm and everyday style.<br><strong>Description&nbsp;<br></strong>A refined herringbone golf cap featuring textured woven fabric, a traditional rounded crown and a curved brim for a timeless look<br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02617.webp?v=1798459470",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02620.webp?v=1798459470",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02621.webp?v=1798459470"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "khaki"
+          ]
+        }
+      ],
+      "variants": {
+        "68920417616098": {
+          "id": "68920417616098",
+          "title": "khaki",
+          "options": [
+            "khaki"
+          ],
+          "sku": "26CAP07-999-KHK",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
+    },
+    "15708204761314": {
+      "id": "15708204761314",
+      "title": "SELF TEXTURED GOLF CAP KHAKI",
+      "handle": "herringbone-golf-cap-khaki",
+      "url": "https://charcoal.com.pk/products/herringbone-golf-cap-khaki",
+      "vendor": "Charcoal Clothing",
+      "type": "",
+      "description": "<p><strong>Design detail</strong>&nbsp;<br>Refresh your everyday wardrobe with this Classic Textured Flat Cap, designed for timeless style and effortless comfort. Featuring a lightweight woven fabric with a natural look texture, it offers a refined appearance with a relaxed, modern feel. The traditional rounded crown and curved brim create a stylish silhouette, while the versatile colour options make it easy to pair with casual and smart-casual outfits. A perfect accessory for adding classic sophistication to any look.<br><strong>Description&nbsp;</strong><br>Made from lightweight woven fabric with a subtle herringbone texture, this khaki golf cap brings a refined touch to everyday wear.<strong><span> </span></strong><br></p>",
+      "tags": [
+        "Accessories",
+        "CAPS",
+        "NEW"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02576.webp?v=1798461681",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02577.webp?v=1798461681",
+        "https://cdn.shopify.com/s/files/1/0419/6171/7922/files/DSC02578_ef3b9791-85a5-4a8a-91b7-39311617ab3e.webp?v=1798461681"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "khaki"
+          ]
+        }
+      ],
+      "variants": {
+        "68920797069538": {
+          "id": "68920797069538",
+          "title": "khaki",
+          "options": [
+            "khaki"
+          ],
+          "sku": "26CAP08-999-KHK",
+          "available": true,
+          "price": 199600,
+          "compare_at_price": 249500
+        }
+      },
+      "available": true
     },
     "9029576458466": {
       "id": "9029576458466",
@@ -669501,7 +670118,7 @@
             "Small"
           ],
           "sku": "24SEM37-0SM-GRY",
-          "available": true,
+          "available": false,
           "price": 179800,
           "compare_at_price": 449500
         },
@@ -669550,7 +670167,7 @@
           "compare_at_price": 449500
         }
       },
-      "available": true
+      "available": false
     },
     "8859179483362": {
       "id": "8859179483362",
@@ -669596,7 +670213,7 @@
             "Small"
           ],
           "sku": "24SEM38-0SM-GRY",
-          "available": true,
+          "available": false,
           "price": 195800,
           "compare_at_price": 489500
         },
@@ -669645,7 +670262,7 @@
           "compare_at_price": 489500
         }
       },
-      "available": true
+      "available": false
     },
     "8880541401314": {
       "id": "8880541401314",
@@ -669790,7 +670407,7 @@
             "Small"
           ],
           "sku": "24SEM39-0SM-GRY",
-          "available": true,
+          "available": false,
           "price": 179800,
           "compare_at_price": 449500
         },
@@ -669839,7 +670456,7 @@
           "compare_at_price": 449500
         }
       },
-      "available": true
+      "available": false
     },
     "15605229584610": {
       "id": "15605229584610",
@@ -709688,7 +710305,7 @@
             "Charcoal Grey"
           ],
           "sku": "26COT32-M54-CHG",
-          "available": true,
+          "available": false,
           "price": 2399600,
           "compare_at_price": 2999500
         },
@@ -721011,7 +721628,7 @@
             "Black"
           ],
           "sku": "25SWT09-0MD-BLK",
-          "available": true,
+          "available": false,
           "price": 449750,
           "compare_at_price": 899500
         },
@@ -721052,7 +721669,7 @@
           "compare_at_price": 899500
         }
       },
-      "available": true
+      "available": false
     },
     "9036617744610": {
       "id": "9036617744610",
@@ -721517,7 +722134,7 @@
             "Navy"
           ],
           "sku": "25SWT12-0SM-NVY",
-          "available": false,
+          "available": true,
           "price": 424750,
           "compare_at_price": 849500
         },
@@ -721570,7 +722187,7 @@
           "compare_at_price": 849500
         }
       },
-      "available": false
+      "available": true
     },
     "7909854642402": {
       "id": "7909854642402",
@@ -722422,7 +723039,7 @@
             "Medium"
           ],
           "sku": "24JKT13-0MD-BLK",
-          "available": false,
+          "available": true,
           "price": 519800,
           "compare_at_price": 1299500
         },
@@ -733178,7 +733795,7 @@
             "khaki"
           ],
           "sku": "25JKT06-0LR-GBK",
-          "available": false,
+          "available": true,
           "price": 499750,
           "compare_at_price": 999500
         },
@@ -735000,7 +735617,7 @@
             "Medium"
           ],
           "sku": "24CT020-0MD-OML",
-          "available": true,
+          "available": false,
           "price": 219800,
           "compare_at_price": 549500
         },
@@ -735038,7 +735655,7 @@
           "compare_at_price": 549500
         }
       },
-      "available": true
+      "available": false
     },
     "8774313279714": {
       "id": "8774313279714",
@@ -755696,7 +756313,7 @@
             "OLIVE"
           ],
           "sku": "25CT027-M34-OLV",
-          "available": true,
+          "available": false,
           "price": 334750,
           "compare_at_price": 669500
         },
@@ -759240,7 +759857,7 @@
             "Black"
           ],
           "sku": "26JKT13-0SM-BLK",
-          "available": true,
+          "available": false,
           "price": 899625,
           "compare_at_price": 1199500
         },
@@ -759293,7 +759910,7 @@
           "compare_at_price": 1199500
         }
       },
-      "available": true
+      "available": false
     },
     "15524308615394": {
       "id": "15524308615394",
@@ -760343,12 +760960,12 @@
             "LIGHT BRWON"
           ],
           "sku": "26JKT10-XXL-LCG",
-          "available": true,
+          "available": false,
           "price": 1124625,
           "compare_at_price": 1499500
         }
       },
-      "available": true
+      "available": false
     },
     "9376669892834": {
       "id": "9376669892834",
@@ -768140,7 +768757,7 @@
             "SAND"
           ],
           "sku": "25CT025-M32-NVY",
-          "available": true,
+          "available": false,
           "price": 284750,
           "compare_at_price": 569500
         },
@@ -776781,7 +777398,7 @@
             "Beige"
           ],
           "sku": "25JKT14-0SM-BGE",
-          "available": true,
+          "available": false,
           "price": 674750,
           "compare_at_price": 1349500
         },
@@ -776910,7 +777527,7 @@
             "Navy"
           ],
           "sku": "25JKT14-0LR-NVY",
-          "available": false,
+          "available": true,
           "price": 674750,
           "compare_at_price": 1349500
         },
@@ -779894,7 +780511,7 @@
             "Black"
           ],
           "sku": "26SWT06-0SM-BLK",
-          "available": false,
+          "available": true,
           "price": 674625,
           "compare_at_price": 899500
         },
@@ -824820,7 +825437,7 @@
             "30"
           ],
           "sku": "25JEN01-M30-CHG",
-          "available": false,
+          "available": true,
           "price": 264750,
           "compare_at_price": 529500
         },
@@ -831435,7 +832052,7 @@
             "Black"
           ],
           "sku": "26JKT20-XXL-BLK",
-          "available": false,
+          "available": true,
           "price": 1124625,
           "compare_at_price": 1499500
         }
@@ -852174,7 +852791,7 @@
             "Small"
           ],
           "sku": "24SWT09-0SM-DMR",
-          "available": true,
+          "available": false,
           "price": 319800,
           "compare_at_price": 799500
         },
@@ -852223,7 +852840,7 @@
           "compare_at_price": 799500
         }
       },
-      "available": true
+      "available": false
     },
     "8758594830562": {
       "id": "8758594830562",
@@ -886806,7 +887423,7 @@
             "khaki"
           ],
           "sku": "25SWT05-0MD-KHK",
-          "available": true,
+          "available": false,
           "price": 399750,
           "compare_at_price": 799500
         },
@@ -903058,7 +903675,7 @@
             "Light Khaki"
           ],
           "sku": "25SWT03-XXL-LTK",
-          "available": true,
+          "available": false,
           "price": 429750,
           "compare_at_price": 859500
         }
@@ -938122,7 +938739,7 @@
             "Beige"
           ],
           "sku": "26JKT14-0SM-BNV",
-          "available": false,
+          "available": true,
           "price": 899625,
           "compare_at_price": 1199500
         },
@@ -938901,7 +939518,7 @@
             "OLIVE GREY"
           ],
           "sku": "26JKT14-0MD-GOV",
-          "available": true,
+          "available": false,
           "price": 899625,
           "compare_at_price": 1199500
         },
