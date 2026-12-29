@@ -3,7 +3,7 @@
   "source": "https://cougar.com.pk/sitemap.xml",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-29T02:30:32.677753+00:00",
+  "checked_at": "2026-12-29T11:09:52.927876+00:00",
   "products": {
     "OMJLF2-00S-BLK": {
       "id": "OMJLF2-00S-BLK",
@@ -558,12 +558,12 @@
             "LW2517-FSZ-PRP"
           ],
           "sku": "LW2517-FSZ-PRP",
-          "available": true,
+          "available": false,
           "price": 118900,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "LW2518-FSZ-GRN": {
       "id": "LW2518-FSZ-GRN",
@@ -1604,8 +1604,8 @@
     "LT2611-0XS-BRN": {
       "id": "LT2611-0XS-BRN",
       "title": "Tapered Pants",
-      "handle": "woolen-trousers-lt2611",
-      "url": "https://cougar.com.pk/products/woolen-trousers-lt2611",
+      "handle": "tapered-pants-lt2611",
+      "url": "https://cougar.com.pk/products/tapered-pants-lt2611",
       "vendor": null,
       "type": null,
       "description": "Design Details: Side welt pockets, zip fly, front pleatsStyle: Pants Fit: Tapered Color: BrownFabric: Synthetic WoolComposition: 100% Polyester Model Measurements: Size S; Waist 28",
@@ -5353,6 +5353,34 @@
       },
       "available": true
     },
+    "WSG634-FSZ-BLK": {
+      "id": "WSG634-FSZ-BLK",
+      "title": "Cat-Eye Sunglasses",
+      "handle": "cat-eye-sunglasses-wsg634-blk",
+      "url": "https://cougar.com.pk/products/cat-eye-sunglasses-wsg634-blk",
+      "vendor": null,
+      "type": null,
+      "description": "Cat-Eye Sunglasses",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/MG_0218copy_1587eba3-775c-459a-a1fd-90e4b0324213.webp?v=1781173472"
+      ],
+      "options": null,
+      "variants": {
+        "WSG634-FSZ-BLK": {
+          "id": "WSG634-FSZ-BLK",
+          "title": "WSG634-FSZ-BLK",
+          "options": [
+            "WSG634-FSZ-BLK"
+          ],
+          "sku": "WSG634-FSZ-BLK",
+          "available": true,
+          "price": 199900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "BSG608-FSZ-BLU": {
       "id": "BSG608-FSZ-BLU",
       "title": "Square Sunglasses With Contrast Temples",
@@ -5577,8 +5605,8 @@
       },
       "available": true
     },
-    "GTE619-7Y8-PNK": {
-      "id": "GTE619-7Y8-PNK",
+    "GTE619-910-PNK": {
+      "id": "GTE619-910-PNK",
       "title": "Ribbed Tank Top",
       "handle": "ribbed-tank-top-gte619",
       "url": "https://cougar.com.pk/products/ribbed-tank-top-gte619",
@@ -5591,13 +5619,13 @@
       ],
       "options": null,
       "variants": {
-        "GTE619-7Y8-PNK": {
-          "id": "GTE619-7Y8-PNK",
-          "title": "GTE619-7Y8-PNK",
+        "GTE619-910-PNK": {
+          "id": "GTE619-910-PNK",
+          "title": "GTE619-910-PNK",
           "options": [
-            "GTE619-7Y8-PNK"
+            "GTE619-910-PNK"
           ],
-          "sku": "GTE619-7Y8-PNK",
+          "sku": "GTE619-910-PNK",
           "available": true,
           "price": 64900,
           "compare_at_price": null
@@ -6970,34 +6998,6 @@
             "BL2613-FSZ-MHR"
           ],
           "sku": "BL2613-FSZ-MHR",
-          "available": true,
-          "price": 199900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "BL2615-FSZ-MHR": {
-      "id": "BL2615-FSZ-MHR",
-      "title": "Basic Leather Belt",
-      "handle": "basic-leather-belt-bl2615-mhr",
-      "url": "https://cougar.com.pk/products/basic-leather-belt-bl2615-mhr",
-      "vendor": null,
-      "type": null,
-      "description": "Basic Leather Belt",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/3I0A0141copy2.webp?v=1781007815"
-      ],
-      "options": null,
-      "variants": {
-        "BL2615-FSZ-MHR": {
-          "id": "BL2615-FSZ-MHR",
-          "title": "BL2615-FSZ-MHR",
-          "options": [
-            "BL2615-FSZ-MHR"
-          ],
-          "sku": "BL2615-FSZ-MHR",
           "available": true,
           "price": 199900,
           "compare_at_price": null
@@ -9329,6 +9329,34 @@
       },
       "available": true
     },
+    "WT2647-00S-BEI": {
+      "id": "WT2647-00S-BEI",
+      "title": "Patron Club T-Shirt",
+      "handle": "patron-club-t-shirt-wt2647",
+      "url": "https://cougar.com.pk/products/patron-club-t-shirt-wt2647",
+      "vendor": null,
+      "type": null,
+      "description": "Category: UnisexDesign Details: Crew neck, drop shoulders, graphic print at front and backStyle: T-ShirtFit: OversizedFabric: InterlockComposition: 100% Cotton",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/2N0A2670copy.webp?v=1784029988"
+      ],
+      "options": null,
+      "variants": {
+        "WT2647-00S-BEI": {
+          "id": "WT2647-00S-BEI",
+          "title": "WT2647-00S-BEI",
+          "options": [
+            "WT2647-00S-BEI"
+          ],
+          "sku": "WT2647-00S-BEI",
+          "available": true,
+          "price": 164900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "WT2643-0XS-WHT": {
       "id": "WT2643-0XS-WHT",
       "title": "Vacation Sketch T-Shirt",
@@ -9356,34 +9384,6 @@
         }
       },
       "available": true
-    },
-    "WT2635-0XS-BLK": {
-      "id": "WT2635-0XS-BLK",
-      "title": "Culture Code T-Shirt",
-      "handle": "culture-code-t-shirt-wt2635",
-      "url": "https://cougar.com.pk/products/culture-code-t-shirt-wt2635",
-      "vendor": null,
-      "type": null,
-      "description": "Category: UnisexDesign Details: Crew neck, drop shoulders, graphic print at front and back, straight-cut hemlineStyle: T-ShirtFit: OversizedFabric: InterlockComposition: 100% Cotton",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/2N0A2611copy.webp?v=1784030759"
-      ],
-      "options": null,
-      "variants": {
-        "WT2635-0XS-BLK": {
-          "id": "WT2635-0XS-BLK",
-          "title": "WT2635-0XS-BLK",
-          "options": [
-            "WT2635-0XS-BLK"
-          ],
-          "sku": "WT2635-0XS-BLK",
-          "available": false,
-          "price": 164900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
     },
     "ST2621-0XS-OFW": {
       "id": "ST2621-0XS-OFW",
@@ -9472,8 +9472,8 @@
     "LT2665-0XS-OFW": {
       "id": "LT2665-0XS-OFW",
       "title": "Embroidered Pants",
-      "handle": "lt2665-ofw",
-      "url": "https://cougar.com.pk/products/lt2665-ofw",
+      "handle": "embroidered-pants-lt2665-ofw",
+      "url": "https://cougar.com.pk/products/embroidered-pants-lt2665-ofw",
       "vendor": null,
       "type": null,
       "description": "Design Details: Straight-leg, all-over dori-embroidered, side pocketsStyle: PantsFabric: Dori Embroidered Cotton",
@@ -12300,8 +12300,8 @@
     "GET668-2Y3-MLT": {
       "id": "GET668-2Y3-MLT",
       "title": "Printed Top With Ruffle Sleeves",
-      "handle": "printed-top-get668",
-      "url": "https://cougar.com.pk/products/printed-top-get668",
+      "handle": "printed-top-with-ruffle-sleeves-get668",
+      "url": "https://cougar.com.pk/products/printed-top-with-ruffle-sleeves-get668",
       "vendor": null,
       "type": null,
       "description": "Design Details: Floral print, square elasticated neckline, double-layer flutter sleevesStyle: TopColor: MultiFabric: Cotton",
@@ -13977,6 +13977,34 @@
       },
       "available": true
     },
+    "MS2660-00S-OFW": {
+      "id": "MS2660-00S-OFW",
+      "title": "Terry Shorts",
+      "handle": "terry-shorts-ms2660",
+      "url": "https://cougar.com.pk/products/terry-shorts-ms2660",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Drawstring waist, pocketsStyle: ShortsFabric: TerryComposition: 70% Cotton, 30% Polyester",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/2N0A4520copy.webp?v=1784536248"
+      ],
+      "options": null,
+      "variants": {
+        "MS2660-00S-OFW": {
+          "id": "MS2660-00S-OFW",
+          "title": "MS2660-00S-OFW",
+          "options": [
+            "MS2660-00S-OFW"
+          ],
+          "sku": "MS2660-00S-OFW",
+          "available": true,
+          "price": 214900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "MS2665-00S-OAT": {
       "id": "MS2665-00S-OAT",
       "title": "Interlock Shorts",
@@ -14144,34 +14172,6 @@
         }
       },
       "available": true
-    },
-    "TRM613-00S-SLG": {
-      "id": "TRM613-00S-SLG",
-      "title": "Slim Fit Interlock Trousers",
-      "handle": "slim-fit-interlock-trousers-trm613",
-      "url": "https://cougar.com.pk/products/slim-fit-interlock-trousers-trm613",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Drawstring waist, zipper pockets, tonal panels, elastic cuffs Style: TrousersFit: Slim FitFabric: Pique Interlock",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/2N0A0422copy.webp?v=1787582376"
-      ],
-      "options": null,
-      "variants": {
-        "TRM613-00S-SLG": {
-          "id": "TRM613-00S-SLG",
-          "title": "TRM613-00S-SLG",
-          "options": [
-            "TRM613-00S-SLG"
-          ],
-          "sku": "TRM613-00S-SLG",
-          "available": false,
-          "price": 274900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
     },
     "MS2659-00S-DBL": {
       "id": "MS2659-00S-DBL",
@@ -20195,7 +20195,7 @@
     },
     "GET002-2Y3-OFW": {
       "id": "GET002-2Y3-OFW",
-      "title": "Smoked Embroidered Top",
+      "title": "Smocked Embroidered Top",
       "handle": "smoked-embroidered-top-get002",
       "url": "https://cougar.com.pk/products/smoked-embroidered-top-get002",
       "vendor": null,
@@ -25709,90 +25709,6 @@
       },
       "available": true
     },
-    "TLF610-0XS-GRY": {
-      "id": "TLF610-0XS-GRY",
-      "title": "V-Neck Top With A-line Sleeves",
-      "handle": "tlf610-gry",
-      "url": "https://cougar.com.pk/products/tlf610-gry",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: V-neckline, single-button front with center pleat, wide kimono-style sleeves, textured slub weave, straight hemStyle: TopFit: RelaxedFabric: Textured Blended CottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Height 5.7 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0178_030A1483copy.webp?v=1792768380"
-      ],
-      "options": null,
-      "variants": {
-        "TLF610-0XS-GRY": {
-          "id": "TLF610-0XS-GRY",
-          "title": "TLF610-0XS-GRY",
-          "options": [
-            "TLF610-0XS-GRY"
-          ],
-          "sku": "TLF610-0XS-GRY",
-          "available": true,
-          "price": 249900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "TLF608-0XS-BLK": {
-      "id": "TLF608-0XS-BLK",
-      "title": "Tunic With Curved Hem Sleeves",
-      "handle": "tlf608-blk",
-      "url": "https://cougar.com.pk/products/tlf608-blk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Round neckline, long sleeves with curved split cuffs, white contrast topstitching at the sleeve edges, back neck closure, straight hemStyle: TunicFit: RelaxedFabric: Blended CottonModel Measurements: Size S; Height 5.7 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize20OCT2_0071_030A1447_cb697b25-309c-442a-aecf-078e7b4a6f97.webp?v=1796031250"
-      ],
-      "options": null,
-      "variants": {
-        "TLF608-0XS-BLK": {
-          "id": "TLF608-0XS-BLK",
-          "title": "TLF608-0XS-BLK",
-          "options": [
-            "TLF608-0XS-BLK"
-          ],
-          "sku": "TLF608-0XS-BLK",
-          "available": true,
-          "price": 349900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "TLF607-0XS-BEI": {
-      "id": "TLF607-0XS-BEI",
-      "title": "Paneled Top With Puff Sleeves",
-      "handle": "tlf607-bei",
-      "url": "https://cougar.com.pk/products/tlf607-bei",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Square neckline, gathered puff shoulders, elbow-length sleeves with cuffs, front darts, channel-stitched waistband, back zip closureStyle: Crop TopFabric: Slub Blended CottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Height 5.7 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Untitled-1_0032_030A2270copy.webp?v=1792769553"
-      ],
-      "options": null,
-      "variants": {
-        "TLF607-0XS-BEI": {
-          "id": "TLF607-0XS-BEI",
-          "title": "TLF607-0XS-BEI",
-          "options": [
-            "TLF607-0XS-BEI"
-          ],
-          "sku": "TLF607-0XS-BEI",
-          "available": true,
-          "price": 224900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "TLF606-0XS-BRN": {
       "id": "TLF606-0XS-BRN",
       "title": "Panelled Top With Puff Sleeves",
@@ -25816,34 +25732,6 @@
           "sku": "TLF606-0XS-BRN",
           "available": true,
           "price": 314900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "TLF604-0XS-BLK": {
-      "id": "TLF604-0XS-BLK",
-      "title": "Tunic With Curved Hem Sleeves",
-      "handle": "tlf604-blk",
-      "url": "https://cougar.com.pk/products/tlf604-blk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Round neckline, long sleeves with curved split cuffs, white contrast topstitching at the sleeve edges, back neck closure, straight hemStyle: TunicFit: RelaxedFabric: Blended CottonModel Measurements: Size S; Height 5.7 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize20OCT2_0071_030A1447.webp?v=1792593279"
-      ],
-      "options": null,
-      "variants": {
-        "TLF604-0XS-BLK": {
-          "id": "TLF604-0XS-BLK",
-          "title": "TLF604-0XS-BLK",
-          "options": [
-            "TLF604-0XS-BLK"
-          ],
-          "sku": "TLF604-0XS-BLK",
-          "available": true,
-          "price": 349900,
           "compare_at_price": null
         }
       },
@@ -25989,34 +25877,6 @@
       },
       "available": true
     },
-    "LTR618-0XS-GEY": {
-      "id": "LTR618-0XS-GEY",
-      "title": "Pleated Pants",
-      "handle": "ltr618-gey",
-      "url": "https://cougar.com.pk/products/ltr618-gey",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Front pleats, belt loops, slanted side pockets, zip fly with hook-and-bar closure, full-length wide hemStyle: PantsFit: Wide LegFabric: Textured Blended CottonModel Measurements: Size S; Waist 28;",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0170_030A1497copy.webp?v=1792765734"
-      ],
-      "options": null,
-      "variants": {
-        "LTR618-0XS-GEY": {
-          "id": "LTR618-0XS-GEY",
-          "title": "LTR618-0XS-GEY",
-          "options": [
-            "LTR618-0XS-GEY"
-          ],
-          "sku": "LTR618-0XS-GEY",
-          "available": true,
-          "price": 274900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "LTR617-0XS-BEI": {
       "id": "LTR617-0XS-BEI",
       "title": "Wide Leg Pants",
@@ -26045,146 +25905,6 @@
       },
       "available": true
     },
-    "LTR615-0XS-BRN": {
-      "id": "LTR615-0XS-BRN",
-      "title": "Patch Pocket Flared Pants",
-      "handle": "ltr615-brn",
-      "url": "https://cougar.com.pk/products/ltr615-brn",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Double belt loops, front pleats, zip fly, side pockets, button-tab hems with side slits, wide legStyle: PantsFit: RelaxedFabric: Irish CottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28;",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Untitled-1_0064_030A2172copy.webp?v=1792769123"
-      ],
-      "options": null,
-      "variants": {
-        "LTR615-0XS-BRN": {
-          "id": "LTR615-0XS-BRN",
-          "title": "LTR615-0XS-BRN",
-          "options": [
-            "LTR615-0XS-BRN"
-          ],
-          "sku": "LTR615-0XS-BRN",
-          "available": true,
-          "price": 440900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LTR614-0XS-BEI": {
-      "id": "LTR614-0XS-BEI",
-      "title": "High Waisted Wide Leg Pants",
-      "handle": "ltr614-bei",
-      "url": "https://cougar.com.pk/products/ltr614-bei",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Fold-over waistband with button closure, front pintuck seams, slant side pockets, zip fly, wide legStyle: TrousersFit: Wide LegFabric: Slub Blended CottonModel Measurements: Size S; Waist 28;",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Untitled-1_0033_030A2268copy.webp?v=1792769067"
-      ],
-      "options": null,
-      "variants": {
-        "LTR614-0XS-BEI": {
-          "id": "LTR614-0XS-BEI",
-          "title": "LTR614-0XS-BEI",
-          "options": [
-            "LTR614-0XS-BEI"
-          ],
-          "sku": "LTR614-0XS-BEI",
-          "available": true,
-          "price": 314900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LTR613-0XS-BRN": {
-      "id": "LTR613-0XS-BRN",
-      "title": "High Waisted Wide Leg Pants",
-      "handle": "ltr613-brn",
-      "url": "https://cougar.com.pk/products/ltr613-brn",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Fold-over waistband with button closure, front pintuck seams, slant side pockets, zip fly, wide legStyle: TrousersFit: Wide LegFabric: Blended CottonComposition: 60% Cotton, 40% Polyester",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0074_030A1843.webp?v=1792765623"
-      ],
-      "options": null,
-      "variants": {
-        "LTR613-0XS-BRN": {
-          "id": "LTR613-0XS-BRN",
-          "title": "LTR613-0XS-BRN",
-          "options": [
-            "LTR613-0XS-BRN"
-          ],
-          "sku": "LTR613-0XS-BRN",
-          "available": true,
-          "price": 440900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LTR612-0XS-MST": {
-      "id": "LTR612-0XS-MST",
-      "title": "Patch Pocket Flared Pants",
-      "handle": "ltr612-mst",
-      "url": "https://cougar.com.pk/products/ltr612-mst",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Elasticated waistband, front pleats, side pockets, knee darts, curved barrel leg, tapered hemStyle: TrousersFit: BarrelFabric: PC TwillComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28;",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Untitled-1_0113_030A2674copy.webp?v=1792851885"
-      ],
-      "options": null,
-      "variants": {
-        "LTR612-0XS-MST": {
-          "id": "LTR612-0XS-MST",
-          "title": "LTR612-0XS-MST",
-          "options": [
-            "LTR612-0XS-MST"
-          ],
-          "sku": "LTR612-0XS-MST",
-          "available": true,
-          "price": 264900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LTR611-00S-BLK": {
-      "id": "LTR611-00S-BLK",
-      "title": "Pleated Trousers",
-      "handle": "ltr611-blk",
-      "url": "https://cougar.com.pk/products/ltr611-blk",
-      "vendor": null,
-      "type": null,
-      "description": "WOMEN BOTTOM, WOVEN TROUSERBlended cottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28;",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0003_030A2021.webp?v=1792765562"
-      ],
-      "options": null,
-      "variants": {
-        "LTR611-00S-BLK": {
-          "id": "LTR611-00S-BLK",
-          "title": "LTR611-00S-BLK",
-          "options": [
-            "LTR611-00S-BLK"
-          ],
-          "sku": "LTR611-00S-BLK",
-          "available": true,
-          "price": 370900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "LTR610-0XS-WHT": {
       "id": "LTR610-0XS-WHT",
       "title": "Pleated Cargo Pants",
@@ -26208,34 +25928,6 @@
           "sku": "LTR610-0XS-WHT",
           "available": true,
           "price": 349900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LTR608-0XS-BLK": {
-      "id": "LTR608-0XS-BLK",
-      "title": "Pleated Trousers",
-      "handle": "ltr608-blk",
-      "url": "https://cougar.com.pk/products/ltr608-blk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Mid-rise waist, side pockets, pressed front crease, and a relaxed straight leg. Pairs with the matching top as a co-ord set.Style: TrousersFabric: Blended cottonModel Measurements: Size S; Waist 28",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize20OCT2_0064_030A1459.webp?v=1792593045"
-      ],
-      "options": null,
-      "variants": {
-        "LTR608-0XS-BLK": {
-          "id": "LTR608-0XS-BLK",
-          "title": "LTR608-0XS-BLK",
-          "options": [
-            "LTR608-0XS-BLK"
-          ],
-          "sku": "LTR608-0XS-BLK",
-          "available": true,
-          "price": 370900,
           "compare_at_price": null
         }
       },
@@ -26320,62 +26012,6 @@
           "sku": "LTF601-00S-BEI",
           "available": true,
           "price": 199900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LPF602-00S-BRN": {
-      "id": "LPF602-00S-BRN",
-      "title": "Cable Knit Polo",
-      "handle": "lpf602-brn",
-      "url": "https://cougar.com.pk/products/lpf602-brn",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: V-neck collar with three-button placket, cable-knit pattern, short sleeves, ribbed trims, and hemStyle: Knit TopFit: RegularFabric: Cable Knit",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0137_030A1629copy.webp?v=1792763389"
-      ],
-      "options": null,
-      "variants": {
-        "LPF602-00S-BRN": {
-          "id": "LPF602-00S-BRN",
-          "title": "LPF602-00S-BRN",
-          "options": [
-            "LPF602-00S-BRN"
-          ],
-          "sku": "LPF602-00S-BRN",
-          "available": true,
-          "price": 264900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "LPF601-00S-BEI": {
-      "id": "LPF601-00S-BEI",
-      "title": "Cable Knit Polo",
-      "handle": "lpf601-bei",
-      "url": "https://cougar.com.pk/products/lpf601-bei",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: V-neck collar with three-button placket, cable knit pattern, short sleeves, ribbed trims and hemStyle: Knit TopFit: RegularFabric: Cable Knit",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A1270copy.webp?v=1792591976"
-      ],
-      "options": null,
-      "variants": {
-        "LPF601-00S-BEI": {
-          "id": "LPF601-00S-BEI",
-          "title": "LPF601-00S-BEI",
-          "options": [
-            "LPF601-00S-BEI"
-          ],
-          "sku": "LPF601-00S-BEI",
-          "available": true,
-          "price": 264900,
           "compare_at_price": null
         }
       },
@@ -27137,62 +26773,6 @@
       },
       "available": true
     },
-    "GFT616-2Y3-PNK": {
-      "id": "GFT616-2Y3-PNK",
-      "title": "Top With Bow Collar",
-      "handle": "gft616-pnk",
-      "url": "https://cougar.com.pk/products/gft616-pnk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Double-layer Peter Pan collar, oversized bow detail at the front, long puff sleeves with elasticated cuffs, back button closure, subtle textured stripeStyle: TopFabric: Self-Jacquard Cotton",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GirlinBlushBlouseandBlackPants-1copy.webp?v=1795898014"
-      ],
-      "options": null,
-      "variants": {
-        "GFT616-2Y3-PNK": {
-          "id": "GFT616-2Y3-PNK",
-          "title": "GFT616-2Y3-PNK",
-          "options": [
-            "GFT616-2Y3-PNK"
-          ],
-          "sku": "GFT616-2Y3-PNK",
-          "available": true,
-          "price": 244900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT619-2Y3-CGN": {
-      "id": "GFT619-2Y3-CGN",
-      "title": "Embroidered Pleated Frock",
-      "handle": "gft619-cgn",
-      "url": "https://cougar.com.pk/products/gft619-cgn",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Ruffled Peter Pan collar with rose embroidery, button-front bodice, pintucks with crochet lace trim, short puff sleeves, gathered waist, tiered skirtStyle: DressFabric: Crush Cotton Viscose",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SmilingGirlinMintEmbroideredDresscopy.webp?v=1795898070"
-      ],
-      "options": null,
-      "variants": {
-        "GFT619-2Y3-CGN": {
-          "id": "GFT619-2Y3-CGN",
-          "title": "GFT619-2Y3-CGN",
-          "options": [
-            "GFT619-2Y3-CGN"
-          ],
-          "sku": "GFT619-2Y3-CGN",
-          "available": true,
-          "price": 279900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "GFT605-5Y6-OFW": {
       "id": "GFT605-5Y6-OFW",
       "title": "Embroidered Dress",
@@ -27216,62 +26796,6 @@
           "sku": "GFT605-5Y6-OFW",
           "available": true,
           "price": 279900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT610-2Y3-BUE": {
-      "id": "GFT610-2Y3-BUE",
-      "title": "Embroidered Ruffle Frock",
-      "handle": "gft610-bue",
-      "url": "https://cougar.com.pk/products/gft610-bue",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Round neckline, embroidered Hello Kitty motif at the chest, ruffled flutter sleeves with scalloped embroidered edges, gathered waist, flared skirt, back button closure, metal brand tag at the hemStyle: FrockFabric: Lightweight Denim",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/StudioPortraitofaGirlinHelloKittyOutfitcopy.webp?v=1795897970"
-      ],
-      "options": null,
-      "variants": {
-        "GFT610-2Y3-BUE": {
-          "id": "GFT610-2Y3-BUE",
-          "title": "GFT610-2Y3-BUE",
-          "options": [
-            "GFT610-2Y3-BUE"
-          ],
-          "sku": "GFT610-2Y3-BUE",
-          "available": true,
-          "price": 244900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT618-2Y3-OFW": {
-      "id": "GFT618-2Y3-OFW",
-      "title": "Embroidered Layered Dress",
-      "handle": "gft618-ofw",
-      "url": "https://cougar.com.pk/products/gft618-ofw",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Square neckline, scalloped flutter sleeves, tiered scalloped overlay bodice, cross-stitch floral embroidery, contrast blue scallop edging, gathered flared skirtStyle: DressFabric: Cambric",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GFT618-3Y4-OFW_2_copy-Copy.webp?v=1797846690"
-      ],
-      "options": null,
-      "variants": {
-        "GFT618-2Y3-OFW": {
-          "id": "GFT618-2Y3-OFW",
-          "title": "GFT618-2Y3-OFW",
-          "options": [
-            "GFT618-2Y3-OFW"
-          ],
-          "sku": "GFT618-2Y3-OFW",
-          "available": true,
-          "price": 440900,
           "compare_at_price": null
         }
       },
@@ -27305,34 +26829,6 @@
       },
       "available": true
     },
-    "GFT602-5Y6-SND": {
-      "id": "GFT602-5Y6-SND",
-      "title": "Embroidered Long Dress",
-      "handle": "gft602-snd",
-      "url": "https://cougar.com.pk/products/gft602-snd",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Smocked neckline, elbow-length puff sleeves with smocked bands and frill cuffs, all-over geometric embroidery, relaxed A-line shapeStyle: DressFabric: Cotton Viscose Schiffli",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GFT602-5Y6-SND_3_copy.webp?v=1796734304"
-      ],
-      "options": null,
-      "variants": {
-        "GFT602-5Y6-SND": {
-          "id": "GFT602-5Y6-SND",
-          "title": "GFT602-5Y6-SND",
-          "options": [
-            "GFT602-5Y6-SND"
-          ],
-          "sku": "GFT602-5Y6-SND",
-          "available": true,
-          "price": 314900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "GFT621-5Y6-BLK": {
       "id": "GFT621-5Y6-BLK",
       "title": "Striped Peplum Top",
@@ -27356,118 +26852,6 @@
           "sku": "GFT621-5Y6-BLK",
           "available": true,
           "price": 440900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT623-5Y6-BUE": {
-      "id": "GFT623-5Y6-BUE",
-      "title": "Floral Embroidered Denim Waistcoat",
-      "handle": "gft623-bue",
-      "url": "https://cougar.com.pk/products/gft623-bue",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Open front, sleeveless, curved front edges, floral appliquÃ© embroidery with contrast outline stitching on both front panelsStyle: WaistcoatFabric: Denim",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A1123copy.webp?v=1793018641"
-      ],
-      "options": null,
-      "variants": {
-        "GFT623-5Y6-BUE": {
-          "id": "GFT623-5Y6-BUE",
-          "title": "GFT623-5Y6-BUE",
-          "options": [
-            "GFT623-5Y6-BUE"
-          ],
-          "sku": "GFT623-5Y6-BUE",
-          "available": true,
-          "price": 230900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GTF601-3Y4-GRY": {
-      "id": "GTF601-3Y4-GRY",
-      "title": "Embroidered Trousers",
-      "handle": "gtf601-gry",
-      "url": "https://cougar.com.pk/products/gtf601-gry",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Elasticated waistband, fine vertical stripes, flower embroidery on the legs, ruffled hemsStyle: TrousersFit: Wide LegFabric: Striped CottonComposition: 100% Cotton",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GTF601-2Y3-GRY_3.webp?v=1796122460"
-      ],
-      "options": null,
-      "variants": {
-        "GTF601-3Y4-GRY": {
-          "id": "GTF601-3Y4-GRY",
-          "title": "GTF601-3Y4-GRY",
-          "options": [
-            "GTF601-3Y4-GRY"
-          ],
-          "sku": "GTF601-3Y4-GRY",
-          "available": true,
-          "price": 244900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GTF602-2Y3-PNK": {
-      "id": "GTF602-2Y3-PNK",
-      "title": "Embroidered Trousers",
-      "handle": "gtf602-pnk",
-      "url": "https://cougar.com.pk/products/gtf602-pnk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Elasticated waistband, fine vertical stripes, flower embroidery on the legs, ruffled hemsStyle: TrousersFit: Wide LegFabric: Striped CottonComposition: 100% Cotton",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GFT612-2Y3-PN_2_cf53c0fe-9789-424b-8bb1-d27e007a4b76.webp?v=1793018561"
-      ],
-      "options": null,
-      "variants": {
-        "GTF602-2Y3-PNK": {
-          "id": "GTF602-2Y3-PNK",
-          "title": "GTF602-2Y3-PNK",
-          "options": [
-            "GTF602-2Y3-PNK"
-          ],
-          "sku": "GTF602-2Y3-PNK",
-          "available": true,
-          "price": 244900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GTF603-5Y6-YLW": {
-      "id": "GTF603-5Y6-YLW",
-      "title": "Wide Leg Trousers",
-      "handle": "gtf603-ylw",
-      "url": "https://cougar.com.pk/products/gtf603-ylw",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Elasticated waistband with drawstring, side pockets with bobble trim, washed finish, cropped wide hemStyle: TrousersFit: Wide LegFabric: Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/04_61e8b199-0558-447a-aa19-8fbd1593e778.webp?v=1796122773"
-      ],
-      "options": null,
-      "variants": {
-        "GTF603-5Y6-YLW": {
-          "id": "GTF603-5Y6-YLW",
-          "title": "GTF603-5Y6-YLW",
-          "options": [
-            "GTF603-5Y6-YLW"
-          ],
-          "sku": "GTF603-5Y6-YLW",
-          "available": true,
-          "price": 272900,
           "compare_at_price": null
         }
       },
@@ -27725,90 +27109,6 @@
       },
       "available": true
     },
-    "GFT637-3Y4-BRN": {
-      "id": "GFT637-3Y4-BRN",
-      "title": "Corduroy Shirt",
-      "handle": "corduroy-jacket-gft637",
-      "url": "https://cougar.com.pk/products/corduroy-jacket-gft637",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Point collar, five-button front, two chest flap pockets with buttons, gathered elasticated hem and cuffs, waffle-grid textureStyle: ShirtFabric: Polyester Corduroy",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GFT637-2Y3-BRN_2.webp?v=1793019495"
-      ],
-      "options": null,
-      "variants": {
-        "GFT637-3Y4-BRN": {
-          "id": "GFT637-3Y4-BRN",
-          "title": "GFT637-3Y4-BRN",
-          "options": [
-            "GFT637-3Y4-BRN"
-          ],
-          "sku": "GFT637-3Y4-BRN",
-          "available": true,
-          "price": 328900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT639-7Y8-PNK": {
-      "id": "GFT639-7Y8-PNK",
-      "title": "Flap Pocket Velvet Shirt",
-      "handle": "flap-pocket-velvet-jacket-gft639",
-      "url": "https://cougar.com.pk/products/flap-pocket-velvet-jacket-gft639",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Point collar, three-button front with tonal buttons, two chest flap pockets, cropped lengthStyle: ShirtFabric: Polyester Velvet",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GFT638-2Y3-PNK_6_680e4d92-cab9-4c91-86dc-712282569d86.webp?v=1793100764"
-      ],
-      "options": null,
-      "variants": {
-        "GFT639-7Y8-PNK": {
-          "id": "GFT639-7Y8-PNK",
-          "title": "GFT639-7Y8-PNK",
-          "options": [
-            "GFT639-7Y8-PNK"
-          ],
-          "sku": "GFT639-7Y8-PNK",
-          "available": true,
-          "price": 279900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
-    "GFT641-3Y4-BRN": {
-      "id": "GFT641-3Y4-BRN",
-      "title": "Flap Pocket Corduroy Shirt",
-      "handle": "flap-pocket-corduroy-shirt-gft641",
-      "url": "https://cougar.com.pk/products/flap-pocket-corduroy-shirt-gft641",
-      "vendor": null,
-      "type": null,
-      "description": "Flap Pocket Corduroy Shirt",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/4_3_da50287d-bcda-43ac-b20c-7dd1353ed202.webp?v=1793279066"
-      ],
-      "options": null,
-      "variants": {
-        "GFT641-3Y4-BRN": {
-          "id": "GFT641-3Y4-BRN",
-          "title": "GFT641-3Y4-BRN",
-          "options": [
-            "GFT641-3Y4-BRN"
-          ],
-          "sku": "GFT641-3Y4-BRN",
-          "available": true,
-          "price": 279900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "GSK621-3Y4-GRY": {
       "id": "GSK621-3Y4-GRY",
       "title": "Pleated Velvet Skirt",
@@ -28036,8 +27336,8 @@
     "GFT632-5Y6-BRN": {
       "id": "GFT632-5Y6-BRN",
       "title": "Elasticated Top",
-      "handle": "gft632-brn",
-      "url": "https://cougar.com.pk/products/gft632-brn",
+      "handle": "elasticated-top-gft632-brn",
+      "url": "https://cougar.com.pk/products/elasticated-top-gft632-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Gathered round neckline, three-row smocked waist, peplum hem, and balloon sleeves with elasticated cuffs.Style: TopFabric: Viscose",
@@ -28092,8 +27392,8 @@
     "GKT611-7Y8-PNK": {
       "id": "GKT611-7Y8-PNK",
       "title": "Pleated Trousers",
-      "handle": "gkt611-pnk",
-      "url": "https://cougar.com.pk/products/gkt611-pnk",
+      "handle": "pleated-trousers-gkt611-pnk",
+      "url": "https://cougar.com.pk/products/pleated-trousers-gkt611-pnk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Pleated front with side pockets and a wide straight legStyle: TrouserFabric: Polyester Velvet",
@@ -28176,8 +27476,8 @@
     "GTF606-5Y6-BLK": {
       "id": "GTF606-5Y6-BLK",
       "title": "Wide Leg Printed Trousers",
-      "handle": "gtf606-blk",
-      "url": "https://cougar.com.pk/products/gtf606-blk",
+      "handle": "wide-leg-printed-trousers-gtf606-blk",
+      "url": "https://cougar.com.pk/products/wide-leg-printed-trousers-gtf606-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Gingham check, elasticated waistband, wide leg, and white ric-rac trim at the hem.Style: TrousersFabric: Polyester",
@@ -28988,8 +28288,8 @@
     "TLF626-0XS-BEI": {
       "id": "TLF626-0XS-BEI",
       "title": "Mandarin Waistcoat",
-      "handle": "tlf626-bei",
-      "url": "https://cougar.com.pk/products/tlf626-bei",
+      "handle": "mandarin-waistcoat-tlf626-bei",
+      "url": "https://cougar.com.pk/products/mandarin-waistcoat-tlf626-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Sleeveless, mandarin collar, front zip closure, double rows of decorative buttons, and a fitted silhouetteStyle: WaistcoatFabric: Blended CottonComposition: 100% Cotton",
@@ -29044,8 +28344,8 @@
     "TLF624-0XS-GRY": {
       "id": "TLF624-0XS-GRY",
       "title": "Top With Tie Detail",
-      "handle": "tlf624-gry",
-      "url": "https://cougar.com.pk/products/tlf624-gry",
+      "handle": "top-with-tie-detail-tlf624-gry",
+      "url": "https://cougar.com.pk/products/top-with-tie-detail-tlf624-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Sleeveless open-front vest with a collar, curved hem, adjustable self-tie belt, and wide-leg trousers with a relaxed fit.Style: TopFabric: Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -29072,8 +28372,8 @@
     "TLF623-0XS-BLK": {
       "id": "TLF623-0XS-BLK",
       "title": "Oversized Tunic",
-      "handle": "tlf623-blk",
-      "url": "https://cougar.com.pk/products/tlf623-blk",
+      "handle": "oversized-tunic-tlf623-blk",
+      "url": "https://cougar.com.pk/products/oversized-tunic-tlf623-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Shirt collar, half-button placket, dropped shoulders, and balloon sleeves with elasticated cuffs.Style: TunicFabric: Grid Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -29128,8 +28428,8 @@
     "TLF621-0XS-PCH": {
       "id": "TLF621-0XS-PCH",
       "title": "Peplum Shirt",
-      "handle": "tlf621-pch",
-      "url": "https://cougar.com.pk/products/tlf621-pch",
+      "handle": "peplum-shirt-tlf621-pch",
+      "url": "https://cougar.com.pk/products/peplum-shirt-tlf621-pch",
       "vendor": null,
       "type": null,
       "description": "Design Details: Spread collar, full button front, front seams, fitted waist with flared peplum hem, and long sleeves with wide buttoned cuffs.Style: ShirtFabric: Blended CottonComposition: 100% Cotton",
@@ -29156,8 +28456,8 @@
     "TLF620-00M-GRY": {
       "id": "TLF620-00M-GRY",
       "title": "Oversized Shirt",
-      "handle": "tlf620-gry",
-      "url": "https://cougar.com.pk/products/tlf620-gry",
+      "handle": "oversized-shirt-tlf620-gry",
+      "url": "https://cougar.com.pk/products/oversized-shirt-tlf620-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Point collar, full button front, dropped shoulders, drawstring at back, buttoned cuffs, vertical slub stripe textureStyle: ShirtFabric: Textured Blended Cotton",
@@ -29268,8 +28568,8 @@
     "TLF616-0XS-LBR": {
       "id": "TLF616-0XS-LBR",
       "title": "Pleated Peplum Shirt",
-      "handle": "tlf616-lbr",
-      "url": "https://cougar.com.pk/products/tlf616-lbr",
+      "handle": "pleated-peplum-shirt-tlf616-lbr",
+      "url": "https://cougar.com.pk/products/pleated-peplum-shirt-tlf616-lbr",
       "vendor": null,
       "type": null,
       "description": "Design Details: Funnel collar with snap-button closure, concealed front placket, gathered shoulder yoke, seamed peplum waist, long sleevesStyle: ShirtFabric: Blended Cotton",
@@ -29296,8 +28596,8 @@
     "TLF614-00M-BRN": {
       "id": "TLF614-00M-BRN",
       "title": "Kimono Cut Shirt",
-      "handle": "tlf614-brn",
-      "url": "https://cougar.com.pk/products/tlf614-brn",
+      "handle": "kimono-cut-shirt-tlf614-brn",
+      "url": "https://cougar.com.pk/products/kimono-cut-shirt-tlf614-brn",
       "vendor": null,
       "type": null,
       "description": "Diagonal Weave Blended Cut",
@@ -29352,8 +28652,8 @@
     "TLF611-0XS-BRN": {
       "id": "TLF611-0XS-BRN",
       "title": "Sleeveless Top With Lace Trims",
-      "handle": "tlf611-brn",
-      "url": "https://cougar.com.pk/products/tlf611-brn",
+      "handle": "sleeveless-top-with-lace-trims-tlf611-brn",
+      "url": "https://cougar.com.pk/products/sleeveless-top-with-lace-trims-tlf611-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Beige and white vertical stripes, square sweetheart neckline, front fabric-covered buttons, princess seams, self-tie waist belt, sleevelessStyle: TopFabric: Striped Blended Cotton",
@@ -29380,8 +28680,8 @@
     "TLF609-0XS-LGY": {
       "id": "TLF609-0XS-LGY",
       "title": "Paneled Kimono Top",
-      "handle": "tlf609-lgy",
-      "url": "https://cougar.com.pk/products/tlf609-lgy",
+      "handle": "paneled-kimono-top-tlf609-lgy",
+      "url": "https://cougar.com.pk/products/paneled-kimono-top-tlf609-lgy",
       "vendor": null,
       "type": null,
       "description": "Design Details: Notched round neckline, three-quarter balloon sleeves with elasticated cuffs, princess seamsStyle: TopFabric: Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -29408,8 +28708,8 @@
     "TLF605-0XS-CRM": {
       "id": "TLF605-0XS-CRM",
       "title": "Loose Fit Top",
-      "handle": "tlf605-crm",
-      "url": "https://cougar.com.pk/products/tlf605-crm",
+      "handle": "loose-fit-top-tlf605-crm",
+      "url": "https://cougar.com.pk/products/loose-fit-top-tlf605-crm",
       "vendor": null,
       "type": null,
       "description": "Design Details: Open spread collar, popover placket, elbow-length sleeves with turn-up cuffs, tone-on-tone textured stripeStyle: TopFabric: Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -29660,8 +28960,8 @@
     "LTW633-0XS-PNK": {
       "id": "LTW633-0XS-PNK",
       "title": "Off-Duty Trousers",
-      "handle": "ltw633-pnk",
-      "url": "https://cougar.com.pk/products/ltw633-pnk",
+      "handle": "off-duty-trousers-ltw633-pnk",
+      "url": "https://cougar.com.pk/products/off-duty-trousers-ltw633-pnk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, side pockets, and a relaxed straight legStyle: TrousersFabric: InterlockModel Measurements: Size S; Waist 28",
@@ -29688,8 +28988,8 @@
     "LTW632-0XS-BEI": {
       "id": "LTW632-0XS-BEI",
       "title": "Wide Leg Knit Trouser",
-      "handle": "ltw632-bei",
-      "url": "https://cougar.com.pk/products/ltw632-bei",
+      "handle": "wide-leg-knit-trouser-ltw632-bei",
+      "url": "https://cougar.com.pk/products/wide-leg-knit-trouser-ltw632-bei",
       "vendor": null,
       "type": null,
       "description": "Shop the beige wide leg knit trouser for women at Cougar. Elasticated waistband with drawstring, side pockets, wide straight leg.",
@@ -29716,8 +29016,8 @@
     "LTW631-0XS-BRN": {
       "id": "LTW631-0XS-BRN",
       "title": "Knit Jogger Trouser",
-      "handle": "ltw631-brn",
-      "url": "https://cougar.com.pk/products/ltw631-brn",
+      "handle": "knit-jogger-trouser-ltw631-brn",
+      "url": "https://cougar.com.pk/products/knit-jogger-trouser-ltw631-brn",
       "vendor": null,
       "type": null,
       "description": "Shop the brown knit jogger trouser for women at Cougar. Elasticated waistband with drawstring, side pockets, relaxed leg, elasticated cuffs.",
@@ -29744,8 +29044,8 @@
     "LTW630-0XS-BEI": {
       "id": "LTW630-0XS-BEI",
       "title": "Pintuck Trousers",
-      "handle": "ltw630-bei",
-      "url": "https://cougar.com.pk/products/ltw630-bei",
+      "handle": "pintuck-trousers-ltw630-bei",
+      "url": "https://cougar.com.pk/products/pintuck-trousers-ltw630-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, front pintuck seams, side pockets, and a wide flared leg.Style: TrousersModel Measurements: Size S; Waist 28",
@@ -29800,8 +29100,8 @@
     "LTR623-0XS-GEY": {
       "id": "LTR623-0XS-GEY",
       "title": "Wide Leg Pants",
-      "handle": "ltr623-gey",
-      "url": "https://cougar.com.pk/products/ltr623-gey",
+      "handle": "wide-leg-pants-ltr623-gey",
+      "url": "https://cougar.com.pk/products/wide-leg-pants-ltr623-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: Waistband with belt loops, hook-and-zip fly, slanted side pockets, flat front, wide straight legStyle: PantsFabric: Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -29828,8 +29128,8 @@
     "LTR622-00S-BRN": {
       "id": "LTR622-00S-BRN",
       "title": "Wide Leg Trousers",
-      "handle": "ltr622-brn",
-      "url": "https://cougar.com.pk/products/ltr622-brn",
+      "handle": "wide-leg-trousers-ltr622-brn",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr622-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Seam panel at the knee, side pockets, cropped length, textured finishStyle: Barrel LegFabric: Diagonal Weave Blended CutComposition:60% Cotton, 40% Polyester",
@@ -29856,8 +29156,8 @@
     "LTR621-0XS-BEI": {
       "id": "LTR621-0XS-BEI",
       "title": "Wide Leg Trousers",
-      "handle": "ltr621-bei",
-      "url": "https://cougar.com.pk/products/ltr621-bei",
+      "handle": "wide-leg-trousers-ltr621-bei",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr621-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated drawstring waist, side pockets, wide legStyle: TrousersFabric: Diagonal Weave Blended CutComposition: 60% Cotton, 40% Polyester",
@@ -29884,8 +29184,8 @@
     "LTR620-0XS-TAU": {
       "id": "LTR620-0XS-TAU",
       "title": "Draped Panel Pants",
-      "handle": "ltr620-tau",
-      "url": "https://cougar.com.pk/products/ltr620-tau",
+      "handle": "draped-panel-pants-ltr620-tau",
+      "url": "https://cougar.com.pk/products/draped-panel-pants-ltr620-tau",
       "vendor": null,
       "type": null,
       "description": "Design Details: Asymmetric fold-over waistband panel with single button closure, zip fly, front pleats, side pockets, and wide legStyle: PantsFabric: Diagonal Weave, Slub Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -30080,8 +29380,8 @@
     "LTR603-0XS-WHT": {
       "id": "LTR603-0XS-WHT",
       "title": "Barrel Pants With Belt Detail",
-      "handle": "ltr603-wht",
-      "url": "https://cougar.com.pk/products/ltr603-wht",
+      "handle": "barrel-pants-with-belt-detail-ltr603-wht",
+      "url": "https://cougar.com.pk/products/barrel-pants-with-belt-detail-ltr603-wht",
       "vendor": null,
       "type": null,
       "description": "Design Details: Barrel leg, side patch pockets, belt with D-ring detail at the sideStyle: PantsFabric: Cross Hatch Textured PolycottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28",
@@ -30556,8 +29856,8 @@
     "LTR631-0XS-LBN": {
       "id": "LTR631-0XS-LBN",
       "title": "Wide Leg Trousers",
-      "handle": "wide-leg-pull-on-trouser-ltr631",
-      "url": "https://cougar.com.pk/products/wide-leg-pull-on-trouser-ltr631",
+      "handle": "wide-leg-trousers-ltr631",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr631",
       "vendor": null,
       "type": null,
       "description": "Shop the light brown wide leg pull-on trouser for women at Cougar. Elasticated waistband, wide straight leg, clean flat front.",
@@ -30612,8 +29912,8 @@
     "LTR634-0XS-LBN": {
       "id": "LTR634-0XS-LBN",
       "title": "Wide Leg Trousers",
-      "handle": "textured-pull-on-wide-leg-trouser-ltr634",
-      "url": "https://cougar.com.pk/products/textured-pull-on-wide-leg-trouser-ltr634",
+      "handle": "wide-leg-trousers-ltr634",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr634",
       "vendor": null,
       "type": null,
       "description": "Shop the light brown textured pull-on wide leg trouser for women at Cougar. Flat front waistband with elasticated back, wide straight leg, subtle tonal stripe texture.",
@@ -33300,8 +32600,8 @@
     "GJK601-2Y3-BEI": {
       "id": "GJK601-2Y3-BEI",
       "title": "Honeysuckle Denim Jacket",
-      "handle": "gjk601-bei",
-      "url": "https://cougar.com.pk/products/gjk601-bei",
+      "handle": "honeysuckle-denim-jacket-gjk601-bei",
+      "url": "https://cougar.com.pk/products/honeysuckle-denim-jacket-gjk601-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Collared with button front, buttoned flap chest pockets, frayed yoke trim, and drop shouldersStyle: JacketFabric: Denim",
@@ -33684,6 +32984,34 @@
           "sku": "GSW603-12Y-SBU",
           "available": true,
           "price": 384900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "GSW604-12Y-LTP": {
+      "id": "GSW604-12Y-LTP",
+      "title": "Pearly Sweater",
+      "handle": "gsw604-ltp",
+      "url": "https://cougar.com.pk/products/gsw604-ltp",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Crew neck, pearl-embellished bows, ribbed neckline, cuffs and hemStyle: Sweater",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A0792copy_5743f8e7-5d87-4af7-ad35-2710680c1dad.webp?v=1793086433"
+      ],
+      "options": null,
+      "variants": {
+        "GSW604-12Y-LTP": {
+          "id": "GSW604-12Y-LTP",
+          "title": "GSW604-12Y-LTP",
+          "options": [
+            "GSW604-12Y-LTP"
+          ],
+          "sku": "GSW604-12Y-LTP",
+          "available": true,
+          "price": 419900,
           "compare_at_price": null
         }
       },
@@ -35320,7 +34648,7 @@
       "url": "https://cougar.com.pk/products/denim-flap-pocket-jacket-jm2610",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Point collar, button front, flap chest pocket, two patch pockets at the hem, hanger loop, washed finishStyle: Chore jacketFit: Relaxed fit, button cuffsModel Measurements: Size M; Height 6.1 Ft",
+      "description": "Design Details: Point collar, button front, flap chest pocket, two patch pockets at the hem, hanger loop, washed finishStyle: Chore jacketFabric: DenimModel Measurements: Size M; Height 6.1 Ft",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3523copy.webp?v=1795688127"
@@ -36489,8 +35817,8 @@
       },
       "available": true
     },
-    "MFC603-00S-KHK": {
-      "id": "MFC603-00S-KHK",
+    "MFC603-00M-KHK": {
+      "id": "MFC603-00M-KHK",
       "title": "Weekday Cardigan",
       "handle": "weekday-cardigan-mfc603",
       "url": "https://cougar.com.pk/products/weekday-cardigan-mfc603",
@@ -36503,13 +35831,13 @@
       ],
       "options": null,
       "variants": {
-        "MFC603-00S-KHK": {
-          "id": "MFC603-00S-KHK",
-          "title": "MFC603-00S-KHK",
+        "MFC603-00M-KHK": {
+          "id": "MFC603-00M-KHK",
+          "title": "MFC603-00M-KHK",
           "options": [
-            "MFC603-00S-KHK"
+            "MFC603-00M-KHK"
           ],
-          "sku": "MFC603-00S-KHK",
+          "sku": "MFC603-00M-KHK",
           "available": true,
           "price": 399900,
           "compare_at_price": null
@@ -36596,6 +35924,34 @@
           "sku": "SR2633-00S-BLK",
           "available": true,
           "price": 559900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "SN2605-00M-CHL": {
+      "id": "SN2605-00M-CHL",
+      "title": "Alpine Cable Turtleneck",
+      "handle": "alpine-cable-turtleneck-sn2605",
+      "url": "https://cougar.com.pk/products/alpine-cable-turtleneck-sn2605",
+      "vendor": null,
+      "type": null,
+      "description": "Shop the alpine cable turtleneck for men at Cougar. Turtleneck, all-over cable knit pattern, and ribbed neckline, cuffs and hem.",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A1261copy.webp?v=1792847181"
+      ],
+      "options": null,
+      "variants": {
+        "SN2605-00M-CHL": {
+          "id": "SN2605-00M-CHL",
+          "title": "SN2605-00M-CHL",
+          "options": [
+            "SN2605-00M-CHL"
+          ],
+          "sku": "SN2605-00M-CHL",
+          "available": true,
+          "price": 374900,
           "compare_at_price": null
         }
       },
@@ -37360,8 +36716,8 @@
     "WTS610-0SM-BRN": {
       "id": "WTS610-0SM-BRN",
       "title": "Fine Knit CO-Ord Set",
-      "handle": "wts610-brn",
-      "url": "https://cougar.com.pk/products/wts610-brn",
+      "handle": "fine-knit-co-ord-set-wts610-brn",
+      "url": "https://cougar.com.pk/products/fine-knit-co-ord-set-wts610-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Ribbed crew neck, short drop sleeves, rolled hem, and a boxy shape, elasticated trousers with wide leg silhouttesStyle: Co-Ord SetKnit: Fine Rib KnitModel Measurements: Size S; Waist 28; Height 5.7 Ft",
@@ -37436,6 +36792,34 @@
           "sku": "SLS604-XSS-GRY",
           "available": true,
           "price": 524900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "WS2605-0ML-GRY": {
+      "id": "WS2605-0ML-GRY",
+      "title": "Campus Stripe Cardigan",
+      "handle": "ws2605-gry",
+      "url": "https://cougar.com.pk/products/ws2605-gry",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Button front, contrast stripes, patch pockets, rib knitStyle: CardiganKnit: Rib KnitModel Measurements: Size S; Height 5.7 Ft",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0074_030A1165.webp?v=1792679496"
+      ],
+      "options": null,
+      "variants": {
+        "WS2605-0ML-GRY": {
+          "id": "WS2605-0ML-GRY",
+          "title": "WS2605-0ML-GRY",
+          "options": [
+            "WS2605-0ML-GRY"
+          ],
+          "sku": "WS2605-0ML-GRY",
+          "available": true,
+          "price": 629900,
           "compare_at_price": null
         }
       },
@@ -37581,6 +36965,34 @@
       },
       "available": true
     },
+    "WS2615-0SM-BRN": {
+      "id": "WS2615-0SM-BRN",
+      "title": "Melange Button Cardigan",
+      "handle": "melange-button-cardigan-ws2615",
+      "url": "https://cougar.com.pk/products/melange-button-cardigan-ws2615",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Mock neck, button front, cropped length, drop shoulders, and ribbed cuffs and hem.Style: CardiganKnit: Melange Knit",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_bd75fde6-35a2-49eb-a292-8f9ed1d7b450.webp?v=1798121184"
+      ],
+      "options": null,
+      "variants": {
+        "WS2615-0SM-BRN": {
+          "id": "WS2615-0SM-BRN",
+          "title": "WS2615-0SM-BRN",
+          "options": [
+            "WS2615-0SM-BRN"
+          ],
+          "sku": "WS2615-0SM-BRN",
+          "available": true,
+          "price": 454900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "WS2616-XSS-BLK": {
       "id": "WS2616-XSS-BLK",
       "title": "Midnight Fuzzy Cardigan",
@@ -37604,6 +37016,34 @@
           "sku": "WS2616-XSS-BLK",
           "available": true,
           "price": 489900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "WS2621-0ML-Cho": {
+      "id": "WS2621-0ML-Cho",
+      "title": "Cropped Cardigan",
+      "handle": "ws2621-cho",
+      "url": "https://cougar.com.pk/products/ws2621-cho",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Deep V-neck, three-button front, cropped length, drop shoulders, and ribbed cuffs and hem.Style: CardiganKnit: Fisherman Rib Knit",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Resize22OCT_0004_030A1386.webp?v=1793790272"
+      ],
+      "options": null,
+      "variants": {
+        "WS2621-0ML-Cho": {
+          "id": "WS2621-0ML-Cho",
+          "title": "WS2621-0ML-Cho",
+          "options": [
+            "WS2621-0ML-Cho"
+          ],
+          "sku": "WS2621-0ML-Cho",
+          "available": true,
+          "price": 299900,
           "compare_at_price": null
         }
       },
@@ -38172,8 +37612,8 @@
     "LTR629-0XS-CMW": {
       "id": "LTR629-0XS-CMW",
       "title": "Panel Hem Trousers",
-      "handle": "ltr629-cmw",
-      "url": "https://cougar.com.pk/products/ltr629-cmw",
+      "handle": "panel-hem-trousers-ltr629-cmw",
+      "url": "https://cougar.com.pk/products/panel-hem-trousers-ltr629-cmw",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated drawstring waist with deep turn-up cuffs at the hem and side pocketsStyle: TrouserFabric: Blended CottonComposition: 60% Cotton, 40% Polyester",
@@ -38200,8 +37640,8 @@
     "LTR607-0XS-GEY": {
       "id": "LTR607-0XS-GEY",
       "title": "Pleated Trousers",
-      "handle": "ltr607-gey",
-      "url": "https://cougar.com.pk/products/ltr607-gey",
+      "handle": "pleated-trousers-ltr607-gey",
+      "url": "https://cougar.com.pk/products/pleated-trousers-ltr607-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: High-rise waistband, single button and zip closure, front pleats, and a wide flowing legStyle: TrousersFabric: WovenComposition: 100% Polyster",
@@ -38344,7 +37784,7 @@
       "url": "https://cougar.com.pk/products/trail-sole-knit-sneakers-msf607",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Laceless sock-style knit upper, heel pull tab, and a two-tone white and black lug sole.Style: SneakersUpper: Knit",
+      "description": "Design Details: Laceless sock-style knit upper, heel pull tab, two-tone white and black lug soleStyle: SneakersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3195.webp?v=1792839542"
@@ -38372,7 +37812,7 @@
       "url": "https://cougar.com.pk/products/vector-knit-trainers-msf609",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Two-tone knit upper with grey toe and side panels, a sock-style collar with tan trim, front laces, a heel pull tab and a white cupsole with a gum-tone outsole.Style: SneakersUpper: Knit",
+      "description": "Design Details: Two-tone knit upper with grey toe and side panels, sock-style collar with tan edging, front lacing, heel pull loop, white cupsole on a gum outsoleStyle: SneakersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3215.webp?v=1792839592"
@@ -38400,7 +37840,7 @@
       "url": "https://cougar.com.pk/products/drift-core-trainers-msf611",
       "vendor": null,
       "type": null,
-      "description": "MEN SHOES, JOGGERS",
+      "description": "Style: TrainersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3202.webp?v=1792843138"
@@ -38428,7 +37868,7 @@
       "url": "https://cougar.com.pk/products/vortex-trainers-msf612",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Mixed suede-look, mesh panels, red heel overlays, front laces, a heel pull tab and a white and black cushioned sole.Style: Trainers",
+      "description": "Design Details: Mixed suede-look and mesh panels, red heel overlays, front laces, heel pull tab, white and black cushioned soleStyle: TrainersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3189.webp?v=1792839813"
@@ -38456,7 +37896,7 @@
       "url": "https://cougar.com.pk/products/ridge-accent-trainers-msf613",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Breathable knit upper, contrast brown leather-look side and heel overlays, front laces, a heel pull tab and a white cushioned sole.Style: TrainersUpper: Knit",
+      "description": "Design Details: Breathable knit upper with contrast brown leather-look overlays on the sides and heel, front laces, heel pull tab, white cushioned soleStyle: TrainersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3237.webp?v=1792839639"
@@ -38484,7 +37924,7 @@
       "url": "https://cougar.com.pk/products/chunky-mesh-runners-msf615",
       "vendor": null,
       "type": null,
-      "description": "Chunky Mesh Runners",
+      "description": "Style: RunnersMaterial: PU and textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3223.webp?v=1792839688"
@@ -38536,8 +37976,8 @@
     "GKT610-3Y4-LTP": {
       "id": "GKT610-3Y4-LTP",
       "title": "Balloon Pants",
-      "handle": "gkt610-ltp",
-      "url": "https://cougar.com.pk/products/gkt610-ltp",
+      "handle": "balloon-pants-gkt610-ltp",
+      "url": "https://cougar.com.pk/products/balloon-pants-gkt610-ltp",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, gathered cuffs, plush texture, pull-on styleStyle: Balloon PantsFabric: Polyester Velvet",
@@ -40297,34 +39737,6 @@
       },
       "available": true
     },
-    "ZP2607-00M-OTM": {
-      "id": "ZP2607-00M-OTM",
-      "title": "Striped Quarter Zip Sweater",
-      "handle": "striped-quarter-zip-sweater-zp2607",
-      "url": "https://cougar.com.pk/products/striped-quarter-zip-sweater-zp2607",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Ribbed quarter zip, half zip, contrast stripes across the body and sleeves, and ribbed cuffs and hemStyle: SweaterModel Measurements: Size M; Height 6.2 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A0188copy.webp?v=1793191078"
-      ],
-      "options": null,
-      "variants": {
-        "ZP2607-00M-OTM": {
-          "id": "ZP2607-00M-OTM",
-          "title": "ZP2607-00M-OTM",
-          "options": [
-            "ZP2607-00M-OTM"
-          ],
-          "sku": "ZP2607-00M-OTM",
-          "available": true,
-          "price": 489900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "ZP2612-00S-BLU": {
       "id": "ZP2612-00S-BLU",
       "title": "Fisherman Rib Quarter Zip",
@@ -40465,8 +39877,8 @@
       },
       "available": true
     },
-    "MSW620-00S-LTS": {
-      "id": "MSW620-00S-LTS",
+    "MSW620-00M-LTS": {
+      "id": "MSW620-00M-LTS",
       "title": "Movement Half Zip Sweatshirt",
       "handle": "movement-half-zip-sweatshirt-msw620",
       "url": "https://cougar.com.pk/products/movement-half-zip-sweatshirt-msw620",
@@ -40479,13 +39891,13 @@
       ],
       "options": null,
       "variants": {
-        "MSW620-00S-LTS": {
-          "id": "MSW620-00S-LTS",
-          "title": "MSW620-00S-LTS",
+        "MSW620-00M-LTS": {
+          "id": "MSW620-00M-LTS",
+          "title": "MSW620-00M-LTS",
           "options": [
-            "MSW620-00S-LTS"
+            "MSW620-00M-LTS"
           ],
-          "sku": "MSW620-00S-LTS",
+          "sku": "MSW620-00M-LTS",
           "available": true,
           "price": 349900,
           "compare_at_price": null
@@ -41588,8 +41000,8 @@
     "LTR636-0XS-BLU": {
       "id": "LTR636-0XS-BLU",
       "title": "Pleated Trousers",
-      "handle": "chambray-trousers-ltr636",
-      "url": "https://cougar.com.pk/products/chambray-trousers-ltr636",
+      "handle": "pleated-trousers-ltr636",
+      "url": "https://cougar.com.pk/products/pleated-trousers-ltr636",
       "vendor": null,
       "type": null,
       "description": "Design Details: Front pleats, side pockets, zip fly, wide hemStyle: Wide-legFabric: Lightweight Denim",
@@ -41616,8 +41028,8 @@
     "LTR639-00S-GEY": {
       "id": "LTR639-00S-GEY",
       "title": "Paneled Trousers",
-      "handle": "ltr639-gey",
-      "url": "https://cougar.com.pk/products/ltr639-gey",
+      "handle": "paneled-trousers-ltr639-gey",
+      "url": "https://cougar.com.pk/products/paneled-trousers-ltr639-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated drawstring waist with deep turn-up cuffs at the hem and side pocketsStyle: TrouserFabric: Blended Cotton",
@@ -41728,8 +41140,8 @@
     "WWS606-0XS-CWT": {
       "id": "WWS606-0XS-CWT",
       "title": "Textured Waistcoat",
-      "handle": "basic-vest-wws606",
-      "url": "https://cougar.com.pk/products/basic-vest-wws606",
+      "handle": "textured-waistcoat-wws606",
+      "url": "https://cougar.com.pk/products/textured-waistcoat-wws606",
       "vendor": null,
       "type": null,
       "description": "Design Details: Round neckline, button front, sleeveless cut, cropped lengthStyle: WaistcoatColor: Off-WhiteFabric: Textured Blended CottonComposition: 100% Cotton",
@@ -43632,8 +43044,8 @@
     "LTR637-0XS-TAU": {
       "id": "LTR637-0XS-TAU",
       "title": "Pleated Wide Leg Pants",
-      "handle": "ltr637-tau",
-      "url": "https://cougar.com.pk/products/ltr637-tau",
+      "handle": "pleated-wide-leg-pants-ltr637-tau",
+      "url": "https://cougar.com.pk/products/pleated-wide-leg-pants-ltr637-tau",
       "vendor": null,
       "type": null,
       "description": "Design Details: Double front pleats with side pockets and a wide straight legStyle: TrouserFabric: Cross Hatch Textured Poly CottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28;",
@@ -43660,8 +43072,8 @@
     "LTR638-0XS-GEY": {
       "id": "LTR638-0XS-GEY",
       "title": "Pleated Wide Leg Pants",
-      "handle": "ltr638-gey",
-      "url": "https://cougar.com.pk/products/ltr638-gey",
+      "handle": "pleated-wide-leg-pants-ltr638-gey",
+      "url": "https://cougar.com.pk/products/pleated-wide-leg-pants-ltr638-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: Front pleats, belt loops, zip fly with hook closure, side pockets, wide legStyle: Wide Leg PantsFabric: Subtle Blended CottonModel Measurements: Size S; Waist 28;",
@@ -43716,8 +43128,8 @@
     "LTR641-0XS-SKN": {
       "id": "LTR641-0XS-SKN",
       "title": "Velvet Wide Leg Trouser",
-      "handle": "ltr641-skn",
-      "url": "https://cougar.com.pk/products/ltr641-skn",
+      "handle": "velvet-wide-leg-trouser-ltr641-skn",
+      "url": "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr641-skn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, wide-leg, pull-on styleStyle: Wide-leg trouserFabric: Polyester VelvetComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28;",
@@ -43741,11 +43153,11 @@
       },
       "available": true
     },
-    "LTR642-0XS-GEY": {
-      "id": "LTR642-0XS-GEY",
+    "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr642-gey": {
+      "id": "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr642-gey",
       "title": "Velvet Wide Leg Trouser",
-      "handle": "ltr642-gey",
-      "url": "https://cougar.com.pk/products/ltr642-gey",
+      "handle": "velvet-wide-leg-trouser-ltr642-gey",
+      "url": "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr642-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, wide leg, pull-on styleStyle: Wide Leg TrouserFabric: Polyester Velvet",
@@ -43755,19 +43167,19 @@
       ],
       "options": null,
       "variants": {
-        "LTR642-0XS-GEY": {
-          "id": "LTR642-0XS-GEY",
-          "title": "LTR642-0XS-GEY",
+        "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr642-gey": {
+          "id": "https://cougar.com.pk/products/velvet-wide-leg-trouser-ltr642-gey",
+          "title": "Default",
           "options": [
-            "LTR642-0XS-GEY"
+            "Default"
           ],
-          "sku": "LTR642-0XS-GEY",
-          "available": true,
+          "sku": null,
+          "available": false,
           "price": 384900,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "BLZ602-0XS-SGR": {
       "id": "BLZ602-0XS-SGR",
@@ -43856,8 +43268,8 @@
     "TLF643-0XS-LBU": {
       "id": "TLF643-0XS-LBU",
       "title": "Peter Pan Collar Shirt",
-      "handle": "statement-collar-shirt-tlf643",
-      "url": "https://cougar.com.pk/products/statement-collar-shirt-tlf643",
+      "handle": "peter-pan-collar-shirt-tlf643",
+      "url": "https://cougar.com.pk/products/peter-pan-collar-shirt-tlf643",
       "vendor": null,
       "type": null,
       "description": "Design Details: Oversized pointed collar with button-through front and elasticated balloon cuffsStyle: ShirtFabric: Cross Hatch PolycottonComposition: 60% Cotton, 40% Polyester",
@@ -43940,8 +43352,8 @@
     "TLF640-0XS-GRY": {
       "id": "TLF640-0XS-GRY",
       "title": "Kimono Top With Belt",
-      "handle": "tlf640-gry",
-      "url": "https://cougar.com.pk/products/tlf640-gry",
+      "handle": "kimono-top-with-belt-tlf640-gry",
+      "url": "https://cougar.com.pk/products/kimono-top-with-belt-tlf640-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: V-neckline, open front, kimono sleeves, tie beltStyle: Kimono TopFabric: Diagonal Weave Blended Cotton",
@@ -44108,8 +43520,8 @@
     "TLF636-0XS-GRY": {
       "id": "TLF636-0XS-GRY",
       "title": "Collared Wrap Top",
-      "handle": "tlf636-gry",
-      "url": "https://cougar.com.pk/products/tlf636-gry",
+      "handle": "collared-wrap-top-tlf636-gry",
+      "url": "https://cougar.com.pk/products/collared-wrap-top-tlf636-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Spread collar, wrap front, gathered waist tab, long sleeves with buttoned cuffs, curved hem.Style: TopFabric: Textured Blended CottonComposition: 60% Cotton, 40% Polyester Model Measurements: Size S; Height 5.5 Ft",
@@ -44136,8 +43548,8 @@
     "TLF644-0XS-GRY": {
       "id": "TLF644-0XS-GRY",
       "title": "Velvet Hooded Top",
-      "handle": "tlf644-gry",
-      "url": "https://cougar.com.pk/products/tlf644-gry",
+      "handle": "velvet-hooded-top-tlf644-gry",
+      "url": "https://cougar.com.pk/products/velvet-hooded-top-tlf644-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Hood, kangaroo pocket, elasticated cuffs and hem, pullover styleStyle: HoodedFabric: Polyester Velvet",
@@ -44164,8 +43576,8 @@
     "TLF645-0XS-SKN": {
       "id": "TLF645-0XS-SKN",
       "title": "Velvet Hooded Top",
-      "handle": "tlf645-skn",
-      "url": "https://cougar.com.pk/products/tlf645-skn",
+      "handle": "velvet-hooded-top-tlf645-skn",
+      "url": "https://cougar.com.pk/products/velvet-hooded-top-tlf645-skn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Hood, kangaroo pocket, elasticated cuffs and hem, pullover styleStyle: HoodedFabric: Polyester VelvetModel Measurements: Size S; Height 5.7 Ft",
@@ -44524,62 +43936,6 @@
         }
       },
       "available": true
-    },
-    "GWS601-FSZ-OFW": {
-      "id": "GWS601-FSZ-OFW",
-      "title": "Crochet Flower Knit Scarf",
-      "handle": "gws601-ofw",
-      "url": "https://cougar.com.pk/products/gws601-ofw",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Crochet flower and heart appliquÃ©s at both ends, chunky rib knit textureStyle: Crochet AppliquÃ©Knit: Chunky Rib Knit",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Scarves_0005_IMG_5148.webp?v=1794380669"
-      ],
-      "options": null,
-      "variants": {
-        "GWS601-FSZ-OFW": {
-          "id": "GWS601-FSZ-OFW",
-          "title": "GWS601-FSZ-OFW",
-          "options": [
-            "GWS601-FSZ-OFW"
-          ],
-          "sku": "GWS601-FSZ-OFW",
-          "available": false,
-          "price": 132900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
-    },
-    "GWS602-FSZ-GRY": {
-      "id": "GWS602-FSZ-GRY",
-      "title": "Crochet Flower Knit Scarf",
-      "handle": "gws602-gry",
-      "url": "https://cougar.com.pk/products/gws602-gry",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Crochet flower and heart appliquÃ©s at both ends, chunky rib knit textureStyle: Crochet AppliquÃ©Knit: Chunky Rib Knit",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Scarves_0000_IMG_5146.webp?v=1794380745"
-      ],
-      "options": null,
-      "variants": {
-        "GWS602-FSZ-GRY": {
-          "id": "GWS602-FSZ-GRY",
-          "title": "GWS602-FSZ-GRY",
-          "options": [
-            "GWS602-FSZ-GRY"
-          ],
-          "sku": "GWS602-FSZ-GRY",
-          "available": false,
-          "price": 132900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
     },
     "GSW616-02Y-BRN": {
       "id": "GSW616-02Y-BRN",
@@ -45872,8 +45228,8 @@
     "LTW634-0XS-BLK": {
       "id": "LTW634-0XS-BLK",
       "title": "Off-Duty Trousers",
-      "handle": "ltw634-blk",
-      "url": "https://cougar.com.pk/products/ltw634-blk",
+      "handle": "off-duty-trousers-ltw634-blk",
+      "url": "https://cougar.com.pk/products/off-duty-trousers-ltw634-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated waist, side pockets, and a relaxed straight legStyle: TrousersFabric: Interlock",
@@ -45956,8 +45312,8 @@
     "LTW651-FSZ-CRM": {
       "id": "LTW651-FSZ-CRM",
       "title": "Ecru Knit Trousers",
-      "handle": "ltw651-crm",
-      "url": "https://cougar.com.pk/products/ltw651-crm",
+      "handle": "ecru-knit-trousers-ltw651",
+      "url": "https://cougar.com.pk/products/ecru-knit-trousers-ltw651",
       "vendor": null,
       "type": null,
       "description": "Ecru Knit Trousers",
@@ -45984,8 +45340,8 @@
     "LTW652-FSZ-BEI": {
       "id": "LTW652-FSZ-BEI",
       "title": "Pleated Knit Trousers",
-      "handle": "ltw652-bei",
-      "url": "https://cougar.com.pk/products/ltw652-bei",
+      "handle": "pleated-knit-trousers-ltw652",
+      "url": "https://cougar.com.pk/products/pleated-knit-trousers-ltw652",
       "vendor": null,
       "type": null,
       "description": "Pleated Knit TrousersModel Measurements: Size S; Waist 28;",
@@ -46180,8 +45536,8 @@
     "WTS613-FSZ-BLK": {
       "id": "WTS613-FSZ-BLK",
       "title": "Noir Hour Co-Ord Set",
-      "handle": "wts613-blk",
-      "url": "https://cougar.com.pk/products/wts613-blk",
+      "handle": "noir-hour-co-ord-set-wts613-blk",
+      "url": "https://cougar.com.pk/products/noir-hour-co-ord-set-wts613-blk",
       "vendor": null,
       "type": null,
       "description": "Jumper Design Details: Open Johnny collar with an all-over wide rib and ribbed cuffs and hemStyle: SweaterModel Measurements: Size M; Height 5.10 FtComposition: 50% Viscose, 40% Polyamide, 10% Wool (Laine) Knitted Wide Leg Trousers Design Details: Wide ribbed elasticated waistband with a relaxed, wide, straight legStyle: TrousersLower: Model Measurements: Size S; Waist 28",
@@ -46264,8 +45620,8 @@
     "WTS615-FSZ-KHK": {
       "id": "WTS615-FSZ-KHK",
       "title": "Ribbed Zip Co-Ord Set",
-      "handle": "wts615-khk",
-      "url": "https://cougar.com.pk/products/wts615-khk",
+      "handle": "ribbed-zip-co-ord-set-wts615-khk",
+      "url": "https://cougar.com.pk/products/ribbed-zip-co-ord-set-wts615-khk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Ribbed zip-up cardigan with spread collar, two-way zip and front pockets; straight-leg trousers with elasticated waistStyle: Co-Ord SetKnit: Rib KnitModel Measurements: Size S; Waist 28; Height 5.10 Ft",
@@ -47325,34 +46681,6 @@
       },
       "available": true
     },
-    "SFG631-FSZ-BLK": {
-      "id": "SFG631-FSZ-BLK",
-      "title": "Ribbed Turtleneck Sweater",
-      "handle": "ribbed-turtleneck-sweater-sfg631-blk",
-      "url": "https://cougar.com.pk/products/ribbed-turtleneck-sweater-sfg631-blk",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Turtleneck, all-over rib-knit texture, long sleevesStyle: Turtleneck SweaterKnit: Rib KnitModel Measurements: Size S; Height 5.7 Ft",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0479copy.webp?v=1794843078"
-      ],
-      "options": null,
-      "variants": {
-        "SFG631-FSZ-BLK": {
-          "id": "SFG631-FSZ-BLK",
-          "title": "SFG631-FSZ-BLK",
-          "options": [
-            "SFG631-FSZ-BLK"
-          ],
-          "sku": "SFG631-FSZ-BLK",
-          "available": false,
-          "price": 454900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
-    },
     "SFG631-FSZ-LBG": {
       "id": "SFG631-FSZ-LBG",
       "title": "Ribbed Turtleneck Sweater",
@@ -47747,12 +47075,12 @@
     },
     "TLF651-0XS-BRN": {
       "id": "TLF651-0XS-BRN",
-      "title": "Safari Shirt",
+      "title": "Kimono Shacket with Elasticated Waist",
       "handle": "safari-shirt-tlf651",
       "url": "https://cougar.com.pk/products/safari-shirt-tlf651",
       "vendor": null,
       "type": null,
-      "description": "Safari Shirt",
+      "description": "Kimono Shacket with Elasticated WaistFabric: Grid Textured Blended Cotton",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A1289copy.webp?v=1794577894"
@@ -47776,8 +47104,8 @@
     "JMS607-0XS-BEI": {
       "id": "JMS607-0XS-BEI",
       "title": "Paneled Jumpsuit With Belt",
-      "handle": "belted-jumpsuit-jms607",
-      "url": "https://cougar.com.pk/products/belted-jumpsuit-jms607",
+      "handle": "paneled-jumpsuit-with-belt-jms607",
+      "url": "https://cougar.com.pk/products/paneled-jumpsuit-with-belt-jms607",
       "vendor": null,
       "type": null,
       "description": "Design Details: Round neck, sleeveless cut, front seam detail, buckle belt, pleated frontStyle: Wide leg jumpsuitFabric: PC Twill",
@@ -47832,8 +47160,8 @@
     "TLF633-0XS-GRY": {
       "id": "TLF633-0XS-GRY",
       "title": "Sleeveless Wrap Vest",
-      "handle": "tlf633-gry",
-      "url": "https://cougar.com.pk/products/tlf633-gry",
+      "handle": "sleeveless-wrap-vest-tlf633-gry",
+      "url": "https://cougar.com.pk/products/sleeveless-wrap-vest-tlf633-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Sleeveless V-neck vest with wrap front, covered button side closure, princess seams, and pointed hemStyle: Wrap VestFabric: Shamoose Silk",
@@ -48308,8 +47636,8 @@
     "WTS616-FSZ-TAU": {
       "id": "WTS616-FSZ-TAU",
       "title": "Rose Button Co-Ord Set",
-      "handle": "wts616-tau",
-      "url": "https://cougar.com.pk/products/wts616-tau",
+      "handle": "rose-button-co-ord-set-wts616-tau",
+      "url": "https://cougar.com.pk/products/rose-button-co-ord-set-wts616-tau",
       "vendor": null,
       "type": null,
       "description": "Design Details: V-neck cardigan with gold-tone rose buttons; wide-leg trousers with ribbed elasticated waistStyle: Co-Ord Set",
@@ -49484,8 +48812,8 @@
     "WTS620-FSZ-GRY": {
       "id": "WTS620-FSZ-GRY",
       "title": "Tie Wrap Co-Ord Set",
-      "handle": "wts620-gry",
-      "url": "https://cougar.com.pk/products/wts620-gry",
+      "handle": "tie-wrap-co-ord-set-wts620-gry",
+      "url": "https://cougar.com.pk/products/tie-wrap-co-ord-set-wts620-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: Wrap cardigan with gold-tone buttons, side tie and wide sleeves; wide leg trousers with elasticated waistStyle: Co-Ord SetComposition: 50% PPT, 31% Polyester, 19% NylonModel Measurements: Size S; Waist 28; Height 5.7 Ft",
@@ -49512,8 +48840,8 @@
     "WTS621-FSZ-LBR": {
       "id": "WTS621-FSZ-LBR",
       "title": "Hooded Co-Ord Set",
-      "handle": "wts621-lbr",
-      "url": "https://cougar.com.pk/products/wts621-lbr",
+      "handle": "hooded-co-ord-set-wts621-lbr",
+      "url": "https://cougar.com.pk/products/hooded-co-ord-set-wts621-lbr",
       "vendor": null,
       "type": null,
       "description": "Design Details: Hooded knit sweater with drop shoulders, ribbed cuffs and hem; wide-leg knit trousers with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 57% Recycled Polyester, 21% Polyester, 12% Viscose, 6% Wool, 4% SpandexModel Measurements: Size S; Waist 28; Height 5.10 Ft",
@@ -49540,8 +48868,8 @@
     "WTS622-FSZ-GRY": {
       "id": "WTS622-FSZ-GRY",
       "title": "Rib Knit Co-Ord Set",
-      "handle": "wts622-gry",
-      "url": "https://cougar.com.pk/products/wts622-gry",
+      "handle": "rib-knit-co-ord-set-wts622-gry",
+      "url": "https://cougar.com.pk/products/rib-knit-co-ord-set-wts622-gry",
       "vendor": null,
       "type": null,
       "description": "Design Details: V-neck rib knit cardigan with button front and turn-up cuffs; rib knit wide leg trousers with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 50% PPT, 31% Polyester, 19% NylonModel Measurements: Size S; Waist 28; Height 5.7 Ft",
@@ -49596,8 +48924,8 @@
     "WTS626-FSZ-KHK": {
       "id": "WTS626-FSZ-KHK",
       "title": "Seashell Knit Co-Ord Set",
-      "handle": "wts626-khk",
-      "url": "https://cougar.com.pk/products/wts626-khk",
+      "handle": "seashell-knit-co-ord-set-wts626-khk",
+      "url": "https://cougar.com.pk/products/seashell-knit-co-ord-set-wts626-khk",
       "vendor": null,
       "type": null,
       "description": "Design Details: V-neck cardigan with gold-tone shell and starfish buttons, ribbed cuffs and hem; wide leg trousers with ribbed elasticated waist and ribbed hemsStyle: Knit Co-Ord SetComposition 91% Polyester, 3% Polyamide, 3% Wool, 3% SpandexModel Measurements: Size S; Waist 28; Height 5.10 Ft",
@@ -49624,8 +48952,8 @@
     "WTS627-FSZ-MST": {
       "id": "WTS627-FSZ-MST",
       "title": "Cardigan & Dress Co-Ord Set",
-      "handle": "wts627-mst",
-      "url": "https://cougar.com.pk/products/wts627-mst",
+      "handle": "cardigan-dress-co-ord-set-wts627-mst",
+      "url": "https://cougar.com.pk/products/cardigan-dress-co-ord-set-wts627-mst",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck knit cardigan with gold-tone buttons and balloon sleeves; long knit dressStyle: Co-Ord SetFit: RelaxedComposition: 91% Polyester, 3% Polyamide, 3% Wool, 3% Spandex",
@@ -49652,8 +48980,8 @@
     "WTS628-FSZ-BRN": {
       "id": "WTS628-FSZ-BRN",
       "title": "Cardigan & Skirt  Co-Ord Set",
-      "handle": "cardigan-skirt-co-ord-set-wts628",
-      "url": "https://cougar.com.pk/products/cardigan-skirt-co-ord-set-wts628",
+      "handle": "cardigan-skirt-co-ord-set-cardigan-skirt-co-ord-set-wts628",
+      "url": "https://cougar.com.pk/products/cardigan-skirt-co-ord-set-cardigan-skirt-co-ord-set-wts628",
       "vendor": null,
       "type": null,
       "description": "Design Details: Round neck knit cardigan with knot buttons and balloon sleeves; long A-line knit skirt with elasticated waistStyle: Co-Ord SetFit: RelaxedComposition: 91% Polyester, 3% Polyamide, 3% Wool, 3% SpandexModel Measurements: Size S; Waist 28; Height 5.7 Ft",
@@ -49984,34 +49312,6 @@
         }
       },
       "available": true
-    },
-    "SFG662-FSZ-BRN": {
-      "id": "SFG662-FSZ-BRN",
-      "title": "Knot Button Cardigan",
-      "handle": "knot-button-cardigan-sfg662-brn",
-      "url": "https://cougar.com.pk/products/knot-button-cardigan-sfg662-brn",
-      "vendor": null,
-      "type": null,
-      "description": "Design Details: Knot button closure, round neck, soft brushed textureStyle: Cropped CardiganComposition: 45% Polyester, 32% Recycled Polyester, 11% Nylon, 8% Wool, 4% Spandex",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1291copy.webp?v=1794845297"
-      ],
-      "options": null,
-      "variants": {
-        "SFG662-FSZ-BRN": {
-          "id": "SFG662-FSZ-BRN",
-          "title": "SFG662-FSZ-BRN",
-          "options": [
-            "SFG662-FSZ-BRN"
-          ],
-          "sku": "SFG662-FSZ-BRN",
-          "available": false,
-          "price": 769900,
-          "compare_at_price": null
-        }
-      },
-      "available": false
     },
     "SFG662-FSZ-Cof": {
       "id": "SFG662-FSZ-Cof",
@@ -50548,8 +49848,8 @@
     "SFG671-FSZ-BRN": {
       "id": "SFG671-FSZ-BRN",
       "title": "Fringe Hem Dress",
-      "handle": "sfg671-brn",
-      "url": "https://cougar.com.pk/products/sfg671-brn",
+      "handle": "fringe-hem-dress-sfg671-brn",
+      "url": "https://cougar.com.pk/products/fringe-hem-dress-sfg671-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Fringed hem and cuffs, ribbed mock neck, long sleevesStyle: Long Knitted DressComposition: 55% acrylic, 28% polyester, 17% polyamide",
@@ -52312,8 +51612,8 @@
     "WTS631-FSZ-OFW": {
       "id": "WTS631-FSZ-OFW",
       "title": "Staple Knitted Co-Ord Set",
-      "handle": "wts631-ofw",
-      "url": "https://cougar.com.pk/products/wts631-ofw",
+      "handle": "staple-knitted-co-ord-set-wts631-ofw",
+      "url": "https://cougar.com.pk/products/staple-knitted-co-ord-set-wts631-ofw",
       "vendor": null,
       "type": null,
       "description": "Design Details: Crew neck knit sweater with ribbed cuffs and hem; flared knit trousers with elasticated waistStyle: Co-Ord SetComposition: 35% Nylon, 35% Polyester, 30% PBT",
@@ -52340,8 +51640,8 @@
     "LTR643-0XS-GEY": {
       "id": "LTR643-0XS-GEY",
       "title": "Striped Wide Leg Pants",
-      "handle": "wide-leg-pants-ltr643",
-      "url": "https://cougar.com.pk/products/wide-leg-pants-ltr643",
+      "handle": "striped-wide-leg-pants-ltr643",
+      "url": "https://cougar.com.pk/products/striped-wide-leg-pants-ltr643",
       "vendor": null,
       "type": null,
       "description": "Design Details: Flat waistband, white pinstripe throughout, full-length wide legFit: Wide legFabric: Yarn Dyed Pin Striped Blended CottonComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 28",
@@ -52984,8 +52284,8 @@
     "WTS650-00S-BEI": {
       "id": "WTS650-00S-BEI",
       "title": "Contour Cropped Co-Ord Set",
-      "handle": "wts650-bei",
-      "url": "https://cougar.com.pk/products/wts650-bei",
+      "handle": "contour-cropped-co-ord-set-wts650-bei",
+      "url": "https://cougar.com.pk/products/contour-cropped-co-ord-set-wts650-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Cropped hooded zip-up jacket with raglan sleeves, ribbed cuffs and hem; wide leg trousers with elasticated waist and side pocketsStyle: Co-Ord SetFit: RegularModel Measurements: Size S; Waist 28; Height 5.7 Ft",
@@ -53464,7 +52764,7 @@
       "url": "https://cougar.com.pk/products/summit-moc-toe-boot-msf619",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Moc toe stitching, four-eyelet lace-up, inner side zip, chunky black lug soleStyle: Lace-up ankle bootsFit: Ankle height",
+      "description": "Design Details: Moc toe stitching, four-eyelet lace-up, inner side zip, chunky black lug soleStyle: Lace-up ankle bootsFit: Ankle heightMaterial: Microfiber upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3828.webp?v=1795338464"
@@ -53492,7 +52792,7 @@
       "url": "https://cougar.com.pk/products/heritage-chelsea-boots-msf620",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elasticated side panels, back pull tab, contrast stitching, black sole with low block heelStyle: Chelsea bootFit: Ankle height, pull-on",
+      "description": "Design Details: Elasticated side panels, back pull tab, contrast stitching, black sole with low block heelStyle: Chelsea bootFit: Ankle height, pull-onMaterial: Microfiber upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3859.webp?v=1795338451"
@@ -53520,7 +52820,7 @@
       "url": "https://cougar.com.pk/products/chukka-boots-msf621",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Two-eyelet lace-up, woven back pull tab, plain toe, tonal stitching, tonal flat soleStyle: Chukka bootsFit: Ankle height",
+      "description": "Design Details: Two-eyelet lace-up, woven back pull tab, plain toe, tonal stitching, tonal flat soleStyle: Chukka bootsMaterial: Microfiber upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3887.webp?v=1795338364"
@@ -53653,39 +52953,11 @@
       },
       "available": true
     },
-    "TLF654-0XS-SKN": {
-      "id": "TLF654-0XS-SKN",
-      "title": "Crinkle Linen Top",
-      "handle": "crinkle-linen-top-tlf654",
-      "url": "https://cougar.com.pk/products/crinkle-linen-top-tlf654",
-      "vendor": null,
-      "type": null,
-      "description": "Fabric: String Crinkle Linen",
-      "tags": [],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7428copy.webp?v=1795601452"
-      ],
-      "options": null,
-      "variants": {
-        "TLF654-0XS-SKN": {
-          "id": "TLF654-0XS-SKN",
-          "title": "TLF654-0XS-SKN",
-          "options": [
-            "TLF654-0XS-SKN"
-          ],
-          "sku": "TLF654-0XS-SKN",
-          "available": true,
-          "price": 314900,
-          "compare_at_price": null
-        }
-      },
-      "available": true
-    },
     "TLF647-0XS-CRM": {
       "id": "TLF647-0XS-CRM",
       "title": "Cropped Shacket With Pockets",
-      "handle": "cropped-shirt-tlf647",
-      "url": "https://cougar.com.pk/products/cropped-shirt-tlf647",
+      "handle": "cropped-shacket-with-pockets-tlf647",
+      "url": "https://cougar.com.pk/products/cropped-shacket-with-pockets-tlf647",
       "vendor": null,
       "type": null,
       "description": "Design Details: Shirt collar, tortoiseshell-effect buttons, two chest flap pockets with center pleat, turn-back cuffs, textured weaveStyle: Cropped shortFabric: Textured Blended Cotton",
@@ -53711,7 +52983,7 @@
     },
     "TLF648-0XS-BLK": {
       "id": "TLF648-0XS-BLK",
-      "title": "Cropped Shacket With Pockets",
+      "title": "Cropped Shacket with Pockets",
       "handle": "cropped-shacket-with-pockets-tlf648",
       "url": "https://cougar.com.pk/products/cropped-shacket-with-pockets-tlf648",
       "vendor": null,
@@ -53740,8 +53012,8 @@
     "TLF649-0XS-WHT": {
       "id": "TLF649-0XS-WHT",
       "title": "Cropped Shirt With Shoulder Tabs",
-      "handle": "pleated-waist-shirt-tlf649",
-      "url": "https://cougar.com.pk/products/pleated-waist-shirt-tlf649",
+      "handle": "cropped-shirt-with-shoulder-tabs-tlf649",
+      "url": "https://cougar.com.pk/products/cropped-shirt-with-shoulder-tabs-tlf649",
       "vendor": null,
       "type": null,
       "description": "Design Details: Shirt collar, tortoiseshell-effect buttons, shoulder epaulettes, pleated waistband, long sleeves with cuffs, crinkle textureStyle: Cropped shirtFit: Relaxed with a fitted waistbandFabric: Subtle Blended Cotton",
@@ -54220,7 +53492,7 @@
       "url": "https://cougar.com.pk/products/mock-neck-denim-jacket-jm2616",
       "vendor": null,
       "type": null,
-      "description": "Model Measurements: Size M; Height 6.0 Ft",
+      "description": "Fabric: DenimModel Measurements: Size M; Height 6.0 Ft",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_6fabffd7-eb47-44d2-aa5e-212be2aac89b.webp?v=1797320886"
@@ -54720,8 +53992,8 @@
     "LTW660-0XS-NVY": {
       "id": "LTW660-0XS-NVY",
       "title": "Interlock Trousers",
-      "handle": "ribbed-wide-leg-trousers-ltw660",
-      "url": "https://cougar.com.pk/products/ribbed-wide-leg-trousers-ltw660",
+      "handle": "interlock-trousers-ltw660",
+      "url": "https://cougar.com.pk/products/interlock-trousers-ltw660",
       "vendor": null,
       "type": null,
       "description": "Design Details: Solid rib-knit trousers with an elasticated drawstring waist, side pockets, side seam detail, and wide legStyle: Pull-On TrousersFit: Wide Leg FitFabric InterlockComposition: 88% Polyester, 10% Rayon, 2% SpandexModel Measurements: Size S; Waist 28",
@@ -54748,8 +54020,8 @@
     "LTW661-0XS-PRP": {
       "id": "LTW661-0XS-PRP",
       "title": "Drop Needle Interlock Trousers",
-      "handle": "knitted-wide-trousers-ltw661",
-      "url": "https://cougar.com.pk/products/knitted-wide-trousers-ltw661",
+      "handle": "drop-needle-interlock-trousers-ltw661",
+      "url": "https://cougar.com.pk/products/drop-needle-interlock-trousers-ltw661",
       "vendor": null,
       "type": null,
       "description": "Design Details: Elasticated drawstring waist, wide legStyle: TrousersFabric: Drop Needle Interlock",
@@ -55063,7 +54335,7 @@
       "description": "Design Details: Oversized fur collar, tortoiseshell-effect buttons, wide sleeves, flared swing hemStyle: Short swing coatFit: Relaxed, cropped lengthModel Measurements: Size S; Height 5.7 Ft",
       "tags": [],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/Ivoryhip-lengthcoatportraitcopy.webp?v=1796025139"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/1_5d6f7d62-3bdc-4e03-87fa-8ae4626b2ebc.webp?v=1798527426"
       ],
       "options": null,
       "variants": {
@@ -56091,12 +55363,12 @@
     },
     "MSF630-w40-BLK": {
       "id": "MSF630-w40-BLK",
-      "title": "Marshall Chelsea Boots",
+      "title": "Marshall Leather Chelsea Boots",
       "handle": "marshall-chelsea-boots-msf630",
       "url": "https://cougar.com.pk/products/marshall-chelsea-boots-msf630",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elasticated side panel, back pull tab, plain rounded toe, smooth finish, black sole with low block heelStyle: Chelsea bootsFit: Ankle height",
+      "description": "Design Details: Elasticated side panel, back pull tab, plain rounded toe, smooth finish, black sole with low block heelStyle: Chelsea bootsMaterial: PU upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3851.webp?v=1795615586"
@@ -56119,12 +55391,12 @@
     },
     "MSF622-w40-GRN": {
       "id": "MSF622-w40-GRN",
-      "title": "Suede Buckle Loafers",
+      "title": "Buckle Loafers",
       "handle": "suede-buckle-loafers-msf622",
       "url": "https://cougar.com.pk/products/suede-buckle-loafers-msf622",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Moc toe stitching, strap with metal bit, slip-on, tonal brown cupsoleStyle: Bit loafersFit: Slip-onMaterial: Suede",
+      "description": "Design Details: Moc toe stitching, strap with metal bit, slip-on, tonal brown cupsoleStyle: LoafersMaterial: Microfiber upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3845.webp?v=1795615731"
@@ -56152,7 +55424,7 @@
       "url": "https://cougar.com.pk/products/coastline-moc-toe-loafers-msf624",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Moc toe stitching, three-eyelet lace-up, tonal laces, off-white soleStyle: Lace-up deck shoesFit: Low-top",
+      "description": "Design Details: Moc toe stitching, three-eyelet lace-up, tonal laces, off-white soleStyle: Lace-up deck shoesMaterial: Suede upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3873.webp?v=1795615851"
@@ -56175,12 +55447,12 @@
     },
     "MSF628-w40-BLK": {
       "id": "MSF628-w40-BLK",
-      "title": "Oxford Street Penny Loafers",
+      "title": "Leather Penny Loafers",
       "handle": "oxford-street-penny-loafers-msf628",
       "url": "https://cougar.com.pk/products/oxford-street-penny-loafers-msf628",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Penny strap with cut-out slot, pebbled-texture vamp, polished smooth panels, apron toe stitching, chunky black lug soleStyle: Penny loafersFit: Slip-on",
+      "description": "Design Details: Penny strap with cut-out slot, pebbled-texture vamp, polished smooth panels, apron toe stitching, chunky black lug soleStyle: Penny loafersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3906copy.webp?v=1795619009"
@@ -56208,7 +55480,7 @@
       "url": "https://cougar.com.pk/products/rally-color-block-sneakers-msf616",
       "vendor": null,
       "type": null,
-      "description": "Design Details: White and grey panels, perforated toe, lace-up front, olive heel tab, white sole with contrast black treadStyle: Low-top court sneakers",
+      "description": "Design Details: White and grey panels, perforated toe, lace-up front, olive heel tab, white sole with black treadStyle: Low-top court sneakersMaterial: PU upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3896.webp?v=1795615999"
@@ -56236,7 +55508,7 @@
       "url": "https://cougar.com.pk/products/amalfi-charm-sneakers-msf623",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Apron toe stitching, metal charm on the vamp, slip-on, off-white soleStyle: Slip-on sneakersFit: Slip-on",
+      "description": "Design Details: Apron toe stitching, metal charm on the vamp, slip-on, off-white soleStyle: Slip-on sneakersFit: Slip-onMaterial: Microfiber upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3802.webp?v=1795615760"
@@ -56259,12 +55531,12 @@
     },
     "MSF625-w40-BLK": {
       "id": "MSF625-w40-BLK",
-      "title": "Archive Gum Sole Trainers",
+      "title": "Archive Rubber Sole Trainers",
       "handle": "archive-gum-sole-trainers-msf625",
       "url": "https://cougar.com.pk/products/archive-gum-sole-trainers-msf625",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Smooth panels with textured overlays, T-toe, contrast cream laces, gum soleStyle: Retro low-top trainersFit: Low-top",
+      "description": "Design Details: Smooth panels with textured overlays, T-shaped toe, cream contrast laces, gum rubber soleStyle: Vintage-inspired low-cut trainersFit: Low-topMaterial: Microfiber and PU upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3838.webp?v=1795616139"
@@ -56292,7 +55564,7 @@
       "url": "https://cougar.com.pk/products/stride-elastic-sneakers-msf626",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elastic cord front in place of laces, ribbed stretch tongue with pull tab, back pull tab, tonal soleStyle: Slip-on sneakersFit: Slip-on",
+      "description": "Design Details: Elastic cord at the front in place of laces, ribbed stretch tongue with pull tab, pull tab at the back, tonal soleStyle: Slip-on sneakersMaterial: Microfiber and flyknit upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3868.webp?v=1795616173"
@@ -56320,7 +55592,7 @@
       "url": "https://cougar.com.pk/products/borough-chunky-sole-sneakers-msf627",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Mixed smooth and textured panels, tonal laces, padded collar, chunky brown soleStyle: Low-top sneakersFit: Low-top",
+      "description": "Design Details: Mixed smooth and textured panels, tonal laces, padded collar, chunky brown soleStyle: Low-top sneakersMaterial: Microfiber and PU upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3880.webp?v=1795615979"
@@ -56348,7 +55620,7 @@
       "url": "https://cougar.com.pk/products/ripple-sole-sneakers-msf629",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Smooth panelled upper, tonal laces, back pull tab, ribbed off-white platform soleStyle: Platform low-top sneakersFit: Low-top",
+      "description": "Design Details: Smooth panelled upper, tonal laces, back pull tab, ribbed off-white platform soleStyle: Platform low-top sneakersMaterial: PU upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_3814.webp?v=1795615915"
@@ -57296,8 +56568,8 @@
     "ZSWA01-00S-BLK": {
       "id": "ZSWA01-00S-BLK",
       "title": "Activewear Rib Panel Zipper",
-      "handle": "zswa01-blk",
-      "url": "https://cougar.com.pk/products/zswa01-blk",
+      "handle": "activewear-rib-panel-zipper-zswa01-blk",
+      "url": "https://cougar.com.pk/products/activewear-rib-panel-zipper-zswa01-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck, full zip front, ribbed lower panel with corset-style seams, pointed hem, thumbhole cuffsStyle: ZipperFit: Slim fit, cropped lengthComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57352,8 +56624,8 @@
     "ZSWA02-00S-BEI": {
       "id": "ZSWA02-00S-BEI",
       "title": "Activewear Contour Seam Zip Sweatshirt",
-      "handle": "zswa02-bei",
-      "url": "https://cougar.com.pk/products/zswa02-bei",
+      "handle": "activewear-contour-seam-zip-sweatshirt-zswa02-bei",
+      "url": "https://cougar.com.pk/products/activewear-contour-seam-zip-sweatshirt-zswa02-bei",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck, full zip front, curved contour seamsStyle: ZipperFit: Slim fitComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57380,8 +56652,8 @@
     "ZSWA02-00S-PRP": {
       "id": "ZSWA02-00S-PRP",
       "title": "Activewear Contour Seam Zip Sweatshirt",
-      "handle": "zswa02-prp",
-      "url": "https://cougar.com.pk/products/zswa02-prp",
+      "handle": "activewear-contour-seam-zip-sweatshirt-zswa02-prp",
+      "url": "https://cougar.com.pk/products/activewear-contour-seam-zip-sweatshirt-zswa02-prp",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck, full zip front, curved contour seamsStyle: ZipperFit: Slim fitComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57408,8 +56680,8 @@
     "LATS10-00S-SBU": {
       "id": "LATS10-00S-SBU",
       "title": "Activewear Mesh Panel T-Shirt",
-      "handle": "lats10-sbu",
-      "url": "https://cougar.com.pk/products/lats10-sbu",
+      "handle": "activewear-mesh-panel-t-shirt-lats10-sbu",
+      "url": "https://cougar.com.pk/products/activewear-mesh-panel-t-shirt-lats10-sbu",
       "vendor": null,
       "type": null,
       "description": "Design Details: Crew neck, raglan sleeves, perforated mesh side panels, curved hemStyle: Active T-shirtFit: RegularComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57436,8 +56708,8 @@
     "LATS10-00S-WHT": {
       "id": "LATS10-00S-WHT",
       "title": "Activewear Mesh Panel T-Shirt",
-      "handle": "lats10-wht",
-      "url": "https://cougar.com.pk/products/lats10-wht",
+      "handle": "activewear-mesh-panel-t-shirt-lats10-wht",
+      "url": "https://cougar.com.pk/products/activewear-mesh-panel-t-shirt-lats10-wht",
       "vendor": null,
       "type": null,
       "description": "Design Details: Crew neck, raglan sleeves, perforated mesh side panels, curved hemStyle: Active T-shirtFit: RegularComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57464,8 +56736,8 @@
     "WGT604-FSZ-BLK": {
       "id": "WGT604-FSZ-BLK",
       "title": "Activewear Tank Top",
-      "handle": "wgt604-blk",
-      "url": "https://cougar.com.pk/products/wgt604-blk",
+      "handle": "activewear-tank-top-wgt604-blk",
+      "url": "https://cougar.com.pk/products/activewear-tank-top-wgt604-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details: Scoop neck, wide straps, fine rib textureStyle: Tank topFit: Slim fitComposition: 82.5% Polyester, 17.5% Elastane",
@@ -57492,8 +56764,8 @@
     "WGT604-FSZ-BRN": {
       "id": "WGT604-FSZ-BRN",
       "title": "Activewear Tank Top",
-      "handle": "wgt604-brn",
-      "url": "https://cougar.com.pk/products/wgt604-brn",
+      "handle": "activewear-tank-top-wgt604-brn",
+      "url": "https://cougar.com.pk/products/activewear-tank-top-wgt604-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Scoop neck, wide straps, fine rib textureStyle: Tank topFit: Slim fitComposition: 82.5% Polyester, 17.5% Elastane",
@@ -57520,8 +56792,8 @@
     "WGT604-FSZ-WHT": {
       "id": "WGT604-FSZ-WHT",
       "title": "Activewear Tank Top",
-      "handle": "wgt604-wht",
-      "url": "https://cougar.com.pk/products/wgt604-wht",
+      "handle": "activewear-tank-top-wgt604-wht",
+      "url": "https://cougar.com.pk/products/activewear-tank-top-wgt604-wht",
       "vendor": null,
       "type": null,
       "description": "Design Details: Scoop neck, wide straps, fine rib textureStyle: Tank topFit: Slim fitComposition: 82.5% Polyester, 17.5% Elastane",
@@ -57772,8 +57044,8 @@
     "ZSWA03-00S-PRP": {
       "id": "ZSWA03-00S-PRP",
       "title": "Activewear Two-Way Zip Sweatshirt",
-      "handle": "zswa03-prp",
-      "url": "https://cougar.com.pk/products/zswa03-prp",
+      "handle": "activewear-two-way-zip-sweatshirt-zswa03-prp",
+      "url": "https://cougar.com.pk/products/activewear-two-way-zip-sweatshirt-zswa03-prp",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck, two-way zip front, raglan sleeves, curved contour seams, side pockets, curved hem, thumbhole cuffsFit: Slim fit, cropped lengthComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57800,8 +57072,8 @@
     "ZSWA04-00S-BLK": {
       "id": "ZSWA04-00S-BLK",
       "title": "Activewear Quarter Zip Sweatshirt",
-      "handle": "zswa04-blk",
-      "url": "https://cougar.com.pk/products/zswa04-blk",
+      "handle": "activewear-quarter-zip-sweatshirt-zswa04-blk",
+      "url": "https://cougar.com.pk/products/activewear-quarter-zip-sweatshirt-zswa04-blk",
       "vendor": null,
       "type": null,
       "description": "Design Details:Mock neck, half-zip front with zip garage, curved front yoke seam, raglan sleevesFit: Slim fitComposition: 82.5% Nylon, 17.5% Elastane",
@@ -57828,8 +57100,8 @@
     "ZSWA04-00S-LPR": {
       "id": "ZSWA04-00S-LPR",
       "title": "Activewear Quarter Zip Sweatshirt",
-      "handle": "zswa04-lpr",
-      "url": "https://cougar.com.pk/products/zswa04-lpr",
+      "handle": "activewear-quarter-zip-sweatshirt-zswa04-lpr",
+      "url": "https://cougar.com.pk/products/activewear-quarter-zip-sweatshirt-zswa04-lpr",
       "vendor": null,
       "type": null,
       "description": "Design Details: Mock neck, half-zip front with zip garage, curved front yoke seam, raglan sleevesFit: Slim fitComposition: 82.5% Nylon, 17.5% Elastane",
@@ -58980,7 +58252,7 @@
       "url": "https://cougar.com.pk/products/metal-charm-moc-toe-loafers-bsh620",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Suede-finish upper, moc-toe hand stitching, tie strap with silver metal charms, contrast heel stitching, cream soleStyle: Moc-toe loafersFit: Low-cut, slip-on",
+      "description": "Design Details: Suede-style upper, hand-stitched moc toe, tie strap with silver charms, contrasting heel stitching, cream soleStyle: Moc-toe loafersMaterial: 100% microfiber upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8111copy.webp?v=1795792693"
@@ -59008,7 +58280,7 @@
       "url": "https://cougar.com.pk/products/platform-penny-loafers-bsh621",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Penny strap, moc-toe stitching, knit back panel, chunky white textured soleStyle: Penny loafersFit: Low-cut, slip-on",
+      "description": "Design Details: Penny strap, moc-toe stitching, knit back panel, chunky white textured soleStyle: Penny loafersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8127copy.webp?v=1795791889"
@@ -59036,7 +58308,7 @@
       "url": "https://cougar.com.pk/products/contrast-stripe-sneakers-bsh627",
       "vendor": null,
       "type": null,
-      "description": "Design Details: White upper with green side stripes, green script print on the side and tongue, green lining, gum soleStyle: Lace-up sneakersFit: Low-top, lace-up",
+      "description": "Design Details: White upper with green side stripes, green script print on the side and tongue, green lining, gum soleStyle: Lace-up sneakersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-s_18.webp?v=1795870435"
@@ -59064,7 +58336,7 @@
       "url": "https://cougar.com.pk/products/contrast-lace-up-sneakers-bsh622",
       "vendor": null,
       "type": null,
-      "description": "Gender: BoyDesign Details: Slip-on with contrast elastic laces, padded collar, rubber soleStyle: Sneakers",
+      "description": "Design Details: Slip-on with contrast elastic laces, padded collar, rubber soleStyle: SneakersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8121copy.webp?v=1795791799"
@@ -59092,7 +58364,7 @@
       "url": "https://cougar.com.pk/products/striped-sneakers-bsh623",
       "vendor": null,
       "type": null,
-      "description": "Gender: BoyDesign Details: Hook and loop strap, side stripe detail, padded collar, gum soleStyle: Sneakers",
+      "description": "Design Details: Hook and loop strap, side stripe detail, padded collar, gum soleStyle: SneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8104copy.webp?v=1795792048"
@@ -59120,7 +58392,7 @@
       "url": "https://cougar.com.pk/products/playoff-stripe-sneakers-bsh624",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Cream upper with textured toe overlay, three contrast burgundy side stripes, padded burgundy heel tab, tonal laces, gum soleStyle: Low-top retro sneakersFit: Low-top",
+      "description": "Design Details: Cream upper with textured toe overlay, three contrast burgundy side stripes, padded burgundy heel tab, tonal laces, gum soleStyle: Low-top retro sneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7906copy.webp?v=1795765248"
@@ -59148,7 +58420,7 @@
       "url": "https://cougar.com.pk/products/anchor-moc-toe-sneakers-bsh625",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Moc toe stitching, elastic laces through metal eyelets and hooks, back pull tab, two-tone sole with white trimStyle: Deck-style lace-up shoesFit: Low-top",
+      "description": "Design Details: Moc toe stitching, elastic laces through metal eyelets and hooks, back pull tab, two-tone sole with white trimStyle: Deck-style lace-up shoesMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0006_IMG_7989.webp?v=1795777512"
@@ -59176,7 +58448,7 @@
       "url": "https://cougar.com.pk/products/perforated-court-sneaker-bsh626",
       "vendor": null,
       "type": null,
-      "description": "Design Details: White perforated upper, contrast brown heel panel, padded collar, cream soleStyle: Court sneakersFit: Low-top, lace-up",
+      "description": "Design Details: White perforated upper, contrast brown heel panel, padded collar, cream soleStyle: Court sneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0000_IMG_7766-1_19.webp?v=1795863693"
@@ -59204,7 +58476,7 @@
       "url": "https://cougar.com.pk/products/ruched-strap-velvet-flats-gsh622",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Velvet upper, ruched elastic strap, piped edges, round toe, stitched soleStyle: Mary Jane flatsFit: Slip-on, elastic strap",
+      "description": "Design Details: Velvet upper, ruched elastic strap, piped edges, round toe, stitched soleStyle: Mary Jane flatsMaterial: 100% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-s_10_copy.webp?v=1795863246"
@@ -59232,7 +58504,7 @@
       "url": "https://cougar.com.pk/products/ruched-strap-ballet-flats-gsh623",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round toe, contrast piped edges, ruched elastic strap in lilac, velvet-look finishStyle: Mary Jane flatsFit: Flat, elasticated strap",
+      "description": "Design Details: Round toe, contrast piped edges, ruched elastic strap in lilac, velvet-look finishStyle: Mary Jane flatsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0027_IMG_7953.webp?v=1795777587"
@@ -59260,7 +58532,7 @@
       "url": "https://cougar.com.pk/products/bow-ballet-flats-gsh624",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round toe, large bow at the front, strap with crystal-studded buckle, velvet-look finishStyle: Mary Jane flatsFit: Flat, strap fastening",
+      "description": "Design Details: Round toe, large bow at the front, strap with crystal-studded buckle, velvet-look finishStyle: Mary Jane flatsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-s_11.webp?v=1795761148"
@@ -59288,7 +58560,7 @@
       "url": "https://cougar.com.pk/products/buckle-strap-ballet-flats-gsh625-cof",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round toe, piped edges, strap with silver buckle, velvet-look finishStyle: Mary Jane flatsFit: Flat, strap fastening",
+      "description": "Design Details: Round toe, piped edges, strap with silver buckle, velvet-look finishStyle: Mary Jane flatsMaterial: 100% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7939copy.webp?v=1795762642"
@@ -59316,7 +58588,7 @@
       "url": "https://cougar.com.pk/products/buckle-strap-ballet-flats-gsh625",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round toe, piped edges, strap with silver buckle, velvet-look finishStyle: Mary Jane flatsFit: Flat, strap fastening",
+      "description": "Design Details: Round toe, piped edges, strap with silver buckle, velvet-look finishStyle: Mary Jane flatsMaterial: 100% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7958.webp?v=1795777331"
@@ -59344,7 +58616,7 @@
       "url": "https://cougar.com.pk/products/glossy-ballet-flats-gsh626",
       "vendor": null,
       "type": null,
-      "description": "Glossy Ballet Flats",
+      "description": "Style: Ballet flatsMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8091copy.webp?v=1795792617"
@@ -59372,7 +58644,7 @@
       "url": "https://cougar.com.pk/products/twirl-heart-buckle-flats-gsh627",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round toe, crossed pink elastic straps, double navy straps with crystal heart buckles, pink side panel, scalloped collar, black soleStyle: Strappy Mary Jane flatsFit: Flat, strap fastening",
+      "description": "Design Details: Round toe, crossed pink elastic straps, double navy straps with crystal heart buckles, pink side panel, scalloped collar, black soleStyle: Strappy Mary Jane flatsMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0019_IMG_7964.webp?v=1795777012"
@@ -59400,7 +58672,7 @@
       "url": "https://cougar.com.pk/products/polka-dot-mary-janes-gsh628",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Cream upper with dark brown polka dot panels, open cut-out front, two touch-fasten straps, cream soleStyle: Mary Jane sneakersFit: Low-top, strap fastening",
+      "description": "Design Details: Cream upper with dark brown polka dot panels, open cut-out front, two touch-fasten straps, cream soleStyle: Mary Jane sneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7773copy.webp?v=1795765934"
@@ -59428,7 +58700,7 @@
       "url": "https://cougar.com.pk/products/glossy-ballet-flats-gsh629",
       "vendor": null,
       "type": null,
-      "description": "Glossy Ballet Flats",
+      "description": "Style: Ballet flatsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8136copy.webp?v=1795792497"
@@ -59456,7 +58728,7 @@
       "url": "https://cougar.com.pk/products/puffer-ankle-boots-gsh635-pnk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Quilted metallic upper, inner side zip, glitter heart patch, front and back pull tabs, white sole with grey treadStyle: Puffer ankle bootsFit: Ankle height",
+      "description": "Design Details: Quilted metallic upper, inner side zip, glitter heart patch, front and back pull tabs, white sole with grey treadStyle: Puffer ankle bootsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-sfdbvb_1.webp?v=1795760982"
@@ -59484,7 +58756,7 @@
       "url": "https://cougar.com.pk/products/puffer-ankle-boots-gsh635",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Quilted metallic upper, inner side zip, glitter heart patch, front and back pull tabs, white sole with grey treadStyle: Puffer ankle bootsFit: Ankle height",
+      "description": "Design Details: Quilted metallic upper, inner side zip, glitter heart patch, front and back pull tabs, white sole with grey treadStyle: Puffer ankle bootsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-sh_1_f3d36747-39bb-4fe2-9975-f2a16a81330c.webp?v=1796641126"
@@ -59512,7 +58784,7 @@
       "url": "https://cougar.com.pk/products/blossom-stripe-sneakers-gsh630",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Textured upper with tonal overlays, contrast grey side stripes, tonal laces, gum soleStyle: Low-top trainersFit: Low-top",
+      "description": "Design Details: Textured upper with tonal overlays, contrast grey side stripes, tonal laces, gum soleStyle: Low-top trainersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0003_IMG_7701-a_1.webp?v=1795761527"
@@ -59540,7 +58812,7 @@
       "url": "https://cougar.com.pk/products/hopscotch-perforated-sneakers-gsh631",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Perforated toe and side panels, contrast pink laces and lining, back pull tab, white soleStyle: Low-top sneakersFit: Low-top",
+      "description": "Design Details: Perforated toe and side panels, contrast pink laces and lining, back pull tab, white soleStyle: Low-top sneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0000_IMG_7766-1_12.webp?v=1795762029"
@@ -59568,7 +58840,7 @@
       "url": "https://cougar.com.pk/products/daisy-embroidered-sneakers-gsh632",
       "vendor": null,
       "type": null,
-      "description": "Design Details: All-over embroidered flowers, T-toe overlay, tonal laces, contrast white tongue and heel tab, gum soleStyle: Low-top retro sneakersFit: Low-top",
+      "description": "Design Details: All-over embroidered flowers, T-toe overlay, tonal laces, contrast white tongue and heel tab, gum soleStyle: Low-top retro sneakersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7924copy.webp?v=1795765455"
@@ -59596,7 +58868,7 @@
       "url": "https://cougar.com.pk/products/retro-panel-sneakers-gsh633",
       "vendor": null,
       "type": null,
-      "description": "Design Details: White upper with pink suede-look toe and heel panels, pink side stripe, touch-fasten strap over elastic laces, gum soleStyle: Retro sneakersFit: Low-top, touch-fasten strap",
+      "description": "Design Details: White upper with pink suede-look toe and heel panels, pink side stripe, touch-fasten strap over elastic laces, gum soleStyle: Retro sneakersMaterial: 90% PU and 10% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7821copy.webp?v=1795863066"
@@ -59624,7 +58896,7 @@
       "url": "https://cougar.com.pk/products/chunky-sneakers-gsh634",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Mesh panels with smooth overlays, silver piping, round pink side badge, back pull tab, chunky white soleStyle: Chunky low-top sneakersFit: Low-top",
+      "description": "Design Details: Mesh panels with smooth overlaysStyle: Chunky sneakersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0010_IMG_7981.webp?v=1795776902"
@@ -59844,8 +59116,8 @@
     "LTR654-0XS-BRN": {
       "id": "LTR654-0XS-BRN",
       "title": "Barrel Trousers",
-      "handle": "relaxed-drawstring-trousers-ltr654",
-      "url": "https://cougar.com.pk/products/relaxed-drawstring-trousers-ltr654",
+      "handle": "barrel-trousers-ltr654",
+      "url": "https://cougar.com.pk/products/barrel-trousers-ltr654",
       "vendor": null,
       "type": null,
       "description": "Fabric: Subtle Blended CottonDesign Details: Elasticated waist with drawstring, side pockets, wide straight legStyle: Wide Leg TrousersFit: Relaxed, pull-onComposition: 60% Cotton, 40% Polyester Model Measurements: Size S; Waist 26",
@@ -59872,8 +59144,8 @@
     "LTR655-0XS-BLU": {
       "id": "LTR655-0XS-BLU",
       "title": "Trouser With Side Slits",
-      "handle": "patch-pocket-wide-leg-trousers-ltr655",
-      "url": "https://cougar.com.pk/products/patch-pocket-wide-leg-trousers-ltr655",
+      "handle": "trouser-with-side-slits-ltr655",
+      "url": "https://cougar.com.pk/products/trouser-with-side-slits-ltr655",
       "vendor": null,
       "type": null,
       "description": "Design Details: Side slits, elasticated waist, front patch pockets, seam detailing and a wide leg.Style: TrousersFit: Relaxed, pull-onFabric: Subtle Checkered Pattern Textured LinenComposition: 60% Cotton, 40% PolyesterModel Measurements: Size S; Waist 26",
@@ -60289,6 +59561,34 @@
       },
       "available": true
     },
+    "GLG607-FSZ-OFW": {
+      "id": "GLG607-FSZ-OFW",
+      "title": "Bow Cuff Leg Warmers",
+      "handle": "bow-cuff-leg-warmers-glg607",
+      "url": "https://cougar.com.pk/products/bow-cuff-leg-warmers-glg607",
+      "vendor": null,
+      "type": null,
+      "description": "Gender: GirlDesign Details: Chunky rib knit, fold-over cuff, contrast navy satin bowStyle: Short leg warmersFit: Pull-on, fold-over cuff",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_8162copy.webp?v=1795850067"
+      ],
+      "options": null,
+      "variants": {
+        "GLG607-FSZ-OFW": {
+          "id": "GLG607-FSZ-OFW",
+          "title": "GLG607-FSZ-OFW",
+          "options": [
+            "GLG607-FSZ-OFW"
+          ],
+          "sku": "GLG607-FSZ-OFW",
+          "available": true,
+          "price": 90900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "GWS605-FSZ-MEH": {
       "id": "GWS605-FSZ-MEH",
       "title": "Crochet Scarf With Contrast Bow",
@@ -60541,8 +59841,8 @@
       },
       "available": true
     },
-    "SN2614-00S-OFW": {
-      "id": "SN2614-00S-OFW",
+    "SN2614-00M-OFW": {
+      "id": "SN2614-00M-OFW",
       "title": "Roll Neck Sweater",
       "handle": "roll-neck-sweater-sn2614",
       "url": "https://cougar.com.pk/products/roll-neck-sweater-sn2614",
@@ -60555,13 +59855,13 @@
       ],
       "options": null,
       "variants": {
-        "SN2614-00S-OFW": {
-          "id": "SN2614-00S-OFW",
-          "title": "SN2614-00S-OFW",
+        "SN2614-00M-OFW": {
+          "id": "SN2614-00M-OFW",
+          "title": "SN2614-00M-OFW",
           "options": [
-            "SN2614-00S-OFW"
+            "SN2614-00M-OFW"
           ],
-          "sku": "SN2614-00S-OFW",
+          "sku": "SN2614-00M-OFW",
           "available": true,
           "price": 524900,
           "compare_at_price": null
@@ -60964,8 +60264,8 @@
     "GFT660-7Y8-LTG": {
       "id": "GFT660-7Y8-LTG",
       "title": "Bow Tie Embroidered Top",
-      "handle": "gft660-ltg",
-      "url": "https://cougar.com.pk/products/gft660-ltg",
+      "handle": "bow-tie-embroidered-top-gft660-ltg",
+      "url": "https://cougar.com.pk/products/bow-tie-embroidered-top-gft660-ltg",
       "vendor": null,
       "type": null,
       "description": "Design Details: Round neck, three bow ties down the front, tonal floral embroidery, scalloped hem and cuffs, flared sleevesStyle: Tie-front topComposition: 60% Cotton, 40% Polyester",
@@ -63068,7 +62368,7 @@
       "url": "https://cougar.com.pk/products/tassel-bow-moccasins-wsh634",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Tassel bow, moccasin-stitched toe, side lacing with metal eyelets, suede finishStyle: LoafersFit: Slip-OnMaterial: Faux-Suede",
+      "description": "Design Details: Tassel bow, moccasin-stitched toe, side lacing with metal eyelets, suede finishStyle: LoafersMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9620copy.webp?v=1796456723"
@@ -63096,7 +62396,7 @@
       "url": "https://cougar.com.pk/products/fringe-bow-moccasins-wsh634",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Fringe panel, bow detail, moccasin-stitched toe, side lacing with metal eyelets, suede finishStyle: LoafersFit: Slip-OnMaterial: Faux-Suede",
+      "description": "Design Details: Fringe panel, bow detail, moccasin-stitched toe, side lacing with metal eyelets, suede finishStyle: LoafersMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SHOES_0003_IMG_9576.webp?v=1796456957"
@@ -63124,7 +62424,7 @@
       "url": "https://cougar.com.pk/products/ruched-penny-loafers-wsh635-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Penny strap, ruched toe, glossy finish, low block heelStyle: Smart CasualFit: Slip-OnMaterial: Faux Leather",
+      "description": "Design Details: Penny strap, ruched toe, glossy finish, low block heelStyle: Smart CasualMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9630copy.webp?v=1796456619"
@@ -63152,7 +62452,7 @@
       "url": "https://cougar.com.pk/products/wsh636-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Gold metal accent, round toe, glossy finish, flat soleStyle: CasualFit: Slip-On",
+      "description": "Design Details: Gold metal accent, round toe, glossy finish, flat soleStyle: CasualMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SHOES_0003_IMG_9560.webp?v=1796457084"
@@ -63180,7 +62480,7 @@
       "url": "https://cougar.com.pk/products/wsh631-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Pointed toe, slingback strap with buckle, side cut-out, flared stacked block heelStyle: FormalFit: Adjustable Strap",
+      "description": "Design Details: Pointed toe, slingback strap with buckle, side cut-out, flared stacked block heelStyle: FormalMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9639copy.webp?v=1796456896"
@@ -63208,7 +62508,7 @@
       "url": "https://cougar.com.pk/products/wsh628-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Fur lining, adjustable buckle strap, round toe, contoured footbed, suede finishStyle: ClogsFit: Slip-OnMaterial: Clogs",
+      "description": "Design Details: Fur lining, adjustable buckle strap, round toe, contoured footbed, suede finishStyle: ClogsMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9602copy.webp?v=1796456696"
@@ -63236,7 +62536,7 @@
       "url": "https://cougar.com.pk/products/wsh628-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Fur lining, adjustable buckle strap, round toe, contoured footbed, suede finishStyle: ClogsFit: Slip-OnMaterial: Suede",
+      "description": "Design Details: Fur lining, adjustable buckle strap, round toe, contoured footbed, suede finishStyle: ClogsMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SHOES_0003_IMG_9548.webp?v=1796456994"
@@ -63259,12 +62559,12 @@
     },
     "WSH629-w37-BLK": {
       "id": "WSH629-w37-BLK",
-      "title": "Studded Suede Clogs",
+      "title": "Studded Clogs",
       "handle": "wsh629-blk",
       "url": "https://cougar.com.pk/products/wsh629-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Gold stud trim, centre seam, round toe, suede finishStyle: ClogsFit: Slip-OnMaterial: Suede",
+      "description": "Design Details: Gold stud trim, centre seam, round toe, suede finishStyle: ClogsMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SHOES_0003_IMG_9595.webp?v=1796457108"
@@ -63287,12 +62587,12 @@
     },
     "WSH630-w37-BRN": {
       "id": "WSH630-w37-BRN",
-      "title": "Centre Seam Flat Mules",
+      "title": "Leather Flat Mules",
       "handle": "wsh630-brn",
       "url": "https://cougar.com.pk/products/wsh630-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Centre seam, round toe, glossy finish, flat soleStyle: MulesFit: Slip-On",
+      "description": "Design Details: Centre seam, round toe, glossy finish, flat soleStyle: MulesMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_9610copy.webp?v=1796456557"
@@ -63320,7 +62620,7 @@
       "url": "https://cougar.com.pk/products/wsh632-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Pointed toe, slingback strap with ring buckle, V-cut vamp, flat sole, suede finishStyle: Smart CasualFit: Adjustable StrapMaterial: Suede",
+      "description": "Design Details: Pointed toe, slingback strap with ring buckle, V-cut vamp, flat sole, suede finishStyle: Smart CasualMaterial: Textile upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/SHOES_0003_IMG_9587.webp?v=1796457040"
@@ -63628,7 +62928,7 @@
       "url": "https://cougar.com.pk/products/velvet-bow-mary-janes-gsh624-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Bow at toe, Mary Jane strap with jewelled buckle, round toe, flat sole, velvet finishStyle: Mary Janes",
+      "description": "Design Details: Bow at toe, Mary Jane strap with jewelled buckle, round toe, flat sole, velvet finishStyle: Mary JanesMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0000_IMG_7766-1_4.webp?v=1796640279"
@@ -63656,7 +62956,7 @@
       "url": "https://cougar.com.pk/products/retro-stripe-sneakers-gsh630",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Lace-up front, contrast side stripes, suede-look toe and heel panels, gum soleStyle: Sneakers",
+      "description": "Design Details: Lace-up front, contrast side stripes, suede-look toe and heel panels, gum soleStyle: SneakersMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0002_IMG_8001.webp?v=1796640341"
@@ -64685,6 +63985,34 @@
       },
       "available": true
     },
+    "TLF654-0XS-SKN": {
+      "id": "TLF654-0XS-SKN",
+      "title": "Crinkle Linen Top",
+      "handle": "crinkle-linen-top-tlf654",
+      "url": "https://cougar.com.pk/products/crinkle-linen-top-tlf654",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Round neck with front slit, long sleevesStyle: TopFabric: String Crinkle Linen",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7428copy.webp?v=1795601452"
+      ],
+      "options": null,
+      "variants": {
+        "TLF654-0XS-SKN": {
+          "id": "TLF654-0XS-SKN",
+          "title": "TLF654-0XS-SKN",
+          "options": [
+            "TLF654-0XS-SKN"
+          ],
+          "sku": "TLF654-0XS-SKN",
+          "available": true,
+          "price": 314900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
     "BCT601-2Y3-MST": {
       "id": "BCT601-2Y3-MST",
       "title": "Hooded Tweed Coat",
@@ -65016,6 +64344,34 @@
           "sku": "GJK638-2Y3-PNK",
           "available": true,
           "price": 699900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "GJK618-5Y6-PRP": {
+      "id": "GJK618-5Y6-PRP",
+      "title": "Embroidered Sherpa Zipper",
+      "handle": "graphic-plush-zip-jacket-gjk618",
+      "url": "https://cougar.com.pk/products/graphic-plush-zip-jacket-gjk618",
+      "vendor": null,
+      "type": null,
+      "description": "Design Details: Mock neck, zip front, chest character graphic, long sleeves, elasticated hemStyle: Zip JacketFabric: Sherpa FleeceComposition: 60% Cotton, 40% Polyester",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/GJK618-910-PRP_2_copy.webp?v=1797662495"
+      ],
+      "options": null,
+      "variants": {
+        "GJK618-5Y6-PRP": {
+          "id": "GJK618-5Y6-PRP",
+          "title": "GJK618-5Y6-PRP",
+          "options": [
+            "GJK618-5Y6-PRP"
+          ],
+          "sku": "GJK618-5Y6-PRP",
+          "available": true,
+          "price": 314900,
           "compare_at_price": null
         }
       },
@@ -68048,8 +67404,8 @@
     "GFT661-5Y6-SND": {
       "id": "GFT661-5Y6-SND",
       "title": "Long Dress",
-      "handle": "gft661-snd",
-      "url": "https://cougar.com.pk/products/gft661-snd",
+      "handle": "long-dress-gft661-snd",
+      "url": "https://cougar.com.pk/products/long-dress-gft661-snd",
       "vendor": null,
       "type": null,
       "description": "Composition: 60% Cotton, 40% Polyester",
@@ -68355,12 +67711,12 @@
     },
     "TLF657-0XS-LPR": {
       "id": "TLF657-0XS-LPR",
-      "title": "Tie-Front Wide-Sleeve Top",
+      "title": "Pleated Front-Tie Top",
       "handle": "tie-front-wide-sleeve-top-tlf657-lpr",
       "url": "https://cougar.com.pk/products/tie-front-wide-sleeve-top-tlf657-lpr",
       "vendor": null,
       "type": null,
-      "description": "Tie-Front Wide-Sleeve Top",
+      "description": "Pleated Front-Tie TopFabric: Diagonal Weave Blended Cotton",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0001_IMG_0958.webp?v=1797506332"
@@ -68383,12 +67739,12 @@
     },
     "TLF659-0XS-SND": {
       "id": "TLF659-0XS-SND",
-      "title": "Tie-Front Wide-Sleeve Top",
-      "handle": "tie-front-wide-sleeve-top-tlf659-snd",
-      "url": "https://cougar.com.pk/products/tie-front-wide-sleeve-top-tlf659-snd",
+      "title": "Pleated Front-Tie Top",
+      "handle": "pleated-front-tie-top-tlf659-snd",
+      "url": "https://cougar.com.pk/products/pleated-front-tie-top-tlf659-snd",
       "vendor": null,
       "type": null,
-      "description": "Composition: 60% Cotton, 40% Polyester",
+      "description": "Fabric: Grid Textured Blended CottonComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/womenshirts_0000_IMG_0964.webp?v=1797506306"
@@ -68542,12 +67898,12 @@
             "WCP629-FSZ-BEI"
           ],
           "sku": "WCP629-FSZ-BEI",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "WCP629-FSZ-BRN": {
       "id": "WCP629-FSZ-BRN",
@@ -68570,6 +67926,34 @@
             "WCP629-FSZ-BRN"
           ],
           "sku": "WCP629-FSZ-BRN",
+          "available": true,
+          "price": 174900,
+          "compare_at_price": null
+        }
+      },
+      "available": true
+    },
+    "WCP629-FSZ-NVY": {
+      "id": "WCP629-FSZ-NVY",
+      "title": "Stripe-Cuff Beanie",
+      "handle": "stripe-cuff-beanie-wcp629-nvy",
+      "url": "https://cougar.com.pk/products/stripe-cuff-beanie-wcp629-nvy",
+      "vendor": null,
+      "type": null,
+      "description": "Stripe-Cuff Beanie",
+      "tags": [],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_1021copy_a55348de-c3af-4bdc-ad70-dd80c241d50f.webp?v=1797517548"
+      ],
+      "options": null,
+      "variants": {
+        "WCP629-FSZ-NVY": {
+          "id": "WCP629-FSZ-NVY",
+          "title": "WCP629-FSZ-NVY",
+          "options": [
+            "WCP629-FSZ-NVY"
+          ],
+          "sku": "WCP629-FSZ-NVY",
           "available": true,
           "price": 174900,
           "compare_at_price": null
@@ -70684,7 +70068,7 @@
       "url": "https://cougar.com.pk/products/horsebit-loafers-bsh620-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Metal horsebit trim, stitched apron toe, slip-on design, and contrast soleStyle: Loafers",
+      "description": "Design Details: Metal horsebit trim, stitched apron toe, slip-on design, contrast soleStyle: LoafersMaterial: 100% microfiber upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0001_IMG_1413.webp?v=1797844668"
@@ -70712,7 +70096,7 @@
       "url": "https://cougar.com.pk/products/side-zip-high-top-sneakers-bsh628-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: High-top silhouette, lace-up front, side zip fastening, stitched panels, and contrast soleStyle: High Top Sneakers",
+      "description": "Design Details: High-top silhouette, lace-up front, side zip fastening, stitched panels, contrast soleStyle: High top sneakersMaterial: PU and faux fur upper, rubber sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0006_IMG_1397.webp?v=1797844492"
@@ -70740,7 +70124,7 @@
       "url": "https://cougar.com.pk/products/contrast-sole-trainers-bsh629-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Lace-up front, layered panels, contrast piping, heel pull tab, and chunky contrast soleStyle: Trainers",
+      "description": "Design Details: Lace-up front, layered panels, contrast piping, heel pull tab, chunky contrast soleStyle: TrainersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0008_IMG_1440copy.webp?v=1797679216"
@@ -70768,7 +70152,7 @@
       "url": "https://cougar.com.pk/products/panelled-slip-on-trainers-bsh630-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Slip-on design, layered stitched panels, rounded toe, and chunky contrast sole with heel accentStyle: Slip-On Trainers",
+      "description": "Design Details: Slip-on design, layered stitched panels, rounded toe, chunky contrast sole with heel accentStyle: Slip-on trainersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0016_IMG_1368.webp?v=1797844555"
@@ -70796,7 +70180,7 @@
       "url": "https://cougar.com.pk/products/side-zip-high-top-trainers-bsh631-cof",
       "vendor": null,
       "type": null,
-      "description": "Design Details: High-top silhouette, lace-up front, side zip fastening, panelled design, and chunky contrast soleStyle: High Top Trainers",
+      "description": "Design Details: High-top silhouette, lace-up front, side zip fastening, panelled design, chunky contrast soleStyle: High top trainersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0011_IMG_1383.webp?v=1797844587"
@@ -70824,7 +70208,7 @@
       "url": "https://cougar.com.pk/products/ruched-strap-ballet-flats-gsh622-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Ruched instep strap, rounded toe, stitched sole edge, and flat soleStyle: Ballet Flats",
+      "description": "Design Details: Ruched instep strap, rounded toe, stitched sole edge, flat soleStyle: Ballet flatsMaterial: 100% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-s_4.webp?v=1797679644"
@@ -70852,7 +70236,7 @@
       "url": "https://cougar.com.pk/products/ruched-strap-ballet-flats-gsh622-grn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Ruched instep strap, rounded toe, stitched sole edge, and flat soleStyle: Ballet Flats",
+      "description": "Design Details: Ruched instep strap, rounded toe, stitched sole edge, flat soleStyle: Ballet flatsMaterial: 100% textile upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0023_IMG_7836-s_10.webp?v=1797679677"
@@ -70880,7 +70264,7 @@
       "url": "https://cougar.com.pk/products/contrast-strap-ballet-flats-gsh623-pnk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Contrast ruched instep strap, contrast topline trim, rounded toe, and flat soleStyle: Ballet Flats",
+      "description": "Design Details: Contrast ruched instep strap, contrast topline trim, rounded toe, flat soleStyle: Ballet flatsMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_7919copy.webp?v=1797679762"
@@ -70908,7 +70292,7 @@
       "url": "https://cougar.com.pk/products/bow-detail-mary-janes-gsh624-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Bow detail at the toe, instep strap with embellished circular trim, rounded toe, and flat soleStyle: Mary Janes",
+      "description": "Design Details: Bow detail at the toe, instep strap with embellished circular trim, rounded toe, flat soleStyle: Mary JanesMaterial: 90% textile and 10% PU upper",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0000_IMG_7766-1_8.webp?v=1797679782"
@@ -70936,7 +70320,7 @@
       "url": "https://cougar.com.pk/products/embellished-sock-sneakers-gsh637-cof",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Ankle-high sock silhouette, ribbed cuff, scattered embellishments, heel pull tab, and chunky contrast soleStyle: Sock Sneakers",
+      "description": "Design Details: Ankle-high sock silhouette, ribbed cuff, scattered embellishments, heel pull tab, chunky contrast soleStyle: Sock sneakersMaterial: Flyknit upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0004_IMG_1459copy.webp?v=1797679407"
@@ -70964,7 +70348,7 @@
       "url": "https://cougar.com.pk/products/colour-block-platform-sneakers-gsh636-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Contrast side panels, lace-up front with top strap, rounded toe, and striped platform soleStyle: Platform Sneakers",
+      "description": "Design Details: Contrast side panels, lace-up front with top strap, rounded toe, striped platform soleStyle: Platform sneakersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0012_IMG_1426copy.webp?v=1797679275"
@@ -70992,7 +70376,7 @@
       "url": "https://cougar.com.pk/products/wave-panel-trainers-gsh638-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Curved layered panels, lace-up front, rounded toe, and chunky contrast soleStyle: Trainers",
+      "description": "Design Details: Curved layered panels, lace-up front, rounded toe, chunky contrast soleStyle: TrainersMaterial: PU upper, PU sole",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/KidsShoes_0000_IMG_1474copy.webp?v=1797679452"
@@ -72168,7 +71552,7 @@
       "url": "https://cougar.com.pk/products/polo-sweater-sr2645-nvy",
       "vendor": null,
       "type": null,
-      "description": "Design Detail: Johnny collar and long sleevesStyle: Sweater",
+      "description": "Design Detail: Johnny collar and long sleevesStyle: SweaterFabric Details: VPN (Viscose, Polyester, Nylon)",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/mensshirts_0001_IMG_1798.webp?v=1798029693"
@@ -72644,7 +72028,7 @@
       "url": "https://cougar.com.pk/products/cargo-jogger-jeans-djf615-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Washed finish, elasticated waistband, angled side pockets, cargo patch pocket detail and elasticated hems.Style: Jogger JeansFabric: Denim",
+      "description": "Design Details: Washed finish, elasticated waistband, angled side pockets, cargo patch pocket detail and elasticated hems.Style: Jogger JeansFabric: DenimComposition: 100% Cotton",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0003_IMG_2232.webp?v=1798275372"
@@ -72672,7 +72056,7 @@
       "url": "https://cougar.com.pk/products/hooded-utility-shirt-bsf618-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Button-front fastening, twin buttoned chest pockets and long sleeves.Style: Hooded Shirt",
+      "description": "Design Details: Button-front fastening, twin buttoned chest pockets and long sleeves.Style: Hooded ShirtComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0001_IMG_2253.webp?v=1798273841"
@@ -72700,7 +72084,7 @@
       "url": "https://cougar.com.pk/products/twin-pocket-textured-shirt-bsf619-cml",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Vertical textured finish, pointed collar, button-front fastening, twin chest flap pockets and long sleeves with buttoned cuffs.Style: Shirt",
+      "description": "Design Details: Vertical textured finish, pointed collar, button-front fastening, twin chest flap pockets and long sleeves with buttoned cuffs.Style: ShirtComposition: 50% Cotton, 50% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0000_IMG_2259.webp?v=1798273924"
@@ -72728,7 +72112,7 @@
       "url": "https://cougar.com.pk/products/twin-pocket-textured-shirt-bsf620-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Vertical textured finish, pointed collar, button-front fastening, twin chest flap pockets and long sleeves with buttoned cuffs.Style: Shirt",
+      "description": "Design Details: Vertical textured finish, pointed collar, button-front fastening, twin chest flap pockets and long sleeves with buttoned cuffs.Style: ShirtComposition: 50% Cotton, 50% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0002_IMG_2244.webp?v=1798273947"
@@ -72756,7 +72140,7 @@
       "url": "https://cougar.com.pk/products/textured-jogger-trousers-btf616-cml",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Vertical textured finish, elasticated waistband, side pockets and elasticated hems.Style: Jogger TrousersFabric: Woven",
+      "description": "Design Details: Vertical textured finish, elasticated waistband, side pockets and elasticated hems.Style: Jogger TrousersFabric: WovenComposition: 50% Cotton, 50% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0004_IMG_2263.webp?v=1798274006"
@@ -72784,7 +72168,7 @@
       "url": "https://cougar.com.pk/products/peter-pan-collared-top-gft667-cwt",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Embroidered collar and button-down fastening.Style: ShirtFabric: Subtle Slub Blended Cotton",
+      "description": "Design Details: Embroidered collar and button-down fastening.Style: ShirtFabric: Subtle Slub Blended CottonComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0003_IMG_2192.webp?v=1798275428"
@@ -72812,7 +72196,7 @@
       "url": "https://cougar.com.pk/products/flap-pocket-top-gft668-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Kimono styling with a Mandarin collar and grid-textured fabric.Style: TopFabric: Grid Textured Blended Cotton",
+      "description": "Design Details: Kimono styling with a Mandarin collar and grid-textured fabric.Style: TopFabric: Grid-textured blended cottonComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0014_IMG_2206.webp?v=1798275457"
@@ -72840,7 +72224,7 @@
       "url": "https://cougar.com.pk/products/flap-pocket-top-gft669-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Kimono styling with a Mandarin collar and yarn-dyed slub texture.Style: TopFabric: Yarn Dyed Slub Blended Cotton",
+      "description": "Design Details: Kimono styling with a Mandarin collar and yarn-dyed slub texture.Style: TopFabric: Yarn Dyed Slub Blended CottonComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0005_IMG_2214.webp?v=1798275503"
@@ -72864,11 +72248,11 @@
     "LTR651-0XS-CRM": {
       "id": "LTR651-0XS-CRM",
       "title": "Textured Wide Leg Pants",
-      "handle": "ltr651-crm",
-      "url": "https://cougar.com.pk/products/ltr651-crm",
+      "handle": "textured-wide-leg-pants-ltr651-crm",
+      "url": "https://cougar.com.pk/products/textured-wide-leg-pants-ltr651-crm",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Textured fabric with a wide-leg silhouette.Style: Wide Leg PantsFabric: Textured Blended Cotton",
+      "description": "Design Details: Textured fabric with a wide-leg silhouette.Style: Wide Leg PantsFabric: Textured Blended CottonComposition: 100% Cotton",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A1042copy_b4338e99-e627-46e4-83bf-252179e2aa8c.webp?v=1798448313"
@@ -72896,7 +72280,7 @@
       "url": "https://cougar.com.pk/products/asymmetric-mandarin-shirt-tlf660",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Asymmetric design with a Mandarin collar.Style: ShirtFabric: PC Twill",
+      "description": "Design Details: Asymmetric design with a Mandarin collar.Style: ShirtFabric: PC TwillComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/030A0743copy_e9a5d923-1ab9-489a-886b-071fda3afc97.webp?v=1798448477"
@@ -72924,7 +72308,7 @@
       "url": "https://cougar.com.pk/products/button-front-collared-shirt-st2644-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester Elastine",
+      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester ElastineComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0943copy_673c3eae-142f-4253-bf15-7d28ffc2a89a.webp?v=1798280219"
@@ -72952,7 +72336,7 @@
       "url": "https://cougar.com.pk/products/button-front-collared-shirt-st2645-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester Elastine",
+      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester ElastineComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0058copy_816e0bff-d241-41eb-8583-6db58bd0e087.webp?v=1798280131"
@@ -72980,7 +72364,7 @@
       "url": "https://cougar.com.pk/products/button-front-collared-shirt-st2646-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester Elastine",
+      "description": "Design Details: Button-down design with a pointed collar, long sleeves and a straight hem.Style: ShirtFabric: Textured Polyester ElastineComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/IMG_0932copy.webp?v=1798280075"
@@ -73008,7 +72392,7 @@
       "url": "https://cougar.com.pk/products/sleeve-print-zip-hoodie-hdj623-red",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Full zip fastening, small sleeve print, split kangaroo pockets, ribbed cuffs and hem.Style: Zip HoodieFabric: Terry",
+      "description": "Design Details: Full zip fastening, small sleeve print, split kangaroo pockets, ribbed cuffs and hem.Style: Zip HoodieFabric: TerryComposition: 70% Cotton, 30% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0002_IMG_1500.webp?v=1798276372"
@@ -73036,7 +72420,7 @@
       "url": "https://cougar.com.pk/products/sleeve-graphic-hoodie-hdj626-bue",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Chest and sleeve graphics, kangaroo pocket, ribbed cuffs and hem.Style: Pullover HoodieFabric: Terry",
+      "description": "Design Details: Chest and sleeve graphics, kangaroo pocket, ribbed cuffs and hem.Style: Pullover HoodieFabric: TerryComposition: 70% Cotton, 30% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0000_IMG_2137.webp?v=1798276434"
@@ -73064,7 +72448,7 @@
       "url": "https://cougar.com.pk/products/chest-script-zip-hoodie-hdj627-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Full zip fastening, small chest script detail, front pockets and ribbed cuffs.Style: Zip HoodieFabric: Terry",
+      "description": "Design Details: Full zip fastening, small chest script detail, front pockets and ribbed cuffs.Style: Zip HoodieFabric: TerryComposition: 70% Cotton, 30% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0013_IMG_2113.webp?v=1798276554"
@@ -73120,7 +72504,7 @@
       "url": "https://cougar.com.pk/products/football-graphic-hoodie-hdj629-bue",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Chest slogan and football-inspired sleeve graphic, kangaroo pocket, ribbed cuffs and hem.Style: Pullover HoodieFabric: Fleece",
+      "description": "Design Details: Chest slogan and football-inspired sleeve graphic, kangaroo pocket, ribbed cuffs and hem.Style: Pullover HoodieFabric: FleeceComposition: 70% Cotton, 30% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0011_IMG_2128.webp?v=1798276747"
@@ -73204,7 +72588,7 @@
       "url": "https://cougar.com.pk/products/stripe-trim-shawl-neck-sweater-swj634-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Shawl neckline, long sleeves and contrast stripe detailing along the collar, ribbed cuffs and hem.Style: Sweater",
+      "description": "Design Details: Shawl neckline, long sleeves and contrast stripe detailing along the collar, ribbed cuffs and hem.Style: SweaterComposition: VPN (Viscose, Polyester, Nylon)",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0004_IMG_2186.webp?v=1798277656"
@@ -73232,7 +72616,7 @@
       "url": "https://cougar.com.pk/products/drawstring-terry-joggers-btw619-blk",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elasticated drawstring waistband, side pockets and cuffed hems.Style: Jogger TrousersFabric: Terry",
+      "description": "Design Details: Elasticated drawstring waistband, side pockets and cuffed hems.Style: Jogger TrousersFabric: TerryComposition: 70% Cotton, 30% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_2248.webp?v=1798274029"
@@ -73255,12 +72639,12 @@
     },
     "GHD621-7Y8-BRN": {
       "id": "GHD621-7Y8-BRN",
-      "title": "Essential Zip Hoodie",
+      "title": "Essential Zip Hoodie | Needle Drop Interlock | GCHW-26J01-A",
       "handle": "essential-zip-hoodie-ghd621-brn",
       "url": "https://cougar.com.pk/products/essential-zip-hoodie-ghd621-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Full zip fastening, long sleeves, ribbed cuffs and hem.Style: Zip Hoodie",
+      "description": "Design Details: Full zip fastening, long sleeves, ribbed cuffs and hem.Style: Zip HoodieFabric: Needle Drop Interlock",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0000_IMG_1512.webp?v=1798275521"
@@ -73288,7 +72672,7 @@
       "url": "https://cougar.com.pk/products/essential-terry-zip-hoodie-ghd622-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Full zip fastening, long sleeves and ribbed cuffs and hem.Style: Zip HoodieFabric: Terry",
+      "description": "Design Details: Full zip fastening, long sleeves and ribbed cuffs and hem.Style: Zip HoodieFabric: TerryComposition: 39% Lyocell, 39% Cotton, 17% Polyester, 5% Spandex",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0007_IMG_2146.webp?v=1798275539"
@@ -73316,7 +72700,7 @@
       "url": "https://cougar.com.pk/products/zip-front-fleece-jacket-gjk642-ylw",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round neckline, full zip fastening, front pockets and long sleeves with ribbed cuffs and hem.Style: JacketFabric: Fleece",
+      "description": "Design Details: Round neckline, full zip fastening, front pockets and long sleeves with ribbed cuffs and hem.Style: JacketFabric: Fleece|Composition: 67% Cotton, 28% Polyester, 5% Spandex",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0002_IMG_2197.webp?v=1798275669"
@@ -73344,7 +72728,7 @@
       "url": "https://cougar.com.pk/products/floral-plush-bow-jacket-gjk636-grn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: All-over raised floral motifs, round neckline, ribbon tie at the front and long sleeves.Style: JacketFabric: Plush",
+      "description": "Design Details: All-over raised floral motifs, round neckline, ribbon tie at the front and long sleeves.Style: JacketFabric: PlushComposition: 60% Cotton, 40% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0001_IMG_1507.webp?v=1798275608"
@@ -73400,7 +72784,7 @@
       "url": "https://cougar.com.pk/products/floral-tile-plush-jacket-gjk643-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: All-over floral tile pattern, pointed collar, button-front fastening and long sleeves.Style: JacketFabric: Plush",
+      "description": "Design Details: All-over floral tile pattern, pointed collar, button-front fastening and long sleeves.Style: JacketFabric: PlushComposition: 100% Polyester",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0005_IMG_2165.webp?v=1798275689"
@@ -73512,7 +72896,7 @@
       "url": "https://cougar.com.pk/products/gsw623-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Round neckline, button-front fastening, gently puffed shoulders and long sleeves with ribbed cuffs and hem.Style: Cardigan",
+      "description": "Design Details: Round neckline, button-front fastening, gently puffed shoulders and long sleeves with ribbed cuffs and hem.Style: CardiganFabric Details: MINK YARN (Mink, Viscose, Wool Blend)",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0003_IMG_2227_d690d6c6-c89c-4474-abb9-6a038c91acc8.webp?v=1798457801"
@@ -73535,12 +72919,12 @@
     },
     "SWG624-2Y3-OFW": {
       "id": "SWG624-2Y3-OFW",
-      "title": "Contrast Collar Sweatshirt",
+      "title": "Contrast Collar Sweatshirt | Terry | GSF-26T107",
       "handle": "contrast-collar-sweatshirt-swg624-ofw",
       "url": "https://cougar.com.pk/products/contrast-collar-sweatshirt-swg624-ofw",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Contrast polo collar and short button placket, chest graphic, long sleeves, ribbed cuffs and hem.Style: SweatshirtFabric: Knit",
+      "description": "Design Details: Contrast polo collar and short button placket, chest graphic, long sleeves, ribbed cuffs and hem.Style: SweatshirtFabric: Terry",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/kids_0004_IMG_2220.webp?v=1798277673"
@@ -73563,12 +72947,12 @@
     },
     "GKT617-7Y8-BEI": {
       "id": "GKT617-7Y8-BEI",
-      "title": "Drawstring Wide Leg Trousers",
+      "title": "Drawstring Wide Leg Trousers | Needle Drop Interlock | GCTRW-26J02-B",
       "handle": "drawstring-wide-leg-trousers-gkt617-bei",
       "url": "https://cougar.com.pk/products/drawstring-wide-leg-trousers-gkt617-bei",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elasticated drawstring waistband, side pockets and wide legs with plain hems.Style: Wide Leg TrousersFabric: Knit",
+      "description": "Design Details: Elasticated drawstring waistband, side pockets and wide legs with plain hems.Style: Wide Leg TrousersFabric: Needle Drop InterlockComposition: 93% Polyester, 5% Viscose, 2% Spandex",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0000_IMG_1496.webp?v=1798275707"
@@ -73591,12 +72975,12 @@
     },
     "GKT618-2Y3-GRY": {
       "id": "GKT618-2Y3-GRY",
-      "title": "Wide Leg Knit Trousers",
+      "title": "Wide Leg Knit Trousers | Blended Interlock | GCTRW-26T105-B",
       "handle": "wide-leg-knit-trousers-gkt618-gry",
       "url": "https://cougar.com.pk/products/wide-leg-knit-trousers-gkt618-gry",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Elasticated waistband, side pockets and wide legs with plain hems.Style: Wide Leg TrousersFabric: Knit",
+      "description": "Design Details: Elasticated waistband, side pockets and wide legs with plain hems.Style: Wide Leg TrousersFabric: Blended InterlockComposition: 39% Lyocell, 39% Cotton, 17% Polyester, 5% Spandex",
       "tags": [],
       "images": [
         "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0012_IMG_0759_333694c4-79d2-48e7-aa49-52fb75c5f766.webp?v=1798275770"
@@ -73619,15 +73003,15 @@
     },
     "GKT624-7Y8-BRN": {
       "id": "GKT624-7Y8-BRN",
-      "title": "Textured Wide Leg Trousers",
+      "title": "Textured Wide Leg Trousers | Lycra Rib 2x1 | GCTRW-26J01-B",
       "handle": "textured-wide-leg-trousers-gkt624-brn",
       "url": "https://cougar.com.pk/products/textured-wide-leg-trousers-gkt624-brn",
       "vendor": null,
       "type": null,
-      "description": "Design Details: Textured finish, elasticated drawstring waistband, side pockets and wide legs with plain hems.Style: Wide Leg TrousersFabric: Knit",
+      "description": "Design Details: Textured finish, elasticated drawstring waistband, side pockets, and wide legs with plain hems.Style: Wide-Leg TrousersFabric: Lycra Rib 2x1Composition: 93% Polyester, 5% Viscose, 2% Spandex",
       "tags": [],
       "images": [
-        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0001_IMG_2239.webp?v=1798276293"
+        "https://cdn.shopify.com/s/files/1/0268/9715/4090/files/pents_0001_IMG_2239copy-U.webp?v=1798276293"
       ],
       "options": null,
       "variants": {
@@ -74880,8 +74264,8 @@
     "LTR676-0XS-BRN": {
       "id": "LTR676-0XS-BRN",
       "title": "Wide Leg Trousers",
-      "handle": "ltr676-brn",
-      "url": "https://cougar.com.pk/products/ltr676-brn",
+      "handle": "wide-leg-trousers-ltr676-brn",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr676-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Wide-leg silhouette in textured fabric.Style: Wide Leg TrousersFabric: Textured Polyester Elastine",
@@ -74908,8 +74292,8 @@
     "LTR677-0XS-BRN": {
       "id": "LTR677-0XS-BRN",
       "title": "Wide Leg Trousers",
-      "handle": "ltr677-brn",
-      "url": "https://cougar.com.pk/products/ltr677-brn",
+      "handle": "wide-leg-trousers-ltr677-brn",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr677-brn",
       "vendor": null,
       "type": null,
       "description": "Design Details: Wide-leg silhouette in textured fabric.Style: Wide Leg TrousersFabric: Textured Polyester Elastine",
@@ -74936,8 +74320,8 @@
     "LTR678-0XS-GEY": {
       "id": "LTR678-0XS-GEY",
       "title": "Wide Leg Trousers",
-      "handle": "ltr678-gey",
-      "url": "https://cougar.com.pk/products/ltr678-gey",
+      "handle": "wide-leg-trousers-ltr678-gey",
+      "url": "https://cougar.com.pk/products/wide-leg-trousers-ltr678-gey",
       "vendor": null,
       "type": null,
       "description": "Design Details: Wide-leg silhouette in textured fabric.Style: Wide Leg TrousersFabric: Textured Polyester Elastine",
