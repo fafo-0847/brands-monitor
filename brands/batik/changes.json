@@ -1,142 +1,360 @@
 {
-  "checked_at": "2026-12-30T04:01:00.387327+00:00",
+  "checked_at": "2026-12-30T15:04:39.935327+00:00",
   "baseline_created": false,
   "product_count": 958,
-  "change_count": 15,
+  "change_count": 24,
   "changes": [
     {
-      "product_id": "7652294623278",
-      "title": "Salaar 3Pc - Embroidered Cambric Pret",
-      "url": "https://batik.com.pk/products/salaar-3pc-embroidered-cambric-pret?variant=42668142100526",
+      "product_id": "7203785506862",
+      "title": "Saabiha 3Pc - Embroidered Luxe Pret",
+      "url": "https://batik.com.pk/products/saabiha-3pc-embroidered-luxe-pret?variant=41573676122158",
       "kind": "Sold out",
-      "detail": "S / White Swan / Cambric"
+      "detail": "L / Steel Grey / Organza & Raw Silk"
     },
     {
-      "product_id": "7666601590830",
-      "title": "Mehrin 3Pc - Embroidered Karandi Pret",
-      "url": "https://batik.com.pk/products/mehrin-3pc-embroidered-karandi-pret?variant=42758413221934",
-      "kind": "Sold out",
-      "detail": "S / Off White / Karandi"
-    },
-    {
-      "product_id": "7666610143278",
-      "title": "Avni 3Pc - Embroidered Karandi Pret",
-      "url": "https://batik.com.pk/products/avni-3pc-embroidered-karandi-pret",
+      "product_id": "7490232123438",
+      "title": "Marilyn 3Pc - Embroidered Festive Pret",
+      "url": "https://batik.com.pk/products/marilyn-3pc-embroidered-karandi-dress",
       "kind": "Product updated",
       "detail": "Images changed (see changes.json for full before/after)",
       "field": "images",
       "before": [
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615520302.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615553070.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615585838.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615618606.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615651374.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615684142.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615716910.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615749678.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615782446_2ec4145f-65af-4aea-91f5-bf97ec1907ae.jpg?v=1798516340",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615815214.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615847982.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615880750.jpg?v=1795088097"
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786642990.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786675758.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786708526.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786741294.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786774062_c56b415f-4b05-496e-af32-6453d5fa1077.jpg?v=1798516932",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786806830.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786839598.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786872366.jpg?v=1795093877"
       ],
       "after": [
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615520302.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615553070.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615585838.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615618606.jpg?v=1795088097",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615651374.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615684142.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615716910.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615749678.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615782446_e022da8c-1f6d-44f9-90e2-374b56b2511b.jpg?v=1798602690",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615815214.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615847982.jpg?v=1795088098",
-        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25828615880750.jpg?v=1795088097"
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786642990.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786675758.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786708526.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786741294.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786774062_1ef7093c-9b1d-4816-8f0a-4c888b965e33.jpg?v=1798603447",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786806830.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786839598.jpg?v=1795093877",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25108786872366.jpg?v=1795093877"
       ]
     },
     {
-      "product_id": "7666610143278",
-      "title": "Avni 3Pc - Embroidered Karandi Pret",
-      "url": "https://batik.com.pk/products/avni-3pc-embroidered-karandi-pret?variant=42758444154926",
+      "product_id": "7494898810926",
+      "title": "Red Carrot 3Pc - Embroidered Festive Pret",
+      "url": "https://batik.com.pk/products/red-carrot-3pc-embroidered-festive-pret-1?variant=41982995922990",
       "kind": "Sold out",
-      "detail": "M / Black / Karandi"
+      "detail": "XS / Carrot / Textured Cotton"
     },
     {
-      "product_id": "7668853506094",
-      "title": "Zamaraa 3Pc - Embroidered Karandi Pret",
-      "url": "https://batik.com.pk/products/zamaraa-3pc-embroidered-karandi-pret?variant=42772617134126",
-      "kind": "Sold out",
-      "detail": "M / Ivory / Karandi"
+      "product_id": "7521183629358",
+      "title": "Cyra 3Pc - Festive Luxe Pret",
+      "url": "https://batik.com.pk/products/cyra-3pc-festive-luxe-pret",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941721646.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941754414.jpg?v=1795093130",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941787182_95175c45-6281-4879-92f6-1d9f0d069597.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941819950.jpg?v=1795093130",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941852718.jpg?v=1795093115",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941885486.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941918254.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941951022.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941983790.jpg?v=1795093130"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941721646.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941754414.jpg?v=1795093130",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941787182_2a8c3e12-11e8-4f89-9ad3-2e930a62e89d.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941819950.jpg?v=1795093130",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941852718.jpg?v=1795093115",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941885486.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941918254.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941951022.jpg?v=1795093116",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25228941983790.jpg?v=1795093130"
+      ]
     },
     {
-      "product_id": "7680598573102",
-      "title": "Rupert 3Pc - Embroidered Khaddar Pret",
-      "url": "https://batik.com.pk/products/rupert-3pc-embroidered-khaddar-pret?variant=42865496555566",
-      "kind": "Sold out",
-      "detail": "S / Fox Glove / Khaddar"
+      "product_id": "7522756558894",
+      "title": "Pearl 3Pc - Festive Embroidered Lawn",
+      "url": "https://batik.com.pk/products/pearl-3pc-festive-embroidered-lawn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227662382.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227695150.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227727918.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227760686.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227793454.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227826222_e5a0a6c8-4c4f-4154-ab10-6047c5c15459.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227858990.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227891758.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227924526.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227957294.jpg?v=1795093064"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227662382.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227695150.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227727918.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227760686.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227793454.jpg?v=1795093064",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227826222_8cc71f86-67c0-4a6d-bcd3-76bae6a5864e.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227858990.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227891758.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227924526.jpg?v=1795093083",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25239227957294.jpg?v=1795093064"
+      ]
     },
     {
-      "product_id": "7685857673262",
-      "title": "Fushia 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/fushia-3pc-velvet-formal-dress?variant=42898110316590",
-      "kind": "Sold out",
-      "detail": "S / Fuchia pink / Velvet"
+      "product_id": "7524528291886",
+      "title": "Limylime 3Pc - Festive Eid Pret",
+      "url": "https://batik.com.pk/products/limylime-3pc-festive-eid-pret",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721072686.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721105454.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721138222.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721170990.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721203758_8d185f6a-e400-46f8-b717-81b8c77c0ea1.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721236526.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721269294.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721302062.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721334830.jpg?v=1795093031"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721072686.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721105454.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721138222.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721170990.jpg?v=1795093031",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721203758_bf296cdd-6dc9-47c7-87f1-523fc6533d03.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721236526.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721269294.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721302062.jpg?v=1795093051",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243721334830.jpg?v=1795093031"
+      ]
     },
     {
-      "product_id": "7688664743982",
-      "title": "Mor 3Pc - Embroidered Khaddar Pret",
-      "url": "https://batik.com.pk/products/mor-3pc-embroidered-khaddar-pret?variant=42916814880814",
-      "kind": "Sold out",
-      "detail": "M / Pickled Beet / Khaddar"
+      "product_id": "7524539858990",
+      "title": "Elaya 3Pc - Festive Eid Pret",
+      "url": "https://batik.com.pk/products/elaya-3pc-festive-eid-pret",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680604206.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680636974.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680669742.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680702510.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680735278.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680768046_078b297e-65be-412b-b52c-2110560882d0.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680800814.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680833582.jpg?v=1795093015",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680866350.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680899118.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680931886.jpg?v=1795092994"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680604206.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680636974.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680669742.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680702510.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680735278.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680768046_96d8cb37-e7b3-4d68-9368-d2a664eab19b.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680800814.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680833582.jpg?v=1795093015",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680866350.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680899118.jpg?v=1795092994",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25243680931886.jpg?v=1795092994"
+      ]
     },
     {
-      "product_id": "7688664842286",
-      "title": "Grimoire 3Pc - Embroidered Khaddar Pret",
-      "url": "https://batik.com.pk/products/grimoire-3pc-embroidered-khaddar-pret?variant=42916815241262",
-      "kind": "Sold out",
-      "detail": "XL / Blue Jay / Khaddar"
+      "product_id": "7530426892334",
+      "title": "Mirha 3Pc - Festive Embroidered Lawn",
+      "url": "https://batik.com.pk/products/mirha-3pc-festive-embroidered-lawn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039283246.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039316014.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039348782.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039381550.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039414318_205390b3-3b35-43bb-94c7-181e613ef227.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039447086.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039479854.jpg?v=1795092888"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039283246.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039316014.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039348782.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039381550.jpg?v=1795092888",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039414318_765123a2-2e14-4a0a-b2ad-ed1dfcbc03c3.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039447086.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039479854.jpg?v=1795092888"
+      ]
     },
     {
-      "product_id": "7691035770926",
-      "title": "Zargul 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/zargul-3pc-velvet-formal-dress?variant=42927682519086",
-      "kind": "Sold out",
-      "detail": "M / Mehndi Green / Velvet"
+      "product_id": "7530435117102",
+      "title": "Aelin 3Pc - Festive Embroidered Lawn",
+      "url": "https://batik.com.pk/products/aelin-3pc-festive-embroidered-lawn",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039840302.jpg?v=1795093081",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039873070.jpg?v=1795092864",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039905838.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039938606.jpg?v=1795092864",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039971374_5b26e7ec-96c3-4e14-bf7e-26271b0008ad.jpg?v=1798516828",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040004142.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040036910.jpg?v=1795093057",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040069678.jpg?v=1795093057"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039840302.jpg?v=1795093081",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039873070.jpg?v=1795092864",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039905838.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039938606.jpg?v=1795092864",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263039971374_2ced6373-21c7-4a58-825c-553db8a0bfe2.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040004142.jpg?v=1795092865",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040036910.jpg?v=1795093057",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25263040069678.jpg?v=1795093057"
+      ]
     },
     {
-      "product_id": "7691036393518",
-      "title": "Aylin 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/aylin-3pc-velvet-formal-dress?variant=42927683567662",
-      "kind": "Sold out",
-      "detail": "XL / Stone Blue / Velvet"
+      "product_id": "7549689823278",
+      "title": "Yellow Tofu 3Pc - Printed Lawn Dress",
+      "url": "https://batik.com.pk/products/yellow-tofu-3pc-printed-lawn-dress",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312846382_444b371a-0ac0-4944-8272-a946d0b51f49.jpg?v=1798516827",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312879150.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312911918.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312944686.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312977454.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313010222.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313042990.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313075758.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313108526.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313141294.jpg?v=1795092533"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312846382_362c5d6f-3853-4042-bb5a-cf456af24586.jpg?v=1798603324",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312879150.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312911918.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312944686.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340312977454.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313010222.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313042990.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313075758.jpg?v=1795092508",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313108526.jpg?v=1795092533",
+        "https://cdn.shopify.com/s/files/1/0047/7967/1598/files/25340313141294.jpg?v=1795092533"
+      ]
     },
     {
-      "product_id": "7691040227374",
-      "title": "Gul a Noor 3Pc - Velvet Formal Saree",
-      "url": "https://batik.com.pk/products/gul-a-noor-3pc-velvet-formal-saree?variant=42927704375342",
+      "product_id": "7647250317358",
+      "title": "Dastaan 4Pc - Bridal Dress",
+      "url": "https://batik.com.pk/products/dastaan-4pc-bridal-dress?variant=42635018076206",
       "kind": "Sold out",
-      "detail": "L / Burgundy / Velvet"
+      "detail": "M / Maroon / Organza"
     },
     {
-      "product_id": "7711592579118",
-      "title": "Reem 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/reem-3pc-velvet-formal-dress?variant=43016028782638",
+      "product_id": "7660385370158",
+      "title": "Green Dust 3Pc - Embroidered Cambric Pret",
+      "url": "https://batik.com.pk/products/green-dust-3pc-embroidered-cambric-pret?variant=42730159636526",
       "kind": "Sold out",
-      "detail": "XS / Teal Blue / Velvet"
+      "detail": "M / Dusty Green / Cambric"
     },
     {
-      "product_id": "7711745540142",
-      "title": "Koel 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/koel-3pc-velvet-formal-dress?variant=43016839757870",
+      "product_id": "7660395462702",
+      "title": "Belly 1Pc - Printed Cambric Pret",
+      "url": "https://batik.com.pk/products/belly-1pc-embroidered-cambric-pret?variant=42730259382318",
       "kind": "Sold out",
-      "detail": "S / Zinc Green / Velvet"
+      "detail": "XS / Off White / Cambric"
+    },
+    {
+      "product_id": "7668842627118",
+      "title": "Sozraag 3Pc - Embroidered Karandi Pret",
+      "url": "https://batik.com.pk/products/sozraag-3pc-embroidered-karandi-pret?variant=42772512735278",
+      "kind": "Sold out",
+      "detail": "M / Grey / Karandi"
+    },
+    {
+      "product_id": "7678716903470",
+      "title": "Raastar 3Pc - Festive Luxe Pret",
+      "url": "https://batik.com.pk/products/raastar-3pc-festive-luxe-pret?variant=42852194910254",
+      "kind": "Sold out",
+      "detail": "S / Tea Pink / Crepe Chiffon"
+    },
+    {
+      "product_id": "7685860524078",
+      "title": "Selinah Rose 3Pc - Velvet Formal Dress",
+      "url": "https://batik.com.pk/products/selinah-rose-3pc-velvet-formal-dress?variant=42898217893934",
+      "kind": "Sold out",
+      "detail": "M / Teal blue / Velvet"
+    },
+    {
+      "product_id": "7688666415150",
+      "title": "Milana 3Pc - Embroidered Khaddar Pret",
+      "url": "https://batik.com.pk/products/milana-3pc-embroidered-khaddar-pret?variant=42916819894318",
+      "kind": "Sold out",
+      "detail": "XL / BlackBerry / Khaddar"
+    },
+    {
+      "product_id": "7700090617902",
+      "title": "Afsaneh 3Pc - Embroidered Karandi Pret",
+      "url": "https://batik.com.pk/products/afsaneh-3pc-embroidered-khaddar-pret?variant=42973507026990",
+      "kind": "Sold out",
+      "detail": "M / Mustard / Karandi"
+    },
+    {
+      "product_id": "7700090617902",
+      "title": "Afsaneh 3Pc - Embroidered Karandi Pret",
+      "url": "https://batik.com.pk/products/afsaneh-3pc-embroidered-khaddar-pret?variant=42973507059758",
+      "kind": "Sold out",
+      "detail": "L / Mustard / Karandi"
+    },
+    {
+      "product_id": "7700090617902",
+      "title": "Afsaneh 3Pc - Embroidered Karandi Pret",
+      "url": "https://batik.com.pk/products/afsaneh-3pc-embroidered-khaddar-pret?variant=42973507092526",
+      "kind": "Sold out",
+      "detail": "XL / Mustard / Karandi"
+    },
+    {
+      "product_id": "7711721357358",
+      "title": "Sonbahar 3Pc - Velvet Formal Dress",
+      "url": "https://batik.com.pk/products/sonbahar-3pc-velvet-formal-dress?variant=43016366719022",
+      "kind": "Sold out",
+      "detail": "S / Plum / Velvet"
     },
     {
       "product_id": "7711748849710",
       "title": "Jhilmil 3Pc - Velvet Formal Dress",
-      "url": "https://batik.com.pk/products/jhilmil-3pc-velvet-formal-dress?variant=43016881078318",
+      "url": "https://batik.com.pk/products/jhilmil-3pc-velvet-formal-dress?variant=43016881111086",
       "kind": "Sold out",
-      "detail": "S / Plum / Velvet"
+      "detail": "M / Plum / Velvet"
+    },
+    {
+      "product_id": "7715137191982",
+      "title": "Red Maysaa 3Pc - Embroidered Khaddar Pret",
+      "url": "https://batik.com.pk/products/red-maysaa-3pc-embroidered-khaddar-pret?variant=43041551024174",
+      "kind": "Sold out",
+      "detail": "S / Cabernet / Khaddar"
+    },
+    {
+      "product_id": "7717708726318",
+      "title": "Rustique 2Pc - Embroidered Khaddar Pret",
+      "url": "https://batik.com.pk/products/rustique-2pc-embroidered-khaddar-pret?variant=43057153146926",
+      "kind": "Sold out",
+      "detail": "M / Picante / Khaddar"
     }
   ]
 }
