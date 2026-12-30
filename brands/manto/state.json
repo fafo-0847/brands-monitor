@@ -3,7 +3,7 @@
   "source": "https://www.shopmanto.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-30T01:12:32.711662+00:00",
+  "checked_at": "2026-12-30T12:17:03.840910+00:00",
   "products": {
     "7867896496190": {
       "id": "7867896496190",
@@ -4534,7 +4534,7 @@
             "S"
           ],
           "sku": "1013899",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -4567,7 +4567,7 @@
             "XL"
           ],
           "sku": "1013900",
-          "available": false,
+          "available": true,
           "price": 1850000,
           "compare_at_price": 0
         },
@@ -7696,12 +7696,12 @@
             "Default Title"
           ],
           "sku": "1013040",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8264704753726": {
       "id": "8264704753726",
@@ -10006,7 +10006,7 @@
             "XS"
           ],
           "sku": "1014483",
-          "available": true,
+          "available": false,
           "price": 840000,
           "compare_at_price": 0
         },
@@ -10066,7 +10066,7 @@
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "8027915026494": {
       "id": "8027915026494",
@@ -15281,7 +15281,7 @@
             "S"
           ],
           "sku": "1010562",
-          "available": true,
+          "available": false,
           "price": 295000,
           "compare_at_price": null
         },
@@ -22938,12 +22938,12 @@
             "Default Title"
           ],
           "sku": "1012903",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "7995159150654": {
       "id": "7995159150654",
@@ -24647,109 +24647,6 @@
       },
       "available": true
     },
-    "15611523694654": {
-      "id": "15611523694654",
-      "title": "Mahal Set + Shawl Bundle",
-      "handle": "mahal-set-shawl-bundle",
-      "url": "https://www.shopmanto.com/products/mahal-set-shawl-bundle",
-      "vendor": "Velvet",
-      "type": "Bundle",
-      "description": "<p>Mahal Set + Shawl Bundle is a premium Velvet 3-Piece Set with a long-length shirt paired with a straight trouser and reversible shawl. With intricate handwork and charma dori detailing on the neckline, the sleeves and the hemline. </p>",
-      "tags": [
-        "New In"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_11.jpg?v=1796036452",
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_1_0d396684-bc61-44f9-b543-af9331c4210a.jpg?v=1796036406",
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_2_d0efceb6-5920-4d8b-9c58-347a1fdbf99c.jpg?v=1796036406",
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_4_57d01d60-5568-4246-b57f-3181ac8e2271.jpg?v=1796036406",
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_9.jpg?v=1796036452",
-        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/DastaneishqWebPictures_e3ea8a76-dda9-49a8-85a5-c1b2eb392d3b.jpg?v=1796036406"
-      ],
-      "options": [
-        {
-          "name": "Mahal Velvet Set (Size)",
-          "position": 1,
-          "values": [
-            "L",
-            "M",
-            "S",
-            "XL",
-            "XS",
-            "XXL"
-          ]
-        }
-      ],
-      "variants": {
-        "68520598667326": {
-          "id": "68520598667326",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        },
-        "68520598700094": {
-          "id": "68520598700094",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        },
-        "68520598732862": {
-          "id": "68520598732862",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        },
-        "68520598765630": {
-          "id": "68520598765630",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        },
-        "68520598798398": {
-          "id": "68520598798398",
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        },
-        "68520598831166": {
-          "id": "68520598831166",
-          "title": "XXL",
-          "options": [
-            "XXL"
-          ],
-          "sku": null,
-          "available": true,
-          "price": 4300000,
-          "compare_at_price": 4950000
-        }
-      },
-      "available": true
-    },
     "8264681062462": {
       "id": "8264681062462",
       "title": "Mahal Velvet Set",
@@ -24899,12 +24796,12 @@
             "Default Title"
           ],
           "sku": "1013891",
-          "available": true,
+          "available": false,
           "price": 1950000,
           "compare_at_price": null
         }
       },
-      "available": true
+      "available": false
     },
     "8133680922686": {
       "id": "8133680922686",
@@ -28131,12 +28028,12 @@
             "Default Title"
           ],
           "sku": "1013471",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 0
         }
       },
-      "available": true
+      "available": false
     },
     "7951763374142": {
       "id": "7951763374142",
@@ -31866,7 +31763,7 @@
             "XS"
           ],
           "sku": "1013353",
-          "available": true,
+          "available": false,
           "price": 2500000,
           "compare_at_price": 0
         },
@@ -33104,7 +33001,7 @@
             "L-XL"
           ],
           "sku": "1014200",
-          "available": true,
+          "available": false,
           "price": 645000,
           "compare_at_price": null
         },
@@ -34281,7 +34178,7 @@
             "S-M"
           ],
           "sku": "1014282",
-          "available": true,
+          "available": false,
           "price": 595000,
           "compare_at_price": null
         },
@@ -36445,6 +36342,87 @@
       },
       "available": true
     },
+    "15409383145534": {
+      "id": "15409383145534",
+      "title": "Reem Kurta",
+      "handle": "reem-kurta",
+      "url": "https://www.shopmanto.com/products/reem-kurta",
+      "vendor": "Khaddar",
+      "type": "Kurta-Women",
+      "description": "<div style=\"text-align: center;\">\n<p style=\"text-align: left;\">Reem Kurta is a long straight shirt, made using khaddar. Featuring the words of Makhdoom Mohiuddin calligraphed across.</p>\n</div>",
+      "tags": [
+        "All kurtas",
+        "Lawn",
+        "New In"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_10_b99f71ec-a3db-4874-abd0-bf47b49351cb.webp?v=1798615030",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_64_053502d0-035f-4751-9384-8388447deb3a.jpg?v=1798615030",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_6_3c338cb9-ba9f-462a-91e7-6a52c57e7948.webp?v=1798615030",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_7_840dfac6-b707-4d7a-a3ca-1a4b32de7233.webp?v=1798615030",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_8_6fceb00e-5360-4aa4-95cc-f822e37b1ce5.webp?v=1798615030",
+        "https://cdn.shopify.com/s/files/1/0121/0803/8206/files/NO.2_9_bed7de07-c6c8-4ae2-8aed-6984adcefbd8.webp?v=1798615030"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "variants": {
+        "67824919642174": {
+          "id": "67824919642174",
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "sku": "1014127",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": 0
+        },
+        "67824919674942": {
+          "id": "67824919674942",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "1014125",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": 0
+        },
+        "67824919707710": {
+          "id": "67824919707710",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "1014124",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": 0
+        },
+        "67824919740478": {
+          "id": "67824919740478",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "1014123",
+          "available": true,
+          "price": 580000,
+          "compare_at_price": 0
+        }
+      },
+      "available": true
+    },
     "8157283844158": {
       "id": "8157283844158",
       "title": "Reha Co-Ord Set",
@@ -36927,7 +36905,7 @@
             "M"
           ],
           "sku": "1006252",
-          "available": true,
+          "available": false,
           "price": 750000,
           "compare_at_price": null
         },
@@ -48832,7 +48810,7 @@
             "M-L"
           ],
           "sku": "1014171",
-          "available": true,
+          "available": false,
           "price": 695000,
           "compare_at_price": null
         },
