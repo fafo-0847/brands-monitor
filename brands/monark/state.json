@@ -3,7 +3,7 @@
   "source": "https://monark.com.pk/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-31T02:28:11.099211+00:00",
+  "checked_at": "2026-12-31T13:55:02.177191+00:00",
   "products": {
     "7123568459905": {
       "id": "7123568459905",
@@ -1229,7 +1229,7 @@
             "2XL"
           ],
           "sku": "D1661-20-size-2XL",
-          "available": true,
+          "available": false,
           "price": 388500,
           "compare_at_price": 555000
         }
@@ -6134,7 +6134,7 @@
             "XL"
           ],
           "sku": "650-BK-size-XL",
-          "available": true,
+          "available": false,
           "price": 339500,
           "compare_at_price": 485000
         },
@@ -6580,7 +6580,7 @@
             "36"
           ],
           "sku": "CO5-04-GR-size-36",
-          "available": true,
+          "available": false,
           "price": 1125000,
           "compare_at_price": 2250000
         },
@@ -6602,7 +6602,7 @@
             "40"
           ],
           "sku": "CO5-04-GR-size-40",
-          "available": false,
+          "available": true,
           "price": 1125000,
           "compare_at_price": 2250000
         },
@@ -6613,7 +6613,7 @@
             "42"
           ],
           "sku": "CO5-04-GR-size-42",
-          "available": false,
+          "available": true,
           "price": 1125000,
           "compare_at_price": 2250000
         }
@@ -11630,7 +11630,7 @@
             "38"
           ],
           "sku": "MS2526-03-size-38",
-          "available": true,
+          "available": false,
           "price": 3000000,
           "compare_at_price": 3750000
         },
@@ -15069,12 +15069,12 @@
             "Default Title"
           ],
           "sku": "GLMNK25-07",
-          "available": false,
+          "available": true,
           "price": 600000,
           "compare_at_price": 750000
         }
       },
-      "available": false
+      "available": true
     },
     "6931885129857": {
       "id": "6931885129857",
@@ -18011,7 +18011,7 @@
             "38"
           ],
           "sku": "MCT26-03-size-38",
-          "available": false,
+          "available": true,
           "price": 1560000,
           "compare_at_price": 1950000
         },
@@ -18038,7 +18038,7 @@
           "compare_at_price": 1950000
         }
       },
-      "available": false
+      "available": true
     },
     "7066127663233": {
       "id": "7066127663233",
@@ -21314,7 +21314,7 @@
             "M"
           ],
           "sku": "23133-BK-size-M",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -21341,7 +21341,7 @@
           "compare_at_price": 685000
         }
       },
-      "available": true
+      "available": false
     },
     "7073197097089": {
       "id": "7073197097089",
@@ -23125,7 +23125,7 @@
             "S"
           ],
           "sku": "WTR-75-BK-size-S",
-          "available": true,
+          "available": false,
           "price": 595000,
           "compare_at_price": 850000
         },
@@ -23448,7 +23448,7 @@
             "30"
           ],
           "sku": "25WSA04-size-30",
-          "available": false,
+          "available": true,
           "price": 193500,
           "compare_at_price": 645000
         },
@@ -23497,7 +23497,7 @@
           "compare_at_price": 645000
         }
       },
-      "available": false
+      "available": true
     },
     "7066436108417": {
       "id": "7066436108417",
@@ -25405,6 +25405,93 @@
       },
       "available": true
     },
+    "7097036308609": {
+      "id": "7097036308609",
+      "title": "BLACK SoftLayer Jacket",
+      "handle": "wt42014-bk",
+      "url": "https://monark.com.pk/products/wt42014-bk",
+      "vendor": "ALPHA",
+      "type": "Women OuterWear",
+      "description": "<p>A versatile layering essential in a classic black color, offering a clean look for everyday wear<br>Key Features:</p>\n<p>SoftLayer design</p>\n<p>Comfortable lightweight feel</p>\n<p>Easy layering style</p>\n<p>Suitable for everyday styling</p>",
+      "tags": [
+        "ALPHA",
+        "Discount%",
+        "Facebook Shop",
+        "For Her",
+        "New Arrivals",
+        "Shop Women",
+        "W26",
+        "Women",
+        "Women Outerwear"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/10261979.jpg?v=1794985335",
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L403.jpg?v=1794571009",
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L412.jpg?v=1794571009",
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L421.jpg?v=1794571009",
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L444.jpg?v=1794571009",
+        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L452.jpg?v=1794571009"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "variants": {
+        "41069212336257": {
+          "id": "41069212336257",
+          "title": "S",
+          "options": [
+            "S"
+          ],
+          "sku": "WT42014-BK-size-S",
+          "available": true,
+          "price": 760000,
+          "compare_at_price": 950000
+        },
+        "41069212369025": {
+          "id": "41069212369025",
+          "title": "M",
+          "options": [
+            "M"
+          ],
+          "sku": "WT42014-BK-size-M",
+          "available": true,
+          "price": 760000,
+          "compare_at_price": 950000
+        },
+        "41069212401793": {
+          "id": "41069212401793",
+          "title": "L",
+          "options": [
+            "L"
+          ],
+          "sku": "WT42014-BK-size-L",
+          "available": true,
+          "price": 760000,
+          "compare_at_price": 950000
+        },
+        "41069212434561": {
+          "id": "41069212434561",
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "sku": "WT42014-BK-size-XL",
+          "available": true,
+          "price": 760000,
+          "compare_at_price": 950000
+        }
+      },
+      "available": true
+    },
     "7097044598913": {
       "id": "7097044598913",
       "title": "Black SoftLayer Trousers",
@@ -26780,12 +26867,12 @@
             "Default Title"
           ],
           "sku": "SMB25-15",
-          "available": true,
+          "available": false,
           "price": 44000,
           "compare_at_price": 55000
         }
       },
-      "available": true
+      "available": false
     },
     "7079935901825": {
       "id": "7079935901825",
@@ -28718,7 +28805,7 @@
             "40"
           ],
           "sku": "722799-14BK-size-40",
-          "available": false,
+          "available": true,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -31588,7 +31675,7 @@
             "S"
           ],
           "sku": "23111-BK-size-S",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -31599,7 +31686,7 @@
             "M"
           ],
           "sku": "23111-BK-size-M",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -35415,7 +35502,7 @@
             "32"
           ],
           "sku": "WC25-06-size-32",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -35426,7 +35513,7 @@
             "34"
           ],
           "sku": "WC25-06-size-34",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -45070,7 +45157,7 @@
             "40"
           ],
           "sku": "36373-2-size-40",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 1950000
         },
@@ -49451,7 +49538,7 @@
             "36"
           ],
           "sku": "HRM26-TRJ-012-size-36",
-          "available": false,
+          "available": true,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -51691,7 +51778,7 @@
             "38"
           ],
           "sku": "CO2-13-BR-size-38",
-          "available": true,
+          "available": false,
           "price": 1800000,
           "compare_at_price": 2250000
         },
@@ -51718,7 +51805,7 @@
           "compare_at_price": 2250000
         }
       },
-      "available": true
+      "available": false
     },
     "7092785545345": {
       "id": "7092785545345",
@@ -51766,7 +51853,7 @@
             "36"
           ],
           "sku": "722799-11-size-36",
-          "available": true,
+          "available": false,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -51804,7 +51891,7 @@
           "compare_at_price": 2450000
         }
       },
-      "available": true
+      "available": false
     },
     "7048868561025": {
       "id": "7048868561025",
@@ -55534,7 +55621,7 @@
             "36"
           ],
           "sku": "718199-9-SIZE-36",
-          "available": true,
+          "available": false,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -55556,7 +55643,7 @@
             "40"
           ],
           "sku": "718199-9-SIZE-40",
-          "available": false,
+          "available": true,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -56092,7 +56179,7 @@
             "36"
           ],
           "sku": "731305-57-size-36",
-          "available": true,
+          "available": false,
           "price": 2225000,
           "compare_at_price": 4450000
         },
@@ -56103,7 +56190,7 @@
             "38"
           ],
           "sku": "731305-57-size-38",
-          "available": false,
+          "available": true,
           "price": 2225000,
           "compare_at_price": 4450000
         },
@@ -62463,7 +62550,7 @@
             "38"
           ],
           "sku": "731659-6-size-38",
-          "available": true,
+          "available": false,
           "price": 2225000,
           "compare_at_price": 4450000
         },
@@ -63940,7 +64027,7 @@
             "42"
           ],
           "sku": "MCT26-02-size-42",
-          "available": true,
+          "available": false,
           "price": 975000,
           "compare_at_price": 1950000
         }
@@ -67326,7 +67413,7 @@
             "M"
           ],
           "sku": "TC26-30-SIZE-M",
-          "available": true,
+          "available": false,
           "price": 272500,
           "compare_at_price": 545000
         },
@@ -75466,7 +75553,7 @@
             "38"
           ],
           "sku": "TFJ25-07-size-38",
-          "available": true,
+          "available": false,
           "price": 925000,
           "compare_at_price": 1850000
         },
@@ -78833,7 +78920,7 @@
             "M"
           ],
           "sku": "W5510-1-size-M",
-          "available": true,
+          "available": false,
           "price": 409500,
           "compare_at_price": 585000
         },
@@ -84375,7 +84462,7 @@
             "L"
           ],
           "sku": "23111-MR-size-L",
-          "available": true,
+          "available": false,
           "price": 479500,
           "compare_at_price": 685000
         },
@@ -84756,7 +84843,7 @@
             "32"
           ],
           "sku": "RC25-01-size-32",
-          "available": false,
+          "available": true,
           "price": 193500,
           "compare_at_price": 645000
         },
@@ -84794,7 +84881,7 @@
           "compare_at_price": 645000
         }
       },
-      "available": false
+      "available": true
     },
     "6911678873729": {
       "id": "6911678873729",
@@ -88010,7 +88097,7 @@
             "30"
           ],
           "sku": "WC25-33-size-30",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -88032,7 +88119,7 @@
             "34"
           ],
           "sku": "WC25-33-size-34",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -88048,7 +88135,7 @@
           "compare_at_price": 585000
         }
       },
-      "available": false
+      "available": true
     },
     "7003873050753": {
       "id": "7003873050753",
@@ -88373,7 +88460,7 @@
             "32"
           ],
           "sku": "MD2502-size-32",
-          "available": true,
+          "available": false,
           "price": 342500,
           "compare_at_price": 685000
         },
@@ -88489,7 +88576,7 @@
             "36"
           ],
           "sku": "T25-04-size-36",
-          "available": false,
+          "available": true,
           "price": 342500,
           "compare_at_price": 685000
         },
@@ -89114,7 +89201,7 @@
             "32"
           ],
           "sku": "MKC2504-size-32",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -89130,7 +89217,7 @@
           "compare_at_price": 585000
         }
       },
-      "available": false
+      "available": true
     },
     "6998495363201": {
       "id": "6998495363201",
@@ -89769,7 +89856,7 @@
             "38"
           ],
           "sku": "S56-26-size-38",
-          "available": true,
+          "available": false,
           "price": 665000,
           "compare_at_price": 950000
         }
@@ -90700,93 +90787,6 @@
       },
       "available": true
     },
-    "7097036308609": {
-      "id": "7097036308609",
-      "title": "Navy Blue SoftLayer Jacket",
-      "handle": "wt42014-bk",
-      "url": "https://monark.com.pk/products/wt42014-bk",
-      "vendor": "ALPHA",
-      "type": "Women OuterWear",
-      "description": "<p>A versatile layering essential in a classic navy blue shade, offering a clean look for everyday wear<br>Key Features:</p>\n<p>SoftLayer design</p>\n<p>Comfortable lightweight feel</p>\n<p>Easy layering style</p>\n<p>Classic navy blue shade</p>\n<p>Suitable for everyday styling</p>",
-      "tags": [
-        "ALPHA",
-        "Discount%",
-        "Facebook Shop",
-        "For Her",
-        "New Arrivals",
-        "Shop Women",
-        "W26",
-        "Women",
-        "Women Outerwear"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/10261979.jpg?v=1794985335",
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L403.jpg?v=1794571009",
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L412.jpg?v=1794571009",
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L421.jpg?v=1794571009",
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L444.jpg?v=1794571009",
-        "https://cdn.shopify.com/s/files/1/0041/8797/9905/files/L452.jpg?v=1794571009"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "S",
-            "M",
-            "L",
-            "XL"
-          ]
-        }
-      ],
-      "variants": {
-        "41069212336257": {
-          "id": "41069212336257",
-          "title": "S",
-          "options": [
-            "S"
-          ],
-          "sku": "WT42014-BK-size-S",
-          "available": true,
-          "price": 760000,
-          "compare_at_price": 950000
-        },
-        "41069212369025": {
-          "id": "41069212369025",
-          "title": "M",
-          "options": [
-            "M"
-          ],
-          "sku": "WT42014-BK-size-M",
-          "available": true,
-          "price": 760000,
-          "compare_at_price": 950000
-        },
-        "41069212401793": {
-          "id": "41069212401793",
-          "title": "L",
-          "options": [
-            "L"
-          ],
-          "sku": "WT42014-BK-size-L",
-          "available": true,
-          "price": 760000,
-          "compare_at_price": 950000
-        },
-        "41069212434561": {
-          "id": "41069212434561",
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "sku": "WT42014-BK-size-XL",
-          "available": true,
-          "price": 760000,
-          "compare_at_price": 950000
-        }
-      },
-      "available": true
-    },
     "7048864759937": {
       "id": "7048864759937",
       "title": "navy blue Sprint Shorts",
@@ -91308,7 +91308,7 @@
             "32"
           ],
           "sku": "WC25-23-size-32",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         },
@@ -91319,12 +91319,12 @@
             "34"
           ],
           "sku": "WC25-23-size-34",
-          "available": false,
+          "available": true,
           "price": 175500,
           "compare_at_price": 585000
         }
       },
-      "available": false
+      "available": true
     },
     "6964633763969": {
       "id": "6964633763969",
@@ -91758,7 +91758,7 @@
             "42"
           ],
           "sku": "mct25-05-size-42",
-          "available": true,
+          "available": false,
           "price": 925000,
           "compare_at_price": 1850000
         }
@@ -91917,7 +91917,7 @@
             "38"
           ],
           "sku": "D3695-2-size-38",
-          "available": true,
+          "available": false,
           "price": 2225000,
           "compare_at_price": 4450000
         },
@@ -94656,7 +94656,7 @@
             "38"
           ],
           "sku": "722799-2WT-size-38",
-          "available": false,
+          "available": true,
           "price": 1960000,
           "compare_at_price": 2450000
         },
@@ -94683,7 +94683,7 @@
           "compare_at_price": 2450000
         }
       },
-      "available": false
+      "available": true
     },
     "7003873116289": {
       "id": "7003873116289",
@@ -105430,7 +105430,7 @@
             "XL"
           ],
           "sku": "MNK109B-size-XL",
-          "available": true,
+          "available": false,
           "price": 103500,
           "compare_at_price": 345000
         }
@@ -111973,7 +111973,7 @@
             "16.5"
           ],
           "sku": "RSM2601-size-16.5",
-          "available": true,
+          "available": false,
           "price": 342500,
           "compare_at_price": 685000
         },
@@ -117719,7 +117719,7 @@
             "S"
           ],
           "sku": "YB422-WT-size-S",
-          "available": true,
+          "available": false,
           "price": 385000,
           "compare_at_price": 550000
         },
@@ -118629,12 +118629,12 @@
             "XL"
           ],
           "sku": "MNK113-size-XL",
-          "available": true,
+          "available": false,
           "price": 85500,
           "compare_at_price": 285000
         }
       },
-      "available": true
+      "available": false
     },
     "7100473639041": {
       "id": "7100473639041",
