@@ -3,7 +3,7 @@
   "source": "https://www.khushposh.co/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2026-12-31T20:32:10.334881+00:00",
+  "checked_at": "2027-01-01T08:03:20.705918+00:00",
   "products": {
     "16287744131238": {
       "id": "16287744131238",
@@ -4342,7 +4342,7 @@
             "Regular"
           ],
           "sku": "7031LR",
-          "available": false,
+          "available": true,
           "price": 249900,
           "compare_at_price": 399900
         },
@@ -4571,7 +4571,7 @@
             "28"
           ],
           "sku": "3053W30L28",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": null
         },
@@ -8306,7 +8306,7 @@
             "30"
           ],
           "sku": "3056W30L30-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         },
@@ -8378,7 +8378,7 @@
             "32"
           ],
           "sku": "3056W28L32-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         },
@@ -9847,7 +9847,7 @@
             "29"
           ],
           "sku": "4019W30L29-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         },
@@ -15875,7 +15875,7 @@
             "33"
           ],
           "sku": "1009W30L33-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         },
@@ -16958,308 +16958,6 @@
         }
       }
     },
-    "15826536562854": {
-      "id": "15826536562854",
-      "title": "Ecru Bootcut",
-      "handle": "ecru-bootcut",
-      "url": "https://www.khushposh.co/products/ecru-bootcut",
-      "vendor": "Khushposh",
-      "type": "Jeans",
-      "description": "",
-      "tags": [
-        "Bootcut",
-        "Ecru",
-        "VOL1",
-        "article-2017",
-        "winter 2026"
-      ],
-      "images": [
-        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/01_COVER_DSC00049_84eddb39-daeb-4e38-adf6-3ead0582e889.jpg?v=1796214316",
-        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/02_DSC00090.jpg?v=1796214144",
-        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/03_DSC00100.jpg?v=1796214144",
-        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/04_DSC00084.jpg?v=1796214144",
-        "//cdn.shopify.com/s/files/1/0649/9853/9430/files/05_DSC00085_2x3_77766208-fb28-42ed-b20d-978fc3f2982d.jpg?v=1796214144"
-      ],
-      "options": [
-        {
-          "name": "Size",
-          "position": 1,
-          "values": [
-            "26",
-            "28",
-            "30",
-            "32",
-            "34",
-            "36",
-            "38"
-          ]
-        },
-        {
-          "name": "Inseam Length",
-          "position": 2,
-          "values": [
-            "29",
-            "31",
-            "33"
-          ]
-        }
-      ],
-      "available": true,
-      "variants": {
-        "57485610778790": {
-          "id": "57485610778790",
-          "title": "26 / 29",
-          "options": [
-            "26",
-            "29"
-          ],
-          "sku": "2017W26L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610811558": {
-          "id": "57485610811558",
-          "title": "26 / 31",
-          "options": [
-            "26",
-            "31"
-          ],
-          "sku": "2017W26L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610844326": {
-          "id": "57485610844326",
-          "title": "26 / 33",
-          "options": [
-            "26",
-            "33"
-          ],
-          "sku": "2017W26L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610877094": {
-          "id": "57485610877094",
-          "title": "28 / 29",
-          "options": [
-            "28",
-            "29"
-          ],
-          "sku": "2017W28L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610909862": {
-          "id": "57485610909862",
-          "title": "28 / 31",
-          "options": [
-            "28",
-            "31"
-          ],
-          "sku": "2017W28L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610942630": {
-          "id": "57485610942630",
-          "title": "28 / 33",
-          "options": [
-            "28",
-            "33"
-          ],
-          "sku": "2017W28L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485610975398": {
-          "id": "57485610975398",
-          "title": "30 / 29",
-          "options": [
-            "30",
-            "29"
-          ],
-          "sku": "2017W30L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611008166": {
-          "id": "57485611008166",
-          "title": "30 / 31",
-          "options": [
-            "30",
-            "31"
-          ],
-          "sku": "2017W30L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611040934": {
-          "id": "57485611040934",
-          "title": "30 / 33",
-          "options": [
-            "30",
-            "33"
-          ],
-          "sku": "2017W30L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611073702": {
-          "id": "57485611073702",
-          "title": "32 / 29",
-          "options": [
-            "32",
-            "29"
-          ],
-          "sku": "2017W32L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611106470": {
-          "id": "57485611106470",
-          "title": "32 / 31",
-          "options": [
-            "32",
-            "31"
-          ],
-          "sku": "2017W32L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611139238": {
-          "id": "57485611139238",
-          "title": "32 / 33",
-          "options": [
-            "32",
-            "33"
-          ],
-          "sku": "2017W32L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611172006": {
-          "id": "57485611172006",
-          "title": "34 / 29",
-          "options": [
-            "34",
-            "29"
-          ],
-          "sku": "2017W34L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611204774": {
-          "id": "57485611204774",
-          "title": "34 / 31",
-          "options": [
-            "34",
-            "31"
-          ],
-          "sku": "2017W34L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611237542": {
-          "id": "57485611237542",
-          "title": "34 / 33",
-          "options": [
-            "34",
-            "33"
-          ],
-          "sku": "2017W34L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611270310": {
-          "id": "57485611270310",
-          "title": "36 / 29",
-          "options": [
-            "36",
-            "29"
-          ],
-          "sku": "2017W36L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611303078": {
-          "id": "57485611303078",
-          "title": "36 / 31",
-          "options": [
-            "36",
-            "31"
-          ],
-          "sku": "2017W36L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611335846": {
-          "id": "57485611335846",
-          "title": "36 / 33",
-          "options": [
-            "36",
-            "33"
-          ],
-          "sku": "2017W36L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611368614": {
-          "id": "57485611368614",
-          "title": "38 / 29",
-          "options": [
-            "38",
-            "29"
-          ],
-          "sku": "2017W38L29",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611401382": {
-          "id": "57485611401382",
-          "title": "38 / 31",
-          "options": [
-            "38",
-            "31"
-          ],
-          "sku": "2017W38L31",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        },
-        "57485611434150": {
-          "id": "57485611434150",
-          "title": "38 / 33",
-          "options": [
-            "38",
-            "33"
-          ],
-          "sku": "2017W38L33",
-          "available": true,
-          "price": 449900,
-          "compare_at_price": null
-        }
-      }
-    },
     "8626942673062": {
       "id": "8626942673062",
       "title": "Ecru Wide Leg",
@@ -18103,7 +17801,7 @@
             "34"
           ],
           "sku": "1010W32L34-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         }
@@ -30657,7 +30355,7 @@
             "33"
           ],
           "sku": "1013W34L33-B",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": null
         }
@@ -37272,7 +36970,7 @@
             "28"
           ],
           "sku": "3017W26L28",
-          "available": false,
+          "available": true,
           "price": 399900,
           "compare_at_price": null
         },
@@ -42624,7 +42322,7 @@
             "S"
           ],
           "sku": "1902S",
-          "available": false,
+          "available": true,
           "price": 299900,
           "compare_at_price": null
         },
@@ -43728,7 +43426,7 @@
             "28"
           ],
           "sku": "3054W28L28-B",
-          "available": false,
+          "available": true,
           "price": 249900,
           "compare_at_price": null
         },
