@@ -1,15 +1,597 @@
 {
-  "checked_at": "2027-01-01T03:43:34.286599+00:00",
+  "checked_at": "2027-01-01T15:16:12.191837+00:00",
   "baseline_created": false,
-  "product_count": 922,
-  "change_count": 1,
+  "product_count": 919,
+  "change_count": 66,
   "changes": [
     {
-      "product_id": "7399420919843",
-      "title": "Fleur Rose",
-      "url": "https://www.threadsandmotifs.com/products/fleur-rose?variant=44599056826403",
-      "kind": "Sold out",
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse",
+      "kind": "Product updated",
+      "detail": "title: Organza Embroidered Jacket With Blouse → Ethereal Dusk",
+      "field": "title",
+      "before": "Organza Embroidered Jacket With Blouse",
+      "after": "Ethereal Dusk"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p class=\"isSelectedEnd\"><span>The absolute essence of luxury comes to life in this exquisitely crafted organza embroidered jacket, adorned with intricate cutwork detailing and contemporary geometric patterns that showcase exceptional craftsmanship. Layered over a delicately embellished blouse featuring sparkling cut glass beads, shimmering crystals, and intricate handwork, the ensemble exudes sophistication from every angle.</span></p>\n<p><span>Paired with flowing wide-leg pants lavishly adorned with glistening sequins, this design creates a graceful silhouette with captivating movement and subtle radiance. The harmonious blend of luxurious textures, refined embellishments, and modern elegance makes this ensemble a timeless statement for weddings, festive celebrations, and grand occasions. Designed for the woman who appreciates couture-inspired artistry, it embodies effortless glamour, sophistication, and enduring charm.</span></p>\n<p><span><br></span></p>",
+      "after": "<p class=\"isSelectedEnd\"><span><strong>Organza Embroidered Jacket With Blouse and Trouser</strong><br><br>The absolute essence of luxury comes to life in this exquisitely crafted organza embroidered jacket, adorned with intricate cutwork detailing and contemporary geometric patterns that showcase exceptional craftsmanship. Layered over a delicately embellished blouse featuring sparkling cut glass beads, shimmering crystals, and intricate handwork, the ensemble exudes sophistication from every angle.</span></p>\n<p><span>Paired with flowing wide-leg pants lavishly adorned with glistening sequins, this design creates a graceful silhouette with captivating movement and subtle radiance. The harmonious blend of luxurious textures, refined embellishments, and modern elegance makes this ensemble a timeless statement for weddings, festive celebrations, and grand occasions. Designed for the woman who appreciates couture-inspired artistry, it embodies effortless glamour, sophistication, and enduring charm.<br><br><strong>Details:</strong><br><strong>Model size Small&nbsp;</strong><br><strong>Jacket Length 41 inches</strong><br><strong>Inner Tube length 14.5 inches with Stripes&nbsp;</strong><br><strong>Trouser Length 43 inches</strong></span><span></span></p>"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=40841173008419",
+      "kind": "Price increased",
+      "detail": "Small / Standard: PKR 40,825.00 → PKR 53,000.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=40841173041187",
+      "kind": "Price increased",
+      "detail": "Medium / Standard: PKR 40,825.00 → PKR 52,950.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=40841173073955",
+      "kind": "Price increased",
+      "detail": "Large / Standard: PKR 40,825.00 → PKR 52,950.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=42714784563235",
+      "kind": "Price increased",
+      "detail": "Small / Express - 10% Upcharge: PKR 44,907.00 → PKR 58,300.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=42714784596003",
+      "kind": "Price increased",
+      "detail": "Medium / Express - 10% Upcharge: PKR 44,907.00 → PKR 58,300.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=42714784628771",
+      "kind": "Price increased",
+      "detail": "Large / Express - 10% Upcharge: PKR 44,907.00 → PKR 58,300.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=42714784661539",
+      "kind": "Price increased",
+      "detail": "Customized / Standard: PKR 40,825.00 → PKR 52,950.00"
+    },
+    {
+      "product_id": "7102542446627",
+      "title": "Ethereal Dusk",
+      "url": "https://www.threadsandmotifs.com/products/organza-embroidered-jacket-with-blouse?variant=42714784694307",
+      "kind": "Price increased",
+      "detail": "Customized / Express - 10% Upcharge: PKR 44,907.00 → PKR 58,300.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1",
+      "kind": "Product updated",
+      "detail": "handle: organza-emroidered-jacket → golden-whisper-9545-1",
+      "field": "handle",
+      "before": "organza-emroidered-jacket",
+      "after": "golden-whisper-9545-1"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p><strong>ORGANZA EMROIDERED JACKET<br></strong><br>An epitome of refined elegance, this luxurious organza embroidered jacket is crafted in a graceful champagne-gold tone and adorned with intricate floral and geometric embroidery. The front-open silhouette features delicate scalloped edging, a structured neckline, and beautifully detailed sleeves, creating a timeless statement look. Paired with soft viscose silk trousers, this ensemble offers the perfect balance of sophistication, comfort, and festive charm.</p>",
+      "after": "<p><strong>ORGANZA EMROIDERED JACKET WITH INNER TUBE AND TROUSER&nbsp;<br></strong><br>An epitome of refined elegance, this luxurious organza embroidered jacket is crafted in a graceful champagne-gold tone and adorned with intricate floral and geometric embroidery. The front-open silhouette features delicate scalloped edging, a structured neckline, and beautifully detailed sleeves, creating a timeless statement look. Paired with soft viscose silk trousers, this ensemble offers the perfect balance of sophistication, comfort, and festive charm.<br><br><strong>Details</strong><br><strong>Model size Small</strong><br><strong>Jacket length 58 inches</strong><br><strong>Trouser length 40 inches</strong></p>"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=40800475709475",
+      "kind": "Price increased",
+      "detail": "Small / Standard: PKR 45,655.00 → PKR 50,400.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=40800475742243",
+      "kind": "Price increased",
+      "detail": "Medium / Standard: PKR 45,655.00 → PKR 50,400.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=40800475775011",
+      "kind": "Price increased",
+      "detail": "Large / Standard: PKR 45,655.00 → PKR 50,400.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=42715357118499",
+      "kind": "Price increased",
+      "detail": "Small / Express - 10% Upcharge: PKR 50,220.00 → PKR 55,440.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=42715357151267",
+      "kind": "Price increased",
+      "detail": "Medium / Express - 10% Upcharge: PKR 50,220.00 → PKR 55,440.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=42715357184035",
+      "kind": "Price increased",
+      "detail": "Large / Express - 10% Upcharge: PKR 50,220.00 → PKR 55,440.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=42715357216803",
+      "kind": "Price increased",
+      "detail": "Customized / Standard: PKR 45,655.00 → PKR 50,400.00"
+    },
+    {
+      "product_id": "7102887067683",
+      "title": "Golden Whisper",
+      "url": "https://www.threadsandmotifs.com/products/golden-whisper-9545-1?variant=42715357249571",
+      "kind": "Price increased",
+      "detail": "Customized / Express - 10% Upcharge: PKR 50,220.00 → PKR 55,440.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542",
+      "kind": "Product updated",
+      "detail": "title: Embroidered Jacket With Skirt → Organza Embroidered Jacket With Skirt",
+      "field": "title",
+      "before": "Embroidered Jacket With Skirt",
+      "after": "Organza Embroidered Jacket With Skirt"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p>Step into the spotlight with our Cutwork Embroidered jacket, featuring delicate sequins, and pearls detailing , is perfectly complemented by the skirt for a polished and refined look. This outfit radiates elegance and charm, making you feel confident and poised.</p>",
+      "after": "<p>Step into the spotlight with our Cutwork Organza Embroidered jacket, featuring delicate sequins, and pearls detailing , is perfectly complemented by the Chamois skirt for a polished and refined look. This outfit radiates elegance and charm, making you feel confident and poised.<br><br><strong>Details&nbsp;</strong><br><strong>Model size Small</strong><br><strong>Jacket Length 42 inches</strong><br><strong>Skirt Length 45 inches</strong><br></p>"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542",
+      "kind": "Product updated",
+      "detail": "Options changed (see changes.json for full before/after)",
+      "field": "options",
+      "before": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large"
+          ]
+        }
+      ],
+      "after": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "Small",
+            "Medium",
+            "Large",
+            "Customized"
+          ]
+        },
+        {
+          "name": "Delivery",
+          "position": 2,
+          "values": [
+            "Standard",
+            "Express- 10% UpCharge"
+          ]
+        }
+      ]
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824416291",
+      "kind": "Price increased",
+      "detail": "Small / Standard: PKR 44,275.00 → PKR 44,300.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824416291",
+      "kind": "Size/option updated",
+      "detail": "Small / Standard title: Small → Small / Standard"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824416291",
+      "kind": "Size/option updated",
+      "detail": "Small / Standard options: ['Small'] → ['Small', 'Standard']"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824416291",
+      "kind": "Size/option updated",
+      "detail": "Small / Standard sku: 9542 _S → 9542-S"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824449059",
+      "kind": "Price increased",
+      "detail": "Medium / Standard: PKR 44,275.00 → PKR 44,300.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824449059",
+      "kind": "Size/option updated",
+      "detail": "Medium / Standard title: Medium → Medium / Standard"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824449059",
+      "kind": "Size/option updated",
+      "detail": "Medium / Standard options: ['Medium'] → ['Medium', 'Standard']"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824449059",
+      "kind": "Size/option updated",
+      "detail": "Medium / Standard sku: 9542 _M → 9542-M"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824481827",
+      "kind": "Price increased",
+      "detail": "Large / Standard: PKR 44,275.00 → PKR 44,300.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824481827",
+      "kind": "Size/option updated",
+      "detail": "Large / Standard title: Large → Large / Standard"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824481827",
+      "kind": "Size/option updated",
+      "detail": "Large / Standard options: ['Large'] → ['Large', 'Standard']"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=40804824481827",
+      "kind": "Size/option updated",
+      "detail": "Large / Standard sku: 9542 _L → 9542-L"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=44637864460323",
+      "kind": "Size/option added",
+      "detail": "Small / Express- 10% UpCharge: Available, PKR 48,730.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=44637864493091",
+      "kind": "Size/option added",
+      "detail": "Medium / Express- 10% UpCharge: Available, PKR 48,730.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=44637864525859",
+      "kind": "Size/option added",
+      "detail": "Large / Express- 10% UpCharge: Available, PKR 48,730.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=44637864853539",
+      "kind": "Size/option added",
+      "detail": "Customized / Standard: Unavailable, PKR 44,300.00"
+    },
+    {
+      "product_id": "7104202145827",
+      "title": "Organza Embroidered Jacket With Skirt",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-jacket-with-skirt-9542?variant=44637864886307",
+      "kind": "Size/option added",
+      "detail": "Customized / Express- 10% UpCharge: Unavailable, PKR 48,730.00"
+    },
+    {
+      "product_id": "7185920131107",
+      "title": "Regal Heritage",
+      "url": "https://www.threadsandmotifs.com/products/embroidered-shirt-with-skirt-9518-2",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p><strong><span style=\"text-decoration: underline;\">Description</span></strong><b>: </b><span data-sheets-root=\"1\">This striking ensemble captures the essence of vintage royalty. The long shirt is crafted from fine organza, adorned with intricate threadwork and zari with pearls in traditional paisley and floral motifs. The look is completed with a sequin fabric dhaka that boasts a shimmering finish and a broad embroidered border at the hem.</span></p>\n<p><span style=\"text-decoration: underline;\"><strong>Color</strong></span>: <meta charset=\"utf-8\"><span data-sheets-root=\"1\">Deep Maroon</span></p>\n<p><meta charset=\"utf-8\"><strong><span data-sheets-root=\"1\"><span style=\"text-decoration: underline;\">Product Details / Work</span>:</span></strong><br><meta charset=\"utf-8\"><span data-sheets-root=\"1\">Heavily embroidered front and back with pearl, sequin lining and Resham work. Features a jeweled handwork tiki stone neckline.</span><br></p>\n<p><span style=\"text-decoration: underline;\"><strong>Profile Specification:</strong></span></p>\n<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span data-sheets-root=\"1\">Straight-cut long shirt with a front slit, paired with a voluminous gathered sequins dhaka.</span><br></p>\n<p><span data-sheets-root=\"1\"><span style=\"text-decoration: underline;\"><strong>Designer Tips &amp; Advice</strong></span>:</span></p>\n<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span data-sheets-root=\"1\">This silhouette is ideal for taller frames. The heavy dhaka creates a grand presence, so keep jewelry focused on a statement choker and earrings to balance the high neckline of the shirt.</span><br></p>",
+      "after": "<p><strong><span style=\"text-decoration: underline;\">Description</span></strong><b>: </b><span data-sheets-root=\"1\">This striking ensemble captures the essence of vintage royalty. The long shirt is crafted from fine organza, adorned with intricate threadwork and zari with pearls in traditional paisley and floral motifs. The look is completed with a sequin fabric dhaka that boasts a shimmering finish and a broad embroidered border at the hem.</span></p>\n<p><span style=\"text-decoration: underline;\"><strong>Color</strong></span>: <meta charset=\"utf-8\"><span data-sheets-root=\"1\">Deep Maroon</span></p>\n<p><meta charset=\"utf-8\"><strong><span data-sheets-root=\"1\"><span style=\"text-decoration: underline;\">Product Details / Work</span>:</span></strong><br><meta charset=\"utf-8\"><span data-sheets-root=\"1\">Heavily embroidered front and back with pearl, sequin lining and Resham work. Features a jeweled handwork tiki stone neckline.</span><br></p>\n<p><span style=\"text-decoration: underline;\"><strong>Profile Specification:</strong></span></p>\n<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span data-sheets-root=\"1\">Straight-cut long shirt with a front slit, paired with a voluminous gathered sequins dhaka.</span><br></p>\n<p><span data-sheets-root=\"1\"><span style=\"text-decoration: underline;\"><strong>Designer Tips &amp; Advice</strong></span>:</span></p>\n<p><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span data-sheets-root=\"1\">This silhouette is ideal for taller frames. The heavy dhaka creates a grand presence, so keep jewelry focused on a statement choker and earrings to balance the high neckline of the shirt.<br><br></span><strong>Details</strong><br><strong>Model size Small</strong><br><strong>Jacket Length&nbsp; 41 inches&nbsp;</strong><br><strong>Gharara Length 43 inches</strong></p>"
+    },
+    {
+      "product_id": "7296295927843",
+      "title": "Izzah Skirt Saree",
+      "url": "https://www.threadsandmotifs.com/products/izzah-skirt-saree",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7296416120867",
+      "title": "Unstitched Izzah Skirt Saree",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-izzah-skirt-saree",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin",
+      "kind": "Product updated",
+      "detail": "Description changed (see changes.json for full before/after)",
+      "field": "description",
+      "before": "<p><strong data-start=\"68\" data-end=\"84\">Exact Color:</strong> Soft Ice Blue with Silver Embellishments<br></p>\n<h3 dir=\"auto\" data-pm-slice=\"0 0 []\">Description</h3>\n<p dir=\"auto\">Embrace timeless elegance with Aylin, a captivating soft ice blue ensemble that beautifully combines traditional craftsmanship with contemporary sophistication.</p>\n<p dir=\"auto\">The exquisite net embroidered angrakha-style jacket showcases intricate floral and paisley-inspired embroidery, richly embellished with lustrous pearls, shimmering sequins, and sparkling cut-glass beads. Designed with a beautifully scalloped neckline, delicate embellished borders, and an elegant asymmetrical front, the jacket features intricate detailing across the sleeves and back, creating a refined and luxurious finish.</p>\n<p dir=\"auto\">Paired with a voluminous net embroidered skirt, adorned with delicate pearls and sparkling cut-glass beads, the ensemble creates a graceful, flowing silhouette. The intricate embroidered patterns and shimmering embellishments add a beautiful touch of sparkle, while the coordinating sheesha silk inner provides a smooth and elegant foundation.</p>\n<p dir=\"auto\">Completing the look is a luxurious sheesha silk choker dupatta, featuring an intricately embellished neckline that adds a distinctive touch of elegance. Its fluid drape beautifully complements the outfit, enhancing the overall regal appeal.</p>\n<p dir=\"auto\">A perfect harmony of delicate embroidery, shimmering embellishments, and dreamy ice blue tones, Aylin is a statement of effortless sophistication, ideal for wedding festivities, formal celebrations, and elegant evening occasions.<br><br><strong>Details:</strong><br><strong>Model size Small</strong><br><strong>Jacket Front Length 28 inches</strong><br><strong>Jacket Back Length 30.5 inches</strong><br><strong>Skirt length  47.5 inches </strong><br><strong>Skirt inner Length 45 inches </strong></p>",
+      "after": "<p><strong data-start=\"68\" data-end=\"84\">Exact Color:</strong> Soft Ice Blue with Silver Embellishments</p>\n<p dir=\"auto\">Embrace timeless elegance with Aylin, a captivating soft ice blue ensemble that beautifully combines traditional craftsmanship with contemporary sophistication.</p>\n<p dir=\"auto\">The exquisite <strong>net embroidered angrakha-style jacket</strong> showcases intricate floral and paisley-inspired embroidery, richly embellished with lustrous pearls, shimmering sequins, and sparkling cut-glass beads. Designed with a beautifully scalloped neckline, delicate embellished borders, and an elegant asymmetrical front, the jacket features intricate detailing across the sleeves and back, creating a refined and luxurious finish.</p>\n<p dir=\"auto\">Paired with a <strong>voluminous net embroidered skirt</strong>, adorned with delicate pearls and sparkling cut-glass beads, the ensemble creates a graceful, flowing silhouette. The intricate embroidered patterns and shimmering embellishments add a beautiful touch of sparkle, while the coordinating sheesha silk inner provides a smooth and elegant foundation.</p>\n<p dir=\"auto\">Completing the look is a <strong>luxurious sheesha silk choker dupatta</strong>, featuring an intricately embellished neckline that adds a distinctive touch of elegance. Its fluid drape beautifully complements the outfit, enhancing the overall regal appeal.</p>\n<p dir=\"auto\">A perfect harmony of delicate embroidery, shimmering embellishments, and dreamy ice blue tones, Aylin is a statement of effortless sophistication, ideal for wedding festivities, formal celebrations, and elegant evening occasions.<br><br><strong>Details:</strong><br><strong>Model size Small</strong><br><strong>Jacket Front Length 28 inches</strong><br><strong>Jacket Back Length 30.5 inches</strong><br><strong>Skirt length&nbsp; 47.5 inches&nbsp;</strong><br><strong>Skirt inner Length 45 inches&nbsp;</strong></p>"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin",
+      "kind": "Product updated",
+      "detail": "tags: ['angrakha', 'bestsellersemiformals', 'bridemaid', 'formal', 'jacket', 'mtoformals', 'mtosemiformals', 'over-20000', 'partywear', 'semi-formal', 'weddingguests'] → ['angrakha', 'bestsellersemiformals', 'bridemaid', 'formal', 'jacket', 'mtoformals', 'mtosemiformals', 'over-20000', 'partywear', 'semi-formal', 'size-customized', 'size-large', 'size-medium', 'size-small', 'weddingguests']",
+      "field": "tags",
+      "before": [
+        "angrakha",
+        "bestsellersemiformals",
+        "bridemaid",
+        "formal",
+        "jacket",
+        "mtoformals",
+        "mtosemiformals",
+        "over-20000",
+        "partywear",
+        "semi-formal",
+        "weddingguests"
+      ],
+      "after": [
+        "angrakha",
+        "bestsellersemiformals",
+        "bridemaid",
+        "formal",
+        "jacket",
+        "mtoformals",
+        "mtosemiformals",
+        "over-20000",
+        "partywear",
+        "semi-formal",
+        "size-customized",
+        "size-large",
+        "size-medium",
+        "size-small",
+        "weddingguests"
+      ]
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin",
+      "kind": "Product updated",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
+      "before": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___11_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___1_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___2_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___3_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___4_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___5_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___6_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___7_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___8_jpg.jpg?v=1792221858",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I_M________G___9_jpg.jpg?v=1792221858"
+      ],
+      "after": [
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/9885.jpg?v=1798789511",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______1_jpg_d3c02c4a-b342-43e2-a7b4-12335277c253.jpg?v=1798789190",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______2_jpg_5a323968-9282-4f2b-b761-1da0ae00fdab.jpg?v=1798789190",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______3_jpg_aad86f1f-081f-48d9-9d2c-646427c97680.jpg?v=1798789188",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______4_jpg_451d7680-b512-42d5-81de-05d56d9f08d3.jpg?v=1798789192",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______5_jpg.jpg?v=1798789192",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______6_jpg_1120326d-56d3-4119-a4ff-8f1fe6ab3e5f.jpg?v=1798789191",
+        "https://cdn.shopify.com/s/files/1/0057/9233/3881/files/I____M____G_______8_jpg_3f71afb8-847b-490f-a519-514d40072ce9.jpg?v=1798789160"
+      ]
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230128675",
+      "kind": "Back in stock",
       "detail": "Small / Standard"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230161443",
+      "kind": "Back in stock",
+      "detail": "Small / Express - 10% Upcharge"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230194211",
+      "kind": "Back in stock",
+      "detail": "Medium / Standard"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230226979",
+      "kind": "Back in stock",
+      "detail": "Medium / Express - 10% Upcharge"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230259747",
+      "kind": "Back in stock",
+      "detail": "Large / Standard"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230292515",
+      "kind": "Back in stock",
+      "detail": "Large / Express - 10% Upcharge"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230325283",
+      "kind": "Back in stock",
+      "detail": "Customized / Standard"
+    },
+    {
+      "product_id": "7299164766243",
+      "title": "Aylin",
+      "url": "https://www.threadsandmotifs.com/products/aylin?variant=44058230358051",
+      "kind": "Back in stock",
+      "detail": "Customized / Express - 10% Upcharge"
+    },
+    {
+      "product_id": "7323136720931",
+      "title": "Burnished Copper Velvet (RTW 2PC)",
+      "url": "https://www.threadsandmotifs.com/products/aaina-embroidered-velvet-rtw-2pc-copy",
+      "kind": "Product updated",
+      "detail": "tags: ['newarrivalspret', 'over-20000', 'pret', 'size-small', 'velvet'] → ['newarrivalspret', 'over-20000', 'pret', 'size-large', 'size-medium', 'size-small', 'velvet']",
+      "field": "tags",
+      "before": [
+        "newarrivalspret",
+        "over-20000",
+        "pret",
+        "size-small",
+        "velvet"
+      ],
+      "after": [
+        "newarrivalspret",
+        "over-20000",
+        "pret",
+        "size-large",
+        "size-medium",
+        "size-small",
+        "velvet"
+      ]
+    },
+    {
+      "product_id": "7323136720931",
+      "title": "Burnished Copper Velvet (RTW 2PC)",
+      "url": "https://www.threadsandmotifs.com/products/aaina-embroidered-velvet-rtw-2pc-copy?variant=44142712258595",
+      "kind": "Back in stock",
+      "detail": "Medium"
+    },
+    {
+      "product_id": "7323136720931",
+      "title": "Burnished Copper Velvet (RTW 2PC)",
+      "url": "https://www.threadsandmotifs.com/products/aaina-embroidered-velvet-rtw-2pc-copy?variant=44142712291363",
+      "kind": "Back in stock",
+      "detail": "Large"
+    },
+    {
+      "product_id": "7330758066211",
+      "title": "Unstitched Net Embroidered Fabric (By Yard)",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-net-embroidered-fabric-by-yard-12289gr",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7330758328355",
+      "title": "Unstitched Net Embroidered Fabric (By Yard)",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-net-embroidered-fabric-by-yard-12289pe",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7330987900963",
+      "title": "Unstitched Net Embroidered Fabric (By Yard)",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-net-embroidered-fabric-by-yard-12289darkbeige",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7332272898083",
+      "title": "Unstitched Net Embroidered Fabric (By Yard)",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-net-embroidered-fabric-by-yard-12289f",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7332273520675",
+      "title": "Unstitched Net Embroidered Fabric (By Yard)",
+      "url": "https://www.threadsandmotifs.com/products/unstitched-net-embroidered-fabric-by-yard-12289pink",
+      "kind": "Product removed",
+      "detail": "No longer listed in the collection"
+    },
+    {
+      "product_id": "7339122098211",
+      "title": "Ivy Belle",
+      "url": "https://www.threadsandmotifs.com/products/ivy-belle",
+      "kind": "New product",
+      "detail": "Price: PKR 248,000.00 – PKR 272,800.00; available sizes/options: Small / Standard, Small / Express- 10% Upcharge, Medium / Standard, Medium / Express- 10% Upcharge, Large / Standard, Large / Express- 10% Upcharge, Customized / Standard, Customized / Express- 10% Upcharge"
+    },
+    {
+      "product_id": "7339130814499",
+      "title": "Midnight Ivy",
+      "url": "https://www.threadsandmotifs.com/products/midnight-ivy",
+      "kind": "New product",
+      "detail": "Price: PKR 236,000.00 – PKR 259,600.00; available sizes/options: Small / Standard, Small / Express-10% Upcharge, Medium / Standard, Medium / Express-10% Upcharge, Large / Standard, Large / Express-10% Upcharge, Customized / Standard, Customized / Express-10% Upcharge"
+    },
+    {
+      "product_id": "7404433571875",
+      "title": "Ivory Serene Silk Ensemble (RTW 3PC)",
+      "url": "https://www.threadsandmotifs.com/products/ivory-serene-silk-ensemble-rtw-3pc",
+      "kind": "New product",
+      "detail": "Price: PKR 58,000.00; available sizes/options: Small, Medium, Large"
+    },
+    {
+      "product_id": "7405596770339",
+      "title": "Fiorenza",
+      "url": "https://www.threadsandmotifs.com/products/fiorenza",
+      "kind": "New product",
+      "detail": "Price: PKR 89,000.00 – PKR 97,900.00; available sizes/options: Small / Standard, Small / Express- 10% UpCharge, Medium / Standard, Medium / Express- 10% UpCharge, Large / Standard, Large / Express- 10% UpCharge, Customized / Standard, Customized / Express- 10% UpCharge"
     }
   ]
 }
