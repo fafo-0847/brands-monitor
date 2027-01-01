@@ -3,7 +3,7 @@
   "source": "https://mtjonline.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2027-01-01T00:26:48.170183+00:00",
+  "checked_at": "2027-01-01T11:49:30.660502+00:00",
   "products": {
     "15414245654702": {
       "id": "15414245654702",
@@ -11353,7 +11353,7 @@
             "KHADDAR"
           ],
           "sku": "WSDTW-PR-6046/S",
-          "available": true,
+          "available": false,
           "price": 398300,
           "compare_at_price": 569000
         },
@@ -18388,12 +18388,12 @@
             "KHADDAR"
           ],
           "sku": "WSDTW-PR-6013",
-          "available": false,
+          "available": true,
           "price": 249000,
           "compare_at_price": 369000
         }
       },
-      "available": false
+      "available": true
     },
     "15406868398254": {
       "id": "15406868398254",
@@ -20464,12 +20464,12 @@
             "Twill"
           ],
           "sku": "WSDTW-PR-6136",
-          "available": true,
+          "available": false,
           "price": 229000,
           "compare_at_price": 399000
         }
       },
-      "available": true
+      "available": false
     },
     "15407469822126": {
       "id": "15407469822126",
@@ -20920,12 +20920,12 @@
             "Twill"
           ],
           "sku": "WSDTW-PR-6130",
-          "available": true,
+          "available": false,
           "price": 229000,
           "compare_at_price": 399000
         }
       },
-      "available": true
+      "available": false
     },
     "15407541977262": {
       "id": "15407541977262",
@@ -25054,12 +25054,12 @@
             "1 KG"
           ],
           "sku": "AJWA DATE",
-          "available": false,
+          "available": true,
           "price": 590000,
           "compare_at_price": 590000
         }
       },
-      "available": false
+      "available": true
     },
     "8169344303278": {
       "id": "8169344303278",
@@ -25321,8 +25321,8 @@
           ],
           "sku": "ALMOND",
           "available": true,
-          "price": 240000,
-          "compare_at_price": 240000
+          "price": 270000,
+          "compare_at_price": 270000
         },
         "47639810277550": {
           "id": "47639810277550",
@@ -25332,8 +25332,8 @@
           ],
           "sku": "ALMOND",
           "available": true,
-          "price": 380000,
-          "compare_at_price": 380000
+          "price": 420000,
+          "compare_at_price": 420000
         }
       },
       "available": true
@@ -28823,7 +28823,7 @@
             "500G"
           ],
           "sku": "BEE HONEY  - PET JAR",
-          "available": false,
+          "available": true,
           "price": 130000,
           "compare_at_price": 130000
         }
@@ -187768,12 +187768,12 @@
             "Default Title"
           ],
           "sku": null,
-          "available": false,
+          "available": true,
           "price": 822500,
           "compare_at_price": 822500
         }
       },
-      "available": false
+      "available": true
     },
     "9045082472622": {
       "id": "9045082472622",
@@ -193593,7 +193593,7 @@
             "Cotton"
           ],
           "sku": "FB-00666 MUS-183/4-S-26",
-          "available": true,
+          "available": false,
           "price": 608300,
           "compare_at_price": 869000
         },
@@ -219308,7 +219308,7 @@
             "BLENDED"
           ],
           "sku": "FB-00749 MKS-8945-S-26",
-          "available": true,
+          "available": false,
           "price": 419400,
           "compare_at_price": 699000
         },
@@ -223656,6 +223656,45 @@
         }
       },
       "available": true
+    },
+    "15654542016686": {
+      "id": "15654542016686",
+      "title": "MAJDOUL DATE",
+      "handle": "majdoul-date",
+      "url": "https://mtjonline.com/products/majdoul-date",
+      "vendor": "MTJ Naturals",
+      "type": "Naturals",
+      "description": "<p><strong>The big one, with a caramel sweetness.</strong></p>\n<p>Large Medjool dates with a soft, full bite and a rich, caramel-like taste. The premium box of the range.</p>\n<ul>\n<li>Large size</li>\n<li>Soft, caramel-like sweetness</li>\n<li>1 kg box, \"From the palms of Madinah Munawarah\"</li>\n</ul>",
+      "tags": [
+        "DATES",
+        "naturals"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/Mejdoul_Dates.avif?v=1798802383"
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ],
+      "variants": {
+        "68958571987118": {
+          "id": "68958571987118",
+          "title": "Default Title",
+          "options": [
+            "Default Title"
+          ],
+          "sku": "PREMIUM MAJDOUL DATE",
+          "available": false,
+          "price": 680000,
+          "compare_at_price": 680000
+        }
+      },
+      "available": false
     },
     "8675724165294": {
       "id": "8675724165294",
@@ -261310,12 +261349,12 @@
             "Aqua Smoke"
           ],
           "sku": "FB-00658 MUS-158/15-S-25",
-          "available": true,
+          "available": false,
           "price": 399000,
           "compare_at_price": 399000
         }
       },
-      "available": true
+      "available": false
     },
     "8773260083374": {
       "id": "8773260083374",
@@ -319913,7 +319952,7 @@
             "BLENDED"
           ],
           "sku": "MKSW-7172-W-26",
-          "available": false,
+          "available": true,
           "price": 1084300,
           "compare_at_price": 1549000
         },
@@ -332592,7 +332631,7 @@
             "Olive"
           ],
           "sku": "FB-00403 MCAP-124/1-S-25",
-          "available": true,
+          "available": false,
           "price": 139300,
           "compare_at_price": 199000
         },
@@ -335577,7 +335616,7 @@
             "BLENDED"
           ],
           "sku": "FB-00723 MKS-8934-S-26",
-          "available": false,
+          "available": true,
           "price": 489300,
           "compare_at_price": 699000
         },
@@ -335634,7 +335673,7 @@
           "compare_at_price": 699000
         }
       },
-      "available": false
+      "available": true
     },
     "9123986866350": {
       "id": "9123986866350",
@@ -342398,8 +342437,8 @@
           ],
           "sku": "PISTACHIO SALTED",
           "available": true,
-          "price": 175000,
-          "compare_at_price": 175000
+          "price": 270000,
+          "compare_at_price": 270000
         },
         "47629393363118": {
           "id": "47629393363118",
@@ -342409,8 +342448,8 @@
           ],
           "sku": "PISTACHIO SALTED",
           "available": true,
-          "price": 295000,
-          "compare_at_price": 295000
+          "price": 450000,
+          "compare_at_price": 450000
         }
       },
       "available": true
@@ -378276,12 +378315,12 @@
             "Lawn"
           ],
           "sku": "WSTS-PR-5420",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 299000
         }
       },
-      "available": true
+      "available": false
     },
     "8947476070574": {
       "id": "8947476070574",
@@ -386887,12 +386926,12 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5381",
-          "available": true,
+          "available": false,
           "price": 280000,
           "compare_at_price": 399000
         }
       },
-      "available": true
+      "available": false
     },
     "8985644925102": {
       "id": "8985644925102",
@@ -388092,82 +388131,6 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5264",
-          "available": false,
-          "price": 250000,
-          "compare_at_price": 299000
-        }
-      },
-      "available": false
-    },
-    "9002161438894": {
-      "id": "9002161438894",
-      "title": "PRINTED LAWN 3PCS UNSTITCHED",
-      "handle": "printed-lawn-3pcs-unstitched-148",
-      "url": "https://mtjonline.com/products/printed-lawn-3pcs-unstitched-148",
-      "vendor": "MTJ",
-      "type": "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-      "description": "<p><strong>Top Design &amp; Color</strong><br><span>(1.75 Meter) Premium Printed Lawn Shirt</span><br>Peach Color<strong></strong></p>\n<p><strong>Bottom Design &amp; Color</strong><br><span>(1.80 Meter)</span><span> </span><span>Premium </span><span>Dyed Cambric </span>Bottom<br>Peach Color</p>\n<p><strong>Dupatta Design &amp; Color</strong><br><span>(2.50 Meter) Premium Printed Lawn Dupatta</span><br>Peach Color<br></p>\n<p><strong>Material &amp; Care</strong><br><span>Printed Lawn</span><span> </span><br><span>Dry Clean Recommended</span><br><span>Iron on medium</span><br></p>\n<p><strong>Care:</strong><br>Do Not Wring, Do Not Bleach, Dry In The Shade, Iron Medium <br><br><strong>Disclaimer:</strong><span> </span>Due to the photographic lighting &amp; different screen calibrations, the colors of the original product may slightly vary from the picture </p>",
-      "tags": [
-        "11-11 sale",
-        "12.12 SALE",
-        "BLESSED FRIDAY SALE",
-        "DEFENCE DAY",
-        "Flat RS.2500",
-        "Free-apparel-gift",
-        "JINNAH DAY SALE",
-        "Lawn",
-        "NEW IN",
-        "PRINTED",
-        "PRINTED 3 PIECE",
-        "PRINTED 3 PIECE UNSTITCHED",
-        "PRINTED LAWN 2990",
-        "PRINTED LAWN 3PCS UNSTITCHED",
-        "Printed Lawn 2500",
-        "RS.2990",
-        "SUMMER COLLECTION",
-        "SUMMER'26 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-        "SUMMER'26 WOMEN UNSTITCHED",
-        "Summer Clearance Sale",
-        "UNSTITCHED",
-        "UNSTITCHED 3 PIECE",
-        "WOMEN SALE",
-        "WOMEN UNSTITCHED",
-        "Women",
-        "iqbal day sale"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/01_f6fdb3da-f18f-4bbc-8869-82d8f89b12a8.jpg?v=1777378209",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/02_fd8ed8f3-e08b-4fd0-b0ed-102f531a4583.jpg?v=1777378208",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/DSC02261.jpg?v=1783171465",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/DSC02267.jpg?v=1783171465"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Peach"
-          ]
-        },
-        {
-          "name": "Fabric",
-          "position": 2,
-          "values": [
-            "Lawn"
-          ]
-        }
-      ],
-      "variants": {
-        "47479043227822": {
-          "id": "47479043227822",
-          "title": "Peach / Lawn",
-          "options": [
-            "Peach",
-            "Lawn"
-          ],
-          "sku": "WSDTS-PR-5281",
           "available": false,
           "price": 250000,
           "compare_at_price": 299000
@@ -391839,12 +391802,12 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5386",
-          "available": true,
+          "available": false,
           "price": 280000,
           "compare_at_price": 399000
         }
       },
-      "available": true
+      "available": false
     },
     "9113606160558": {
       "id": "9113606160558",
@@ -393128,12 +393091,12 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5309",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 299000
         }
       },
-      "available": true
+      "available": false
     },
     "9125772198062": {
       "id": "9125772198062",
@@ -393902,161 +393865,6 @@
       },
       "available": true
     },
-    "9150898765998": {
-      "id": "9150898765998",
-      "title": "PRINTED LAWN 3PCS UNSTITCHED",
-      "handle": "printed-lawn-3pcs-unstitched-269",
-      "url": "https://mtjonline.com/products/printed-lawn-3pcs-unstitched-269",
-      "vendor": "MTJ",
-      "type": "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-      "description": "<p><strong>Top Design &amp; Color</strong><br><span>(1.75 Meter) Premium Printed Lawn Shirt</span><br>Red Color<strong></strong></p>\n<p><strong>Bottom Design &amp; Color</strong><br><span>(1.80 Meter)</span><span> </span><span>Premium </span><span>Dyed Cambric </span>Bottom<br>Red Color</p>\n<p><strong>Dupatta Design &amp; Color</strong><br><span>(2.50 Meter) Premium Printed Lawn Dupatta</span><br>Red Color<br></p>\n<p><strong>Material &amp; Care</strong><br><span>Printed Lawn</span><span> </span><br><span>Dry Clean Recommended</span><br><span>Iron on medium</span><br></p>\n<p><strong>Care:</strong><br>Do Not Wring, Do Not Bleach, Dry In The Shade, Iron Medium <br><br><strong>Disclaimer:</strong><span> </span>Due to the photographic lighting &amp; different screen calibrations, the colors of the original product may slightly vary from the picture </p>",
-      "tags": [
-        "11-11 sale",
-        "12.12 SALE",
-        "BLESSED FRIDAY SALE",
-        "DEFENCE DAY",
-        "Flat RS.2500",
-        "Free-apparel-gift",
-        "JINNAH DAY SALE",
-        "Lawn",
-        "NEW IN",
-        "PRINTED",
-        "PRINTED 3 PIECE",
-        "PRINTED 3 PIECE UNSTITCHED",
-        "PRINTED LAWN 2990",
-        "PRINTED LAWN 3PCS UNSTITCHED",
-        "PRINTED UNSTITCHED",
-        "Printed Lawn 2500",
-        "RS.2990",
-        "SUMMER COLLECTION",
-        "SUMMER'26 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-        "SUMMER'26 WOMEN UNSTITCHED",
-        "Summer Clearance Sale",
-        "UNSTITCHED",
-        "UNSTITCHED 3 PIECE",
-        "WOMEN SALE",
-        "WOMEN UNSTITCHED",
-        "Women",
-        "iqbal day sale"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/1_b5fdcc5a-6093-4053-95f6-1971b7017075.jpg?v=1782909676",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/2_1f8c5cd6-a298-4476-b07f-1af54b424cb2.jpg?v=1782909677",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/3_61a45124-ecfd-485f-a05d-ab313ad7d3f0.jpg?v=1782909675",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/4_147609b1-04f0-4cea-b8bf-2f18ce9a445f.jpg?v=1782909676",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/WSDTS-PR-5193.png?v=1787137341"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Red"
-          ]
-        },
-        {
-          "name": "Fabric",
-          "position": 2,
-          "values": [
-            "Lawn"
-          ]
-        }
-      ],
-      "variants": {
-        "47994560676014": {
-          "id": "47994560676014",
-          "title": "Red / Lawn",
-          "options": [
-            "Red",
-            "Lawn"
-          ],
-          "sku": "WSDTS-PR-5193",
-          "available": false,
-          "price": 250000,
-          "compare_at_price": 299000
-        }
-      },
-      "available": false
-    },
-    "9150902337710": {
-      "id": "9150902337710",
-      "title": "PRINTED LAWN 3PCS UNSTITCHED",
-      "handle": "printed-lawn-3pcs-unstitched-270",
-      "url": "https://mtjonline.com/products/printed-lawn-3pcs-unstitched-270",
-      "vendor": "MTJ",
-      "type": "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-      "description": "<p><strong>Top Design &amp; Color</strong><br><span>(1.75 Meter) Premium Printed Lawn Shirt</span><br>Maroon Color<strong></strong></p>\n<p><strong>Bottom Design &amp; Color</strong><br><span>(1.80 Meter)</span><span> </span><span>Premium </span><span>Dyed Cambric </span>Bottom<br>Maroon Color</p>\n<p><strong>Dupatta Design &amp; Color</strong><br><span>(2.50 Meter) Premium Printed Lawn Dupatta</span><br>Maroon Color<br></p>\n<p><strong>Material &amp; Care</strong><br><span>Printed Lawn</span><span> </span><br><span>Dry Clean Recommended</span><br><span>Iron on medium</span><br></p>\n<p><strong>Care:</strong><br>Do Not Wring, Do Not Bleach, Dry In The Shade, Iron Medium <br><br><strong>Disclaimer:</strong><span> </span>Due to the photographic lighting &amp; different screen calibrations, the colors of the original product may slightly vary from the picture </p>",
-      "tags": [
-        "11-11 sale",
-        "12.12 SALE",
-        "BLESSED FRIDAY SALE",
-        "DEFENCE DAY",
-        "Free-apparel-gift",
-        "JINNAH DAY SALE",
-        "Lawn",
-        "NEW IN",
-        "PRINTED",
-        "PRINTED 3 PIECE",
-        "PRINTED 3 PIECE UNSTITCHED",
-        "PRINTED LAWN 2990",
-        "PRINTED LAWN 3PCS UNSTITCHED",
-        "PRINTED UNSTITCHED",
-        "Printed Lawn 2500",
-        "RS.2990",
-        "SUMMER COLLECTION",
-        "SUMMER'26 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-        "SUMMER'26 WOMEN UNSTITCHED",
-        "Summer Clearance Sale",
-        "UNSTITCHED",
-        "UNSTITCHED 3 PIECE",
-        "WOMEN SALE",
-        "WOMEN UNSTITCHED",
-        "Women",
-        "iqbal day sale"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/1_25861e7e-6787-42c2-bd94-24f5d8e902f8.jpg?v=1782909601",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/2_ceb1ade0-e4b6-44ea-b268-93a297bfd6b2.jpg?v=1782909601",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/3_a0ca3618-f6b6-438c-bfcf-3c0c9cd2f547.jpg?v=1782909601",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/4_8527999c-a995-419a-9024-f20aa9ea6193.jpg?v=1782909600",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/WSDTS-PR-5138.png?v=1787136705"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Maroon"
-          ]
-        },
-        {
-          "name": "Fabric",
-          "position": 2,
-          "values": [
-            "Lawn"
-          ]
-        }
-      ],
-      "variants": {
-        "47994572308654": {
-          "id": "47994572308654",
-          "title": "Maroon / Lawn",
-          "options": [
-            "Maroon",
-            "Lawn"
-          ],
-          "sku": "WSDTS-PR-5138",
-          "available": false,
-          "price": 250000,
-          "compare_at_price": 299000
-        }
-      },
-      "available": false
-    },
     "9159327088814": {
       "id": "9159327088814",
       "title": "PRINTED LAWN 3PCS UNSTITCHED",
@@ -394206,12 +394014,12 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5139",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 299000
         }
       },
-      "available": true
+      "available": false
     },
     "9159403864238": {
       "id": "9159403864238",
@@ -394284,81 +394092,6 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5185",
-          "available": false,
-          "price": 250000,
-          "compare_at_price": 299000
-        }
-      },
-      "available": false
-    },
-    "9193555951790": {
-      "id": "9193555951790",
-      "title": "PRINTED LAWN 3PCS UNSTITCHED",
-      "handle": "printed-lawn-3pcs-unstitched-275",
-      "url": "https://mtjonline.com/products/printed-lawn-3pcs-unstitched-275",
-      "vendor": "MTJ ",
-      "type": "",
-      "description": "<p><strong>Top Design &amp; Color</strong><br><span>(1.75 Meter) Premium Printed Lawn Shirt</span><br>Green Color<strong></strong></p>\n<p><strong>Bottom Design &amp; Color</strong><br><span>(1.80 Meter)</span><span> </span><span>Premium </span><span>Dyed Cambric </span>Bottom<br>Green Color</p>\n<p><strong>Dupatta Design &amp; Color</strong><br><span>(2.50 Meter) Premium Printed Lawn Dupatta</span><br>Green Color<br></p>\n<p><strong>Material &amp; Care</strong><br><span>Printed Lawn</span><span> </span><br><span>Dry Clean Recommended</span><br><span>Iron on medium</span><br></p>\n<p><strong>Care:</strong><br>Do Not Wring, Do Not Bleach, Dry In The Shade, Iron Medium <br><br><strong>Disclaimer:</strong><span> </span>Due to the photographic lighting &amp; different screen calibrations, the colors of the original product may slightly vary from the picture </p>",
-      "tags": [
-        "11-11 sale",
-        "12.12 SALE",
-        "3 PIECE UNSTITCHED",
-        "BLESSED FRIDAY SALE",
-        "DEFENCE DAY",
-        "EMBROIDERED 3PCS UNSTITCHED",
-        "EMBROIDERED UNSTITCHED",
-        "JINNAH DAY SALE",
-        "Lawn",
-        "PRINTED",
-        "PRINTED 3 PIECE",
-        "PRINTED 3 PIECE UNSTITCHED",
-        "PRINTED LAWN 2990",
-        "PRINTED LAWN 3PCS UNSTITCHED",
-        "Printed Lawn 2500",
-        "RS.2990",
-        "SUMMER COLLECTION",
-        "SUMMER'26 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-        "SUMMER'26 WOMEN UNSTITCHED",
-        "Summer Clearance Sale",
-        "UNSTITCHED",
-        "UNSTITCHED 3 PIECE",
-        "WOMEN SALE",
-        "WOMEN UNSTITCHED",
-        "Women",
-        "iqbal day sale"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/10_a5821f7b-6e0c-409b-8a06-c9abf99741dc.jpg?v=1784980718",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/11_3df36ee3-25d6-42fb-b0e4-d977096ee1c5.jpg?v=1784980718",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/12_5ef2b765-50a8-499e-9cd3-f8eadd645aa9.jpg?v=1784980718"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Green"
-          ]
-        },
-        {
-          "name": "Fabric",
-          "position": 2,
-          "values": [
-            "Lawn"
-          ]
-        }
-      ],
-      "variants": {
-        "48361379725486": {
-          "id": "48361379725486",
-          "title": "Green / Lawn",
-          "options": [
-            "Green",
-            "Lawn"
-          ],
-          "sku": "WSDTS-PR-5142",
           "available": false,
           "price": 250000,
           "compare_at_price": 299000
@@ -394509,81 +394242,6 @@
             "Lawn"
           ],
           "sku": "WSDTS-PR-5127",
-          "available": false,
-          "price": 250000,
-          "compare_at_price": 299000
-        }
-      },
-      "available": false
-    },
-    "9197865926830": {
-      "id": "9197865926830",
-      "title": "PRINTED LAWN 3PCS UNSTITCHED",
-      "handle": "printed-lawn-3pcs-unstitched-282",
-      "url": "https://mtjonline.com/products/printed-lawn-3pcs-unstitched-282",
-      "vendor": "MTJ",
-      "type": "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-      "description": "<p><strong>Top Design &amp; Color</strong><br><span>(1.75 Meter) Premium Printed Lawn Shirt</span><br>Grey Color<strong></strong></p>\n<p><strong>Bottom Design &amp; Color</strong><br><span>(1.80 Meter)</span><span> </span><span>Premium </span><span>Dyed Cambric </span>Bottom<br>Grey Color</p>\n<p><strong>Dupatta Design &amp; Color</strong><br><span>(2.50 Meter) Premium Printed Lawn Dupatta</span><br>Grey Color<br></p>\n<p><strong>Material &amp; Care</strong><br><span>Printed Lawn</span><span> </span><br><span>Dry Clean Recommended</span><br><span>Iron on medium</span><br></p>\n<p><strong>Care:</strong><br>Do Not Wring, Do Not Bleach, Dry In The Shade, Iron Medium <br><br><strong>Disclaimer:</strong><span> </span>Due to the photographic lighting &amp; different screen calibrations, the colors of the original product may slightly vary from the picture </p>",
-      "tags": [
-        "11-11 sale",
-        "12.12 SALE",
-        "3 PIECE UNSTITCHED",
-        "BLESSED FRIDAY SALE",
-        "DEFENCE DAY",
-        "JINNAH DAY SALE",
-        "Lawn",
-        "PRINTED",
-        "PRINTED 3 PIECE",
-        "PRINTED 3 PIECE UNSTITCHED",
-        "PRINTED LAWN 2990",
-        "PRINTED LAWN 3PCS UNSTITCHED",
-        "PRINTED UNSTITCHED",
-        "Printed Lawn 2500",
-        "RS.2990",
-        "SUMMER COLLECTION",
-        "SUMMER'26 WOMEN 3 PCS UNSTITCHED",
-        "SUMMER'26 WOMEN 3-PC UNSTITCHED",
-        "SUMMER'26 WOMEN UNSTITCHED",
-        "Summer Clearance Sale",
-        "UNSTITCHED",
-        "UNSTITCHED 3 PIECE",
-        "WOMEN SALE",
-        "WOMEN UNSTITCHED",
-        "Women",
-        "iqbal day sale"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/1_11f20ef7-e399-4192-9224-bb5c49953084.jpg?v=1785324769",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/2_99e5c095-6cc2-4ae6-9cdc-2cf4eaaa87f6.jpg?v=1785324768",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/DSC03146.jpg?v=1785324768",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/DSC03157.jpg?v=1785324768",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/WSDTS-PR-5130.png?v=1787135700"
-      ],
-      "options": [
-        {
-          "name": "Color",
-          "position": 1,
-          "values": [
-            "Grey"
-          ]
-        },
-        {
-          "name": "Fabric",
-          "position": 2,
-          "values": [
-            "Lawn"
-          ]
-        }
-      ],
-      "variants": {
-        "48650111385774": {
-          "id": "48650111385774",
-          "title": "Grey / Lawn",
-          "options": [
-            "Grey",
-            "Lawn"
-          ],
-          "sku": "WSDTS-PR-5130",
           "available": false,
           "price": 250000,
           "compare_at_price": 299000
@@ -397709,7 +397367,7 @@
             "Aqua"
           ],
           "sku": "WSTS-PR-3463/S",
-          "available": true,
+          "available": false,
           "price": 324500,
           "compare_at_price": 649000
         },
@@ -398306,7 +397964,7 @@
             "Green"
           ],
           "sku": "WSTS-PR-3470/S",
-          "available": true,
+          "available": false,
           "price": 324500,
           "compare_at_price": 649000
         },
@@ -398359,7 +398017,7 @@
           "compare_at_price": 649000
         }
       },
-      "available": true
+      "available": false
     },
     "8706797011118": {
       "id": "8706797011118",
@@ -420012,7 +419670,7 @@
             "Raw-Silk"
           ],
           "sku": "WSDTS-ED-3233/S",
-          "available": true,
+          "available": false,
           "price": 999500,
           "compare_at_price": 1999000
         },
@@ -423267,7 +422925,7 @@
             "200G"
           ],
           "sku": "CORN SALT N PEPPER",
-          "available": true,
+          "available": false,
           "price": 105000,
           "compare_at_price": 105000
         },
@@ -423281,6 +422939,58 @@
           "available": false,
           "price": 160000,
           "compare_at_price": 160000
+        }
+      },
+      "available": false
+    },
+    "15478747922606": {
+      "id": "15478747922606",
+      "title": "SALT & PEPPER ROASTED CORN",
+      "handle": "salt-pepper-roasted-corn-1",
+      "url": "https://mtjonline.com/products/salt-pepper-roasted-corn-1",
+      "vendor": "MTJ Naturals",
+      "type": "Naturals",
+      "description": "<p><strong>Crispy, Savory Crunch with Bold Flavor</strong></p>\n<p><strong>Description</strong><br>MTJ Naturals Roasted Corn Salt &amp; Pepper combines premium roasted corn kernels with a perfectly balanced seasoning of salt and black pepper. Each bite delivers a satisfying crunch and a bold, savory taste that makes snacking both wholesome and flavorful.</p>\n<p>Ideal for everyday snacking, sharing with friends, or adding a crunchy twist to meals, this roasted corn is a convenient and delicious snack for all ages.</p>\n<p><strong>Key Benefits</strong><br>• Provides a crunchy, protein-rich snack<br>• Combines natural roasted corn with bold salt &amp; pepper flavor<br>• Ready-to-eat and convenient for daily snacking<br>• Perfect for sharing, parties, and premium gifting<br>• Adds a savory, gourmet touch to everyday moments</p>",
+      "tags": [
+        "ORGANIC SNACKS",
+        "naturals"
+      ],
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/RoastedCornSalt_PepperLarge.webp?v=1794660445",
+        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/RoastedCornSalt_PepperSmall.webp?v=1794660445"
+      ],
+      "options": [
+        {
+          "name": "Pack Size",
+          "position": 1,
+          "values": [
+            "230G",
+            "380G"
+          ]
+        }
+      ],
+      "variants": {
+        "68096777748654": {
+          "id": "68096777748654",
+          "title": "230G",
+          "options": [
+            "230G"
+          ],
+          "sku": "CORN SALT N PEPPER.",
+          "available": true,
+          "price": 110000,
+          "compare_at_price": 110000
+        },
+        "68096777781422": {
+          "id": "68096777781422",
+          "title": "380G",
+          "options": [
+            "380G"
+          ],
+          "sku": "CORN SALT N PEPPER.",
+          "available": true,
+          "price": 170000,
+          "compare_at_price": 170000
         }
       },
       "available": true
@@ -423325,8 +423035,8 @@
           ],
           "sku": "SALTED ALMONDS",
           "available": true,
-          "price": 235000,
-          "compare_at_price": 235000
+          "price": 275000,
+          "compare_at_price": 275000
         },
         "47633991270574": {
           "id": "47633991270574",
@@ -423336,8 +423046,8 @@
           ],
           "sku": "SALTED ALMONDS",
           "available": true,
-          "price": 380000,
-          "compare_at_price": 380000
+          "price": 425000,
+          "compare_at_price": 425000
         }
       },
       "available": true
@@ -428402,8 +428112,8 @@
           ],
           "sku": "SIGNATURE MIXED NUTS JAR",
           "available": true,
-          "price": 250000,
-          "compare_at_price": 250000
+          "price": 270000,
+          "compare_at_price": 270000
         }
       },
       "available": true
@@ -434526,12 +434236,12 @@
             "1 KG"
           ],
           "sku": "SUKHRI DATE",
-          "available": false,
+          "available": true,
           "price": 390000,
           "compare_at_price": 390000
         }
       },
-      "available": false
+      "available": true
     },
     "9152411828398": {
       "id": "9152411828398",
@@ -500911,64 +500621,6 @@
           "available": false,
           "price": 338900,
           "compare_at_price": 338900
-        }
-      },
-      "available": false
-    },
-    "8699398783150": {
-      "id": "8699398783150",
-      "title": "VANILLA MAGIC",
-      "handle": "vanilla-magic",
-      "url": "https://mtjonline.com/products/vanilla-magic",
-      "vendor": "MTJ",
-      "type": "Men’s Fragrance",
-      "description": "<p><strong>Vanilla Magic:</strong></p>\n<p>Fragrance Main Accords<br></p>\n<ul>\n<li>\n<strong>Top Notes:</strong> Pink Pepper, Cardamom, Violet Leaves</li>\n<li>\n<strong>Heart Notes</strong>: Apple, Lavender, Sage<br>\n</li>\n<li>\n<strong>Base Notes:</strong> Vanilla, Cedar Wood, Amber, Musk</li>\n</ul>\n<p><strong>Type:</strong><span> </span>Unisex Fragrance</p>\n<p><strong>Size :</strong><span> </span>100ml, Eau De Parfum<br></p>\n<p><strong>Application Tips:</strong><br><strong>For an enhanced fragrance routine</strong><br><strong>Apply this scent onto pulse points .i.e. Behind ears, on wrists, and on the neck</strong></p>\n<p><strong>SHIPPING NOTE:</strong><span></span><br><span>Fragrances cannot be shipped internationally as it’s restricted by DHL courier due to its flammable nature. delivering only in Pakistan </span></p>",
-      "tags": [
-        "DEFENCE DAY",
-        "FRAGRANCES",
-        "Free-apparel-gift",
-        "JINNAH DAY SALE",
-        "MEN PERFUMES",
-        "Men Fragrance",
-        "Men’s Fragrance",
-        "PERFUMES",
-        "UNISEX",
-        "WINTER CLEARANCE SALE",
-        "b2g1",
-        "buy-get-free",
-        "exclude-free-gift",
-        "gift-product",
-        "sf-fragrance",
-        "testperfume"
-      ],
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-1_c2143ac4-9e3f-447b-a0ce-20bafc37d664.png?v=1785755049",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-2_eccd36a5-f201-4799-9938-0bb1528163b4.png?v=1785755049",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-3_820d64c8-f6fb-4d28-b917-527362ac4550.png?v=1785755049",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-4_8175a345-c737-41fe-87fb-34244b445b6b.png?v=1785755049",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-5_c7be08d3-2952-459a-a516-06b4cb4bc241.png?v=1785755050",
-        "https://cdn.shopify.com/s/files/1/0551/9763/0638/files/listing-6_1b6f99c5-2bc2-41b3-989a-e54748fb76c1.png?v=1785755049"
-      ],
-      "options": [
-        {
-          "name": "Title",
-          "position": 1,
-          "values": [
-            "Default Title"
-          ]
-        }
-      ],
-      "variants": {
-        "46286862745774": {
-          "id": "46286862745774",
-          "title": "Default Title",
-          "options": [
-            "Default Title"
-          ],
-          "sku": "VANILLA MAGIC",
-          "available": false,
-          "price": 575000,
-          "compare_at_price": 575000
         }
       },
       "available": false
