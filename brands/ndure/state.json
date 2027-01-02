@@ -3,7 +3,7 @@
   "source": "https://www.ndure.com/collections/all",
   "currency": "PKR",
   "price_unit": "minor_units",
-  "checked_at": "2027-01-01T13:24:31.546809+00:00",
+  "checked_at": "2027-01-02T02:13:29.323244+00:00",
   "products": {
     "15637776597160": {
       "id": "15637776597160",
@@ -1239,7 +1239,7 @@
             "ESPRESSO"
           ],
           "sku": "B-SD-DIA-0001:ESPRESSO:31",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -5611,7 +5611,7 @@
             "BLACK"
           ],
           "sku": "B-BT-FRT-0003:BLACK:35",
-          "available": true,
+          "available": false,
           "price": 235000,
           "compare_at_price": 469900
         },
@@ -12645,7 +12645,7 @@
             "CBT/BLU"
           ],
           "sku": "B-SN-KNO-0003:CBT/BLU:37",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": 499900
         },
@@ -21331,7 +21331,7 @@
             "BLACK"
           ],
           "sku": "B-BT-FRT-0004:BLACK:30",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -31587,7 +31587,7 @@
             "BLACK"
           ],
           "sku": "B-SN-CLD-0001:BLACK:33",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -31647,7 +31647,7 @@
             "BLACK"
           ],
           "sku": "B-SN-CLD-0001:BLACK:38",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         }
@@ -31761,7 +31761,7 @@
             "BROWN"
           ],
           "sku": "B-SN-CLD-0001:BROWN:32",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -35508,7 +35508,7 @@
             "NVY/RED"
           ],
           "sku": "B-SD-JAM-0004:NVY/RED:24",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -47449,7 +47449,7 @@
             "PINK"
           ],
           "sku": "G-SD-MRS-0010:PINK:35",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -56534,7 +56534,7 @@
             "BLACK"
           ],
           "sku": "G-BL-PTR-0008:BLACK:34",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         },
@@ -68406,7 +68406,7 @@
             "PINK"
           ],
           "sku": "G-SN-LEO-0018:PINK:30",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -70303,7 +70303,7 @@
             "PEACH"
           ],
           "sku": "G-SD-LAK-0003:PEACH:25",
-          "available": true,
+          "available": false,
           "price": 125900,
           "compare_at_price": 179900
         },
@@ -75872,8 +75872,10 @@
       "type": "Mens Footwear",
       "description": "<p>Designed for those who are unstoppable, these Lace-up Performance Shoes will be a great addition to your closet!</p><p></p><p>These shoes feature a lace-up design, a round toe shape, and a padded insole.</p><p>The EVA outsole provides comfort, grip and keeps the shoe light.</p>",
       "tags": [
+        "030",
         "1CFS24",
         "1SWT25",
+        "1Sale",
         "1Sneaker25",
         "1Summer24",
         "1Winter22",
@@ -75882,6 +75884,7 @@
         "ALL SHOES",
         "Athleisure / Sports Shoes",
         "Athletic / Sports Shoes",
+        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -75955,7 +75958,7 @@
             "WHITE"
           ],
           "sku": "M-PR-MIS-0001:WHITE:42/8",
-          "available": false,
+          "available": true,
           "price": 629900,
           "compare_at_price": 899900
         },
@@ -75996,7 +75999,7 @@
           "compare_at_price": 899900
         }
       },
-      "available": false
+      "available": true
     },
     "7945489318056": {
       "id": "7945489318056",
@@ -77223,7 +77226,7 @@
             "CAMEL"
           ],
           "sku": "M-AT-SOL-0006:CAMEL:45",
-          "available": true,
+          "available": false,
           "price": 399900,
           "compare_at_price": 499900
         }
@@ -77332,7 +77335,7 @@
             "BLACK"
           ],
           "sku": "M-PL-OAS-0003:BLACK:43",
-          "available": true,
+          "available": false,
           "price": 199900,
           "compare_at_price": 249900
         },
@@ -77577,7 +77580,7 @@
             "BLK/GRY"
           ],
           "sku": "M-AT-HUM-0003:BLK/GRY:41",
-          "available": true,
+          "available": false,
           "price": 300000,
           "compare_at_price": 599900
         },
@@ -80466,7 +80469,7 @@
             "BROWN"
           ],
           "sku": "M-AT-SPY-0002:BROWN:42",
-          "available": true,
+          "available": false,
           "price": 199900,
           "compare_at_price": 199900
         },
@@ -80766,7 +80769,7 @@
             "OLIVE"
           ],
           "sku": "M-AT-SIA-0003:OLIVE:45",
-          "available": true,
+          "available": false,
           "price": 269900,
           "compare_at_price": 269900
         }
@@ -91488,7 +91491,7 @@
             "BLACK"
           ],
           "sku": "M-BF-CRO-0007:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 475000,
           "compare_at_price": 949900
         }
@@ -93278,7 +93281,7 @@
             "BROWN"
           ],
           "sku": "M-PL-PCD-0005:BROWN:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -94680,7 +94683,7 @@
             "BROWN"
           ],
           "sku": "M-PL-OYA-0004:BROWN:44",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -96021,7 +96024,7 @@
             "NVY/GRY"
           ],
           "sku": "M-AT-IMO-0002:NVY/GRY:45",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         }
@@ -98266,7 +98269,7 @@
             "BROWN"
           ],
           "sku": "M-PL-IVA-0005:BROWN:45",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         }
@@ -99063,12 +99066,9 @@
       "type": "Mens Footwear",
       "description": "<p class=\"MsoNormal\">Men's lace-up sneakers set on a low-profile sole. Designed with contrast panels for a modern, graphic finish.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Man-Made Sole/Thermoplastic</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Lace-Up Sneakers</li>\n</ul>",
       "tags": [
-        "050",
-        "1Sale",
         "1men",
         "ALL SHOES",
         "ESP25",
-        "FLAT50",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -99117,7 +99117,7 @@
             "BEG/BRN"
           ],
           "sku": "M-SN-BRA-0023:BEG/BRN:40",
-          "available": true,
+          "available": false,
           "price": 224900,
           "compare_at_price": 449900
         },
@@ -99182,7 +99182,7 @@
           "compare_at_price": 449900
         }
       },
-      "available": true
+      "available": false
     },
     "9535003066536": {
       "id": "9535003066536",
@@ -99724,16 +99724,13 @@
       "type": "Mens Footwear",
       "description": "<p>Make an impact with these stylishly comfortable sneakers for men.</p>\n<p> </p>\n<p>These shoes have been made with good quality Mesh material that gives them durability.</p>\n<p> </p>\n<p>Designed for long-lasting comfort, these sneakers feature a slip-on style, relaxed fit, a cushioned and durable insole, and a rounded toe for enhanced support.</p>\n<p> </p>\n<p>The soft PU outsole provides grip and a good resistance to slip.</p>\n<p> </p>",
       "tags": [
-        "030",
         "1BS",
         "1CFS25",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Summer24",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -99809,7 +99806,7 @@
             "BEIGE"
           ],
           "sku": "M-SN-TRN-0005:BEIGE:42",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -99850,7 +99847,7 @@
           "compare_at_price": 549900
         }
       },
-      "available": true
+      "available": false
     },
     "8789973401768": {
       "id": "8789973401768",
@@ -100943,7 +100940,7 @@
             "BRN/BLK"
           ],
           "sku": "M-SN-URB-0011:BRN/BLK:44",
-          "available": true,
+          "available": false,
           "price": 549900,
           "compare_at_price": 549900
         }
@@ -101567,7 +101564,7 @@
             "NAVY"
           ],
           "sku": "M-SN-TRN-0005:NAVY:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -101603,7 +101600,7 @@
             "NAVY"
           ],
           "sku": "M-SN-TRN-0005:NAVY:44",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -102407,7 +102404,7 @@
             "ESP/BEG"
           ],
           "sku": "M-SN-RIG-0001:ESP/BEG:45",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         }
@@ -103101,7 +103098,7 @@
             "BLACK"
           ],
           "sku": "M-PL-MON-0001:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -103113,7 +103110,7 @@
             "BLACK"
           ],
           "sku": "M-PL-MON-0001:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         }
@@ -105597,7 +105594,7 @@
             "COFFEE"
           ],
           "sku": "M-PL-ABR-0029:COFFEE:44",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         },
@@ -105875,7 +105872,7 @@
             "BLACK"
           ],
           "sku": "M-PL-GIO-0018:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         }
@@ -105945,7 +105942,7 @@
             "CAMEL"
           ],
           "sku": "M-PE-CHA-0032:CAMEL:40",
-          "available": true,
+          "available": false,
           "price": 454900,
           "compare_at_price": 649900
         },
@@ -106382,7 +106379,7 @@
             "ESPRESSO"
           ],
           "sku": "M-PL-GIO-0013:ESPRESSO:43",
-          "available": true,
+          "available": false,
           "price": 165000,
           "compare_at_price": 329900
         },
@@ -107451,7 +107448,7 @@
             "BLACK"
           ],
           "sku": "M-BF-VIL-0003:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         },
@@ -110376,7 +110373,7 @@
             "BURGUNDI"
           ],
           "sku": "M-BF-CAN-0004:BURGUNDI:43",
-          "available": true,
+          "available": false,
           "price": 454900,
           "compare_at_price": 649900
         },
@@ -110657,7 +110654,7 @@
             "BLACK"
           ],
           "sku": "M-BF-EVE-0020:BLACK:43",
-          "available": true,
+          "available": false,
           "price": 479900,
           "compare_at_price": 599900
         },
@@ -110669,7 +110666,7 @@
             "BLACK"
           ],
           "sku": "M-BF-EVE-0020:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 479900,
           "compare_at_price": 599900
         }
@@ -112231,7 +112228,7 @@
             "BLACK"
           ],
           "sku": "M-LF-RCP-0011:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 300900,
           "compare_at_price": 429900
         }
@@ -112615,7 +112612,7 @@
             "ESPRESSO"
           ],
           "sku": "M-LF-AQV-0002:ESPRESSO:44",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         },
@@ -113535,7 +113532,7 @@
             "NAVY"
           ],
           "sku": "M-PL-YOJ-0002:NAVY:41/7",
-          "available": false,
+          "available": true,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -113735,7 +113732,7 @@
             "GREY"
           ],
           "sku": "M-PL-YOJ-0002:GREY:45/11",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         }
@@ -114297,11 +114294,9 @@
       "type": "Mens Footwear",
       "description": "<p>Power up your day with these slip-ons for men.</p>\n<p> </p>\n<p>They have been made with good quality Flyknit material which keeps them light and ensures durability.</p>\n<p> </p>\n<p>These lightweight and flexible slip-on shoes are designed for easy wear, featuring a slide-in heel grip, an engineered knit upper, a rounded toe, and a cushioned insole for enhanced comfort.</p>\n<p> </p>\n<p>The EVA outsole provides comfort, grip and keeps the shoe light.</p>",
       "tags": [
-        "050",
         "1CFS24",
         "1CFW24",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Summer24",
         "1Winter23",
@@ -114309,7 +114304,6 @@
         "1men",
         "ALL SHOES",
         "CLOSED SHOES",
-        "FLAT50",
         "GREY",
         "M&W",
         "M&WSNEAK",
@@ -114363,7 +114357,7 @@
             "BLACK"
           ],
           "sku": "M-PR-GRN-0001:BLACK:40/6",
-          "available": true,
+          "available": false,
           "price": 325000,
           "compare_at_price": 649900
         },
@@ -114428,7 +114422,7 @@
           "compare_at_price": 649900
         }
       },
-      "available": true
+      "available": false
     },
     "9237525627048": {
       "id": "9237525627048",
@@ -115081,7 +115075,7 @@
             "COBALT"
           ],
           "sku": "M-PR-LEN-0008:COBALT:44",
-          "available": true,
+          "available": false,
           "price": 375000,
           "compare_at_price": 749900
         },
@@ -120046,7 +120040,7 @@
             "NVY/WHT"
           ],
           "sku": "M-AT-SIA-0004:NVY/WHT:43",
-          "available": true,
+          "available": false,
           "price": 195900,
           "compare_at_price": 279900
         },
@@ -127480,7 +127474,7 @@
             "BLACK"
           ],
           "sku": "M-PR-VEL-0031:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         }
@@ -127569,7 +127563,7 @@
             "GREY"
           ],
           "sku": "M-PR-VEL-0031:GREY:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -129589,7 +129583,7 @@
             "ESPRESSO"
           ],
           "sku": "M-PR-LUC-0028:ESPRESSO:42",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -133802,7 +133796,7 @@
             "BLACK"
           ],
           "sku": "M-PE-CHA-0034:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 559900,
           "compare_at_price": 699900
         },
@@ -135038,17 +135032,13 @@
       "type": "Mens Footwear",
       "description": "<p>Enrich each look with a touch of sophistication and style!</p><p>Made from high-quality man-made leather, which ensures durability.</p><p>These formal shoes feature a round toe with a comfortable insole for added comfort.</p><p>A TPR outsole keeps the shoe light and provides anti-slip resistance.</p>",
       "tags": [
-        "030",
         "1AW25",
         "1Close",
         "1FSLU",
-        "1MFR&LF",
         "1SWT25",
-        "1Sale",
         "1Winter24",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "Men",
         "New Store",
@@ -135116,7 +135106,7 @@
             "BROWN"
           ],
           "sku": "M-BF-TLD-0005:BROWN:42",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         },
@@ -135157,7 +135147,7 @@
           "compare_at_price": 699900
         }
       },
-      "available": true
+      "available": false
     },
     "9147102462120": {
       "id": "9147102462120",
@@ -136302,7 +136292,7 @@
             "BLACK"
           ],
           "sku": "M-PR-VEL-0040:BLACK:43",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -137461,7 +137451,7 @@
             "BLACK"
           ],
           "sku": "M-PR-OSC-0022:BLACK:43",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": 499900
         },
@@ -137733,7 +137723,7 @@
             "BLACK"
           ],
           "sku": "M-PR-LEN-0006:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 375000,
           "compare_at_price": 749900
         },
@@ -139711,7 +139701,7 @@
             "BLACK"
           ],
           "sku": "M-SN-TRN-0005:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 439900,
           "compare_at_price": 549900
         },
@@ -140111,7 +140101,7 @@
             "BLK/BLK"
           ],
           "sku": "M-SN-RIG-0001:BLK/BLK:42",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         },
@@ -142047,7 +142037,7 @@
             "WHT/BLK"
           ],
           "sku": "M-PR-KAY-0002:WHT/BLK:41",
-          "available": true,
+          "available": false,
           "price": 524900,
           "compare_at_price": 749900
         },
@@ -142727,7 +142717,7 @@
             "BLACK"
           ],
           "sku": "M-PL-GIO-0014:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         },
@@ -142838,7 +142828,7 @@
             "COFFEE"
           ],
           "sku": "M-PL-GIO-0014:COFFEE:40",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         },
@@ -145085,7 +145075,7 @@
             "ESPRESSO"
           ],
           "sku": "M-LF-ANT-0003:ESPRESSO:43",
-          "available": true,
+          "available": false,
           "price": 325000,
           "compare_at_price": 649900
         },
@@ -146996,7 +146986,7 @@
             "GRY/BLK"
           ],
           "sku": "M-AT-URR-0005:GRY/BLK:40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -147160,7 +147150,7 @@
             "NVY/GRY"
           ],
           "sku": "M-AT-URR-0005:NVY/GRY:42",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         },
@@ -148057,7 +148047,7 @@
             "GREY"
           ],
           "sku": "M-PL-CIB-0001:GREY:40",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 499900
         },
@@ -149677,7 +149667,7 @@
             "NAVY"
           ],
           "sku": "M-PR-LEN-0014:NAVY:43",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         },
@@ -149920,7 +149910,7 @@
             "BLACK"
           ],
           "sku": "M-PR-VEL-0037:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -149956,7 +149946,7 @@
             "BLACK"
           ],
           "sku": "M-PR-VEL-0037:BLACK:44",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -150087,7 +150077,7 @@
             "GREY"
           ],
           "sku": "M-PR-VEL-0037:GREY:44",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         },
@@ -150099,7 +150089,7 @@
             "GREY"
           ],
           "sku": "M-PR-VEL-0037:GREY:45",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         }
@@ -150571,7 +150561,7 @@
             "BROWN"
           ],
           "sku": "M-PE-CHA-0033:BROWN:41",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -150583,7 +150573,7 @@
             "BROWN"
           ],
           "sku": "M-PE-CHA-0033:BROWN:42",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -151148,7 +151138,7 @@
             "COFFEE"
           ],
           "sku": "M-PL-ABR-0026:COFFEE:45",
-          "available": true,
+          "available": false,
           "price": 160000,
           "compare_at_price": 319900
         }
@@ -153517,7 +153507,7 @@
             "TAUPE"
           ],
           "sku": "M-PR-LUC-0027:TAUPE:45",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         }
@@ -153982,7 +153972,7 @@
             "BEIGE"
           ],
           "sku": "M-PR-LUC-0023:BEIGE:40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -154006,7 +153996,7 @@
             "BEIGE"
           ],
           "sku": "M-PR-LUC-0023:BEIGE:42",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -155815,7 +155805,7 @@
             "BLACK"
           ],
           "sku": "M-SC-LUC-0010:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         }
@@ -156936,7 +156926,7 @@
             "ESPRESSO"
           ],
           "sku": "M-PR-LUC-0025:ESPRESSO:40",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -157094,7 +157084,7 @@
             "COFFEE"
           ],
           "sku": "M-PL-BAS-0004:COFFEE:42",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -158209,7 +158199,7 @@
             "ESPRESSO"
           ],
           "sku": "M-PL-CIB-0003:ESPRESSO:45",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 499900
         }
@@ -160433,7 +160423,7 @@
             "BLACK"
           ],
           "sku": "M-PE-FLY-0012:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         }
@@ -160541,7 +160531,7 @@
             "BROWN"
           ],
           "sku": "M-PE-FLY-0012:BROWN:43",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         },
@@ -163680,7 +163670,7 @@
             "BLK/BLK"
           ],
           "sku": "M-AT-URR-0004:BLK/BLK:42",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 499900
         },
@@ -168466,14 +168456,11 @@
       "type": "Mens Footwear",
       "description": "<p>Boosted comfort and support for every step and adventure.</p><p>This pair is made with good quality Man Made Leather material which ensures durability.</p><p>These shoes feature a round toe shape and lace-up design.</p><p>The PVC outsole provides good grip and keeps the shoe light.</p><p>This pair is not washable.</p>",
       "tags": [
-        "030",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Summer25",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -168532,7 +168519,7 @@
             "WHT/GRY"
           ],
           "sku": "M-SN-URB-0010:WHT/GRY:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -168544,7 +168531,7 @@
             "WHT/GRY"
           ],
           "sku": "M-SN-URB-0010:WHT/GRY:42",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -168585,7 +168572,7 @@
           "compare_at_price": 549900
         }
       },
-      "available": true
+      "available": false
     },
     "8151274913960": {
       "id": "8151274913960",
@@ -172676,7 +172663,7 @@
             "BLACK"
           ],
           "sku": "M-PL-EIN-0002:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 293900,
           "compare_at_price": 419900
         },
@@ -173080,7 +173067,7 @@
             "KHAKI"
           ],
           "sku": "M-PL-DIA-0014:KHAKI:42",
-          "available": true,
+          "available": false,
           "price": 335900,
           "compare_at_price": 479900
         },
@@ -173104,7 +173091,7 @@
             "KHAKI"
           ],
           "sku": "M-PL-DIA-0014:KHAKI:44",
-          "available": true,
+          "available": false,
           "price": 335900,
           "compare_at_price": 479900
         },
@@ -173468,7 +173455,7 @@
             "KHAKI"
           ],
           "sku": "M-PL-DIA-0013:KHAKI:40",
-          "available": true,
+          "available": false,
           "price": 328900,
           "compare_at_price": 469900
         },
@@ -173480,7 +173467,7 @@
             "KHAKI"
           ],
           "sku": "M-PL-DIA-0013:KHAKI:41",
-          "available": true,
+          "available": false,
           "price": 328900,
           "compare_at_price": 469900
         },
@@ -173504,7 +173491,7 @@
             "KHAKI"
           ],
           "sku": "M-PL-DIA-0013:KHAKI:43",
-          "available": true,
+          "available": false,
           "price": 328900,
           "compare_at_price": 469900
         },
@@ -176135,7 +176122,7 @@
             "BLACK"
           ],
           "sku": "M-PL-CSB-0009:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -177997,7 +177984,7 @@
             "BLACK"
           ],
           "sku": "M-PL-CUB-0036:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 499900,
           "compare_at_price": 499900
         },
@@ -178033,7 +178020,7 @@
             "BLACK"
           ],
           "sku": "M-PL-CUB-0036:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 499900,
           "compare_at_price": 499900
         }
@@ -178962,7 +178949,7 @@
             "BROWN"
           ],
           "sku": "M-PL-CSB-0010:BROWN:44",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -180421,7 +180408,7 @@
             "BLACK"
           ],
           "sku": "M-PL-CUB-0026:BLACK:42",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -181992,7 +181979,7 @@
             "BLACK"
           ],
           "sku": "M-PL-CUB-0037:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -185520,7 +185507,7 @@
             "BLACK"
           ],
           "sku": "M-PR-VEL-0038:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 419900,
           "compare_at_price": 599900
         }
@@ -185638,7 +185625,7 @@
             "KHAKI"
           ],
           "sku": "M-PR-VEL-0038:KHAKI:44",
-          "available": true,
+          "available": false,
           "price": 300000,
           "compare_at_price": 599900
         },
@@ -187199,7 +187186,7 @@
             "NAVY"
           ],
           "sku": "M-PR-LEN-0009:NAVY:45",
-          "available": false,
+          "available": true,
           "price": 559900,
           "compare_at_price": 699900
         }
@@ -187453,7 +187440,7 @@
             "GREY"
           ],
           "sku": "M-PR-PSC-0009:GREY:44",
-          "available": true,
+          "available": false,
           "price": 249900,
           "compare_at_price": 499900
         },
@@ -190066,7 +190053,7 @@
             "GREY"
           ],
           "sku": "M-PR-LOK-0018:GREY:43",
-          "available": true,
+          "available": false,
           "price": 224900,
           "compare_at_price": 449900
         },
@@ -193137,7 +193124,7 @@
             "BLACK"
           ],
           "sku": "M-PR-LEN-0013:BLACK:43",
-          "available": true,
+          "available": false,
           "price": 419900,
           "compare_at_price": 599900
         },
@@ -194562,7 +194549,7 @@
             "GREY"
           ],
           "sku": "M-PR-VEL-0036:GREY:44",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         },
@@ -194985,16 +194972,13 @@
       "type": "Mens Footwear",
       "description": "<p>Make a bold statement with these vibrant navy low-top sneakers, designed to elevate any outfit. Their sleek, modern silhouette adds a fresh, fashion-forward edge to your everyday style.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Man-Made Sole/Thermoplastic</li>\n<li style=\"margin-bottom: 12px;\"><span>Silhouette: Low-top Sneakers</span></li>\n</ul>",
       "tags": [
-        "030",
         "1HSS",
         "1MRK",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Summer25",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Men",
@@ -195058,7 +195042,7 @@
             "NAVY"
           ],
           "sku": "M-SN-BRA-0019:NAVY:41",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -195111,7 +195095,7 @@
           "compare_at_price": 499900
         }
       },
-      "available": true
+      "available": false
     },
     "9184351715496": {
       "id": "9184351715496",
@@ -196467,7 +196451,7 @@
             "TAN"
           ],
           "sku": "M-PR-ORI-0003:TAN:40",
-          "available": false,
+          "available": true,
           "price": 419900,
           "compare_at_price": 599900
         },
@@ -196795,7 +196779,7 @@
             "BLACK"
           ],
           "sku": "M-PR-PSC-0005:BLACK:45",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         }
@@ -198291,17 +198275,14 @@
       "type": "Mens Footwear",
       "description": "<p>Exclusive sneakers from the NDURE X HR capsule. Monochrome black base accented with a muted olive detail at the heel. Each pair includes two sets of interchangeable laces — classic black for everyday minimalism and bold olive for a statement look.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Thermoplastic Rubber</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Court Sneakers</li>\n</ul>",
       "tags": [
-        "030",
         "1AW25",
         "1BS",
         "1HXN",
         "1MRK",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1men",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "W24OW",
@@ -198377,7 +198358,7 @@
             "BLK/OLV"
           ],
           "sku": "M-SN-RON-0001:BLK/OLV:42",
-          "available": true,
+          "available": false,
           "price": 559900,
           "compare_at_price": 799900
         },
@@ -198418,7 +198399,7 @@
           "compare_at_price": 799900
         }
       },
-      "available": true
+      "available": false
     },
     "9185535885480": {
       "id": "9185535885480",
@@ -201560,7 +201541,7 @@
             "FAWN"
           ],
           "sku": "W-LF-ARY-0001:FAWN:38",
-          "available": false,
+          "available": true,
           "price": 419900,
           "compare_at_price": 599900
         },
@@ -202108,7 +202089,7 @@
             "BLACK"
           ],
           "sku": "W-OT-CMB-0015:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 629900,
           "compare_at_price": 899900
         }
@@ -203113,7 +203094,7 @@
             "BEIGE"
           ],
           "sku": "W-FL-VSQ-0139:BEIGE:39",
-          "available": true,
+          "available": false,
           "price": 195900,
           "compare_at_price": 279900
         },
@@ -203153,14 +203134,11 @@
       "type": "Womens Footwear",
       "description": "<p>Black slides with delicate beaded detailing and cut-out accents, offering a refined design for effortless, everyday style.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Embellished Slides<br>\n</li>\n</ul>",
       "tags": [
-        "030",
         "1SWT25",
-        "1Sale",
         "1Summer25",
         "1Women",
         "ALL SHOES",
         "Chappals / Flats",
-        "FLAT30",
         "M&W",
         "S&S",
         "W24OW",
@@ -203205,7 +203183,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0139:BLACK:36",
-          "available": true,
+          "available": false,
           "price": 195900,
           "compare_at_price": 279900
         },
@@ -203265,12 +203243,12 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0139:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 195900,
           "compare_at_price": 279900
         }
       },
-      "available": true
+      "available": false
     },
     "15425434583208": {
       "id": "15425434583208",
@@ -203997,7 +203975,7 @@
             "PLUM"
           ],
           "sku": "W-PL-FUB-0001:PLUM:37",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         },
@@ -204496,7 +204474,7 @@
             "BLACK"
           ],
           "sku": "W-HL-YUM-5002:BLACK:36",
-          "available": true,
+          "available": false,
           "price": 240000,
           "compare_at_price": 479900
         },
@@ -204520,7 +204498,7 @@
             "BLACK"
           ],
           "sku": "W-HL-YUM-5002:BLACK:38",
-          "available": true,
+          "available": false,
           "price": 240000,
           "compare_at_price": 479900
         },
@@ -204532,7 +204510,7 @@
             "BLACK"
           ],
           "sku": "W-HL-YUM-5002:BLACK:39",
-          "available": true,
+          "available": false,
           "price": 240000,
           "compare_at_price": 479900
         },
@@ -204768,7 +204746,7 @@
             "BLACK"
           ],
           "sku": "W-FL-TXS-0003:BLACK:37",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -205334,7 +205312,7 @@
             "TAN"
           ],
           "sku": "W-FL-IND-0005:TAN:40",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -206077,7 +206055,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VOG-0065:BLACK:38",
-          "available": true,
+          "available": false,
           "price": 175900,
           "compare_at_price": 219900
         },
@@ -206769,7 +206747,7 @@
             "OLIVE"
           ],
           "sku": "W-PL-MIS-0033:OLIVE:41",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         }
@@ -209943,19 +209921,16 @@
       "type": "Womens Footwear",
       "description": "<p>Give cold weather season a warm welcome in statement-making Casual Pumps.</p><p></p><p>These shoes have been made with good quality Man Made Leather material that gives them durability.</p><p>Features a Padded Insole and a Round Toe shape.</p><p>The PVC outsole provides a good grip and keeps the shoe light.</p>",
       "tags": [
-        "030",
         "0SOR",
         "1CFW24",
         "1Close",
         "1NRMK",
         "1SMRK",
-        "1Sale",
         "1Winter22",
         "1Winter24",
         "1fullprice",
         "1women",
         "ALL SHOES",
-        "FLAT30",
         "M&W",
         "NA",
         "Ndure",
@@ -210005,7 +209980,7 @@
             "BURGUNDI"
           ],
           "sku": "W-BL-LIL-0064:BURGUNDI:36/4",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -210029,7 +210004,7 @@
             "BURGUNDI"
           ],
           "sku": "W-BL-LIL-0064:BURGUNDI:38/6",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -210070,7 +210045,7 @@
           "compare_at_price": 329900
         }
       },
-      "available": true
+      "available": false
     },
     "7559995031720": {
       "id": "7559995031720",
@@ -211089,7 +211064,7 @@
             "BROWN"
           ],
           "sku": "W-FL-VOG-0082:BROWN:39",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         },
@@ -211129,12 +211104,9 @@
       "type": "Womens Footwear",
       "description": "<p>Women's toe-post sandals designed with a wide front strap accented with a bold metal accent detail. Finished with an adjustable ankle strap and a flat sole for a clean, structured profile.</p><ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Toe-Post Sandals</li>\n</ul>",
       "tags": [
-        "050",
         "1BS",
-        "1Sale",
         "1women",
         "ALL SHOES",
-        "FLAT50",
         "M&W",
         "S&S",
         "SS26",
@@ -211182,7 +211154,7 @@
             "TAN"
           ],
           "sku": "W-FL-VOG-0082:TAN:36",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         },
@@ -211247,7 +211219,7 @@
           "compare_at_price": 349900
         }
       },
-      "available": true
+      "available": false
     },
     "9373904011432": {
       "id": "9373904011432",
@@ -212149,7 +212121,7 @@
             "TAN"
           ],
           "sku": "W-PL-CCM-0071:TAN:41",
-          "available": true,
+          "available": false,
           "price": 229900,
           "compare_at_price": 229900
         }
@@ -215858,7 +215830,7 @@
             "TAN"
           ],
           "sku": "W-PL-LIV-1014:TAN:39",
-          "available": true,
+          "available": false,
           "price": 188900,
           "compare_at_price": 269900
         },
@@ -218764,11 +218736,14 @@
       "type": "Womens Footwear",
       "description": "<p>Discover your new favorite pair of sneakers!</p>\n<p>Made with good quality Man Made Leather material that ensures durability.</p>\n<p>These chunky sneakers feature a round-toe shape with padded insole and comfort foam for enhanced support.</p>\n<p>The PU outsole provides grip and a good resistance to slip.</p>",
       "tags": [
+        "030",
+        "1Sale",
         "1Sneaker25",
         "1Winter24",
         "1women",
         "ALL SHOES",
         "Athletic / Sports Shoes",
+        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Ndure",
@@ -218876,12 +218851,12 @@
             "Ash White"
           ],
           "sku": "W-SN-ACL-0007:Ash White:41",
-          "available": false,
+          "available": true,
           "price": 384900,
           "compare_at_price": 549900
         }
       },
-      "available": false
+      "available": true
     },
     "8651898814632": {
       "id": "8651898814632",
@@ -220650,7 +220625,7 @@
             "BLACK"
           ],
           "sku": "W-FL-POT-0010:BLACK:38",
-          "available": true,
+          "available": false,
           "price": 258900,
           "compare_at_price": 369900
         },
@@ -222581,7 +222556,7 @@
             "NUDE"
           ],
           "sku": "W-MC-SNC-0040:NUDE:38",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -222712,7 +222687,7 @@
             "GOLD"
           ],
           "sku": "W-PL-MIS-0028:GOLD:38",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -222724,7 +222699,7 @@
             "GOLD"
           ],
           "sku": "W-PL-MIS-0028:GOLD:39",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -222951,7 +222926,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-MIS-0032:BEIGE:36",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -223552,7 +223527,7 @@
             "NAVY"
           ],
           "sku": "W-PR-LEO-0033:NAVY:41",
-          "available": true,
+          "available": false,
           "price": 300900,
           "compare_at_price": 429900
         }
@@ -226194,7 +226169,7 @@
             "WHITE"
           ],
           "sku": "W-SN-STE-0002:WHITE:41",
-          "available": false,
+          "available": true,
           "price": 499900,
           "compare_at_price": 499900
         }
@@ -230657,7 +230632,7 @@
             "NAVY"
           ],
           "sku": "W-PL-TUS-0010:NAVY:36",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -231126,14 +231101,11 @@
       "type": "Womens Footwear",
       "description": "<p>These monochrome double-strap slides come in a clean silhouette, making them  a timeless essential for everyday style.  </p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Double Strap Slides<br>\n</li>\n</ul>",
       "tags": [
-        "030",
         "1SWT25",
-        "1Sale",
         "1Summer25",
         "1Women",
         "ALL SHOES",
         "Chappals / Flats",
-        "FLAT30",
         "M&W",
         "S&S",
         "W24OW",
@@ -231177,7 +231149,7 @@
             "CREAM"
           ],
           "sku": "W-PL-MIS-0025:CREAM:36",
-          "available": true,
+          "available": false,
           "price": 230900,
           "compare_at_price": 329900
         },
@@ -231242,7 +231214,7 @@
           "compare_at_price": 329900
         }
       },
-      "available": true
+      "available": false
     },
     "9324697813160": {
       "id": "9324697813160",
@@ -232515,7 +232487,7 @@
             "CRANBERRY"
           ],
           "sku": "W-SN-GRN-0002:CRANBERRY:38",
-          "available": false,
+          "available": true,
           "price": 454900,
           "compare_at_price": 649900
         },
@@ -232685,7 +232657,7 @@
             "L.GREY"
           ],
           "sku": "W-SN-GRN-0002:L.GREY:41",
-          "available": false,
+          "available": true,
           "price": 454900,
           "compare_at_price": 649900
         }
@@ -234070,7 +234042,7 @@
             "BEIGE"
           ],
           "sku": "W-FL-LIM-0015:BEIGE:37",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -235500,7 +235472,7 @@
             "BEIGE"
           ],
           "sku": "W-BL-MSL-0018:BEIGE:38",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -235655,7 +235627,7 @@
             "BLACK"
           ],
           "sku": "W-BL-MSL-0018:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         },
@@ -235667,7 +235639,7 @@
             "BLACK"
           ],
           "sku": "W-BL-MSL-0018:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         }
@@ -236779,7 +236751,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0137:BLACK:37",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -236815,7 +236787,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0137:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -236931,7 +236903,7 @@
             "PEACH"
           ],
           "sku": "W-FL-VSQ-0137:PEACH:39",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -237060,7 +237032,7 @@
             "SILVER"
           ],
           "sku": "W-FL-VSQ-0137:SILVER:39",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -237164,7 +237136,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0138:BLACK:37",
-          "available": true,
+          "available": false,
           "price": 223900,
           "compare_at_price": 319900
         },
@@ -238118,7 +238090,7 @@
             "BEIGE"
           ],
           "sku": "W-FL-MIL-0032:BEIGE:39",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         },
@@ -245101,7 +245073,7 @@
             "BLACK"
           ],
           "sku": "W-FL-IND-0032:BLACK:39",
-          "available": true,
+          "available": false,
           "price": 255900,
           "compare_at_price": 319900
         },
@@ -245204,7 +245176,7 @@
             "FAWN"
           ],
           "sku": "W-FL-IND-0032:FAWN:37",
-          "available": true,
+          "available": false,
           "price": 319900,
           "compare_at_price": 319900
         },
@@ -248682,7 +248654,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-DOC-0015:BEIGE:38",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         },
@@ -251078,7 +251050,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-DOC-0016:BEIGE:39",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -251090,7 +251062,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-DOC-0016:BEIGE:40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -252933,7 +252905,7 @@
             "MINT"
           ],
           "sku": "W-PL-TFX-0046:MINT:37",
-          "available": true,
+          "available": false,
           "price": 349900,
           "compare_at_price": 499900
         },
@@ -253502,7 +253474,7 @@
             "Cranberry"
           ],
           "sku": "W-PL-TFX-0046:Cranberry:39",
-          "available": true,
+          "available": false,
           "price": 250000,
           "compare_at_price": 499900
         },
@@ -254704,7 +254676,7 @@
             "NUDE"
           ],
           "sku": "W-PL-TFX-0062:NUDE:41",
-          "available": true,
+          "available": false,
           "price": 399900,
           "compare_at_price": 499900
         }
@@ -255207,7 +255179,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-SIC-0022:BEIGE:40",
-          "available": true,
+          "available": false,
           "price": 599900,
           "compare_at_price": 599900
         },
@@ -258488,7 +258460,7 @@
             "TAN"
           ],
           "sku": "W-PL-ROS-0003:TAN:40",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -259503,7 +259475,7 @@
             "GOLD"
           ],
           "sku": "W-FL-VSQ-0119:GOLD:36",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -259563,7 +259535,7 @@
             "GOLD"
           ],
           "sku": "W-FL-VSQ-0119:GOLD:41",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         }
@@ -260107,14 +260079,11 @@
       "type": "Womens Footwear",
       "description": "<p>This summer is all about gloss and glam!</p>\n<p>Made from good quality Man Made Leather, making these shoes durable.</p>\n<p>Featuring a padded insole and square toe shape.</p>\n<p>A Rubber outsole provides grip and enhances the shoe's durability and longevity.</p>\n<p>Height of these heels is 45 MM.</p>\n<p><br></p>",
       "tags": [
-        "030",
         "1SWT25",
-        "1Sale",
         "1Summer24",
         "1wallopen",
         "1women",
         "ALL SHOES",
-        "FLAT30",
         "Heels",
         "M&W",
         "Ndure",
@@ -260222,12 +260191,12 @@
             "BEIGE"
           ],
           "sku": "W-HL-BLK-0101:BEIGE:41",
-          "available": true,
+          "available": false,
           "price": 293900,
           "compare_at_price": 419900
         }
       },
-      "available": true
+      "available": false
     },
     "8858273054888": {
       "id": "8858273054888",
@@ -260576,7 +260545,7 @@
             "BEIGE"
           ],
           "sku": "W-FL-VSQ-0113:BEIGE:38",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         },
@@ -263167,7 +263136,7 @@
             "PINK"
           ],
           "sku": "W-SN-DON-0021:PINK:37",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -264226,7 +264195,7 @@
             "MAROON"
           ],
           "sku": "W-BL-FST-0017:MAROON:37",
-          "available": true,
+          "available": false,
           "price": 258900,
           "compare_at_price": 369900
         },
@@ -266602,7 +266571,7 @@
             "PLUM"
           ],
           "sku": "W-PL-DUN-0001:PLUM:41",
-          "available": true,
+          "available": false,
           "price": 139900,
           "compare_at_price": 199900
         }
@@ -267256,7 +267225,7 @@
             "RED"
           ],
           "sku": "W-SN-BLN-0012:RED:41",
-          "available": true,
+          "available": false,
           "price": 175000,
           "compare_at_price": 349900
         }
@@ -267403,11 +267372,14 @@
       "type": "Womens Footwear",
       "description": "<p>Dominate every step with our lightweight, breathable, and supportive sneakers.</p><p>Crafted from breathable, high-quality mesh for lasting durability.</p><p>These walking shoes feature a round-toe shape with padded insole and comfort foam for enhanced support.</p><p>The EVA outsole provides comfort, grip and keeps the shoe light.</p><p></p>",
       "tags": [
+        "030",
+        "1Sale",
         "1Sneaker25",
         "1Winter24",
         "1women",
         "ALL SHOES",
         "Athletic / Sports Shoes",
+        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "Ndure",
@@ -267455,7 +267427,7 @@
             "PINK"
           ],
           "sku": "W-PR-HMB-0009:PINK:36",
-          "available": false,
+          "available": true,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -267520,7 +267492,7 @@
           "compare_at_price": 549900
         }
       },
-      "available": false
+      "available": true
     },
     "8651898486952": {
       "id": "8651898486952",
@@ -272073,7 +272045,7 @@
             "FAWN"
           ],
           "sku": "W-PL-ZES-0007:FAWN:37",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -272193,7 +272165,7 @@
             "TAN/BEG"
           ],
           "sku": "W-PL-LIV-0012:TAN/BEG:36",
-          "available": true,
+          "available": false,
           "price": 150000,
           "compare_at_price": 299900
         },
@@ -274425,7 +274397,7 @@
             "FAWN"
           ],
           "sku": "W-BL-RMU-0015:FAWN:39",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -277172,7 +277144,7 @@
             "COFFEE"
           ],
           "sku": "W-BL-MSL-0012:COFFEE:41",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         }
@@ -279115,7 +279087,7 @@
             "TAN"
           ],
           "sku": "W-HL-BLK-0123:TAN:39",
-          "available": true,
+          "available": false,
           "price": 314900,
           "compare_at_price": 449900
         },
@@ -281431,7 +281403,7 @@
             "CRANBERRY"
           ],
           "sku": "W-PR-TOR-0003:CRANBERRY:38",
-          "available": true,
+          "available": false,
           "price": 215000,
           "compare_at_price": 429900
         },
@@ -281587,7 +281559,7 @@
             "BLACK"
           ],
           "sku": "W-PR-TOR-0004:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         },
@@ -281599,7 +281571,7 @@
             "BLACK"
           ],
           "sku": "W-PR-TOR-0004:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         }
@@ -281709,7 +281681,7 @@
             "NAVY"
           ],
           "sku": "W-PR-TOR-0004:NAVY:39",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         },
@@ -281721,7 +281693,7 @@
             "NAVY"
           ],
           "sku": "W-PR-TOR-0004:NAVY:40",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         },
@@ -281733,7 +281705,7 @@
             "NAVY"
           ],
           "sku": "W-PR-TOR-0004:NAVY:41",
-          "available": true,
+          "available": false,
           "price": 200000,
           "compare_at_price": 399900
         }
@@ -282548,7 +282520,7 @@
             "BLACK"
           ],
           "sku": "W-PR-TOR-0011:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -282792,7 +282764,7 @@
             "PINK"
           ],
           "sku": "W-PR-TOR-0011:PINK:38",
-          "available": true,
+          "available": false,
           "price": 199900,
           "compare_at_price": 399900
         },
@@ -282804,7 +282776,7 @@
             "PINK"
           ],
           "sku": "W-PR-TOR-0011:PINK:39",
-          "available": true,
+          "available": false,
           "price": 199900,
           "compare_at_price": 399900
         },
@@ -285870,7 +285842,7 @@
             "GOLD"
           ],
           "sku": "W-FL-VSQ-0103:GOLD:40",
-          "available": true,
+          "available": false,
           "price": 135000,
           "compare_at_price": 269900
         },
@@ -286519,7 +286491,7 @@
             "PINK"
           ],
           "sku": "W-BL-MSL-0014:PINK:39",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -288603,7 +288575,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-ROB-0001:BEIGE:37",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -288651,7 +288623,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-ROB-0001:BEIGE:41",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         }
@@ -288738,7 +288710,7 @@
             "PINK"
           ],
           "sku": "W-PL-ROB-0001:PINK:37",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -290969,7 +290941,7 @@
             "OLIVE"
           ],
           "sku": "W-MC-SNC-0056:OLIVE:41",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": 449900
         }
@@ -291072,7 +291044,7 @@
             "TAN"
           ],
           "sku": "W-MC-SNC-0056:TAN:39",
-          "available": true,
+          "available": false,
           "price": 449900,
           "compare_at_price": 449900
         },
@@ -294008,7 +293980,7 @@
             "TAN"
           ],
           "sku": "W-FL-VSQ-0106:TAN:38",
-          "available": true,
+          "available": false,
           "price": 223900,
           "compare_at_price": 319900
         },
@@ -294519,7 +294491,7 @@
             "BLACK"
           ],
           "sku": "W-MC-SNC-0044:BLACK:38",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -294768,7 +294740,7 @@
             "BLACK"
           ],
           "sku": "W-FL-TXS-0006:BLACK:37",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -294912,7 +294884,7 @@
             "FAWN"
           ],
           "sku": "W-FL-TXS-0006:FAWN:38",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         },
@@ -295078,7 +295050,7 @@
             "BLACK"
           ],
           "sku": "W-WG-MAN-0009:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 300900,
           "compare_at_price": 429900
         }
@@ -296056,7 +296028,7 @@
             "FAWN"
           ],
           "sku": "W-PL-KRB-0006:FAWN:37",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -296092,7 +296064,7 @@
             "FAWN"
           ],
           "sku": "W-PL-KRB-0006:FAWN:40",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -297032,7 +297004,7 @@
             "WHT/GLD"
           ],
           "sku": "W-SN-NIT-0002:WHT/GLD:40/8",
-          "available": true,
+          "available": false,
           "price": 489900,
           "compare_at_price": 699900
         },
@@ -297131,7 +297103,7 @@
             "FAWN"
           ],
           "sku": "W-FL-VOG-0067:FAWN:37",
-          "available": true,
+          "available": false,
           "price": 188900,
           "compare_at_price": 269900
         },
@@ -297143,7 +297115,7 @@
             "FAWN"
           ],
           "sku": "W-FL-VOG-0067:FAWN:38",
-          "available": true,
+          "available": false,
           "price": 188900,
           "compare_at_price": 269900
         },
@@ -299134,7 +299106,7 @@
             "TAN"
           ],
           "sku": "W-FL-VSQ-0111:TAN:39",
-          "available": true,
+          "available": false,
           "price": 223900,
           "compare_at_price": 319900
         },
@@ -299387,7 +299359,7 @@
             "TAN"
           ],
           "sku": "W-FL-VOG-0066:TAN:38",
-          "available": true,
+          "available": false,
           "price": 174900,
           "compare_at_price": 249900
         },
@@ -304129,7 +304101,7 @@
             "BEIGE"
           ],
           "sku": "W-LF-LYR-0004:BEIGE:41",
-          "available": true,
+          "available": false,
           "price": 439900,
           "compare_at_price": 549900
         }
@@ -306289,7 +306261,7 @@
             "FAWN"
           ],
           "sku": "W-LF-ARY-0008:FAWN:38",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         },
@@ -306313,7 +306285,7 @@
             "FAWN"
           ],
           "sku": "W-LF-ARY-0008:FAWN:40",
-          "available": true,
+          "available": false,
           "price": 275000,
           "compare_at_price": 549900
         },
@@ -307623,7 +307595,7 @@
             "ESPRESSO"
           ],
           "sku": "W-PL-TRP-0006:ESPRESSO:40",
-          "available": true,
+          "available": false,
           "price": 549900,
           "compare_at_price": 549900
         },
@@ -308290,7 +308262,7 @@
             "BEIGE"
           ],
           "sku": "W-PL-LIV-0011:BEIGE:41",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         }
@@ -313081,7 +313053,7 @@
             "CORAL"
           ],
           "sku": "W-PR-HMB-0008:CORAL:39",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         },
@@ -313240,7 +313212,7 @@
             "L.BLUE"
           ],
           "sku": "W-PR-HMB-0008:L.BLUE:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         }
@@ -313372,7 +313344,7 @@
             "BLACK"
           ],
           "sku": "W-SN-BLN-0005:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         }
@@ -314511,7 +314483,7 @@
             "BLACK"
           ],
           "sku": "W-PR-CHG-0014:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 225000,
           "compare_at_price": 449900
         },
@@ -315315,16 +315287,13 @@
       "type": "Womens Footwear",
       "description": "<p>Lace-up sneakers with metallic panel detail and floral accents. A versatile design that elevates casual looks.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Lace-Up Sneakers<br>\n</li>\n</ul>",
       "tags": [
-        "030",
         "1AW25",
         "1BS",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Women",
         "ALL SHOES",
         "Athletic / Sports Shoes",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "W24OW",
@@ -315372,7 +315341,7 @@
             "GOLD"
           ],
           "sku": "W-SN-DON-0023:GOLD:36",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315384,7 +315353,7 @@
             "GOLD"
           ],
           "sku": "W-SN-DON-0023:GOLD:37",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315396,7 +315365,7 @@
             "GOLD"
           ],
           "sku": "W-SN-DON-0023:GOLD:38",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315408,7 +315377,7 @@
             "GOLD"
           ],
           "sku": "W-SN-DON-0023:GOLD:39",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315437,7 +315406,7 @@
           "compare_at_price": 399900
         }
       },
-      "available": true
+      "available": false
     },
     "9110226665640": {
       "id": "9110226665640",
@@ -315518,7 +315487,7 @@
             "SILVER"
           ],
           "sku": "W-SN-DON-0023:SILVER:37",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315776,7 +315745,7 @@
             "PINK"
           ],
           "sku": "W-SN-DON-0023:PINK:36",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315852,16 +315821,13 @@
       "type": "Womens Footwear",
       "description": "<p>Lace-up sneakers with metallic panel detail and floral accents. A versatile design that elevates casual looks.</p>\n<ul style=\"list-style-position: outside; padding-left: 20px; line-height: 1.6em; margin-bottom: 16px;\">\n<li style=\"margin-bottom: 12px;\">Upper Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Sole Material: Polyurethane</li>\n<li style=\"margin-bottom: 12px;\">Fashion Silhouette: Lace-Up Sneakers<br>\n</li>\n</ul>",
       "tags": [
-        "030",
         "1AW25",
         "1BS",
         "1SWT25",
-        "1Sale",
         "1Sneaker25",
         "1Women",
         "ALL SHOES",
         "Athletic / Sports Shoes",
-        "FLAT30",
         "M&W",
         "M&WSNEAK",
         "W24OW",
@@ -315910,7 +315876,7 @@
             "BEIGE"
           ],
           "sku": "W-SN-DON-0023:BEIGE:36",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315922,7 +315888,7 @@
             "BEIGE"
           ],
           "sku": "W-SN-DON-0023:BEIGE:37",
-          "available": true,
+          "available": false,
           "price": 279900,
           "compare_at_price": 399900
         },
@@ -315975,7 +315941,7 @@
           "compare_at_price": 399900
         }
       },
-      "available": true
+      "available": false
     },
     "9319941111976": {
       "id": "9319941111976",
@@ -316087,7 +316053,7 @@
             "GOLD"
           ],
           "sku": "W-FL-VOG-0093:GOLD:40",
-          "available": true,
+          "available": false,
           "price": 160900,
           "compare_at_price": 229900
         },
@@ -316951,7 +316917,7 @@
             "SILVER"
           ],
           "sku": "W-FL-VOG-0073:SILVER:37",
-          "available": true,
+          "available": false,
           "price": 223900,
           "compare_at_price": 319900
         },
@@ -318297,7 +318263,7 @@
             "BLACK"
           ],
           "sku": "W-LF-ARY-0005:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 384900,
           "compare_at_price": 549900
         }
@@ -319798,7 +319764,7 @@
             "BLACK"
           ],
           "sku": "W-FL-VSQ-0110:BLACK:40",
-          "available": true,
+          "available": false,
           "price": 209900,
           "compare_at_price": 299900
         },
@@ -320453,7 +320419,7 @@
             "BLACK"
           ],
           "sku": "W-FL-TXS-0002:BLACK:41",
-          "available": true,
+          "available": false,
           "price": 244900,
           "compare_at_price": 349900
         }
@@ -320915,7 +320881,7 @@
             "ESPRESSO"
           ],
           "sku": "W-LF-ARY-0020:ESPRESSO:37",
-          "available": true,
+          "available": false,
           "price": 549900,
           "compare_at_price": 549900
         },
@@ -320951,7 +320917,7 @@
             "ESPRESSO"
           ],
           "sku": "W-LF-ARY-0020:ESPRESSO:40",
-          "available": true,
+          "available": false,
           "price": 549900,
           "compare_at_price": 549900
         },
