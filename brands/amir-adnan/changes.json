@@ -1,37 +1,54 @@
 {
-  "checked_at": "2027-01-02T00:46:47.825552+00:00",
+  "checked_at": "2027-01-02T11:41:29.540951+00:00",
   "baseline_created": false,
   "product_count": 357,
   "change_count": 3,
   "changes": [
     {
-      "product_id": "7219678773312",
-      "title": "Ice Blue Crush Jamawar Three-Piece Suit",
-      "url": "https://amiradnan.com/products/ice-blue-crush-jamawar-three-piece-suit",
+      "product_id": "7363221061696",
+      "title": "Slim Fit Band Collar Plain Kameez Shalwar",
+      "url": "https://amiradnan.com/products/slim-fit-band-collar-plain-kameez-shalwar-2",
       "kind": "Product updated",
-      "detail": "tags: ['Couture', 'hide-price'] → ['hide-price']",
-      "field": "tags",
+      "detail": "Images changed (see changes.json for full before/after)",
+      "field": "images",
       "before": [
-        "Couture",
-        "hide-price"
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/BasicPolyViscoseCream_kameez_shalwar.png?v=1798005532",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/BasicPolyViscoseCream_kameez_shalwar1.png?v=1798005564",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/FG-0003757-Blue_Kameez_SHalwar_1528bee8-e914-450b-8b19-baedf2754233.jpg?v=1798710359",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/PolyViscoseTapShoeBlackSlimFit_Kameez_Shalwar.png?v=1797919934",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/Polyviscosewhitekameezshalwar.png?v=1797920954",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/polyviscoseCloudDancerSlimFitkameezshalwar.png?v=1797920954"
       ],
       "after": [
-        "hide-price"
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/FG-0003757-Blue_Kameez_SHalwar_1528bee8-e914-450b-8b19-baedf2754233.jpg?v=1798710359",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/PolyViscoseTapShoeBlackSlimFit_Kameez_Shalwar.png?v=1797919934",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/Polyviscosewhitekameezshalwar.png?v=1797920954",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/cream_plain_kameez_shalwar.jpg?v=1798865879",
+        "https://cdn.shopify.com/s/files/1/0552/1339/1936/files/polyviscoseCloudDancerSlimFitkameezshalwar.png?v=1797920954"
       ]
-    },
-    {
-      "product_id": "7317378662464",
-      "title": "Classic Fit Band Collar Plain Kameez Shalwar",
-      "url": "https://amiradnan.com/products/classic-fit-band-collar-plain-kameez-shalwar-2?variant=41478608322624",
-      "kind": "Sold out",
-      "detail": "L / Black"
     },
     {
       "product_id": "7376566550592",
       "title": "White Floral Embroidered Jjamawar Sherwani With Hand Work",
       "url": "https://amiradnan.com/products/white-floral-embroidered-jjamawar-sherwani-with-hand-work",
-      "kind": "New product",
-      "detail": "Price: PKR 0.00; available sizes/options: Default Title"
+      "kind": "Product updated",
+      "detail": "tags: ['hide-price'] → ['hide-price', 'no price', 'noprice']",
+      "field": "tags",
+      "before": [
+        "hide-price"
+      ],
+      "after": [
+        "hide-price",
+        "no price",
+        "noprice"
+      ]
+    },
+    {
+      "product_id": "7376566550592",
+      "title": "White Floral Embroidered Jjamawar Sherwani With Hand Work",
+      "url": "https://amiradnan.com/products/white-floral-embroidered-jjamawar-sherwani-with-hand-work?variant=41747357335616",
+      "kind": "Price increased",
+      "detail": "Default Title: PKR 0.00 → PKR 600,000.00"
     }
   ]
 }
